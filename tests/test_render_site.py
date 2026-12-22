@@ -173,6 +173,48 @@ def test_archived_footer_links_follow_language_without_changing_main(rendered, l
     assert target.read_text() == migrated
 
 
+
+@pytest.mark.parametrize("prefix", ["", "de/"])
+def test_archive_from_the_former_site_address_moves_to_the_current_one(rendered, prefix):
+    root, renderer = rendered
+    target = root / prefix / "snapshot/2026-10-24/index.html"
+    current = target.read_text()
+    former = "https://netresearch.github.io/maint/"
+    # A third-party asset and another page of the former host are not this site's address.
+    foreign = ('<link rel="preload" href="https://cdn.example.org/font.woff2">'
+               '<link rel="help" href="https://netresearch.github.io/other/">')
+    legacy = current.replace(renderer.SITE_URL, former).replace("</head>", foreign + "</head>")
+    assert legacy.count(former) > 5
+    target.write_text(legacy)
+    renderer.main()
+    migrated = target.read_text()
+    assert former not in migrated
+    assert migrated == current.replace("</head>", foreign + "</head>")
+    renderer.main()
+    assert target.read_text() == migrated
+
+
+def test_verifier_accepts_a_moved_archive_and_still_reports_third_party_assets(rendered):
+    root, renderer = rendered
+    target = root / "snapshot/2026-10-24/index.html"
+    current = target.read_text()
+    gate = Path(__file__).resolve().parents[1] / "scripts/verify_site.py"
+
+    def third_party():
+        result = subprocess.run([sys.executable, str(gate)], capture_output=True, text=True,
+                                env={**os.environ, "OUTPUT_DIR": str(root), "SITE_URL": renderer.SITE_URL})
+        return [line for line in result.stderr.splitlines() if "third-party asset" in line]
+
+    target.write_text(current.replace(renderer.SITE_URL, "https://netresearch.github.io/maint/"))
+    assert third_party()
+    renderer.main()
+    assert third_party() == []
+    target.write_text(current.replace("</head>", '<link rel="stylesheet" href="https://cdn.example.org/x.css"></head>'))
+    renderer.main()
+    assert third_party() == [
+        "ERROR snapshot/2026-10-24/index.html: loads a third-party asset: https://cdn.example.org/x.css"]
+
+
 @pytest.mark.parametrize("locale,prefix", [("en", ""), ("de", "de/")])
 def test_copy_button_has_translated_action(rendered, locale, prefix):
     root, renderer = rendered

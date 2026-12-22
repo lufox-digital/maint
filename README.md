@@ -143,12 +143,12 @@ Not collected:
 | Secret | Required | Description |
 |--------|----------|-------------|
 | `GITHUB_TOKEN` | Automatic | Provided by Actions; covers all core metrics. |
-| `IMPACT_DASHBOARD_PAT` | Optional | Fine-grained PAT on the `netresearch` org with `Administration: Read` (for traffic) and optionally `Packages: Read` (to enumerate GHCR packages exactly instead of falling back to name-based probing). Or a classic PAT with `repo` + `read:packages` scopes. Without this secret, traffic is omitted; GHCR still works for repos whose container package name matches the repo name. |
+| `IMPACT_DASHBOARD_PAT` | Optional | Fine-grained PAT on the `lufox-digital` org with `Administration: Read` (for traffic) and optionally `Packages: Read` (to enumerate GHCR packages exactly instead of falling back to name-based probing). Or a classic PAT with `repo` + `read:packages` scopes. Without this secret, traffic is omitted; GHCR still works for repos whose container package name matches the repo name. |
 
 #### One-time setup
 
 1. **Add the PAT secret** (optional but recommended for traffic):
-   - Create a PAT at <https://github.com/settings/tokens> with `repo` scope, or a fine-grained token on the `netresearch` org with `Administration: Read` on the relevant repos.
+   - Create a PAT at <https://github.com/settings/tokens> with `repo` scope, or a fine-grained token on the `lufox-digital` org with `Administration: Read` on the relevant repos.
    - Add as `IMPACT_DASHBOARD_PAT` under Settings → Secrets → Actions in this repo.
 2. **Run the workflow once manually** (Actions tab → Impact Dashboard → Run workflow). This creates the `gh-pages` branch and the first snapshot.
 3. **Enable GitHub Pages**: Settings → Pages → Source = "Deploy from a branch", Branch = `gh-pages`, Path = `/ (root)`.
@@ -199,7 +199,9 @@ button. It never introduces a figure the HTML does not already contain, and the
 chart series is published as a table beside each chart.
 
 Archived figures and collection timestamps are never regenerated. Legacy action
-labels, metadata and site navigation can be corrected without changing those figures; where an
+labels, metadata and site navigation can be corrected without changing those figures, and the
+renderer rewrites the former site address `https://netresearch.github.io/maint/`, which
+answers 404, to the current one; where an
 old daily JSON was overwritten, the preserved HTML is the citable original.
 New collection runs also receive a content-hash
 archive ID, so two runs on the same day have different permanent HTML and JSON

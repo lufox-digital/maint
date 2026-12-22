@@ -50,6 +50,9 @@ from site_shell import render_header, render_page_navigation
 DASHBOARD = ROOT / "dashboard"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 SITE_URL = os.environ.get("SITE_URL", "https://lufox-digital.github.io/maint/")
+# The site's address before the organisation rename. GitHub Pages answers 404
+# there and does not redirect, so an archived page must not name it.
+FORMER_SITE_URL = "https://netresearch.github.io/maint/"
 COMPANY_URL = "https://www.lufox.de/"
 COMPANY_NAME = "Lufox Digital GmbH"
 
@@ -803,7 +806,8 @@ def main() -> None:
             counterpart = OUTPUT_DIR / other_prefix / "snapshot" / key / INDEX_HTML
             other = f"{SITE_URL}{other_prefix}snapshot/{key}/" if counterpart.is_file() else f"{SITE_URL}{other_prefix}"
             original = target.read_text(encoding="utf-8")
-            migrated = migrate_snapshot_shell(original, header_html(translations[lang], base, TWO_UP, current, other), base, bootstrap_markup, lang)
+            readdressed = original.replace(FORMER_SITE_URL, SITE_URL)
+            migrated = migrate_snapshot_shell(readdressed, header_html(translations[lang], base, TWO_UP, current, other), base, bootstrap_markup, lang)
             if migrated != original:
                 write(target, migrated)
 

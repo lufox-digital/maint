@@ -30,8 +30,8 @@ from snapshot_archive import write_snapshot
 GITHUB_API = "https://api.github.com"
 GITHUB_WEB = "https://github.com"
 ORG_NAME = os.environ.get("ORG_NAME", "lufox-digital")
-# Container packages stay under the name they were published with, so the pulls
-# from before the organisation rename are counted there.
+# Most container packages from before the organisation rename stayed under this
+# name with their pull counts.
 FORMER_ORG_NAME = "netresearch"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 CORE_TOKEN = os.environ["GITHUB_TOKEN"]
@@ -506,6 +506,23 @@ def previous_dependents(name: str) -> dict | None:
     return dependents or None
 
 
+def keep_highest_ghcr(name: str, ghcr: dict | None) -> dict | None:
+    """The pulls just read, or the previous run's when those are higher.
+
+    The total only grows. A lower one means that a package page did not load,
+    and publishing it would put a drop that never happened into the archive.
+    """
+    path = OUTPUT_DIR / "data" / "repos" / f"{name}.json"
+    try:
+        previous = json.loads(path.read_text()).get("ghcr")
+    except (OSError, json.JSONDecodeError):
+        return ghcr
+    if previous and previous["total"] > (ghcr or {}).get("total", 0):
+        print(f"  container pulls incomplete, keeping the previous counts for {name}", file=sys.stderr)
+        return previous
+    return ghcr
+
+
 def collect_repo(repo: dict, org_members: set[str], container_map: dict[str, list[str]]) -> dict:
     full = repo["full_name"]
     name = repo["name"]
@@ -534,7 +551,7 @@ def collect_repo(repo: dict, org_members: set[str], container_map: dict[str, lis
         if composer:
             packagist = fetch_packagist(composer)
 
-    ghcr = fetch_ghcr_for_repo(name, container_map.get(name, []))
+    ghcr = keep_highest_ghcr(name, fetch_ghcr_for_repo(name, container_map.get(name, [])))
     dependents = fetch_dependents(full) or previous_dependents(name)
 
     # An indicative ordering signal, not a measurement: the weights are a

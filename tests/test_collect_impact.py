@@ -70,6 +70,22 @@ def test_container_pulls_under_the_former_organisation_name_still_count(monkeypa
     assert collect_impact.fetch_ghcr_for_repo("none", []) is None
 
 
+def test_a_lower_pull_total_keeps_the_previous_counts(monkeypatch, tmp_path):
+    # The total only grows, so a lower one means that a page did not load.
+    previous = {"packages": [], "total": 903682, "thirty_day": 1022}
+    repos = tmp_path / "data" / "repos"
+    repos.mkdir(parents=True)
+    (repos / "ofelia.json").write_text(json.dumps({"ghcr": previous}))
+    (repos / "plain.json").write_text(json.dumps({"ghcr": None}))
+    monkeypatch.setattr(collect_impact, "OUTPUT_DIR", tmp_path)
+    higher = {"packages": [], "total": 903700, "thirty_day": 1000}
+    assert collect_impact.keep_highest_ghcr("ofelia", {"packages": [], "total": 1011, "thirty_day": 1011}) == previous
+    assert collect_impact.keep_highest_ghcr("ofelia", None) == previous
+    assert collect_impact.keep_highest_ghcr("ofelia", higher) == higher
+    assert collect_impact.keep_highest_ghcr("plain", higher) == higher
+    assert collect_impact.keep_highest_ghcr("unknown", None) is None
+
+
 def test_unreadable_dependents_keep_the_previous_counts(monkeypatch, tmp_path):
     previous = {"repositories": 63, "packages": 82, "url": BASE}
     repos = tmp_path / "data" / "repos"

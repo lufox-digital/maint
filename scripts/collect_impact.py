@@ -30,6 +30,9 @@ from snapshot_archive import write_snapshot
 GITHUB_API = "https://api.github.com"
 GITHUB_WEB = "https://github.com"
 ORG_NAME = os.environ.get("ORG_NAME", "lufox-digital")
+# Container packages stay under the name they were published with, so the pulls
+# from before the organisation rename are counted there.
+FORMER_ORG_NAME = "netresearch"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 CORE_TOKEN = os.environ["GITHUB_TOKEN"]
 TRAFFIC_TOKEN = os.environ.get("IMPACT_DASHBOARD_PAT") or None
@@ -389,9 +392,12 @@ _GHCR_30D_BLOCK_RE = re.compile(
 _GHCR_MERGE_COUNT_RE = re.compile(r'data-merge-count="(\d+)"')
 
 
-def fetch_ghcr_stats(repo: str, pkg: str) -> dict | None:
-    """Scrape the package overview page for total + last-30-day download counts."""
-    url = f"{GITHUB_WEB}/{ORG_NAME}/{repo}/pkgs/container/{pkg}"
+def fetch_ghcr_stats(owner: str, pkg: str) -> dict | None:
+    """Scrape the package overview page for total + last-30-day download counts.
+
+    The organisation's page also exists for a package that is not linked to a repo.
+    """
+    url = f"{GITHUB_WEB}/orgs/{owner}/packages/container/package/{pkg}"
     html = scrape_html(url)
     if not html:
         return None
@@ -417,9 +423,10 @@ def fetch_ghcr_for_repo(repo: str, pkg_names: list[str]) -> dict | None:
     probe_names = pkg_names or [repo]
     packages = []
     for p in probe_names:
-        s = fetch_ghcr_stats(repo, p)
-        if s is not None:
-            packages.append(s)
+        for owner in dict.fromkeys((ORG_NAME, FORMER_ORG_NAME)):
+            s = fetch_ghcr_stats(owner, p)
+            if s is not None:
+                packages.append(s)
     if not packages:
         return None
     return {

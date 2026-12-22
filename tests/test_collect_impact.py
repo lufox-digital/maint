@@ -48,6 +48,28 @@ def test_a_failed_package_page_reports_no_count(monkeypatch):
     assert collect_impact.fetch_dependents("netresearch/example") is None
 
 
+def ghcr_page(total, *days):
+    bars = "".join(f'<rect data-merge-count="{n}"/>' for n in days)
+    return (f'<span>Total downloads</span> <h3 title="{total}">x</h3>'
+            f'<svg aria-label="Downloads for the last 30 days">{bars}</svg>')
+
+
+def test_container_pulls_under_the_former_organisation_name_still_count(monkeypatch):
+    # Packages did not move with the organisation rename: each name has its own.
+    pages = {
+        "https://github.com/orgs/lufox-digital/packages/container/package/ofelia": ghcr_page(1011, 1000, 11),
+        "https://github.com/orgs/netresearch/packages/container/package/ofelia": ghcr_page(902671, 5, 6),
+        "https://github.com/orgs/lufox-digital/packages/container/package/new": ghcr_page(7, 7),
+    }
+    monkeypatch.setattr(collect_impact, "ORG_NAME", "lufox-digital")
+    monkeypatch.setattr(collect_impact, "scrape_html", pages.get)
+    result = collect_impact.fetch_ghcr_for_repo("ofelia", [])
+    assert (result["total"], result["thirty_day"]) == (903682, 1022)
+    assert [p["url"] for p in result["packages"]] == list(pages)[:2]
+    assert collect_impact.fetch_ghcr_for_repo("new", ["new"])["total"] == 7
+    assert collect_impact.fetch_ghcr_for_repo("none", []) is None
+
+
 def test_unreadable_dependents_keep_the_previous_counts(monkeypatch, tmp_path):
     previous = {"repositories": 63, "packages": 82, "url": BASE}
     repos = tmp_path / "data" / "repos"

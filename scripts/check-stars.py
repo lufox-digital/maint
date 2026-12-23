@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check for new GitHub stars, forks, watchers, and dependents on netresearch org repos and notify Matrix."""
+"""Check for new GitHub stars, forks, watchers, and dependents on lufox-digital org repos and notify Matrix."""
 
 import html
 import json
@@ -400,6 +400,7 @@ def get_org_repos() -> list[dict]:
             # counts cannot change anyway — the run skips the token-gated fetches
             # for them (see main()) rather than aborting on the AuthError.
             "archived": r.get("archived", False),
+            "created_at": r.get("created_at") or "",
         }
         for r in repos
         if not r.get("private", False)
@@ -651,6 +652,8 @@ def migrate_renamed_org(state: dict) -> dict:
     Without this, the first run after the rename finds no stored state for the
     renamed repositories and reports their existing stars and forks as new.
     """
+    if ORG_NAME == OLD_ORG_NAME:
+        return state  # old and new key are the same; moving would delete the entry
     repos = state.get("repos") or {}
     prefix = f"{OLD_ORG_NAME}/"
     for key in [k for k in repos if k.startswith(prefix)]:
@@ -785,13 +788,33 @@ def build_digest(events: list[dict], window: str) -> tuple[str, str]:
     return text, html_message
 
 
+def is_created_after(created_at: str | None, moment: str) -> bool:
+    """Whether GitHub's created_at ("…Z", whole seconds) is later than a stored UTC
+    time (no offset, microseconds). False when created_at is missing or unreadable."""
+    try:
+        created = datetime.fromisoformat(created_at or "")
+    except ValueError:
+        return False
+    return as_utc(created) > as_utc(datetime.fromisoformat(moment))
+
+
+def as_utc(value: datetime) -> datetime:
+    """Read a time without an offset as UTC."""
+    return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+
+
 def main():
     if not GITHUB_TOKEN:
         raise AuthError("no token in the environment")
     state = load_state()
+    scan_start = datetime.now(timezone.utc).replace(tzinfo=None).isoformat()
     repos = get_org_repos()
     previous_run = state.get("last_run")
     is_first_run = not previous_run
+    # A scan takes about 20 minutes and lists the repositories first, so a repo
+    # created during the previous scan is newer than its start, not its end.
+    previous_scan_start = state.get("last_scan_start") or previous_run
+    state["last_scan_start"] = scan_start
 
     total_new = {"stars": 0, "forks": 0, "watchers": 0, "dependents": 0}
     events = []
@@ -813,6 +836,16 @@ def main():
         # Handle old state format (list of stargazers) -> convert to new format
         if isinstance(repo_state, list):
             repo_state = {"stars": repo_state, "forks": [], "watchers": []}
+        # Without a stored list there is nothing to compare with: what the repo
+        # already has is recorded silently. A repo created since the previous
+        # scan began is the exception, because everything on it is new.
+        is_new_repo = not is_first_run and is_created_after(repo.get("created_at"), previous_scan_start)
+        announce = {kind: not is_first_run and (is_new_repo or kind in repo_state)
+                    for kind in ("stars", "forks", "watchers")}
+        # Saved for a list that was never read. Absent makes the first successful
+        # read the silent baseline, empty makes it announce the entries, which is
+        # right only for a new repo.
+        unread = [] if is_new_repo else None
         # Stars
         known_stars = set(repo_state.get("stars", []))
         known_star_count = repo_state.get("star_count")
@@ -845,12 +878,11 @@ def main():
                 new_stars = current_stars - known_stars
                 for stargazer in stargazers:
                     user = stargazer["user"]
-                    if user["login"] in new_stars:
-                        if not is_first_run:
-                            user_info = format_user_info(user["login"], user["html_url"])
-                            msg = f"⭐ [{repo['name']}]({repo['url']}) starred by {user_info}"
-                            events.append({"kind": "star", "count": 1, "line": msg})
-                            print(f"Star: {user['login']} -> {repo_name}")
+                    if announce["stars"] and user["login"] in new_stars:
+                        user_info = format_user_info(user["login"], user["html_url"])
+                        msg = f"⭐ [{repo['name']}]({repo['url']}) starred by {user_info}"
+                        events.append({"kind": "star", "count": 1, "line": msg})
+                        print(f"Star: {user['login']} -> {repo_name}")
                         total_new["stars"] += 1
                 stars_to_save = list(current_stars)
                 star_count_to_save = current_star_count
@@ -875,7 +907,7 @@ def main():
                 star_count_to_save = current_star_count
             star_count_only_to_save = True
         else:
-            stars_to_save = list(known_stars)
+            stars_to_save = repo_state.get("stars", unread)
             star_count_to_save = known_star_count
             star_count_only_to_save = star_count_only
 
@@ -890,17 +922,16 @@ def main():
                 new_forks = current_forks - known_forks
                 for fork in forks:
                     owner = fork["owner"]
-                    if owner["login"] in new_forks:
-                        if not is_first_run:
-                            user_info = format_user_info(owner["login"], owner["html_url"])
-                            fork_url = fork.get("html_url", f"https://github.com/{fork['full_name']}")
-                            msg = f"🍴 [{repo['name']}]({repo['url']}) forked by {user_info} → [{fork['full_name']}]({fork_url})"
-                            events.append({"kind": "fork", "count": 1, "line": msg})
-                            print(f"Fork: {owner['login']} -> {repo_name}")
+                    if announce["forks"] and owner["login"] in new_forks:
+                        user_info = format_user_info(owner["login"], owner["html_url"])
+                        fork_url = fork.get("html_url", f"https://github.com/{fork['full_name']}")
+                        msg = f"🍴 [{repo['name']}]({repo['url']}) forked by {user_info} → [{fork['full_name']}]({fork_url})"
+                        events.append({"kind": "fork", "count": 1, "line": msg})
+                        print(f"Fork: {owner['login']} -> {repo_name}")
                         total_new["forks"] += 1
                 forks_to_save = list(current_forks)
         else:
-            forks_to_save = list(known_forks)
+            forks_to_save = repo_state.get("forks", unread)
 
         # Watchers
         known_watchers = set(repo_state.get("watchers", []))
@@ -912,16 +943,15 @@ def main():
             else:
                 new_watchers = current_watchers - known_watchers
                 for watcher in watchers:
-                    if watcher["login"] in new_watchers:
-                        if not is_first_run:
-                            user_info = format_user_info(watcher["login"], watcher["html_url"])
-                            msg = f"👀 [{repo['name']}]({repo['url']}) watched by {user_info}"
-                            events.append({"kind": "watcher", "count": 1, "line": msg})
-                            print(f"Watch: {watcher['login']} -> {repo_name}")
+                    if announce["watchers"] and watcher["login"] in new_watchers:
+                        user_info = format_user_info(watcher["login"], watcher["html_url"])
+                        msg = f"👀 [{repo['name']}]({repo['url']}) watched by {user_info}"
+                        events.append({"kind": "watcher", "count": 1, "line": msg})
+                        print(f"Watch: {watcher['login']} -> {repo_name}")
                         total_new["watchers"] += 1
                 watchers_to_save = list(current_watchers)
         else:
-            watchers_to_save = list(known_watchers)
+            watchers_to_save = repo_state.get("watchers", unread)
 
         # Dependents (repositories using this repo)
         known_dependents = set(repo_state.get("dependents", []))
@@ -959,6 +989,9 @@ def main():
             "dependents": dependents_to_save,
             "dependents_scope": dependents_scope_to_save,
         }
+        for kind in announce:
+            if state["repos"][repo_name][kind] is None:
+                del state["repos"][repo_name][kind]
 
     # One digest per run, and none on a day without events.
     digest_sent = False

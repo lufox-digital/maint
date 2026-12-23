@@ -863,13 +863,12 @@ def main():
                 new_stars = current_stars - known_stars
                 for stargazer in stargazers:
                     user = stargazer["user"]
-                    if user["login"] in new_stars:
-                        if announce["stars"]:
-                            user_info = format_user_info(user["login"], user["html_url"])
-                            msg = f"⭐ [{repo['name']}]({repo['url']}) starred by {user_info}"
-                            events.append({"kind": "star", "count": 1, "line": msg})
-                            print(f"Star: {user['login']} -> {repo_name}")
-                            total_new["stars"] += 1
+                    if announce["stars"] and user["login"] in new_stars:
+                        user_info = format_user_info(user["login"], user["html_url"])
+                        msg = f"⭐ [{repo['name']}]({repo['url']}) starred by {user_info}"
+                        events.append({"kind": "star", "count": 1, "line": msg})
+                        print(f"Star: {user['login']} -> {repo_name}")
+                        total_new["stars"] += 1
                 stars_to_save = list(current_stars)
                 star_count_to_save = current_star_count
                 star_count_only_to_save = False
@@ -908,14 +907,13 @@ def main():
                 new_forks = current_forks - known_forks
                 for fork in forks:
                     owner = fork["owner"]
-                    if owner["login"] in new_forks:
-                        if announce["forks"]:
-                            user_info = format_user_info(owner["login"], owner["html_url"])
-                            fork_url = fork.get("html_url", f"https://github.com/{fork['full_name']}")
-                            msg = f"🍴 [{repo['name']}]({repo['url']}) forked by {user_info} → [{fork['full_name']}]({fork_url})"
-                            events.append({"kind": "fork", "count": 1, "line": msg})
-                            print(f"Fork: {owner['login']} -> {repo_name}")
-                            total_new["forks"] += 1
+                    if announce["forks"] and owner["login"] in new_forks:
+                        user_info = format_user_info(owner["login"], owner["html_url"])
+                        fork_url = fork.get("html_url", f"https://github.com/{fork['full_name']}")
+                        msg = f"🍴 [{repo['name']}]({repo['url']}) forked by {user_info} → [{fork['full_name']}]({fork_url})"
+                        events.append({"kind": "fork", "count": 1, "line": msg})
+                        print(f"Fork: {owner['login']} -> {repo_name}")
+                        total_new["forks"] += 1
                 forks_to_save = list(current_forks)
         else:
             forks_to_save = repo_state.get("forks", unread)
@@ -930,13 +928,12 @@ def main():
             else:
                 new_watchers = current_watchers - known_watchers
                 for watcher in watchers:
-                    if watcher["login"] in new_watchers:
-                        if announce["watchers"]:
-                            user_info = format_user_info(watcher["login"], watcher["html_url"])
-                            msg = f"👀 [{repo['name']}]({repo['url']}) watched by {user_info}"
-                            events.append({"kind": "watcher", "count": 1, "line": msg})
-                            print(f"Watch: {watcher['login']} -> {repo_name}")
-                            total_new["watchers"] += 1
+                    if announce["watchers"] and watcher["login"] in new_watchers:
+                        user_info = format_user_info(watcher["login"], watcher["html_url"])
+                        msg = f"👀 [{repo['name']}]({repo['url']}) watched by {user_info}"
+                        events.append({"kind": "watcher", "count": 1, "line": msg})
+                        print(f"Watch: {watcher['login']} -> {repo_name}")
+                        total_new["watchers"] += 1
                 watchers_to_save = list(current_watchers)
         else:
             watchers_to_save = repo_state.get("watchers", unread)

@@ -56,7 +56,8 @@ def test_a_renamed_organisation_announces_only_what_is_new(scan):
 
     messages, _ = scan(["alice", "bob"], {"netresearch/example": KNOWN})
     assert len(messages) == 1
-    assert "starred by bob" in messages[0] and "alice" not in messages[0]
+    assert "starred by bob" in messages[0]
+    assert "alice" not in messages[0]
 
 
 def test_a_repo_without_stored_state_is_recorded_silently(scan):

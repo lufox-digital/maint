@@ -795,6 +795,10 @@ def main():
     repos = get_org_repos()
     previous_run = state.get("last_run")
     is_first_run = not previous_run
+    # A scan takes about 20 minutes and lists the repositories first, so a repo
+    # created during the previous scan is newer than its start, not its end.
+    previous_scan_start = state.get("last_scan_start") or previous_run
+    state["last_scan_start"] = datetime.now(timezone.utc).replace(tzinfo=None).isoformat()
 
     total_new = {"stars": 0, "forks": 0, "watchers": 0, "dependents": 0}
     events = []
@@ -818,8 +822,8 @@ def main():
             repo_state = {"stars": repo_state, "forks": [], "watchers": []}
         # Without a stored list there is nothing to compare with: what the repo
         # already has is recorded silently. A repo created since the previous
-        # run is the exception, because everything on it is new.
-        is_new_repo = not is_first_run and repo.get("created_at", "") > previous_run
+        # scan began is the exception, because everything on it is new.
+        is_new_repo = not is_first_run and repo.get("created_at", "") > previous_scan_start
         announce = {kind: not is_first_run and (is_new_repo or kind in repo_state)
                     for kind in ("stars", "forks", "watchers")}
         # Stars

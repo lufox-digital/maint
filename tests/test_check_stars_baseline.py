@@ -28,9 +28,9 @@ def scan(monkeypatch, tmp_path):
     monkeypatch.setattr(check_stars, "notify_matrix", lambda text, _html: messages.append(text))
     monkeypatch.setattr(check_stars, "format_user_info", lambda login, _url: login)
 
-    def run(people, repos=None, created_at=LONG_AGO):
+    def run(people, repos=None, created_at=LONG_AGO, last_run=PREVIOUS_RUN, **state):
         if repos is not None:
-            state_file.write_text(json.dumps({"repos": repos, "last_run": PREVIOUS_RUN}))
+            state_file.write_text(json.dumps({"repos": repos, "last_run": last_run, **state}))
         users = None if people is None else [{"login": p, "html_url": f"https://github.com/{p}"} for p in people]
         monkeypatch.setattr(check_stars, "get_org_repos", lambda: [{
             "name": "example", "full_name": NAME, "url": f"https://github.com/{NAME}",
@@ -72,6 +72,45 @@ def test_a_repo_without_stored_state_is_recorded_silently(scan):
 
 def test_a_repo_created_since_the_previous_run_is_announced(scan):
     messages, _ = scan(["alice"], {}, created_at="2026-12-23T07:00:00Z")
+    assert len(messages) == 1
+    for event in ("starred by alice", "forked by alice", "watched by alice"):
+        assert event in messages[0]
+
+
+def test_a_repo_created_during_the_previous_scan_is_announced(scan):
+    during = {"created_at": "2026-12-23T05:50:00Z"}
+    messages, _ = scan(["alice"], {}, last_scan_start="2026-12-23T05:43:00.000001", **during)
+    assert len(messages) == 1
+
+    messages, _ = scan(["alice"], {}, last_scan_start="2026-12-23T05:55:00.000001", **during)
+    assert messages == [], "created before the previous scan began, so that scan has seen it"
+
+
+def test_a_scan_stores_when_it_began(scan, tmp_path):
+    scan(["alice"], {})
+    state = json.loads((tmp_path / "state.json").read_text())
+    assert PREVIOUS_RUN < state["last_scan_start"] <= state["last_run"]
+
+
+def test_the_listing_carries_the_creation_time(monkeypatch):
+    listed = {"name": "a", "full_name": "o/a", "html_url": "u", "stargazers_count": 0,
+              "forks_count": 0, "created_at": LONG_AGO}
+    monkeypatch.setattr(check_stars, "github_request", lambda _url: [listed])
+    assert check_stars.get_org_repos()[0]["created_at"] == LONG_AGO
+
+
+def test_the_first_run_records_silently(scan):
+    messages, repos = scan(["alice"], {NAME: {**KNOWN, "stars": [], "forks": [], "watchers": []}}, last_run=None)
+    assert messages == []
+    assert repos[NAME]["forks"] == ["alice"]
+
+
+def test_an_empty_list_is_a_baseline(scan):
+    messages, repos = scan([], {})
+    assert messages == []
+    assert repos[NAME]["stars"] == repos[NAME]["forks"] == repos[NAME]["watchers"] == []
+
+    messages, _ = scan(["alice"])
     assert len(messages) == 1
     for event in ("starred by alice", "forked by alice", "watched by alice"):
         assert event in messages[0]

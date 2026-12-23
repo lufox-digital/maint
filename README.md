@@ -131,7 +131,7 @@ Aggregate totals and 90 days of daily snapshots feed the time-series charts.
 
 Two metrics rely on HTML scraping of `github.com` — they work today but may break if GitHub changes the DOM:
 
-- **GHCR pulls** — `github.com/<org>/<repo>/pkgs/container/<pkg>` exposes the exact count in a `title` attribute and the 30-day bars as `data-merge-count`. Package name is discovered via `GET /orgs/<org>/packages` (requires `read:packages`) or falls back to assuming `package == repo` name.
+- **GHCR pulls** — `github.com/orgs/<org>/packages/container/package/<pkg>` is read for `lufox-digital` and for the former name `netresearch`, where most packages from before the rename keep their counts, and both are added up. When a page the previous run read is missing or shows a lower count, it did not load and the previous counts of that repository stay, the 30-day value included: it then describes the window of the earlier run. The page exposes the exact count in a `title` attribute and the 30-day bars as `data-merge-count`. Package name is discovered via `GET /orgs/<org>/packages` (requires `read:packages`) or falls back to assuming `package == repo` name.
 - **Dependents** — `github.com/<org>/<repo>/network/dependents` shows `"N Repositories"` / `"N Packages"` under toggles filtered by `dependent_type`. A repo with several packages (one per module path or manifest) gets one such page per package, selected by `package_id`; the largest count among them is reported, a lower bound. Adding them up would count a repo once per package it uses, and every reusable workflow is a package of its own (`netresearch/.github` lists 65). If any of a repo's package pages cannot be read, the repo keeps the previous run's counts instead of dropping to 0.
 
 Not collected:
@@ -143,12 +143,12 @@ Not collected:
 | Secret | Required | Description |
 |--------|----------|-------------|
 | `GITHUB_TOKEN` | Automatic | Provided by Actions; covers all core metrics. |
-| `IMPACT_DASHBOARD_PAT` | Optional | Fine-grained PAT on the `netresearch` org with `Administration: Read` (for traffic) and optionally `Packages: Read` (to enumerate GHCR packages exactly instead of falling back to name-based probing). Or a classic PAT with `repo` + `read:packages` scopes. Without this secret, traffic is omitted; GHCR still works for repos whose container package name matches the repo name. |
+| `IMPACT_DASHBOARD_PAT` | Optional | Fine-grained PAT on the `lufox-digital` org with `Administration: Read` (for traffic) and optionally `Packages: Read` (to enumerate GHCR packages exactly instead of falling back to name-based probing). Or a classic PAT with `repo` + `read:packages` scopes. Without this secret, traffic is omitted; GHCR still works for repos whose container package name matches the repo name. |
 
 #### One-time setup
 
 1. **Add the PAT secret** (optional but recommended for traffic):
-   - Create a PAT at <https://github.com/settings/tokens> with `repo` scope, or a fine-grained token on the `netresearch` org with `Administration: Read` on the relevant repos.
+   - Create a PAT at <https://github.com/settings/tokens> with `repo` scope, or a fine-grained token on the `lufox-digital` org with `Administration: Read` on the relevant repos.
    - Add as `IMPACT_DASHBOARD_PAT` under Settings → Secrets → Actions in this repo.
 2. **Run the workflow once manually** (Actions tab → Impact Dashboard → Run workflow). This creates the `gh-pages` branch and the first snapshot.
 3. **Enable GitHub Pages**: Settings → Pages → Source = "Deploy from a branch", Branch = `gh-pages`, Path = `/ (root)`.
@@ -199,7 +199,9 @@ button. It never introduces a figure the HTML does not already contain, and the
 chart series is published as a table beside each chart.
 
 Archived figures and collection timestamps are never regenerated. Legacy action
-labels, metadata and site navigation can be corrected without changing those figures; where an
+labels, metadata and site navigation can be corrected without changing those figures, and the
+renderer rewrites the former site address `https://netresearch.github.io/maint/`, which
+answers 404, to the current one; where an
 old daily JSON was overwritten, the preserved HTML is the citable original.
 New collection runs also receive a content-hash
 archive ID, so two runs on the same day have different permanent HTML and JSON

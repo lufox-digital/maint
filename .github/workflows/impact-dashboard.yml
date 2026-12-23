@@ -97,7 +97,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IMPACT_DASHBOARD_PAT: ${{ secrets.IMPACT_DASHBOARD_PAT }}
-          ORG_NAME: netresearch
+          ORG_NAME: ${{ github.repository_owner }}
           OUTPUT_DIR: build
         run: python scripts/collect_impact.py
 

@@ -48,6 +48,67 @@ def test_a_failed_package_page_reports_no_count(monkeypatch):
     assert collect_impact.fetch_dependents("netresearch/example") is None
 
 
+def ghcr_page(total, *days):
+    bars = "".join(f'<rect data-merge-count="{n}"/>' for n in days)
+    return (f'<span>Total downloads</span> <h3 title="{total}">x</h3>'
+            f'<svg aria-label="Downloads for the last 30 days">{bars}</svg>')
+
+
+def test_container_pulls_under_the_former_organisation_name_still_count(monkeypatch):
+    # Packages did not move with the organisation rename: each name has its own.
+    pages = {
+        "https://github.com/orgs/lufox-digital/packages/container/package/ofelia": ghcr_page(1011, 1000, 11),
+        "https://github.com/orgs/netresearch/packages/container/package/ofelia": ghcr_page(902671, 5, 6),
+        "https://github.com/orgs/lufox-digital/packages/container/package/new": ghcr_page(7, 7),
+    }
+    monkeypatch.setattr(collect_impact, "ORG_NAME", "lufox-digital")
+    monkeypatch.setattr(collect_impact, "scrape_html", pages.get)
+    result = collect_impact.fetch_ghcr_for_repo("ofelia", [])
+    assert (result["total"], result["thirty_day"]) == (903682, 1022)
+    assert [p["url"] for p in result["packages"]] == list(pages)[:2]
+    assert collect_impact.fetch_ghcr_for_repo("new", ["new"])["total"] == 7
+    assert collect_impact.fetch_ghcr_for_repo("none", []) is None
+
+
+def test_a_lower_pull_total_keeps_the_previous_counts(monkeypatch, tmp_path):
+    # The total only grows, so a lower one means that a page did not load.
+    previous = {"packages": [], "total": 903682, "thirty_day": 1022}
+    repos = tmp_path / "data" / "repos"
+    repos.mkdir(parents=True)
+    (repos / "ofelia.json").write_text(json.dumps({"ghcr": previous}))
+    (repos / "plain.json").write_text(json.dumps({"ghcr": None}))
+    monkeypatch.setattr(collect_impact, "OUTPUT_DIR", tmp_path)
+    higher = {"packages": [], "total": 903700, "thirty_day": 1000}
+    assert collect_impact.keep_complete_ghcr("ofelia", {"packages": [], "total": 1011, "thirty_day": 1011}) == previous
+    assert collect_impact.keep_complete_ghcr("ofelia", None) == previous
+    assert collect_impact.keep_complete_ghcr("ofelia", higher) == higher
+    assert collect_impact.keep_complete_ghcr("plain", higher) == higher
+    assert collect_impact.keep_complete_ghcr("unknown", None) is None
+
+
+def test_a_missing_package_page_keeps_the_previous_counts_despite_a_higher_sum(monkeypatch, tmp_path):
+    page = "https://github.com/orgs/{}/packages/container/package/x"
+    new, old = page.format("lufox-digital"), page.format("netresearch")
+
+    def record(**totals):
+        packages = [{"url": {"new": new, "old": old}[k], "total": n} for k, n in totals.items()]
+        return {"packages": packages, "total": sum(totals.values()), "thirty_day": 1}
+
+    repos = tmp_path / "data" / "repos"
+    repos.mkdir(parents=True)
+    monkeypatch.setattr(collect_impact, "OUTPUT_DIR", tmp_path)
+    previous = record(new=100, old=10)
+    (repos / "x.json").write_text(json.dumps({"ghcr": previous}))
+    assert collect_impact.keep_complete_ghcr("x", record(new=120)) == previous
+    # A page without a readable count reports 0.
+    assert collect_impact.keep_complete_ghcr("x", record(new=120, old=0)) == previous
+    assert collect_impact.keep_complete_ghcr("x", record(new=120, old=10)) == record(new=120, old=10)
+    # Records in the published data can name a page by the repository's URL.
+    legacy = {"packages": [{"url": "https://github.com/netresearch/x/pkgs/container/x", "total": 10}], "total": 10}
+    (repos / "x.json").write_text(json.dumps({"ghcr": legacy}))
+    assert collect_impact.keep_complete_ghcr("x", record(new=12)) == record(new=12)
+
+
 def test_unreadable_dependents_keep_the_previous_counts(monkeypatch, tmp_path):
     previous = {"repositories": 63, "packages": 82, "url": BASE}
     repos = tmp_path / "data" / "repos"

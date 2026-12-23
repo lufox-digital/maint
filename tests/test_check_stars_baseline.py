@@ -88,6 +88,18 @@ def test_a_repo_created_during_the_previous_scan_is_announced(scan):
     assert messages == [], "created before the previous scan began, so that scan has seen it"
 
 
+@pytest.mark.parametrize("created_at,announced", [
+    ("2026-12-23T05:43:00Z", False),  # same second, before the fraction
+    ("2026-12-23T05:43:01Z", True),
+    ("", False),
+    (None, False),
+    ("yesterday", False),
+])
+def test_the_creation_time_is_compared_as_a_time(scan, created_at, announced):
+    messages, _ = scan(["alice"], {}, last_scan_start="2026-12-23T05:43:00.900000", created_at=created_at)
+    assert bool(messages) is announced
+
+
 def test_a_scan_stores_when_it_began(monkeypatch, tmp_path):
     state_file = tmp_path / "state.json"
     listed_at = []

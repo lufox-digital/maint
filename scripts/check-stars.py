@@ -788,6 +788,21 @@ def build_digest(events: list[dict], window: str) -> tuple[str, str]:
     return text, html_message
 
 
+def is_created_after(created_at: str | None, moment: str) -> bool:
+    """Whether GitHub's created_at ("…Z", whole seconds) is later than a stored UTC
+    time (no offset, microseconds). False when created_at is missing or unreadable."""
+    try:
+        created = datetime.fromisoformat(created_at or "")
+    except ValueError:
+        return False
+    return as_utc(created) > as_utc(datetime.fromisoformat(moment))
+
+
+def as_utc(value: datetime) -> datetime:
+    """Read a time without an offset as UTC."""
+    return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+
+
 def main():
     if not GITHUB_TOKEN:
         raise AuthError("no token in the environment")
@@ -824,7 +839,7 @@ def main():
         # Without a stored list there is nothing to compare with: what the repo
         # already has is recorded silently. A repo created since the previous
         # scan began is the exception, because everything on it is new.
-        is_new_repo = not is_first_run and repo.get("created_at", "") > previous_scan_start
+        is_new_repo = not is_first_run and is_created_after(repo.get("created_at"), previous_scan_start)
         announce = {kind: not is_first_run and (is_new_repo or kind in repo_state)
                     for kind in ("stars", "forks", "watchers")}
         # Saved for a list that was never read. Absent makes the first successful

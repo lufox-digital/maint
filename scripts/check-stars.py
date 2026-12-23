@@ -792,13 +792,14 @@ def main():
     if not GITHUB_TOKEN:
         raise AuthError("no token in the environment")
     state = load_state()
+    scan_start = datetime.now(timezone.utc).replace(tzinfo=None).isoformat()
     repos = get_org_repos()
     previous_run = state.get("last_run")
     is_first_run = not previous_run
     # A scan takes about 20 minutes and lists the repositories first, so a repo
     # created during the previous scan is newer than its start, not its end.
     previous_scan_start = state.get("last_scan_start") or previous_run
-    state["last_scan_start"] = datetime.now(timezone.utc).replace(tzinfo=None).isoformat()
+    state["last_scan_start"] = scan_start
 
     total_new = {"stars": 0, "forks": 0, "watchers": 0, "dependents": 0}
     events = []
@@ -826,6 +827,10 @@ def main():
         is_new_repo = not is_first_run and repo.get("created_at", "") > previous_scan_start
         announce = {kind: not is_first_run and (is_new_repo or kind in repo_state)
                     for kind in ("stars", "forks", "watchers")}
+        # Saved for a list that was never read. Absent makes the first successful
+        # read the silent baseline, empty makes it announce the entries, which is
+        # right only for a new repo.
+        unread = [] if is_new_repo else None
         # Stars
         known_stars = set(repo_state.get("stars", []))
         known_star_count = repo_state.get("star_count")
@@ -888,7 +893,7 @@ def main():
                 star_count_to_save = current_star_count
             star_count_only_to_save = True
         else:
-            stars_to_save = repo_state.get("stars")
+            stars_to_save = repo_state.get("stars", unread)
             star_count_to_save = known_star_count
             star_count_only_to_save = star_count_only
 
@@ -913,7 +918,7 @@ def main():
                             total_new["forks"] += 1
                 forks_to_save = list(current_forks)
         else:
-            forks_to_save = repo_state.get("forks")
+            forks_to_save = repo_state.get("forks", unread)
 
         # Watchers
         known_watchers = set(repo_state.get("watchers", []))
@@ -934,7 +939,7 @@ def main():
                             total_new["watchers"] += 1
                 watchers_to_save = list(current_watchers)
         else:
-            watchers_to_save = repo_state.get("watchers")
+            watchers_to_save = repo_state.get("watchers", unread)
 
         # Dependents (repositories using this repo)
         known_dependents = set(repo_state.get("dependents", []))
@@ -972,8 +977,6 @@ def main():
             "dependents": dependents_to_save,
             "dependents_scope": dependents_scope_to_save,
         }
-        # A list that was never read stays absent: stored as empty, its first
-        # successful read would announce every existing entry as new.
         for kind in announce:
             if state["repos"][repo_name][kind] is None:
                 del state["repos"][repo_name][kind]

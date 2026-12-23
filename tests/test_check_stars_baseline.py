@@ -1,6 +1,7 @@
 """What is announced for a repository the stored state does not know."""
 
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 import pytest
@@ -86,10 +87,17 @@ def test_a_repo_created_during_the_previous_scan_is_announced(scan):
     assert messages == [], "created before the previous scan began, so that scan has seen it"
 
 
-def test_a_scan_stores_when_it_began(scan, tmp_path):
-    scan(["alice"], {})
-    state = json.loads((tmp_path / "state.json").read_text())
-    assert PREVIOUS_RUN < state["last_scan_start"] <= state["last_run"]
+def test_a_scan_stores_when_it_began(monkeypatch, tmp_path):
+    state_file = tmp_path / "state.json"
+    listed_at = []
+    monkeypatch.setattr(check_stars, "STATE_FILE", state_file)
+    monkeypatch.setattr(check_stars, "GITHUB_TOKEN", "synthetic-test-token")
+    monkeypatch.setattr(check_stars, "get_org_repos",
+                        lambda: listed_at.append(datetime.now(timezone.utc)) or [])
+    state_file.write_text(json.dumps({"repos": {}, "last_run": PREVIOUS_RUN}))
+    check_stars.main()
+    state = json.loads(state_file.read_text())
+    assert PREVIOUS_RUN < state["last_scan_start"] <= listed_at[0].replace(tzinfo=None).isoformat()
 
 
 def test_the_listing_carries_the_creation_time(monkeypatch):
@@ -123,6 +131,17 @@ def test_a_failed_first_read_is_no_baseline(scan):
     messages, repos = scan(["alice"])
     assert messages == []
     assert repos[NAME]["stars"] == ["alice"]
+
+
+def test_a_failed_first_read_of_a_new_repo_is_announced_later(scan):
+    created = "2026-12-23T07:00:00Z"
+    messages, _ = scan(None, {}, created_at=created)
+    assert messages == []
+
+    messages, _ = scan(["alice"], created_at=created)
+    assert len(messages) == 1
+    for event in ("starred by alice", "forked by alice", "watched by alice"):
+        assert event in messages[0]
 
 
 def test_a_failed_read_keeps_the_stored_lists(scan):

@@ -79,11 +79,34 @@ def test_a_lower_pull_total_keeps_the_previous_counts(monkeypatch, tmp_path):
     (repos / "plain.json").write_text(json.dumps({"ghcr": None}))
     monkeypatch.setattr(collect_impact, "OUTPUT_DIR", tmp_path)
     higher = {"packages": [], "total": 903700, "thirty_day": 1000}
-    assert collect_impact.keep_highest_ghcr("ofelia", {"packages": [], "total": 1011, "thirty_day": 1011}) == previous
-    assert collect_impact.keep_highest_ghcr("ofelia", None) == previous
-    assert collect_impact.keep_highest_ghcr("ofelia", higher) == higher
-    assert collect_impact.keep_highest_ghcr("plain", higher) == higher
-    assert collect_impact.keep_highest_ghcr("unknown", None) is None
+    assert collect_impact.keep_complete_ghcr("ofelia", {"packages": [], "total": 1011, "thirty_day": 1011}) == previous
+    assert collect_impact.keep_complete_ghcr("ofelia", None) == previous
+    assert collect_impact.keep_complete_ghcr("ofelia", higher) == higher
+    assert collect_impact.keep_complete_ghcr("plain", higher) == higher
+    assert collect_impact.keep_complete_ghcr("unknown", None) is None
+
+
+def test_a_missing_package_page_keeps_the_previous_counts_despite_a_higher_sum(monkeypatch, tmp_path):
+    page = "https://github.com/orgs/{}/packages/container/package/x"
+    new, old = page.format("lufox-digital"), page.format("netresearch")
+
+    def record(**totals):
+        packages = [{"url": {"new": new, "old": old}[k], "total": n} for k, n in totals.items()]
+        return {"packages": packages, "total": sum(totals.values()), "thirty_day": 1}
+
+    repos = tmp_path / "data" / "repos"
+    repos.mkdir(parents=True)
+    monkeypatch.setattr(collect_impact, "OUTPUT_DIR", tmp_path)
+    previous = record(new=100, old=10)
+    (repos / "x.json").write_text(json.dumps({"ghcr": previous}))
+    assert collect_impact.keep_complete_ghcr("x", record(new=120)) == previous
+    # A page without a readable count reports 0.
+    assert collect_impact.keep_complete_ghcr("x", record(new=120, old=0)) == previous
+    assert collect_impact.keep_complete_ghcr("x", record(new=120, old=10)) == record(new=120, old=10)
+    # Records in the published data can name a page by the repository's URL.
+    legacy = {"packages": [{"url": "https://github.com/netresearch/x/pkgs/container/x", "total": 10}], "total": 10}
+    (repos / "x.json").write_text(json.dumps({"ghcr": legacy}))
+    assert collect_impact.keep_complete_ghcr("x", record(new=12)) == record(new=12)
 
 
 def test_unreadable_dependents_keep_the_previous_counts(monkeypatch, tmp_path):

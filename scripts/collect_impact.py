@@ -506,18 +506,24 @@ def previous_dependents(name: str) -> dict | None:
     return dependents or None
 
 
-def keep_highest_ghcr(name: str, ghcr: dict | None) -> dict | None:
-    """The pulls just read, or the previous run's when those are higher.
+def keep_complete_ghcr(name: str, ghcr: dict | None) -> dict | None:
+    """The pulls just read, or the previous run's when a package page is missing.
 
-    The total only grows. A lower one means that a package page did not load,
-    and publishing it would put a drop that never happened into the archive.
+    Totals only grow. A lower one, of the repo or of a page the previous record
+    holds, means that a page did not load, and the partial sum would go into the
+    archive for good.
     """
     path = OUTPUT_DIR / "data" / "repos" / f"{name}.json"
     try:
         previous = json.loads(path.read_text()).get("ghcr")
     except (OSError, json.JSONDecodeError):
         return ghcr
-    if previous and previous["total"] > (ghcr or {}).get("total", 0):
+    if not previous:
+        return ghcr
+    read = {p["url"]: p["total"] for p in (ghcr or {}).get("packages", [])}
+    # Records from before the rename name a page by its repository; only the total compares.
+    missing = any(read.get(p["url"], -1) < p["total"] for p in previous["packages"] if "/orgs/" in p["url"])
+    if missing or previous["total"] > (ghcr or {}).get("total", 0):
         print(f"  container pulls incomplete, keeping the previous counts for {name}", file=sys.stderr)
         return previous
     return ghcr
@@ -551,7 +557,7 @@ def collect_repo(repo: dict, org_members: set[str], container_map: dict[str, lis
         if composer:
             packagist = fetch_packagist(composer)
 
-    ghcr = keep_highest_ghcr(name, fetch_ghcr_for_repo(name, container_map.get(name, [])))
+    ghcr = keep_complete_ghcr(name, fetch_ghcr_for_repo(name, container_map.get(name, [])))
     dependents = fetch_dependents(full) or previous_dependents(name)
 
     # An indicative ordering signal, not a measurement: the weights are a

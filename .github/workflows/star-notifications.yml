@@ -43,11 +43,11 @@ jobs:
         env:
           # Since 2026-06-30 the stargazers and subscribers endpoints are readable
           # only by a repo's admins/collaborators, which the Actions GITHUB_TOKEN is
-          # not. Needs a fine-grained PAT (Metadata: read) on the netresearch org.
+          # not. Needs a fine-grained PAT (Metadata: read) on the lufox-digital org.
           # https://github.blog/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views/
           GITHUB_TOKEN: ${{ secrets.STAR_NOTIFICATIONS_PAT }}
           MATRIX_WEBHOOK_URL: ${{ secrets.MATRIX_WEBHOOK_URL }}
-          ORG_NAME: netresearch
+          ORG_NAME: ${{ github.repository_owner }}
         run: python scripts/check-stars.py
 
       - name: Upload updated state

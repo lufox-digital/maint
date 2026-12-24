@@ -9,13 +9,12 @@ def _event(kind, line, count=1):
     return {"kind": kind, "count": count, "line": line}
 
 
-def test_summary_counts_stars_forks_dependents_and_leaves_watchers_to_the_details():
+def test_summary_counts_stars_forks_and_dependents():
     events = [
-        _event("star", f"⭐ {REPO} starred by [alice](https://github.com/alice) (3 👥)"),
-        _event("star", f"⭐ {REPO} gained 2 new stars (stargazer identities unavailable to this token)", 2),
+        _event("star", f"⭐ {REPO} gained 1 new star"),
+        _event("star", f"⭐ {REPO} gained 2 new stars", 2),
         _event("fork", f"🍴 {REPO} forked by [bob](https://github.com/bob) (0 👥) → "
                        "[bob/ofelia](https://github.com/bob/ofelia)"),
-        _event("watcher", f"👀 {REPO} watched by [carol](https://github.com/carol) (1 👥)"),
     ]
     text, html_body = check_stars.build_digest(events, "2026-10-30")
     lines = text.splitlines()
@@ -28,12 +27,11 @@ def test_summary_counts_stars_forks_dependents_and_leaves_watchers_to_the_detail
         f'📦 0 dependents (<a href="{check_stars.HELP_URL}">?</a>)</summary>')
     assert html_body.endswith("</details>")
     assert html_body.count("<br>") == len(events) - 1
-    assert "watched by" in html_body
 
 
 def test_event_lines_become_links_and_profile_text_is_escaped():
-    line = f"⭐ {REPO} starred by [mallory](https://github.com/mallory) (<b>Evil</b> & Co, 0 👥)"
-    _, html_body = check_stars.build_digest([_event("star", line)], "2026-10-30")
+    line = f"🍴 {REPO} forked by [mallory](https://github.com/mallory) (<b>Evil</b> & Co, 0 👥)"
+    _, html_body = check_stars.build_digest([_event("fork", line)], "2026-10-30")
 
     assert '<a href="https://github.com/netresearch/ofelia">ofelia</a>' in html_body
     assert '<a href="https://github.com/mallory">mallory</a>' in html_body

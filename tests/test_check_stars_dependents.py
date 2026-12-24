@@ -12,7 +12,7 @@ from test_check_stars import check_stars
 def scan(monkeypatch, tmp_path):
     def run(names, known=(), *, first_run=False, tracking=True, metadata_error=None,
             valid_page=True, send_error=None, scope=check_stars.DEPENDENTS_SCOPE):
-        saved_repo = {"stars": [], "forks": [], "watchers": []}
+        saved_repo = {"star_count": 0, "forks": [], "forks_scope": check_stars.FORKS_SCOPE}
         if tracking:
             saved_repo["dependents"] = list(known)
             saved_repo["dependents_scope"] = scope
@@ -28,15 +28,14 @@ def scan(monkeypatch, tmp_path):
         monkeypatch.setattr(check_stars, "STATE_FILE", state_file)
         monkeypatch.setattr(check_stars, "GITHUB_TOKEN", "synthetic-test-token")
         monkeypatch.setattr(check_stars, "get_org_repos", lambda: [repo])
-        for fetcher in ("get_stargazers", "get_forks", "get_watchers"):
-            monkeypatch.setattr(check_stars, fetcher, lambda *_: [])
+        monkeypatch.setattr(check_stars, "get_forks", lambda *_: [])
         def notify(text, html_body):
             messages.append((text, html_body))
             if send_error is not None:
                 raise send_error
 
         monkeypatch.setattr(check_stars, "notify_matrix", notify)
-        monkeypatch.setattr(check_stars, "_inaccessible", {})
+        monkeypatch.setattr(check_stars, "_unread_forks", {})
 
         def metadata(url, **kwargs):
             lookups.append(url)

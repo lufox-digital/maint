@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check for new GitHub stars, forks, watchers, and dependents on lufox-digital org repos and notify Matrix."""
+"""Check for new GitHub stars, forks, and dependents on lufox-digital org repos and notify Matrix."""
 
 import html
 import json
@@ -72,21 +72,28 @@ MAX_CONSECUTIVE_DEFERRALS = 2
 # In-memory cache for user details (login -> user info dict)
 _user_cache: dict[str, dict] = {}
 
-# Repos whose social endpoints the token was NOT allowed to read this run, with
-# the reason. Since the 2026-06-30 API restriction the stargazers/subscribers/
-# forks endpoints are "limited to admins and collaborators", so a token that is
-# deliberately scoped narrower gets a 403 on some repos. Those are skipped and
-# summarised at the end rather than aborting the whole run — the goal is to
-# process every repo the token CAN read, not to fail the schedule on the first
-# one it cannot.
-_inaccessible: dict[str, str] = {}
+# Repos whose forks could not be read this run, with the reason. The run goes on
+# with the others and reports these at the end.
+_unread_forks: dict[str, str] = {}
+# Forks unread for at least this share of the active repos fail the run: that is
+# a broken setup or an outage, not a single repository. Archived repos are not
+# asked and do not count.
+UNREAD_FORKS_SHARE = 0.9
+
+# --- Request budget ----------------------------------------------------------
+# The workflow token has 1,000 API requests an hour, shared by all workflows of
+# this repository. With this many or fewer left, the next request waits for the
+# hourly reset instead of using up what other workflows still need. A wait
+# happens at most once an hour and is not charged to RATE_LIMIT_TOTAL_BUDGET,
+# which is for requests GitHub has already refused.
+RATE_LIMIT_RESERVE = 50
+_resume_at = 0.0
 
 
-def note_inaccessible(repo_full_name: str, endpoint: str, detail: str) -> None:
-    """Record (once per repo) that the token could not read a social endpoint."""
-    if repo_full_name not in _inaccessible:
-        _inaccessible[repo_full_name] = f"{endpoint}: {detail}"
-        print(f"Skipping {repo_full_name} ({endpoint}): {detail}")
+def note_unread_forks(repo_full_name: str, detail: str) -> None:
+    """Record that the forks of a repo could not be read."""
+    _unread_forks[repo_full_name] = detail
+    print(f"Failed to get forks for {repo_full_name}: {detail}")
 
 
 class DigestNotSentError(Exception):
@@ -97,14 +104,22 @@ class DigestNotSentError(Exception):
     """
 
 
+class ForksUnreadError(Exception):
+    """The forks of all or nearly all active repos could not be read.
+
+    Raised at the end of main(), after the scan has been saved, so what the run
+    did read is kept.
+    """
+
+
 class AuthError(Exception):
     """The token may not read an endpoint.
 
     Raised by github_request on a non-rate-limit 401/403. It is FATAL only for
     the prerequisites (no token at all, or the org-repos listing) — without
-    those there is no work to do. For an individual repo's social endpoints it
-    is caught by the per-repo fetchers, which skip that repo and continue, so
-    one inaccessible repo never aborts the whole run.
+    those there is no work to do. For the forks of an individual repo it is
+    caught by get_forks(), which records that repo and continues, so one
+    unreadable repo never aborts the whole run.
     """
 
 
@@ -208,6 +223,32 @@ def rate_limit_wait(response: requests.Response, attempt: int) -> tuple[float, s
     return exponential, f"secondary-limit backoff from a {SECONDARY_RATE_LIMIT_WAIT}s floor"
 
 
+def wait_for_request_budget() -> None:
+    """Wait for the hourly reset if the previous answer left almost no requests."""
+    global _resume_at
+    wait = _resume_at - time.time()
+    _resume_at = 0.0
+    if wait <= 0:
+        return
+    print(f"At most {RATE_LIMIT_RESERVE} API requests left in this hour, waiting {wait:.0f}s for the reset",
+          flush=True)
+    time.sleep(wait)
+
+
+def note_request_budget(response: requests.Response) -> None:
+    """Remember when to go on if this answer leaves almost no requests."""
+    global _resume_at
+    try:
+        remaining = int(response.headers["X-RateLimit-Remaining"])
+        reset = int(response.headers["X-RateLimit-Reset"])
+    except (KeyError, ValueError):
+        return
+    # A few seconds more, because the reset is a whole second on GitHub's clock.
+    # Never longer than the hourly window, whatever the header says.
+    if remaining <= RATE_LIMIT_RESERVE:
+        _resume_at = min(reset + 5, time.time() + 3605)
+
+
 def spend_rate_limit_budget(seconds: float) -> None:
     """Charge a wait against the process-wide rate-limit budget."""
     global _rate_limit_slept
@@ -234,7 +275,7 @@ def describe_rate_limit(url: str, response: requests.Response, attempts: int, wh
     )
 
 
-def github_request(url: str, accept: str = "application/vnd.github+json", max_retries: int = 3) -> list | dict:
+def github_request(url: str, max_retries: int = 3) -> list | dict:
     """Make authenticated GitHub API request with retry logic for transient errors.
 
     Rate limits (429, or a 403 that is_rate_limited recognises) are retried on
@@ -245,7 +286,7 @@ def github_request(url: str, accept: str = "application/vnd.github+json", max_re
     """
     headers = {
         "Authorization": f"Bearer {GITHUB_TOKEN}",
-        "Accept": accept,
+        "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     results = []
@@ -254,6 +295,7 @@ def github_request(url: str, accept: str = "application/vnd.github+json", max_re
         rate_limit_attempt = 0
         while True:
             try:
+                wait_for_request_budget()
                 response = _api_session.get(url, headers=headers, timeout=30)
 
                 # Rate limits first: a 403 that is_rate_limited() recognises is
@@ -306,6 +348,7 @@ def github_request(url: str, accept: str = "application/vnd.github+json", max_re
                 # Transient gateway errors are raised into the handler below,
                 # which owns the attempt counting and the short backoff.
                 response.raise_for_status()
+                note_request_budget(response)
                 data = response.json()
                 if not isinstance(data, list):
                     return data
@@ -389,44 +432,16 @@ def get_org_repos() -> list[dict]:
             "url": r["html_url"],
             "stargazers_count": r["stargazers_count"],
             "forks_count": r["forks_count"],
-            "watchers_count": r.get("subscribers_count", r.get("watchers_count", 0)),
             # Empty repos (no commits) have no dependency graph page. A missing
             # size is treated as non-empty so we still scrape rather than skip.
             "is_empty": r.get("size") == 0,
-            # Since the 2026-06-30 API restriction, the stargazers/subscribers/
-            # forks endpoints of an ARCHIVED repo are not readable even by a
-            # fine-grained PAT (403 "Resource not accessible…" for the PAT, 404
-            # for other token types). Those repos are read-only, so their social
-            # counts cannot change anyway — the run skips the token-gated fetches
-            # for them (see main()) rather than aborting on the AuthError.
+            # The run does not look for new stars and forks on archived repos.
             "archived": r.get("archived", False),
             "created_at": r.get("created_at") or "",
         }
         for r in repos
         if not r.get("private", False)
     ]
-
-
-def get_stargazers(repo_full_name: str) -> list[dict] | None:
-    """Get stargazers for a repo with timestamps.
-
-    Returns:
-        list[dict]: List of stargazers if successful
-        None: If fetch failed
-    """
-    try:
-        return github_request(
-            f"{GITHUB_API}/repos/{repo_full_name}/stargazers?per_page=100",
-            accept="application/vnd.github.star+json",
-        )
-    except AuthError as e:
-        # The token may not read THIS repo's stargazers (private/archived, or a
-        # narrowly-scoped token post-2026-06-30). Skip it and carry on.
-        note_inaccessible(repo_full_name, "stargazers", str(e))
-        return None
-    except requests.exceptions.RequestException as e:
-        print(f"Failed to get stargazers for {repo_full_name}: {e}")
-        return None
 
 
 def get_forks(repo_full_name: str) -> list[dict] | None:
@@ -439,27 +454,10 @@ def get_forks(repo_full_name: str) -> list[dict] | None:
     try:
         return github_request(f"{GITHUB_API}/repos/{repo_full_name}/forks?per_page=100")
     except AuthError as e:
-        note_inaccessible(repo_full_name, "forks", str(e))
+        note_unread_forks(repo_full_name, str(e))
         return None
     except requests.exceptions.RequestException as e:
-        print(f"Failed to get forks for {repo_full_name}: {e}")
-        return None
-
-
-def get_watchers(repo_full_name: str) -> list[dict] | None:
-    """Get watchers (subscribers) for a repo.
-
-    Returns:
-        list[dict]: List of watchers if successful
-        None: If fetch failed
-    """
-    try:
-        return github_request(f"{GITHUB_API}/repos/{repo_full_name}/subscribers?per_page=100")
-    except AuthError as e:
-        note_inaccessible(repo_full_name, "subscribers", str(e))
-        return None
-    except requests.exceptions.RequestException as e:
-        print(f"Failed to get watchers for {repo_full_name}: {e}")
+        note_unread_forks(repo_full_name, str(e))
         return None
 
 
@@ -504,6 +502,11 @@ def enrich_dependent(dependent: dict) -> dict:
 # read at all rather than read in part: a partial list would drop the unread
 # dependents from the state and announce them as new once they reappear.
 MAX_DEPENDENTS_PAGES = 100
+
+# Version of the forks lists in the state. A repo whose list has another version
+# or none gets a silent baseline: such a list is outdated or was never read, so
+# the difference to it is not news.
+FORKS_SCOPE = 2
 
 # Version of what get_dependents() reads. Bumped when it starts to see
 # dependents it missed before, so the first run with the wider scrape records
@@ -766,8 +769,7 @@ def build_digest(events: list[dict], window: str) -> tuple[str, str]:
 
     The first line names the new stars, forks and dependents within `window`
     and stays visible; the event lines follow, collapsed in a <details> block.
-    Watchers appear only as event lines. Each event is a dict with `kind`
-    (star, fork, watcher, dependent), `count` and `line`.
+    Each event is a dict with `kind` (star, fork, dependent), `count` and `line`.
     """
     totals = {kind: sum(e["count"] for e in events if e["kind"] == kind)
               for kind in ("star", "fork", "dependent")}
@@ -816,113 +818,49 @@ def main():
     previous_scan_start = state.get("last_scan_start") or previous_run
     state["last_scan_start"] = scan_start
 
-    total_new = {"stars": 0, "forks": 0, "watchers": 0, "dependents": 0}
+    total_new = {"stars": 0, "forks": 0, "dependents": 0}
     events = []
 
     for repo in repos:
         repo_name = repo["full_name"]
-        # An archived repo's stargazers/forks/subscribers endpoints are not
-        # readable (403/404) since the 2026-06-30 API restriction. Skipping the
-        # token-gated fetches for it — rather than aborting the whole run on the
-        # AuthError — is safe: an archived repo is read-only, so those counts
-        # cannot change. A genuinely bad token still aborts on the first
-        # NON-archived repo, so systemic auth failures are still caught loudly.
-        social_readable = not repo.get("archived", False)
+        archived = repo.get("archived", False)
         repo_state = state.get("repos", {}).get(repo_name, {})
         # Track if this repo had dependents tracking before any state migrations,
         # read with the current scope (see DEPENDENTS_SCOPE)
         had_dependents_tracking = (isinstance(repo_state, dict) and "dependents" in repo_state
                                    and repo_state.get("dependents_scope") == DEPENDENTS_SCOPE)
-        # Handle old state format (list of stargazers) -> convert to new format
+        # The oldest state format is a list of stargazers without a count
         if isinstance(repo_state, list):
-            repo_state = {"stars": repo_state, "forks": [], "watchers": []}
-        # Without a stored list there is nothing to compare with: what the repo
+            repo_state = {}
+        # Without a stored value there is nothing to compare with: what the repo
         # already has is recorded silently. A repo created since the previous
         # scan began is the exception, because everything on it is new.
         is_new_repo = not is_first_run and is_created_after(repo.get("created_at"), previous_scan_start)
-        announce = {kind: not is_first_run and (is_new_repo or kind in repo_state)
-                    for kind in ("stars", "forks", "watchers")}
-        # Saved for a list that was never read. Absent makes the first successful
-        # read the silent baseline, empty makes it announce the entries, which is
-        # right only for a new repo.
-        unread = [] if is_new_repo else None
-        # Stars
-        known_stars = set(repo_state.get("stars", []))
-        known_star_count = repo_state.get("star_count")
-        star_count_only = repo_state.get("star_count_only", False)
-        current_star_count = repo["stargazers_count"]
-        stargazers = get_stargazers(repo_name) if social_readable else None
-        if stargazers is not None:
-            current_stars = {s["user"]["login"] for s in stargazers}
-            if is_suspicious_empty(current_stars, known_stars, "stars", repo_name):
-                stars_to_save = list(known_stars)
-                star_count_to_save = known_star_count
-                star_count_only_to_save = star_count_only
-            elif star_count_only:
-                # The identity list is stale because previous runs only had the
-                # aggregate count. Report only a count delta, then resynchronise
-                # the names without replaying already-reported stars.
-                if known_star_count is not None:
-                    new_star_count = current_star_count - known_star_count
-                    if new_star_count > 0:
-                        if not is_first_run:
-                            star_word = "star" if new_star_count == 1 else "stars"
-                            msg = f"⭐ [{repo['name']}]({repo['url']}) gained {new_star_count} new {star_word} (stargazer identities unavailable for the previous snapshot)"
-                            events.append({"kind": "star", "count": new_star_count, "line": msg})
-                            print(f"Stars: +{new_star_count} -> {repo_name} (count only)")
-                        total_new["stars"] += new_star_count
-                stars_to_save = list(current_stars)
-                star_count_to_save = current_star_count
-                star_count_only_to_save = False
-            else:
-                new_stars = current_stars - known_stars
-                for stargazer in stargazers:
-                    user = stargazer["user"]
-                    if announce["stars"] and user["login"] in new_stars:
-                        user_info = format_user_info(user["login"], user["html_url"])
-                        msg = f"⭐ [{repo['name']}]({repo['url']}) starred by {user_info}"
-                        events.append({"kind": "star", "count": 1, "line": msg})
-                        print(f"Star: {user['login']} -> {repo_name}")
-                        total_new["stars"] += 1
-                stars_to_save = list(current_stars)
-                star_count_to_save = current_star_count
-                star_count_only_to_save = False
-        elif social_readable and repo_name in _inaccessible:
-            # The stargazer identities are unavailable, but stargazers_count is
-            # still present in the repository metadata returned by get_org_repos().
-            # An old state without star_count is migrated as a baseline only, so
-            # deploying this fallback does not report historical stars as new.
-            stars_to_save = list(known_stars)
-            if known_star_count is None:
-                star_count_to_save = current_star_count
-            else:
-                new_star_count = current_star_count - known_star_count
-                if new_star_count > 0:
-                    if not is_first_run:
-                        star_word = "star" if new_star_count == 1 else "stars"
-                        msg = f"⭐ [{repo['name']}]({repo['url']}) gained {new_star_count} new {star_word} (stargazer identities unavailable to this token)"
-                        events.append({"kind": "star", "count": new_star_count, "line": msg})
-                        print(f"Stars: +{new_star_count} -> {repo_name} (count only)")
-                    total_new["stars"] += new_star_count
-                star_count_to_save = current_star_count
-            star_count_only_to_save = True
-        else:
-            stars_to_save = repo_state.get("stars", unread)
-            star_count_to_save = known_star_count
-            star_count_only_to_save = star_count_only
+
+        # Stars: only the count is readable, see the README
+        star_count = repo["stargazers_count"]
+        known_star_count = repo_state.get("star_count", 0 if is_new_repo else None)
+        if archived:
+            star_count = known_star_count
+        elif not is_first_run and known_star_count is not None and star_count > known_star_count:
+            gained = star_count - known_star_count
+            msg = f"⭐ [{repo['name']}]({repo['url']}) gained {plural(gained, 'new star')}"
+            events.append({"kind": "star", "count": gained, "line": msg})
+            print(f"Stars: +{gained} -> {repo_name}")
+            total_new["stars"] += gained
 
         # Forks
         known_forks = set(repo_state.get("forks", []))
-        forks = get_forks(repo_name) if social_readable else None
+        forks_to_save = list(known_forks)
+        forks_scope_to_save = FORKS_SCOPE if is_new_repo else repo_state.get("forks_scope")
+        announce_forks = not is_first_run and forks_scope_to_save == FORKS_SCOPE
+        forks = None if archived else get_forks(repo_name)
         if forks is not None:
             current_forks = {f["owner"]["login"] for f in forks}
-            if is_suspicious_empty(current_forks, known_forks, "forks", repo_name):
-                forks_to_save = list(known_forks)
-            else:
-                new_forks = current_forks - known_forks
+            if not is_suspicious_empty(current_forks, known_forks, "forks", repo_name):
                 for fork in forks:
                     owner = fork["owner"]
-                    if announce["forks"] and owner["login"] in new_forks:
+                    if announce_forks and owner["login"] not in known_forks:
                         user_info = format_user_info(owner["login"], owner["html_url"])
                         fork_url = fork.get("html_url", f"https://github.com/{fork['full_name']}")
                         msg = f"🍴 [{repo['name']}]({repo['url']}) forked by {user_info} → [{fork['full_name']}]({fork_url})"
@@ -930,28 +868,7 @@ def main():
                         print(f"Fork: {owner['login']} -> {repo_name}")
                         total_new["forks"] += 1
                 forks_to_save = list(current_forks)
-        else:
-            forks_to_save = repo_state.get("forks", unread)
-
-        # Watchers
-        known_watchers = set(repo_state.get("watchers", []))
-        watchers = get_watchers(repo_name) if social_readable else None
-        if watchers is not None:
-            current_watchers = {w["login"] for w in watchers}
-            if is_suspicious_empty(current_watchers, known_watchers, "watchers", repo_name):
-                watchers_to_save = list(known_watchers)
-            else:
-                new_watchers = current_watchers - known_watchers
-                for watcher in watchers:
-                    if announce["watchers"] and watcher["login"] in new_watchers:
-                        user_info = format_user_info(watcher["login"], watcher["html_url"])
-                        msg = f"👀 [{repo['name']}]({repo['url']}) watched by {user_info}"
-                        events.append({"kind": "watcher", "count": 1, "line": msg})
-                        print(f"Watch: {watcher['login']} -> {repo_name}")
-                        total_new["watchers"] += 1
-                watchers_to_save = list(current_watchers)
-        else:
-            watchers_to_save = repo_state.get("watchers", unread)
+                forks_scope_to_save = FORKS_SCOPE
 
         # Dependents (repositories using this repo)
         known_dependents = set(repo_state.get("dependents", []))
@@ -981,17 +898,12 @@ def main():
         if "repos" not in state:
             state["repos"] = {}
         state["repos"][repo_name] = {
-            "stars": stars_to_save,
-            "star_count": star_count_to_save,
-            "star_count_only": star_count_only_to_save,
+            "star_count": star_count,
             "forks": forks_to_save,
-            "watchers": watchers_to_save,
+            "forks_scope": forks_scope_to_save,
             "dependents": dependents_to_save,
             "dependents_scope": dependents_scope_to_save,
         }
-        for kind in announce:
-            if state["repos"][repo_name][kind] is None:
-                del state["repos"][repo_name][kind]
 
     # One digest per run, and none on a day without events.
     digest_sent = False
@@ -1014,31 +926,30 @@ def main():
 
     if is_first_run:
         totals = sum(
-            len(r.get("stars", [])) + len(r.get("forks", [])) + len(r.get("watchers", [])) + len(r.get("dependents", []))
+            (r.get("star_count") or 0) + len(r.get("forks", [])) + len(r.get("dependents", []))
             for r in state["repos"].values()
         )
         print(f"Initial run - indexed {totals} existing entries")
     else:
-        print(f"Found: {total_new['stars']} star(s), {total_new['forks']} fork(s), {total_new['watchers']} watcher(s), {total_new['dependents']} dependent(s)")
+        print(f"Found: {total_new['stars']} star(s), {total_new['forks']} fork(s), {total_new['dependents']} dependent(s)")
         print(f"Digest: {'sent' if digest_sent else 'not sent'} ({len(events)} event line(s))")
 
-    # Report — but do not fail on — repos whose social endpoints the token could
-    # not read. A ::warning:: keeps it visible in the Actions UI (so a token that
-    # can suddenly read NOTHING is noticeable) without turning the scheduled run
-    # red on every trigger, which is the whole point of degrading gracefully.
-    if _inaccessible:
-        total = len(repos)
-        print(
-            f"::warning::Skipped {len(_inaccessible)} of {total} repo(s) whose social "
-            f"endpoints the token may not read (archived, private, or a narrowly-scoped "
-            f"token; see the 2026-06-30 API restriction). The rest were processed normally."
-        )
-        for name, reason in sorted(_inaccessible.items()):
+    # Single repos whose forks could not be read are a ::warning::. Nearly all of
+    # them are an error, because nobody reads the warning of a green run.
+    active = sum(1 for repo in repos if not repo.get("archived", False))
+    nearly_all_unread = bool(_unread_forks) and len(_unread_forks) >= UNREAD_FORKS_SHARE * active
+    unread_summary = f"The forks of {len(_unread_forks)} of {active} active repositories could not be read"
+    if _unread_forks:
+        if send_error or not nearly_all_unread:
+            print(f"::warning::{unread_summary}. The rest was processed normally.")
+        for name, reason in sorted(_unread_forks.items()):
             print(f"  - {name}: {reason}")
 
     if send_error:
         raise DigestNotSentError(f"The Matrix digest with {len(events)} event line(s) was not "
                                  f"delivered ({send_error}).")
+    if nearly_all_unread:
+        raise ForksUnreadError(f"{unread_summary}, for example {next(iter(_unread_forks.values()))}.")
 
 
 def run() -> int:
@@ -1087,9 +998,12 @@ def run() -> int:
         print(f"::error::{e} The seen-stars data was not saved, so the next run sends these "
               f"events again.")
         return 1
+    except ForksUnreadError as e:
+        print(f"::error::{e} What the run did read is saved.")
+        return 1
     except AuthError as e:
-        print(f"::error::{e}. Check that STAR_NOTIFICATIONS_PAT is set, unexpired, and grants "
-              f"Metadata: read on the {ORG_NAME} org.")
+        print(f"::error::{e}. The run uses the workflow's own GITHUB_TOKEN; it needs a value and must be able "
+              f"to list the public repositories of {ORG_NAME}.")
         return 1
     return 0
 

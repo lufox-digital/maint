@@ -39,8 +39,7 @@ def test_empty_repo_returns_no_dependents_without_scraping():
 def test_get_org_repos_maps_archived_flag():
     """get_org_repos must surface each repo's `archived` flag.
 
-    The main loop keys the social-endpoint skip off it, so a missing/wrong value
-    would re-introduce the abort-on-archived-repo failure.
+    The main loop does not look for new stars and forks on archived repos.
     """
     api_payload = [
         {"name": "live", "full_name": "netresearch/live", "html_url": "u",
@@ -63,60 +62,23 @@ def test_get_org_repos_maps_archived_flag():
     assert by_name["netresearch/legacy"]["archived"] is False
 
 
-def test_archived_repo_skips_token_gated_fetches():
-    """An archived repo must NOT call the stargazers/forks/subscribers endpoints.
-
-    Reproduces the reason star-notifications was failing: those endpoints 403 on
-    an archived repo since the 2026-06-30 API restriction, and the AuthError was
-    aborting the whole run. The skip is expressed at the call site as
-    `get_stargazers(name) if social_readable else None`, so this asserts the same
-    guard evaluates to None (no call) for archived and to a fetch for a live repo.
-    """
-    def _boom(*args, **kwargs):
-        raise AssertionError("token-gated social endpoint called for an archived repo")
-
-    original = (check_stars.get_stargazers, check_stars.get_forks, check_stars.get_watchers)
-    check_stars.get_stargazers = _boom  # type: ignore[assignment]
-    check_stars.get_forks = _boom  # type: ignore[assignment]
-    check_stars.get_watchers = _boom  # type: ignore[assignment]
-    try:
-        for archived in (True, False):
-            social_readable = not archived
-            called = {"n": 0}
-            if not archived:
-                # For the live case, restore a stub that records the call.
-                check_stars.get_stargazers = lambda name: called.__setitem__("n", 1) or []  # type: ignore[assignment]
-            sg = check_stars.get_stargazers("netresearch/x") if social_readable else None
-            if archived:
-                assert sg is None, "archived repo must yield None (skipped), not a fetch"
-            else:
-                assert called["n"] == 1, "live repo must actually fetch stargazers"
-    finally:
-        check_stars.get_stargazers, check_stars.get_forks, check_stars.get_watchers = original  # type: ignore[assignment]
-
-
 def test_per_repo_autherror_is_skipped_not_fatal():
-    """A 403 on one repo's stargazers must skip that repo, not abort the run.
-
-    Before this, github_request's AuthError propagated out of get_stargazers and
-    killed the whole scheduled run on the first inaccessible repo. Now the fetch
-    returns None (skip) and records the repo in _inaccessible.
-    """
-    check_stars._inaccessible.clear()
+    """A 403 on one repo's forks must skip that repo, not abort the run."""
+    check_stars._unread_forks.clear()
 
     def _deny(*args, **kwargs):
-        raise check_stars.AuthError("403 for …/stargazers: Resource not accessible by personal access token")
+        raise check_stars.AuthError("403 for …/forks: Resource not accessible by integration")
 
     original = check_stars.github_request
     check_stars.github_request = _deny  # type: ignore[assignment]
     try:
-        result = check_stars.get_stargazers("netresearch/deploy-rst")
+        result = check_stars.get_forks("netresearch/deploy-rst")
     finally:
         check_stars.github_request = original  # type: ignore[assignment]
 
-    assert result is None, "an inaccessible repo must yield None, not raise"
-    assert "netresearch/deploy-rst" in check_stars._inaccessible, "the skip must be recorded for the summary"
-    check_stars._inaccessible.clear()
+    assert result is None, "an unreadable repo must yield None, not raise"
+    assert "netresearch/deploy-rst" in check_stars._unread_forks, "the skip must be recorded for the summary"
+    check_stars._unread_forks.clear()
 
 
 class _FakeResponse:
@@ -432,8 +394,6 @@ if __name__ == "__main__":
     print("OK: empty repo returns [] without scraping")
     test_get_org_repos_maps_archived_flag()
     print("OK: get_org_repos maps archived flag")
-    test_archived_repo_skips_token_gated_fetches()
-    print("OK: archived repo skips token-gated fetches")
     test_per_repo_autherror_is_skipped_not_fatal()
     print("OK: per-repo AuthError is skipped, not fatal")
     test_rate_limit_wait_prefers_retry_after()

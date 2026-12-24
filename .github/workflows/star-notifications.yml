@@ -41,11 +41,9 @@ jobs:
 
       - name: Check for new stars
         env:
-          # Since 2026-06-30 the stargazers and subscribers endpoints are readable
-          # only by a repo's admins/collaborators, which the Actions GITHUB_TOKEN is
-          # not. Needs a fine-grained PAT (Metadata: read) on the lufox-digital org.
-          # https://github.blog/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views/
-          GITHUB_TOKEN: ${{ secrets.STAR_NOTIFICATIONS_PAT }}
+          # The workflow token reads star counts and forks. The names of stargazers
+          # and watchers need write access to the code, see the README.
+          GITHUB_TOKEN: ${{ github.token }}
           MATRIX_WEBHOOK_URL: ${{ secrets.MATRIX_WEBHOOK_URL }}
           ORG_NAME: ${{ github.repository_owner }}
         run: python scripts/check-stars.py
@@ -55,10 +53,12 @@ jobs:
         # count of consecutive rate-limit hand-overs, and the run that trips the
         # threshold is red by design — with the default `success()` that count
         # would be the one thing never persisted, freezing the streak one below
-        # the threshold and understating it in every later error message. Safe
-        # because a failed run never reaches save_state(): the file it uploads
-        # is the downloaded one plus that counter. Cancellation is excluded, as
-        # it can land mid-write and upload a truncated file.
+        # the threshold and understating it in every later error message. A run
+        # that fails because the forks of nearly all repositories could not be
+        # read has saved a complete scan, which has to be kept too. Every other
+        # failed run never reaches save_state(): the file it uploads is the
+        # downloaded one plus that counter. Cancellation is excluded, as it can
+        # land mid-write and upload a truncated file.
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:

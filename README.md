@@ -8,7 +8,7 @@ Organization maintenance and automation tasks for the Lufox GitHub organization.
 
 **File:** `.github/workflows/star-notifications.yml`
 
-Monitors all public repositories in the lufox-digital organization for new stars, forks, watchers, and dependents, and sends notifications to Matrix.
+Monitors all public repositories in the lufox-digital organization for new stars, forks, and dependents, and sends notifications to Matrix.
 
 **Schedule:** Daily at 06:00 UTC
 
@@ -29,25 +29,27 @@ uv pip compile --generate-hashes --python-version=3.15 \
 | Secret | Description |
 |--------|-------------|
 | `MATRIX_WEBHOOK_URL` | Matrix Hookshot webhook URL |
-| `STAR_NOTIFICATIONS_PAT` | Token for the stargazers, subscribers and forks endpoints, which GitHub restricts to a repository's admins and collaborators since 2026-06-30. Without read access the digest can only report how many stars a repository gained, not who starred it |
+
+The GitHub API is read with the workflow's own `GITHUB_TOKEN`, no personal token is needed.
+
+**Names of stargazers and watchers are not reported, and no token should be created for them.** GitHub gives these names only to a token with write access to the code of the repository (`Contents: write`), see [Permissions required for fine-grained personal access tokens](https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens), where `GET /repos/{owner}/{repo}/stargazers` and `/subscribers` are listed under "Contents". `Metadata: read` is refused with 403, although the pages of the two endpoints name it as sufficient (measured on 2026-12-24 with a workflow token). A job that only reads must not hold a token that can change the code of every repository. Star counts and forks need no such right.
 
 #### How It Works
 
 1. Fetches all public repos in the org
-2. Gets current stargazers, forks, watchers, and dependents for each repo
+2. Gets the star count, forks, and dependents for each repo
 3. Compares with previously known data (stored as artifact)
-4. Sends one Matrix digest covering every new star, fork, watcher, or dependent since the previous run
+4. Sends one Matrix digest covering every new star, fork, or dependent since the previous run
 5. Updates state for next run
 
-The first run indexes existing data without sending notifications to avoid spam. The same holds for a single repository that the stored state does not know, unless it was created since the previous run: its existing stars, forks and watchers are recorded without a message. Where the token cannot read who starred a repository, the first star count is always recorded silently. Dependents are read from every package GitHub lists on a repo's `/network/dependents` page and from every page of each, since GitHub opens that page on one package only, not necessarily the one in use. A package with more than 100 pages (`MAX_DEPENDENTS_PAGES`, 3,000 dependents) is not read in part: that repo's dependents read is dropped, its saved dependents stay as they are and nothing is reported for it. When the scraper starts to read more than before (`DEPENDENTS_SCOPE` in `check-stars.py`), its first run takes a new silent baseline of every repo's dependents, so dependents that really are new on that day are not announced either. GitHub's "N Repositories" header can be higher than the number of repositories it lists; only listed ones can be reported. A day without new events sends nothing. If the digest cannot be delivered, the run fails without saving the new state, so the next run reports the same events again.
+The first run indexes existing data without sending notifications to avoid spam. The same holds for a single repository that the stored state does not know, unless it was created since the previous run: its existing stars and forks are recorded without a message. A repo's forks are also recorded silently once when its stored list is older than `FORKS_SCOPE` in `check-stars.py`. Dependents are read from every package GitHub lists on a repo's `/network/dependents` page and from every page of each, since GitHub opens that page on one package only, not necessarily the one in use. A package with more than 100 pages (`MAX_DEPENDENTS_PAGES`, 3,000 dependents) is not read in part: that repo's dependents read is dropped, its saved dependents stay as they are and nothing is reported for it. When the scraper starts to read more than before (`DEPENDENTS_SCOPE` in `check-stars.py`), its first run takes a new silent baseline of every repo's dependents, so dependents that really are new on that day are not announced either. GitHub's "N Repositories" header can be higher than the number of repositories it lists; only listed ones can be reported. A day without new events sends nothing. If the digest cannot be delivered, the run fails without saving the new state, so the next run reports the same events again. A repository whose forks cannot be read keeps its stored list and is named in a warning. If that happens for at least 90 % of the active repositories (`UNREAD_FORKS_SHARE`), the run saves what it read and fails; the failure itself sends no message. When the token has 50 or fewer API requests left in the hour (`RATE_LIMIT_RESERVE`), the run waits for the hourly reset. If GitHub already refuses the first request and the reset is more than 10 minutes away, the run ends with a warning and leaves the work to the next day's run; the second time in a row it fails.
 
 The digest's first line stays visible and counts the new stars, forks and dependents since the previous completed run, naming that start time; the individual events follow in a collapsed `<details>` block, at most 50 lines with a link to the run's log for the rest. Clients without `<details>` support show the block expanded.
 
 #### Event Types
 
-- **⭐ Stars:** When someone stars a repository
+- **⭐ Stars:** How many stars a repository gained
 - **🍴 Forks:** When someone forks a repository
-- **👀 Watchers:** When someone starts watching a repository
 - **📦 Dependents:** When a new repository depends on one of our repositories (includes the dependent's star and fork count)
 
 ## Organization-Wide Automation

@@ -1,7 +1,7 @@
 {
   "name": "typo3-a11y-skill",
-  "full_name": "netresearch/typo3-a11y-skill",
-  "url": "https://github.com/netresearch/typo3-a11y-skill",
+  "full_name": "lufox-digital/typo3-a11y-skill",
+  "url": "https://github.com/lufox-digital/typo3-a11y-skill",
   "description": "WCAG 2.1 AA accessibility patterns for TYPO3 projects",
   "language": null,
   "category": "skill",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-08T20:40:10Z",
-  "pushed_at": "2026-12-03T23:53:52Z",
+  "pushed_at": "2026-12-23T18:38:06Z",
   "updated_at": "2026-11-09T20:38:16Z",
   "composer_name": null,
   "lifetime": {
@@ -18,16 +18,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 187,
+    "open_issues_plus_prs": 1,
+    "commits": 233,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 73,
+    "prs_open": 0,
+    "prs_merged": 93,
     "prs_closed_unmerged": 2,
     "issues_total": 2,
-    "releases": 10,
-    "release_downloads": 69,
+    "releases": 12,
+    "release_downloads": 156,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -36,61 +36,79 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 27,
+    "commits": 51,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 13,
-    "releases": 1,
+    "prs_opened": 22,
+    "prs_merged": 22,
+    "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2386,
-    "clones_unique": 231,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 4720,
+    "clones_unique": 284,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-a11y-skill",
+        "path": "/lufox-digital/typo3-a11y-skill",
         "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-a11y-skill/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
+        "title": "/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-a11y-skill/blob/ad13006a24ca0afa9daccbd085390c298727d28a/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/ad13006a24ca0afa9daccbd085390c298727d28a/docs/SECURITY-ASSURANCE.md",
+        "path": "/lufox-digital/typo3-a11y-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-a11y-skill/pull/83",
+        "title": "/pull/83",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-a11y-skill/pull/84",
+        "title": "/pull/84",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.8.0",
-    "tag_name": "v1.8.0",
-    "published_at": "2026-11-20T16:14:27Z",
-    "url": "https://github.com/netresearch/typo3-a11y-skill/releases/tag/v1.8.0"
+    "name": "v1.8.2",
+    "tag_name": "v1.8.2",
+    "published_at": "2026-12-10T09:10:22Z",
+    "url": "https://github.com/lufox-digital/typo3-a11y-skill/releases/tag/v1.8.2"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 102,
+      "contributions": 118,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 52,
+      "contributions": 70,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 24,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 13,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 12,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "Gitsko",
@@ -103,9 +121,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-a11y-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-a11y-skill/network/dependents"
   },
-  "estimated_downstream_reach": 78,
-  "blast_radius": 78,
+  "estimated_downstream_reach": 98,
+  "blast_radius": 98,
   "archived": false
 }

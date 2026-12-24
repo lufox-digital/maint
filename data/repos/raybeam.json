@@ -1,7 +1,7 @@
 {
   "name": "raybeam",
-  "full_name": "netresearch/raybeam",
-  "url": "https://github.com/netresearch/raybeam",
+  "full_name": "lufox-digital/raybeam",
+  "url": "https://github.com/lufox-digital/raybeam",
   "description": "A simple public key store, currently supporting only SSH keys",
   "language": "Go",
   "category": "go-project",
@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-13T13:42:10Z",
-  "pushed_at": "2026-12-03T23:46:01Z",
+  "pushed_at": "2026-12-21T19:03:20Z",
   "updated_at": "2026-11-08T18:26:57Z",
   "composer_name": null,
   "lifetime": {
@@ -24,83 +24,102 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 534,
+    "open_issues_plus_prs": 7,
+    "commits": 548,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 280,
+    "prs_open": 6,
+    "prs_merged": 287,
     "prs_closed_unmerged": 19,
     "issues_total": 2,
     "releases": 14,
-    "release_downloads": 121,
+    "release_downloads": 125,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 5829,
+    "ghcr_downloads": 6082,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 14,
+    "commits": 16,
     "issues_opened": 0,
-    "prs_opened": 8,
-    "prs_merged": 6,
+    "prs_opened": 14,
+    "prs_merged": 8,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 163
+    "ghcr_downloads": 293
   },
   "traffic_14d": {
-    "clones_total": 156,
-    "clones_unique": 55,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 376,
+    "clones_unique": 74,
+    "views_total": 31,
+    "views_unique": 30,
     "top_referrers": [
       {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
+        "referrer": "search.brave.com",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/raybeam",
+        "path": "/lufox-digital/raybeam",
         "title": "Overview",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/raybeam/actions/runs/38101244783",
-        "title": "/actions/runs/38101244783",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/raybeam/blob/main/docs/README.md",
+        "title": "/blob/main/docs/README.md",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/raybeam/blob/main/docs/api.md",
-        "title": "/blob/main/docs/api.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/raybeam/blob/main/docs/deployment.md",
+        "path": "/lufox-digital/raybeam/blob/main/docs/deployment.md",
         "title": "/blob/main/docs/deployment.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/raybeam/blob/main/docs/development.md",
-        "title": "/blob/main/docs/development.md",
+        "path": "/lufox-digital/raybeam/blob/main/docs/security.md",
+        "title": "/blob/main/docs/security.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/raybeam/blob/main/docs/security.md",
-        "title": "/blob/main/docs/security.md",
+        "path": "/lufox-digital/raybeam/pull/21",
+        "title": "/pull/21",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/31",
+        "title": "/pull/31",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/33",
+        "title": "/pull/33",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/35",
+        "title": "/pull/35",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/41",
+        "title": "/pull/41",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/43",
+        "title": "/pull/43",
         "count": 1,
         "uniques": 1
       }
@@ -110,17 +129,17 @@
     "name": "v1.3.1",
     "tag_name": "v1.3.1",
     "published_at": "2026-10-23T08:18:08Z",
-    "url": "https://github.com/netresearch/raybeam/releases/tag/v1.3.1"
+    "url": "https://github.com/lufox-digital/raybeam/releases/tag/v1.3.1"
   },
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 266,
+      "contributions": 270,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "CybotTM",
-      "contributions": 197,
+      "contributions": 207,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -149,20 +168,26 @@
     "packages": [
       {
         "package": "raybeam",
-        "url": "https://github.com/netresearch/raybeam/pkgs/container/raybeam",
-        "total": 5829,
-        "thirty_day": 163
+        "url": "https://github.com/orgs/lufox-digital/packages/container/package/raybeam",
+        "total": 119,
+        "thirty_day": 119
+      },
+      {
+        "package": "raybeam",
+        "url": "https://github.com/orgs/netresearch/packages/container/package/raybeam",
+        "total": 5963,
+        "thirty_day": 174
       }
     ],
-    "total": 5829,
-    "thirty_day": 163
+    "total": 6082,
+    "thirty_day": 293
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/raybeam/network/dependents"
+    "url": "https://github.com/lufox-digital/raybeam/network/dependents"
   },
-  "estimated_downstream_reach": 287,
-  "blast_radius": 287,
+  "estimated_downstream_reach": 294,
+  "blast_radius": 294,
   "archived": false
 }

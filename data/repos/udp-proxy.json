@@ -1,7 +1,7 @@
 {
   "name": "udp-proxy",
-  "full_name": "netresearch/udp-proxy",
-  "url": "https://github.com/netresearch/udp-proxy",
+  "full_name": "lufox-digital/udp-proxy",
+  "url": "https://github.com/lufox-digital/udp-proxy",
   "description": "",
   "language": "Go",
   "category": "go-project",
@@ -27,11 +27,11 @@
     "prs_closed_unmerged": 1,
     "issues_total": 1,
     "releases": 2,
-    "release_downloads": 156,
+    "release_downloads": 158,
     "contributors": 3,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 1359,
+    "ghcr_downloads": 1374,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -42,36 +42,58 @@
     "prs_merged": 0,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 0
+    "ghcr_downloads": 15
   },
   "traffic_14d": {
-    "clones_total": 7,
-    "clones_unique": 7,
-    "views_total": 16,
-    "views_unique": 14,
+    "clones_total": 21,
+    "clones_unique": 17,
+    "views_total": 23,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 6
-      }
-    ],
-    "top_paths": [
-      {
-        "path": "/netresearch/udp-proxy",
-        "title": "Overview",
-        "count": 14,
-        "uniques": 13
+        "count": 13,
+        "uniques": 11
       },
       {
-        "path": "/netresearch/udp-proxy/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "referrer": "github.com",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/udp-proxy/releases",
+        "referrer": "teams.public.onecdn.static.microsoft",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "top_paths": [
+      {
+        "path": "/lufox-digital/udp-proxy",
+        "title": "Overview",
+        "count": 17,
+        "uniques": 15
+      },
+      {
+        "path": "/lufox-digital/udp-proxy/releases",
         "title": "/releases",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/udp-proxy/blob/main/main.go",
+        "title": "/blob/main/main.go",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/udp-proxy/issues/3",
+        "title": "/issues/3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/udp-proxy/tree/main/internal/build",
+        "title": "/tree/main/internal/build",
         "count": 1,
         "uniques": 1
       }
@@ -81,7 +103,7 @@
     "name": "v1.0.1",
     "tag_name": "v1.0.1",
     "published_at": "2024-05-30T17:59:29Z",
-    "url": "https://github.com/netresearch/udp-proxy/releases/tag/v1.0.1"
+    "url": "https://github.com/lufox-digital/udp-proxy/releases/tag/v1.0.1"
   },
   "top_contributors": [
     {
@@ -105,18 +127,18 @@
     "packages": [
       {
         "package": "udp-proxy",
-        "url": "https://github.com/netresearch/udp-proxy/pkgs/container/udp-proxy",
-        "total": 1359,
-        "thirty_day": 0
+        "url": "https://github.com/orgs/lufox-digital/packages/container/package/udp-proxy",
+        "total": 1374,
+        "thirty_day": 15
       }
     ],
-    "total": 1359,
-    "thirty_day": 0
+    "total": 1374,
+    "thirty_day": 15
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/udp-proxy/network/dependents"
+    "url": "https://github.com/lufox-digital/udp-proxy/network/dependents"
   },
   "estimated_downstream_reach": 14,
   "blast_radius": 14,

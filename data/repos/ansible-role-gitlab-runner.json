@@ -1,7 +1,7 @@
 {
   "name": "ansible-role-gitlab-runner",
-  "full_name": "netresearch/ansible-role-gitlab-runner",
-  "url": "https://github.com/netresearch/ansible-role-gitlab-runner",
+  "full_name": "lufox-digital/ansible-role-gitlab-runner",
+  "url": "https://github.com/lufox-digital/ansible-role-gitlab-runner",
   "description": "Ansible role to install and configure GitLab runner.",
   "language": "Jinja",
   "category": "ansible",
@@ -13,7 +13,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-11-12T12:36:15Z",
-  "pushed_at": "2026-12-03T23:45:04Z",
+  "pushed_at": "2026-12-04T10:06:07Z",
   "updated_at": "2026-11-15T10:09:55Z",
   "composer_name": null,
   "lifetime": {
@@ -21,12 +21,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 41,
+    "open_issues_plus_prs": 1,
+    "commits": 46,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 18,
+    "prs_open": 0,
+    "prs_merged": 20,
     "prs_closed_unmerged": 5,
     "issues_total": 3,
     "releases": 0,
@@ -39,37 +39,26 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 5,
     "issues_opened": 0,
-    "prs_opened": 1,
-    "prs_merged": 0,
+    "prs_opened": 2,
+    "prs_merged": 2,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 17,
-    "clones_unique": 12,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [
-      {
-        "referrer": "Bing",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 26,
+    "clones_unique": 18,
+    "views_total": 1,
+    "views_unique": 1,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/ansible-role-gitlab-runner",
+        "path": "/lufox-digital/ansible-role-gitlab-runner",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -77,7 +66,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 25,
+      "contributions": 30,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -106,9 +95,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/ansible-role-gitlab-runner/network/dependents"
+    "url": "https://github.com/lufox-digital/ansible-role-gitlab-runner/network/dependents"
   },
-  "estimated_downstream_reach": 24,
-  "blast_radius": 24,
+  "estimated_downstream_reach": 26,
+  "blast_radius": 26,
   "archived": false
 }

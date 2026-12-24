@@ -1,7 +1,7 @@
 {
   "name": "sdk-api-central-station",
-  "full_name": "netresearch/sdk-api-central-station",
-  "url": "https://github.com/netresearch/sdk-api-central-station",
+  "full_name": "lufox-digital/sdk-api-central-station",
+  "url": "https://github.com/lufox-digital/sdk-api-central-station",
   "description": "Implementation of the Central Station API",
   "language": "PHP",
   "category": "commerce",
@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-02-12T13:31:46Z",
-  "pushed_at": "2026-12-03T23:46:02Z",
+  "pushed_at": "2026-12-16T20:32:48Z",
   "updated_at": "2026-10-19T12:45:56Z",
   "composer_name": "netresearch/sdk-api-central-station",
   "lifetime": {
@@ -20,102 +20,66 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 245,
+    "open_issues_plus_prs": 5,
+    "commits": 258,
     "issues_open": 2,
     "issues_closed": 0,
-    "prs_open": 2,
-    "prs_merged": 17,
+    "prs_open": 3,
+    "prs_merged": 23,
     "prs_closed_unmerged": 25,
     "issues_total": 2,
     "releases": 9,
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 1231,
+    "packagist_downloads": 1510,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 1,
+    "commits": 13,
     "issues_opened": 0,
-    "prs_opened": 3,
-    "prs_merged": 1,
+    "prs_opened": 9,
+    "prs_merged": 6,
     "releases": 0,
-    "packagist_downloads": 184,
+    "packagist_downloads": 413,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 210,
-    "clones_unique": 55,
-    "views_total": 12,
-    "views_unique": 10,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 429,
+    "clones_unique": 93,
+    "views_total": 7,
+    "views_unique": 7,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/Companies.md",
-        "title": "/blob/main/doc/Companies.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/People.md",
-        "title": "/blob/main/doc/People.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/HEAD/doc/People/Addresses.md",
-        "title": "/blob/HEAD/doc/People/Addresses.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/CalendarEvents.md",
-        "title": "/blob/main/doc/CalendarEvents.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/Companies/Addresses.md",
-        "title": "/blob/main/doc/Companies/Addresses.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/Companies/CustomFields.md",
-        "title": "/blob/main/doc/Companies/CustomFields.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/People/Protocols.md",
-        "title": "/blob/main/doc/People/Protocols.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/People/Tags.md",
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/Tags.md",
         "title": "/blob/main/doc/People/Tags.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
+        "title": "/blob/main/doc/Companies.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/Protocols.md",
-        "title": "/blob/main/doc/Protocols.md",
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People.md",
+        "title": "/blob/main/doc/People.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/sdk-api-central-station/blob/main/doc/Tags.md",
-        "title": "/blob/main/doc/Tags.md",
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/CustomFields.md",
+        "title": "/blob/main/doc/People/CustomFields.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/Protocols.md",
+        "title": "/blob/main/doc/People/Protocols.md",
         "count": 1,
         "uniques": 1
       }
@@ -125,7 +89,7 @@
     "name": "2.0.7",
     "tag_name": "2.0.7",
     "published_at": "2026-07-14T07:14:22Z",
-    "url": "https://github.com/netresearch/sdk-api-central-station/releases/tag/2.0.7"
+    "url": "https://github.com/lufox-digital/sdk-api-central-station/releases/tag/2.0.7"
   },
   "top_contributors": [
     {
@@ -135,7 +99,7 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 21,
+      "contributions": 34,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -151,18 +115,18 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-central-station",
-    "total": 1231,
-    "monthly": 184,
-    "daily": 22,
+    "total": 1510,
+    "monthly": 413,
+    "daily": 4,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/sdk-api-central-station/network/dependents"
+    "url": "https://github.com/lufox-digital/sdk-api-central-station/network/dependents"
   },
-  "estimated_downstream_reach": 19,
-  "blast_radius": 19,
+  "estimated_downstream_reach": 25,
+  "blast_radius": 25,
   "archived": false
 }

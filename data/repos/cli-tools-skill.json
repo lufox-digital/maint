@@ -1,7 +1,7 @@
 {
   "name": "cli-tools-skill",
-  "full_name": "netresearch/cli-tools-skill",
-  "url": "https://github.com/netresearch/cli-tools-skill",
+  "full_name": "lufox-digital/cli-tools-skill",
+  "url": "https://github.com/lufox-digital/cli-tools-skill",
   "description": "Agent Skill for automatic CLI tool management - installs missing tools, audits environments | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -55,68 +55,38 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 78,
-    "clones_unique": 55,
-    "views_total": 22,
-    "views_unique": 15,
+    "clones_total": 181,
+    "clones_unique": 52,
+    "views_total": 13,
+    "views_unique": 11,
     "top_referrers": [
       {
-        "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
+        "referrer": "Google",
+        "count": 6,
+        "uniques": 4
       },
       {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
+        "referrer": "Bing",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/cli-tools-skill",
+        "path": "/lufox-digital/cli-tools-skill",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 11,
+        "uniques": 9
       },
       {
-        "path": "/netresearch/cli-tools-skill/blob/main/skills/cli-tools/SKILL.md",
-        "title": "/blob/main/skills/cli-tools/SKILL.md",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/cli-tools-skill/blob/main/README.md",
+        "path": "/lufox-digital/cli-tools-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/cli-tools-skill/blob/main/skills/cli-tools/scripts/check_environment.sh",
-        "title": "/blob/main/skills/cli-tools/scripts/check_environment.sh",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/cli-tools-skill/blob/main/skills/cli-tools/scripts/install_tool.sh",
-        "title": "/blob/main/skills/cli-tools/scripts/install_tool.sh",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/cli-tools-skill/commits/main/README.md",
-        "title": "/commits/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/cli-tools-skill/tree/main",
-        "title": "/tree/main",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/cli-tools-skill/tree/main/skills/cli-tools",
-        "title": "/tree/main/skills/cli-tools",
+        "path": "/lufox-digital/cli-tools-skill/blob/main/skills/cli-tools/SKILL.md",
+        "title": "/blob/main/skills/cli-tools/SKILL.md",
         "count": 1,
         "uniques": 1
       }
@@ -126,7 +96,7 @@
     "name": "v1.9.2",
     "tag_name": "v1.9.2",
     "published_at": "2026-09-11T12:25:55Z",
-    "url": "https://github.com/netresearch/cli-tools-skill/releases/tag/v1.9.2"
+    "url": "https://github.com/lufox-digital/cli-tools-skill/releases/tag/v1.9.2"
   },
   "top_contributors": [
     {
@@ -160,7 +130,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/cli-tools-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/cli-tools-skill/network/dependents"
   },
   "estimated_downstream_reach": 81,
   "blast_radius": 81,

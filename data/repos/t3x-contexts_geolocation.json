@@ -1,7 +1,7 @@
 {
   "name": "t3x-contexts_geolocation",
-  "full_name": "netresearch/t3x-contexts_geolocation",
-  "url": "https://github.com/netresearch/t3x-contexts_geolocation",
+  "full_name": "lufox-digital/t3x-contexts_geolocation",
+  "url": "https://github.com/lufox-digital/t3x-contexts_geolocation",
   "description": "Contexts: Geolocation for TYPO3 - Geolocation context types (continent, country, distance) for the contexts extension, using MaxMind GeoIP2 for IP-based location detection.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -18,61 +18,103 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-04-26T09:53:17Z",
-  "pushed_at": "2026-12-03T23:53:36Z",
-  "updated_at": "2026-11-12T09:58:01Z",
+  "pushed_at": "2026-12-24T10:01:11Z",
+  "updated_at": "2026-12-04T09:23:52Z",
   "composer_name": "netresearch/contexts-geolocation",
   "lifetime": {
     "stars": 2,
     "forks": 7,
-    "watchers": 10,
+    "watchers": 8,
     "network": 7,
     "open_issues_plus_prs": 2,
-    "commits": 328,
+    "commits": 348,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 1,
-    "prs_merged": 69,
+    "prs_merged": 77,
     "prs_closed_unmerged": 17,
     "issues_total": 4,
-    "releases": 5,
-    "release_downloads": 0,
+    "releases": 6,
+    "release_downloads": 12,
     "contributors": 11,
     "external_contributors": 4,
-    "packagist_downloads": 0,
+    "packagist_downloads": 1,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 21,
+    "commits": 31,
     "issues_opened": 0,
-    "prs_opened": 12,
-    "prs_merged": 9,
-    "releases": 0,
-    "packagist_downloads": 0,
+    "prs_opened": 14,
+    "prs_merged": 13,
+    "releases": 1,
+    "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1204,
-    "clones_unique": 109,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 732,
+    "clones_unique": 100,
+    "views_total": 23,
+    "views_unique": 10,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-contexts_geolocation/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/t3x-contexts_geolocation",
+        "title": "Overview",
+        "count": 5,
+        "uniques": 4
       },
       {
-        "path": "/netresearch/t3x-contexts_geolocation",
-        "title": "Overview",
+        "path": "/lufox-digital/t3x-contexts_geolocation/tree/main/Documentation",
+        "title": "/tree/main/Documentation",
+        "count": 5,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/tree/main/Documentation/Introduction",
+        "title": "/tree/main/Documentation/Introduction",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/.php-cs-fixer.dist.php",
+        "title": "/blob/main/.php-cs-fixer.dist.php",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-contexts_geolocation/blob/main/ext_conf_template.txt",
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/.editorconfig",
+        "title": "/blob/main/Documentation/.editorconfig",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/AGENTS.md",
+        "title": "/blob/main/Documentation/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/Introduction/Index.rst",
+        "title": "/blob/main/Documentation/Introduction/Index.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/ext_conf_template.txt",
         "title": "/blob/main/ext_conf_template.txt",
         "count": 1,
         "uniques": 1
@@ -80,15 +122,15 @@
     ]
   },
   "latest_release": {
-    "name": "1.0.5",
-    "tag_name": "1.0.5",
-    "published_at": "2025-11-21T10:27:55Z",
-    "url": "https://github.com/netresearch/t3x-contexts_geolocation/releases/tag/1.0.5"
+    "name": "2.0.0",
+    "tag_name": "2.0.0",
+    "published_at": "2026-12-10T03:02:15Z",
+    "url": "https://github.com/lufox-digital/t3x-contexts_geolocation/releases/tag/2.0.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 223,
+      "contributions": 239,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -98,7 +140,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 10,
+      "contributions": 13,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -108,7 +150,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 4,
+      "contributions": 5,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -137,14 +179,20 @@
       "url": "https://github.com/mbrodala"
     }
   ],
-  "packagist": null,
+  "packagist": {
+    "name": "netresearch/contexts-geolocation",
+    "total": 1,
+    "monthly": 1,
+    "daily": 0,
+    "url": "https://packagist.org/packages/netresearch/contexts-geolocation"
+  },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-contexts_geolocation/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-contexts_geolocation/network/dependents"
   },
-  "estimated_downstream_reach": 99,
-  "blast_radius": 99,
+  "estimated_downstream_reach": 107,
+  "blast_radius": 107,
   "archived": false
 }

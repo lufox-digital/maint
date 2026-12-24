@@ -1,7 +1,7 @@
 {
   "name": "sdk-api-universal-messenger",
-  "full_name": "netresearch/sdk-api-universal-messenger",
-  "url": "https://github.com/netresearch/sdk-api-universal-messenger",
+  "full_name": "lufox-digital/sdk-api-universal-messenger",
+  "url": "https://github.com/lufox-digital/sdk-api-universal-messenger",
   "description": "Implementation of the Universal Messenger API",
   "language": "PHP",
   "category": "commerce",
@@ -17,7 +17,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-04-22T10:07:41Z",
-  "pushed_at": "2026-12-04T00:52:44Z",
+  "pushed_at": "2026-12-22T02:28:14Z",
   "updated_at": "2026-11-09T23:13:47Z",
   "composer_name": "netresearch/sdk-api-universal-messenger",
   "lifetime": {
@@ -26,75 +26,53 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 101,
+    "commits": 112,
     "issues_open": 1,
     "issues_closed": 8,
     "prs_open": 1,
-    "prs_merged": 36,
+    "prs_merged": 41,
     "prs_closed_unmerged": 9,
     "issues_total": 9,
     "releases": 12,
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 7293,
+    "packagist_downloads": 8844,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 5,
+    "commits": 11,
     "issues_opened": 0,
-    "prs_opened": 3,
-    "prs_merged": 3,
+    "prs_opened": 6,
+    "prs_merged": 5,
     "releases": 0,
-    "packagist_downloads": 1233,
+    "packagist_downloads": 1776,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 197,
-    "clones_unique": 43,
-    "views_total": 9,
-    "views_unique": 9,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "referrer": "jira.bgw-online.de",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 194,
+    "clones_unique": 65,
+    "views_total": 5,
+    "views_unique": 4,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/sdk-api-universal-messenger",
+        "path": "/lufox-digital/sdk-api-universal-messenger/blob/main/doc/Endpoints.md",
+        "title": "/blob/main/doc/Endpoints.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/sdk-api-universal-messenger",
         "title": "Overview",
-        "count": 5,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/sdk-api-universal-messenger/blob/main/.betterleaksignore",
-        "title": "/blob/main/.betterleaksignore",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/sdk-api-universal-messenger/blob/main/README.md",
-        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/sdk-api-universal-messenger/blob/main/doc/Basic.md",
-        "title": "/blob/main/doc/Basic.md",
+        "path": "/lufox-digital/sdk-api-universal-messenger/commits/main/doc/Endpoints.md",
+        "title": "/commits/main/doc/Endpoints.md",
         "count": 1,
         "uniques": 1
       }
@@ -104,34 +82,34 @@
     "name": "3.1.0",
     "tag_name": "3.1.0",
     "published_at": "2026-09-15T08:21:00Z",
-    "url": "https://github.com/netresearch/sdk-api-universal-messenger/releases/tag/3.1.0"
+    "url": "https://github.com/lufox-digital/sdk-api-universal-messenger/releases/tag/3.1.0"
   },
   "top_contributors": [
+    {
+      "login": "CybotTM",
+      "contributions": 41,
+      "url": "https://github.com/CybotTM"
+    },
     {
       "login": "magicsunday",
       "contributions": 41,
       "url": "https://github.com/magicsunday"
     },
     {
-      "login": "CybotTM",
-      "contributions": 34,
-      "url": "https://github.com/CybotTM"
-    },
-    {
       "login": "renovate[bot]",
-      "contributions": 23,
+      "contributions": 26,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 3,
+      "contributions": 4,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": {
     "name": "netresearch/sdk-api-universal-messenger",
-    "total": 7293,
-    "monthly": 1233,
+    "total": 8844,
+    "monthly": 1776,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/sdk-api-universal-messenger"
   },
@@ -139,9 +117,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/sdk-api-universal-messenger/network/dependents"
+    "url": "https://github.com/lufox-digital/sdk-api-universal-messenger/network/dependents"
   },
-  "estimated_downstream_reach": 45,
-  "blast_radius": 45,
+  "estimated_downstream_reach": 50,
+  "blast_radius": 50,
   "archived": false
 }

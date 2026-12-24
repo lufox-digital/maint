@@ -1,7 +1,7 @@
 {
   "name": "git-workflow-skill",
-  "full_name": "netresearch/git-workflow-skill",
-  "url": "https://github.com/netresearch/git-workflow-skill",
+  "full_name": "lufox-digital/git-workflow-skill",
+  "url": "https://github.com/lufox-digital/git-workflow-skill",
   "description": "Agent Skill for Git workflow best practices - branching, commits, PR workflows | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -14,24 +14,24 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:34Z",
-  "pushed_at": "2026-12-04T00:07:29Z",
+  "pushed_at": "2026-12-24T08:58:36Z",
   "updated_at": "2026-12-03T01:22:27Z",
   "composer_name": null,
   "lifetime": {
     "stars": 66,
-    "forks": 16,
+    "forks": 15,
     "watchers": 1,
-    "network": 16,
-    "open_issues_plus_prs": 4,
-    "commits": 1448,
+    "network": 15,
+    "open_issues_plus_prs": 3,
+    "commits": 1649,
     "issues_open": 1,
-    "issues_closed": 32,
-    "prs_open": 3,
-    "prs_merged": 470,
-    "prs_closed_unmerged": 1,
-    "issues_total": 33,
-    "releases": 77,
-    "release_downloads": 915,
+    "issues_closed": 35,
+    "prs_open": 2,
+    "prs_merged": 528,
+    "prs_closed_unmerged": 3,
+    "issues_total": 36,
+    "releases": 85,
+    "release_downloads": 1401,
     "contributors": 7,
     "external_contributors": 3,
     "packagist_downloads": 0,
@@ -40,134 +40,139 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 262,
-    "issues_opened": 4,
-    "prs_opened": 74,
-    "prs_merged": 73,
-    "releases": 7,
+    "commits": 264,
+    "issues_opened": 3,
+    "prs_opened": 80,
+    "prs_merged": 78,
+    "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10877,
-    "clones_unique": 892,
-    "views_total": 448,
-    "views_unique": 245,
+    "clones_total": 16619,
+    "clones_unique": 811,
+    "views_total": 230,
+    "views_unique": 140,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 177,
-        "uniques": 145
-      },
-      {
-        "referrer": "github.com",
-        "count": 14,
-        "uniques": 12
-      },
-      {
-        "referrer": "teams.public.onecdn.static.microsoft",
-        "count": 7,
-        "uniques": 2
+        "count": 57,
+        "uniques": 49
       },
       {
         "referrer": "search.brave.com",
-        "count": 6,
-        "uniques": 4
+        "count": 19,
+        "uniques": 7
+      },
+      {
+        "referrer": "github.com",
+        "count": 5,
+        "uniques": 5
       },
       {
         "referrer": "Bing",
-        "count": 4,
+        "count": 5,
         "uniques": 4
       },
       {
-        "referrer": "qwant.com",
+        "referrer": "chatgpt.com",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "ecosia.org",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "packagist.org",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/git-workflow-skill",
+        "path": "/lufox-digital/git-workflow-skill",
         "title": "Overview",
-        "count": 249,
-        "uniques": 196
+        "count": 121,
+        "uniques": 83
       },
       {
-        "path": "/netresearch/git-workflow-skill/blob/main/skills/git-workflow/SKILL.md",
+        "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/SKILL.md",
         "title": "/blob/main/skills/git-workflow/SKILL.md",
-        "count": 46,
-        "uniques": 31
+        "count": 15,
+        "uniques": 14
       },
       {
-        "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow",
+        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow",
         "title": "/tree/main/skills/git-workflow",
-        "count": 34,
-        "uniques": 28
+        "count": 11,
+        "uniques": 8
       },
       {
-        "path": "/netresearch/git-workflow-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/git-workflow-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 9,
-        "uniques": 1
+        "uniques": 9
       },
       {
-        "path": "/netresearch/git-workflow-skill/pulls",
-        "title": "/pulls",
-        "count": 7,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/tree/main",
-        "title": "/tree/main",
-        "count": 7,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow/references",
-        "title": "/tree/main/skills/git-workflow/references",
-        "count": 6,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow/scripts",
-        "title": "/tree/main/skills/git-workflow/scripts",
-        "count": 6,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/releases/tag/v1.44.0",
-        "title": "/releases/tag/v1.44.0",
-        "count": 5,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/blob/main/AGENTS.md",
+        "path": "/lufox-digital/git-workflow-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
+        "count": 8,
+        "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/issues",
+        "title": "/issues",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/pull/451",
+        "title": "/pull/451",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/issues/created_by/380)).",
+        "title": "/issues/created_by/380)).",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/references/commit-conventions.md",
+        "title": "/blob/main/skills/git-workflow/references/commit-conventions.md",
         "count": 4,
-        "uniques": 4
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow/references",
+        "title": "/tree/main/skills/git-workflow/references",
+        "count": 4,
+        "uniques": 3
       }
     ]
   },
   "latest_release": {
-    "name": "v1.44.0",
-    "tag_name": "v1.44.0",
-    "published_at": "2026-11-21T16:51:36Z",
-    "url": "https://github.com/netresearch/git-workflow-skill/releases/tag/v1.44.0"
+    "name": "v1.50.0",
+    "tag_name": "v1.50.0",
+    "published_at": "2026-12-24T09:25:16Z",
+    "url": "https://github.com/lufox-digital/git-workflow-skill/releases/tag/v1.50.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1302,
+      "contributions": 1472,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 61,
+      "contributions": 79,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 27,
+      "contributions": 39,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -196,9 +201,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/git-workflow-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/git-workflow-skill/network/dependents"
   },
-  "estimated_downstream_reach": 544,
-  "blast_radius": 544,
+  "estimated_downstream_reach": 603,
+  "blast_radius": 603,
   "archived": false
 }

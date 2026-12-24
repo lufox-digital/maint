@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-carrier-update",
-  "full_name": "netresearch/dhl-module-carrier-update",
-  "url": "https://github.com/netresearch/dhl-module-carrier-update",
+  "full_name": "lufox-digital/dhl-module-carrier-update",
+  "url": "https://github.com/lufox-digital/dhl-module-carrier-update",
   "description": "Companion module to the DHL Paket carrier that allows to rewrite the shipping method's carrier code when placing an order.",
   "language": "PHP",
   "category": "commerce",
@@ -18,95 +18,77 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2022-02-28T13:31:47Z",
-  "pushed_at": "2026-07-10T17:35:27Z",
+  "pushed_at": "2026-12-15T15:48:50Z",
   "updated_at": "2026-07-10T17:35:33Z",
   "composer_name": "dhl/module-carrier-update",
   "lifetime": {
     "stars": 1,
-    "forks": 2,
+    "forks": 3,
     "watchers": 6,
-    "network": 2,
+    "network": 3,
     "open_issues_plus_prs": 0,
-    "commits": 16,
+    "commits": 18,
     "issues_open": 0,
     "issues_closed": 3,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 3,
     "issues_total": 3,
-    "releases": 7,
+    "releases": 8,
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 2965,
+    "packagist_downloads": 3083,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 3,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 126,
+    "releases": 1,
+    "packagist_downloads": 184,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11,
-    "clones_unique": 10,
-    "views_total": 9,
-    "views_unique": 7,
+    "clones_total": 64,
+    "clones_unique": 32,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-carrier-update",
+        "path": "/lufox-digital/dhl-module-carrier-update",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-update/blob/main/LICENSE.md",
+        "path": "/lufox-digital/dhl-module-carrier-update/blob/main/LICENSE.md",
         "title": "/blob/main/LICENSE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/dhl-module-carrier-update/commits/main/LICENSE.md",
-        "title": "/commits/main/LICENSE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/dhl-module-carrier-update/blob/main/README.md",
-        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-update/blob/master/LICENSE.md",
-        "title": "/blob/master/LICENSE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-carrier-update/issues/1",
-        "title": "/issues/1",
+        "path": "/lufox-digital/dhl-module-carrier-update/releases/tag/1.5.1",
+        "title": "/releases/tag/1.5.1",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "1.5.0",
-    "tag_name": "1.5.0",
-    "published_at": "2026-07-13T14:06:54Z",
-    "url": "https://github.com/netresearch/dhl-module-carrier-update/releases/tag/1.5.0"
+    "name": "1.5.1",
+    "tag_name": "1.5.1",
+    "published_at": "2026-12-15T15:53:38Z",
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-update/releases/tag/1.5.1"
   },
   "top_contributors": [
     {
       "login": "Sebastian80",
-      "contributions": 9,
+      "contributions": 8,
       "url": "https://github.com/Sebastian80"
     },
     {
@@ -117,18 +99,18 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-update",
-    "total": 2965,
-    "monthly": 126,
-    "daily": 11,
+    "total": 3083,
+    "monthly": 184,
+    "daily": 5,
     "url": "https://packagist.org/packages/dhl/module-carrier-update"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-carrier-update/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-update/network/dependents"
   },
-  "estimated_downstream_reach": 14,
-  "blast_radius": 14,
+  "estimated_downstream_reach": 16,
+  "blast_radius": 16,
   "archived": false
 }

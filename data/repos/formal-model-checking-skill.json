@@ -1,7 +1,7 @@
 {
   "name": "formal-model-checking-skill",
-  "full_name": "netresearch/formal-model-checking-skill",
-  "url": "https://github.com/netresearch/formal-model-checking-skill",
+  "full_name": "lufox-digital/formal-model-checking-skill",
+  "url": "https://github.com/lufox-digital/formal-model-checking-skill",
   "description": "Agent skill for bounded state models of concurrency, persistence and failures, with counterexamples and implementation evidence.",
   "language": "Python",
   "category": "skill",
@@ -17,7 +17,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-10-28T07:48:20Z",
-  "pushed_at": "2026-12-03T23:45:29Z",
+  "pushed_at": "2026-12-06T14:27:44Z",
   "updated_at": "2026-11-23T15:32:33Z",
   "composer_name": null,
   "lifetime": {
@@ -25,16 +25,16 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 10,
+    "open_issues_plus_prs": 2,
+    "commits": 19,
     "issues_open": 2,
     "issues_closed": 0,
-    "prs_open": 2,
-    "prs_merged": 4,
+    "prs_open": 0,
+    "prs_merged": 8,
     "prs_closed_unmerged": 0,
     "issues_total": 2,
-    "releases": 1,
-    "release_downloads": 6,
+    "releases": 2,
+    "release_downloads": 18,
     "contributors": 2,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -43,63 +43,45 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 4,
-    "issues_opened": 1,
-    "prs_opened": 4,
-    "prs_merged": 2,
+    "commits": 11,
+    "issues_opened": 0,
+    "prs_opened": 5,
+    "prs_merged": 5,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 48,
-    "clones_unique": 24,
-    "views_total": 12,
-    "views_unique": 11,
+    "clones_total": 87,
+    "clones_unique": 51,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 4,
-        "uniques": 3
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/formal-model-checking-skill",
+        "path": "/lufox-digital/formal-model-checking-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
-      },
-      {
-        "path": "/netresearch/formal-model-checking-skill/blob/30153754b82e448617911ff3b900ecc2cd46bb63/skills/formal-model-checking/SKILL.md",
-        "title": "/blob/30153754b82e448617911ff3b900ecc2cd46bb63/skills/formal-model-checking/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/formal-model-checking-skill/blob/30153754b82e448617911ff3b900ecc2cd46bb63/skills/formal-model-checking/references/model-checking-workflow.md",
-        "title": "/blob/30153754b82e448617911ff3b900ecc2cd46bb63/skills/formal-model-checking/references/model-checking-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/formal-model-checking-skill/blob/main/skills/formal-model-checking/references/model-checking-workflow.md",
-        "title": "/blob/main/skills/formal-model-checking/references/model-checking-workflow.md",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v1.0.0",
-    "tag_name": "v1.0.0",
-    "published_at": "2026-11-04T13:31:04Z",
-    "url": "https://github.com/netresearch/formal-model-checking-skill/releases/tag/v1.0.0"
+    "name": "v1.0.1",
+    "tag_name": "v1.0.1",
+    "published_at": "2026-12-06T14:27:35Z",
+    "url": "https://github.com/lufox-digital/formal-model-checking-skill/releases/tag/v1.0.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 9,
+      "contributions": 18,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -113,9 +95,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/formal-model-checking-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/formal-model-checking-skill/network/dependents"
   },
-  "estimated_downstream_reach": 6,
-  "blast_radius": 6,
+  "estimated_downstream_reach": 10,
+  "blast_radius": 10,
   "archived": false
 }

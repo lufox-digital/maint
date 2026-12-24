@@ -1,7 +1,7 @@
 {
   "name": "ansible-role-monitoring-server",
-  "full_name": "netresearch/ansible-role-monitoring-server",
-  "url": "https://github.com/netresearch/ansible-role-monitoring-server",
+  "full_name": "lufox-digital/ansible-role-monitoring-server",
+  "url": "https://github.com/lufox-digital/ansible-role-monitoring-server",
   "description": "",
   "language": "Shell",
   "category": "ansible",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2019-08-16T10:51:27Z",
-  "pushed_at": "2026-12-03T23:45:10Z",
+  "pushed_at": "2026-12-15T05:25:38Z",
   "updated_at": "2026-11-08T16:49:25Z",
   "composer_name": null,
   "lifetime": {
@@ -18,12 +18,12 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 108,
+    "open_issues_plus_prs": 1,
+    "commits": 116,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 89,
+    "prs_open": 0,
+    "prs_merged": 94,
     "prs_closed_unmerged": 3,
     "issues_total": 1,
     "releases": 0,
@@ -36,60 +36,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 3,
+    "commits": 9,
     "issues_opened": 0,
-    "prs_opened": 4,
-    "prs_merged": 3,
+    "prs_opened": 6,
+    "prs_merged": 6,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 65,
-    "clones_unique": 29,
-    "views_total": 8,
-    "views_unique": 6,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 115,
+    "clones_unique": 49,
+    "views_total": 1,
+    "views_unique": 1,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/ansible-role-monitoring-server/issues",
-        "title": "/issues",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/ansible-role-monitoring-server",
+        "path": "/lufox-digital/ansible-role-monitoring-server",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-role-monitoring-server/blob/master/tasks/main.yml",
-        "title": "/blob/master/tasks/main.yml",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-role-monitoring-server/pulls",
-        "title": "/pulls",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-role-monitoring-server/tags",
-        "title": "/tags",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-role-monitoring-server/tree/master/tasks",
-        "title": "/tree/master/tasks",
         "count": 1,
         "uniques": 1
       }
@@ -99,12 +63,12 @@
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 82,
+      "contributions": 84,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "CybotTM",
-      "contributions": 24,
+      "contributions": 30,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -123,9 +87,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/ansible-role-monitoring-server/network/dependents"
+    "url": "https://github.com/lufox-digital/ansible-role-monitoring-server/network/dependents"
   },
-  "estimated_downstream_reach": 95,
-  "blast_radius": 95,
+  "estimated_downstream_reach": 100,
+  "blast_radius": 100,
   "archived": false
 }

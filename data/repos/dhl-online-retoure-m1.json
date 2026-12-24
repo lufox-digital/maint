@@ -1,7 +1,7 @@
 {
   "name": "dhl-online-retoure-m1",
-  "full_name": "netresearch/dhl-online-retoure-m1",
-  "url": "https://github.com/netresearch/dhl-online-retoure-m1",
+  "full_name": "lufox-digital/dhl-online-retoure-m1",
+  "url": "https://github.com/lufox-digital/dhl-online-retoure-m1",
   "description": "DHL Online Retoure module for Magento",
   "language": "PHP",
   "category": "commerce",
@@ -38,8 +38,8 @@
     "issues_total": 1,
     "releases": 5,
     "release_downloads": 64,
-    "contributors": 5,
-    "external_contributors": 4,
+    "contributors": 4,
+    "external_contributors": 3,
     "packagist_downloads": 3,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
@@ -55,27 +55,39 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10,
-    "clones_unique": 9,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 24,
+    "clones_unique": 20,
+    "views_total": 11,
+    "views_unique": 10,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-online-retoure-m1/issues",
-        "title": "/issues",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/dhl-online-retoure-m1/pulls",
+        "title": "/pulls",
+        "count": 5,
+        "uniques": 5
       },
       {
-        "path": "/netresearch/dhl-online-retoure-m1/blob/master/LICENSE.md",
-        "title": "/blob/master/LICENSE.md",
+        "path": "/lufox-digital/dhl-online-retoure-m1",
+        "title": "Overview",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/dhl-online-retoure-m1/blob/master/CHANGELOG.md",
+        "title": "/blob/master/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-online-retoure-m1/pulls",
-        "title": "/pulls",
+        "path": "/lufox-digital/dhl-online-retoure-m1/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-online-retoure-m1/tree/b634193dbd9c4b5f5f442adb8558fb192f02a211",
+        "title": "/tree/b634193dbd9c4b5f5f442adb8558fb192f02a211",
         "count": 1,
         "uniques": 1
       }
@@ -85,7 +97,7 @@
     "name": "2.1.2",
     "tag_name": "2.1.2",
     "published_at": "2023-09-12T11:07:06Z",
-    "url": "https://github.com/netresearch/dhl-online-retoure-m1/releases/tag/2.1.2"
+    "url": "https://github.com/lufox-digital/dhl-online-retoure-m1/releases/tag/2.1.2"
   },
   "top_contributors": [
     {
@@ -97,11 +109,6 @@
       "login": "mam08ixo",
       "contributions": 6,
       "url": "https://github.com/mam08ixo"
-    },
-    {
-      "login": "ngolatka",
-      "contributions": 6,
-      "url": "https://github.com/ngolatka"
     },
     {
       "login": "AndreasMueller75",
@@ -125,9 +132,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-online-retoure-m1/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-online-retoure-m1/network/dependents"
   },
-  "estimated_downstream_reach": 14,
-  "blast_radius": 14,
+  "estimated_downstream_reach": 11,
+  "blast_radius": 11,
   "archived": true
 }

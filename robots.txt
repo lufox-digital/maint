@@ -10,4 +10,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://netresearch.github.io/maint/sitemap.xml
+Sitemap: https://lufox-digital.github.io/maint/sitemap.xml

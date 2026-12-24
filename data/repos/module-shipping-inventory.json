@@ -1,7 +1,7 @@
 {
   "name": "module-shipping-inventory",
-  "full_name": "netresearch/module-shipping-inventory",
-  "url": "https://github.com/netresearch/module-shipping-inventory",
+  "full_name": "lufox-digital/module-shipping-inventory",
+  "url": "https://github.com/lufox-digital/module-shipping-inventory",
   "description": "The Netresearch shipping inventory package adds Magento Inventory capabilities to the Netresearch shipping modules.",
   "language": "PHP",
   "category": "commerce",
@@ -18,71 +18,95 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2021-04-07T14:34:41Z",
-  "pushed_at": "2026-07-13T10:36:05Z",
-  "updated_at": "2026-07-13T10:36:35Z",
+  "pushed_at": "2026-12-15T15:50:33Z",
+  "updated_at": "2026-12-15T15:55:09Z",
   "composer_name": "netresearch/module-shipping-inventory",
   "lifetime": {
     "stars": 1,
-    "forks": 2,
-    "watchers": 7,
-    "network": 2,
+    "forks": 3,
+    "watchers": 6,
+    "network": 3,
     "open_issues_plus_prs": 0,
-    "commits": 18,
+    "commits": 21,
     "issues_open": 0,
-    "issues_closed": 3,
+    "issues_closed": 4,
     "prs_open": 0,
     "prs_merged": 1,
-    "prs_closed_unmerged": 3,
-    "issues_total": 3,
-    "releases": 8,
+    "prs_closed_unmerged": 4,
+    "issues_total": 4,
+    "releases": 9,
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 4,
-    "packagist_downloads": 771,
+    "packagist_downloads": 816,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
-    "issues_opened": 0,
-    "prs_opened": 0,
+    "commits": 4,
+    "issues_opened": 1,
+    "prs_opened": 1,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 34,
+    "releases": 1,
+    "packagist_downloads": 66,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 17,
-    "clones_unique": 13,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [],
+    "clones_total": 91,
+    "clones_unique": 45,
+    "views_total": 14,
+    "views_unique": 5,
+    "top_referrers": [
+      {
+        "referrer": "t.co",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/module-shipping-inventory",
+        "path": "/lufox-digital/module-shipping-inventory",
         "title": "Overview",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/module-shipping-inventory/issues/8",
+        "title": "/issues/8",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/module-shipping-inventory/pull/9",
+        "title": "/pull/9",
+        "count": 4,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-inventory/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/module-shipping-inventory/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/module-shipping-inventory/releases/tag/1.4.1",
+        "title": "/releases/tag/1.4.1",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "1.4.0",
-    "tag_name": "1.4.0",
-    "published_at": "2026-07-13T14:06:55Z",
-    "url": "https://github.com/netresearch/module-shipping-inventory/releases/tag/1.4.0"
+    "name": "1.4.1",
+    "tag_name": "1.4.1",
+    "published_at": "2026-12-15T15:53:51Z",
+    "url": "https://github.com/lufox-digital/module-shipping-inventory/releases/tag/1.4.1"
   },
   "top_contributors": [
     {
       "login": "Sebastian80",
-      "contributions": 9,
+      "contributions": 8,
       "url": "https://github.com/Sebastian80"
     },
     {
@@ -103,18 +127,18 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-inventory",
-    "total": 771,
-    "monthly": 34,
-    "daily": 8,
+    "total": 816,
+    "monthly": 66,
+    "daily": 0,
     "url": "https://packagist.org/packages/netresearch/module-shipping-inventory"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/module-shipping-inventory/network/dependents"
+    "url": "https://github.com/lufox-digital/module-shipping-inventory/network/dependents"
   },
-  "estimated_downstream_reach": 20,
-  "blast_radius": 20,
+  "estimated_downstream_reach": 23,
+  "blast_radius": 23,
   "archived": false
 }

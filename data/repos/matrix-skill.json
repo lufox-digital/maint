@@ -1,7 +1,7 @@
 {
   "name": "matrix-skill",
-  "full_name": "netresearch/matrix-skill",
-  "url": "https://github.com/netresearch/matrix-skill",
+  "full_name": "lufox-digital/matrix-skill",
+  "url": "https://github.com/lufox-digital/matrix-skill",
   "description": "Three Agentic Skills for Matrix: encrypted chat with a daemon that follows rooms live, Synapse homeserver administration, and content guidance for announcements. Chat works with any homeserver; administration requires Synapse.",
   "language": "Python",
   "category": "skill",
@@ -27,24 +27,24 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-31T12:42:05Z",
-  "pushed_at": "2026-12-04T00:08:00Z",
-  "updated_at": "2026-11-12T12:05:12Z",
+  "pushed_at": "2026-12-24T08:58:42Z",
+  "updated_at": "2026-12-14T17:57:07Z",
   "composer_name": null,
   "lifetime": {
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 728,
+    "open_issues_plus_prs": 2,
+    "commits": 821,
     "issues_open": 2,
     "issues_closed": 23,
-    "prs_open": 2,
-    "prs_merged": 213,
+    "prs_open": 0,
+    "prs_merged": 250,
     "prs_closed_unmerged": 2,
     "issues_total": 25,
-    "releases": 74,
-    "release_downloads": 1067,
+    "releases": 80,
+    "release_downloads": 1627,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -53,125 +53,120 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 168,
-    "issues_opened": 1,
-    "prs_opened": 48,
-    "prs_merged": 46,
-    "releases": 10,
+    "commits": 177,
+    "issues_opened": 0,
+    "prs_opened": 50,
+    "prs_merged": 50,
+    "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3331,
-    "clones_unique": 434,
-    "views_total": 49,
-    "views_unique": 41,
+    "clones_total": 2993,
+    "clones_unique": 397,
+    "views_total": 79,
+    "views_unique": 54,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 15,
-        "uniques": 14
+        "count": 18,
+        "uniques": 16
       },
       {
         "referrer": "github.com",
-        "count": 2,
+        "count": 3,
         "uniques": 2
-      },
-      {
-        "referrer": "DuckDuckGo",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/matrix-skill",
+        "path": "/lufox-digital/matrix-skill",
         "title": "Overview",
-        "count": 11,
-        "uniques": 11
+        "count": 15,
+        "uniques": 13
       },
       {
-        "path": "/netresearch/matrix-skill/blob/main/skills/matrix-communication/references/hookshot-integration.md",
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/e2ee-guide.md",
+        "title": "/blob/main/skills/matrix-communication/references/e2ee-guide.md",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/hookshot-integration.md",
         "title": "/blob/main/skills/matrix-communication/references/hookshot-integration.md",
-        "count": 8,
-        "uniques": 7
+        "count": 6,
+        "uniques": 6
       },
       {
-        "path": "/netresearch/matrix-skill/blob/main/skills/matrix-communication/SKILL.md",
-        "title": "/blob/main/skills/matrix-communication/SKILL.md",
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
+        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/matrix-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/matrix-skill/issues/109",
-        "title": "/issues/109",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/matrix-skill/tree/main/skills/matrix-communication",
+        "path": "/lufox-digital/matrix-skill/tree/main/skills/matrix-communication",
         "title": "/tree/main/skills/matrix-communication",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/SECURITY-AUDIT.md",
+        "title": "/blob/main/SECURITY-AUDIT.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/matrix-skill/blob/bcbad1456f2b7523d7aceaeee08c8170235a493c/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/bcbad1456f2b7523d7aceaeee08c8170235a493c/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
+        "title": "/blob/main/skills/matrix-communication/references/command-reference.md",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/matrix-skill/blob/main/CLAUDE.md",
-        "title": "/blob/main/CLAUDE.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/matrix-skill/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/matrix-skill/blob/main/SECURITY-AUDIT.md",
-        "title": "/blob/main/SECURITY-AUDIT.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/matrix-skill/tree/main/skills/matrix-communication/scripts",
+        "title": "/tree/main/skills/matrix-communication/scripts",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v6.0.1",
-    "tag_name": "v6.0.1",
-    "published_at": "2026-11-28T15:02:17Z",
-    "url": "https://github.com/netresearch/matrix-skill/releases/tag/v6.0.1"
+    "name": "v6.2.3",
+    "tag_name": "v6.2.3",
+    "published_at": "2026-12-24T09:23:21Z",
+    "url": "https://github.com/lufox-digital/matrix-skill/releases/tag/v6.2.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 591,
+      "contributions": 656,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 51,
+      "contributions": 68,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 30,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 21,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 19,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "just-tobi",
@@ -189,9 +184,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/matrix-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/matrix-skill/network/dependents"
   },
-  "estimated_downstream_reach": 241,
-  "blast_radius": 241,
+  "estimated_downstream_reach": 278,
+  "blast_radius": 278,
   "archived": false
 }

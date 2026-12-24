@@ -1,7 +1,7 @@
 {
   "name": "dhl-sdk-api-unified-tracking",
-  "full_name": "netresearch/dhl-sdk-api-unified-tracking",
-  "url": "https://github.com/netresearch/dhl-sdk-api-unified-tracking",
+  "full_name": "lufox-digital/dhl-sdk-api-unified-tracking",
+  "url": "https://github.com/lufox-digital/dhl-sdk-api-unified-tracking",
   "description": "SDK to the DHL Unified Shipment Tracking API which provides up-to-the-minute shipment status reports",
   "language": "PHP",
   "category": "commerce",
@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2019-12-12T15:16:46Z",
-  "pushed_at": "2026-07-06T15:29:25Z",
+  "pushed_at": "2026-12-16T21:54:35Z",
   "updated_at": "2026-07-06T15:30:48Z",
   "composer_name": "dhl/sdk-api-unified-tracking",
   "lifetime": {
@@ -31,99 +31,68 @@
     "watchers": 8,
     "network": 0,
     "open_issues_plus_prs": 0,
-    "commits": 48,
+    "commits": 47,
     "issues_open": 0,
     "issues_closed": 1,
     "prs_open": 0,
     "prs_merged": 3,
     "prs_closed_unmerged": 5,
     "issues_total": 1,
-    "releases": 7,
+    "releases": 8,
     "release_downloads": 0,
-    "contributors": 7,
-    "external_contributors": 3,
-    "packagist_downloads": 368896,
+    "contributors": 6,
+    "external_contributors": 4,
+    "packagist_downloads": 373933,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 9,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 6254,
+    "releases": 1,
+    "packagist_downloads": 6902,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 25,
-    "clones_unique": 22,
-    "views_total": 26,
-    "views_unique": 8,
+    "clones_total": 130,
+    "clones_unique": 68,
+    "views_total": 11,
+    "views_unique": 11,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 15,
+        "count": 4,
         "uniques": 4
+      },
+      {
+        "referrer": "ecosia.org",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking",
+        "path": "/lufox-digital/dhl-sdk-api-unified-tracking",
         "title": "Overview",
-        "count": 8,
-        "uniques": 7
+        "count": 10,
+        "uniques": 10
       },
       {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 7,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/phpstan.neon",
-        "title": "/blob/main/phpstan.neon",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/rector.php",
-        "title": "/blob/main/rector.php",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/test/Fixture/DateTimeProvider.php",
-        "title": "/blob/main/test/Fixture/DateTimeProvider.php",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/dhl-sdk-api-unified-tracking/actions",
+        "title": "/actions",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "2.4.0",
-    "tag_name": "2.4.0",
-    "published_at": "2025-07-02T09:25:10Z",
-    "url": "https://github.com/netresearch/dhl-sdk-api-unified-tracking/releases/tag/2.4.0"
+    "name": "2.5.0",
+    "tag_name": "2.5.0",
+    "published_at": "2026-12-15T16:00:06Z",
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-unified-tracking/releases/tag/2.5.0"
   },
   "top_contributors": [
     {
@@ -133,7 +102,7 @@
     },
     {
       "login": "Sebastian80",
-      "contributions": 15,
+      "contributions": 10,
       "url": "https://github.com/Sebastian80"
     },
     {
@@ -142,40 +111,35 @@
       "url": "https://github.com/mam08ixo"
     },
     {
+      "login": "nr-jst",
+      "contributions": 3,
+      "url": "https://github.com/nr-jst"
+    },
+    {
       "login": "magicsunday",
       "contributions": 2,
       "url": "https://github.com/magicsunday"
     },
     {
-      "login": "CybotTM",
-      "contributions": 2,
-      "url": "https://github.com/CybotTM"
-    },
-    {
       "login": "AndreasMueller75",
       "contributions": 1,
       "url": "https://github.com/AndreasMueller75"
-    },
-    {
-      "login": "dependabot[bot]",
-      "contributions": 1,
-      "url": "https://github.com/apps/dependabot"
     }
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-tracking",
-    "total": 368896,
-    "monthly": 6254,
-    "daily": 209,
+    "total": 373933,
+    "monthly": 6902,
+    "daily": 201,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-tracking"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 3,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-sdk-api-unified-tracking/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-unified-tracking/network/dependents"
   },
-  "estimated_downstream_reach": 19,
-  "blast_radius": 19,
+  "estimated_downstream_reach": 22,
+  "blast_radius": 22,
   "archived": false
 }

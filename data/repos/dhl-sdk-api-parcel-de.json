@@ -1,7 +1,7 @@
 {
   "name": "dhl-sdk-api-parcel-de",
-  "full_name": "netresearch/dhl-sdk-api-parcel-de",
-  "url": "https://github.com/netresearch/dhl-sdk-api-parcel-de",
+  "full_name": "lufox-digital/dhl-sdk-api-parcel-de",
+  "url": "https://github.com/lufox-digital/dhl-sdk-api-parcel-de",
   "description": "SDK offering an interface to the DHL Parcel DE Shipping API",
   "language": "PHP",
   "category": "commerce",
@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-05-27T15:26:15Z",
-  "pushed_at": "2026-10-21T13:13:58Z",
+  "pushed_at": "2026-12-15T15:48:29Z",
   "updated_at": "2026-10-21T13:14:22Z",
   "composer_name": "dhl/sdk-api-parcel-de",
   "lifetime": {
@@ -28,74 +28,131 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 2,
-    "commits": 24,
+    "commits": 26,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 3,
     "issues_total": 6,
-    "releases": 7,
+    "releases": 8,
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 1,
-    "packagist_downloads": 127511,
+    "packagist_downloads": 134042,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 9,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 7801,
+    "releases": 1,
+    "packagist_downloads": 8791,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 137,
-    "clones_unique": 97,
-    "views_total": 8,
-    "views_unique": 7,
+    "clones_total": 386,
+    "clones_unique": 179,
+    "views_total": 35,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "Bing",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "packagist.org",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-sdk-api-parcel-de/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-parcel-de",
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 11,
+        "uniques": 11
       },
       {
-        "path": "/netresearch/dhl-sdk-api-parcel-de/blob/main/src/Model/RequestType/Address.php",
-        "title": "/blob/main/src/Model/RequestType/Address.php",
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ShipmentOrderRequestBuilderInterface.php",
+        "title": "/blob/main/src/Api/ShipmentOrderRequestBuilderInterface.php",
+        "count": 3,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/issues",
+        "title": "/issues",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/rector.php",
+        "title": "/blob/main/rector.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ServiceFactoryInterface.php",
+        "title": "/blob/main/src/Api/ServiceFactoryInterface.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ShipmentOrderServiceInterface.php",
+        "title": "/blob/main/src/Api/ShipmentOrderServiceInterface.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ShipmentServiceInterface.php",
+        "title": "/blob/main/src/Api/ShipmentServiceInterface.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Auth/AuthenticationStorage.php",
+        "title": "/blob/main/src/Auth/AuthenticationStorage.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Model/ResponseType/Item.php",
+        "title": "/blob/main/src/Model/ResponseType/Item.php",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "1.6.0",
-    "tag_name": "1.6.0",
-    "published_at": "2026-10-21T13:14:20Z",
-    "url": "https://github.com/netresearch/dhl-sdk-api-parcel-de/releases/tag/1.6.0"
+    "name": "1.7.0",
+    "tag_name": "1.7.0",
+    "published_at": "2026-12-15T15:53:43Z",
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-parcel-de/releases/tag/1.7.0"
   },
   "top_contributors": [
     {
       "login": "Sebastian80",
-      "contributions": 20,
+      "contributions": 13,
       "url": "https://github.com/Sebastian80"
     },
     {
@@ -106,16 +163,16 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de",
-    "total": 127511,
-    "monthly": 7801,
-    "daily": 255,
+    "total": 134042,
+    "monthly": 8791,
+    "daily": 269,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-sdk-api-parcel-de/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-parcel-de/network/dependents"
   },
   "estimated_downstream_reach": 12,
   "blast_radius": 12,

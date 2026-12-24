@@ -1,0 +1,84 @@
+{
+  "name": "t3x-lf-be-email-confirm",
+  "full_name": "lufox-digital/t3x-lf-be-email-confirm",
+  "url": "https://github.com/lufox-digital/t3x-lf-be-email-confirm",
+  "description": "TYPO3 extension: backend users confirm a change of their own email address with a code. Administrators can forbid the change.",
+  "language": "PHP",
+  "category": "typo3-extension",
+  "license": "GPL-2.0",
+  "topics": [],
+  "homepage": "",
+  "default_branch": "main",
+  "created_at": "2026-12-21T13:03:54Z",
+  "pushed_at": "2026-12-23T12:18:30Z",
+  "updated_at": "2026-12-23T10:23:03Z",
+  "composer_name": "lufox/lf-be-email-confirm",
+  "lifetime": {
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "network": 0,
+    "open_issues_plus_prs": 0,
+    "commits": 52,
+    "issues_open": 0,
+    "issues_closed": 0,
+    "prs_open": 0,
+    "prs_merged": 3,
+    "prs_closed_unmerged": 0,
+    "issues_total": 0,
+    "releases": 1,
+    "release_downloads": 10,
+    "contributors": 1,
+    "external_contributors": 0,
+    "packagist_downloads": 3,
+    "ghcr_downloads": 0,
+    "dependents_repos": 0,
+    "dependents_packages": 0
+  },
+  "recent_30d": {
+    "commits": 52,
+    "issues_opened": 0,
+    "prs_opened": 3,
+    "prs_merged": 3,
+    "releases": 1,
+    "packagist_downloads": 3,
+    "ghcr_downloads": 0
+  },
+  "traffic_14d": {
+    "clones_total": 94,
+    "clones_unique": 32,
+    "views_total": 0,
+    "views_unique": 0,
+    "top_referrers": [],
+    "top_paths": []
+  },
+  "latest_release": {
+    "name": "v0.1.0",
+    "tag_name": "v0.1.0",
+    "published_at": "2026-12-23T12:20:54Z",
+    "url": "https://github.com/lufox-digital/t3x-lf-be-email-confirm/releases/tag/v0.1.0"
+  },
+  "top_contributors": [
+    {
+      "login": "CybotTM",
+      "contributions": 52,
+      "url": "https://github.com/CybotTM"
+    }
+  ],
+  "packagist": {
+    "name": "lufox/lf-be-email-confirm",
+    "total": 3,
+    "monthly": 3,
+    "daily": 2,
+    "url": "https://packagist.org/packages/lufox/lf-be-email-confirm"
+  },
+  "ghcr": null,
+  "dependents": {
+    "repositories": 0,
+    "packages": 0,
+    "url": "https://github.com/lufox-digital/t3x-lf-be-email-confirm/network/dependents"
+  },
+  "estimated_downstream_reach": 3,
+  "blast_radius": 3,
+  "archived": false
+}

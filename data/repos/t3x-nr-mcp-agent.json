@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-mcp-agent",
-  "full_name": "netresearch/t3x-nr-mcp-agent",
-  "url": "https://github.com/netresearch/t3x-nr-mcp-agent",
+  "full_name": "lufox-digital/t3x-nr-mcp-agent",
+  "url": "https://github.com/lufox-digital/t3x-nr-mcp-agent",
   "description": "AI Chat for TYPO3 - AI chat assistant for the TYPO3 backend, using nr-llm and an MCP server for tool calling.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -18,127 +18,110 @@
     "typo3-cms",
     "typo3-extension"
   ],
-  "homepage": "https://netresearch.github.io/t3x-nr-mcp-agent/",
+  "homepage": "https://lufox-digital.github.io/t3x-nr-mcp-agent/",
   "default_branch": "main",
   "created_at": "2026-03-22T17:16:16Z",
-  "pushed_at": "2026-12-04T01:51:11Z",
-  "updated_at": "2026-11-12T11:31:16Z",
+  "pushed_at": "2026-12-24T09:36:10Z",
+  "updated_at": "2026-12-04T10:00:08Z",
   "composer_name": "netresearch/nr-mcp-agent",
   "lifetime": {
     "stars": 2,
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 1315,
+    "open_issues_plus_prs": 6,
+    "commits": 1366,
     "issues_open": 1,
     "issues_closed": 14,
-    "prs_open": 3,
-    "prs_merged": 364,
+    "prs_open": 5,
+    "prs_merged": 386,
     "prs_closed_unmerged": 8,
     "issues_total": 15,
-    "releases": 100,
-    "release_downloads": 2060,
+    "releases": 101,
+    "release_downloads": 2960,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 4478,
+    "packagist_downloads": 5476,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 214,
-    "issues_opened": 1,
-    "prs_opened": 79,
-    "prs_merged": 79,
-    "releases": 24,
-    "packagist_downloads": 1372,
+    "commits": 75,
+    "issues_opened": 0,
+    "prs_opened": 37,
+    "prs_merged": 35,
+    "releases": 2,
+    "packagist_downloads": 1306,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3511,
-    "clones_unique": 258,
-    "views_total": 30,
-    "views_unique": 13,
+    "clones_total": 6683,
+    "clones_unique": 209,
+    "views_total": 15,
+    "views_unique": 10,
     "top_referrers": [
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "referrer": "netresearch.github.io",
-        "count": 4,
-        "uniques": 3
-      },
       {
         "referrer": "Google",
         "count": 3,
-        "uniques": 2
+        "uniques": 1
       },
       {
-        "referrer": "github.com",
+        "referrer": "extensions.typo3.org",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "referrer": "typo3-lab.webconsulting.at",
+        "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-mcp-agent",
+        "path": "/lufox-digital/t3x-nr-mcp-agent",
         "title": "Overview",
-        "count": 17,
-        "uniques": 9
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/netresearch/t3x-nr-mcp-agent/releases",
         "title": "/releases",
-        "count": 2,
+        "count": 3,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-mcp-agent/blob/91063eafd7b2386503d47efb9ff5695ed2bf7b56/composer.json",
-        "title": "/blob/91063eafd7b2386503d47efb9ff5695ed2bf7b56/composer.json",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Images/AgentDemo.gif",
-        "title": "/blob/main/Documentation/Images/AgentDemo.gif",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Installation/Index.rst",
-        "title": "/blob/main/Documentation/Installation/Index.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Usage/Index.rst",
-        "title": "/blob/main/Documentation/Usage/Index.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/ext_conf_template.txt",
-        "title": "/blob/main/ext_conf_template.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/issues",
+        "path": "/lufox-digital/t3x-nr-mcp-agent/issues",
         "title": "/issues",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-mcp-agent/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-mcp-agent/issues/23",
-        "title": "/issues/23",
+        "path": "/lufox-digital/t3x-nr-mcp-agent/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-mcp-agent/tree/main",
+        "path": "/lufox-digital/t3x-nr-mcp-agent/blob/main/Makefile",
+        "title": "/blob/main/Makefile",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-mcp-agent/issues/134",
+        "title": "/issues/134",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-mcp-agent/tree/main",
         "title": "/tree/main",
         "count": 1,
         "uniques": 1
@@ -146,15 +129,15 @@
     ]
   },
   "latest_release": {
-    "name": "v0.40.0",
-    "tag_name": "v0.40.0",
-    "published_at": "2026-11-25T08:54:11Z",
-    "url": "https://github.com/netresearch/t3x-nr-mcp-agent/releases/tag/v0.40.0"
+    "name": "v0.40.1",
+    "tag_name": "v0.40.1",
+    "published_at": "2026-12-11T08:31:39Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-mcp-agent/releases/tag/v0.40.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1050,
+      "contributions": 1083,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -164,12 +147,12 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 66,
+      "contributions": 82,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 13,
+      "contributions": 15,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -185,18 +168,18 @@
   ],
   "packagist": {
     "name": "netresearch/nr-mcp-agent",
-    "total": 4478,
-    "monthly": 1372,
-    "daily": 24,
+    "total": 5476,
+    "monthly": 1306,
+    "daily": 25,
     "url": "https://packagist.org/packages/netresearch/nr-mcp-agent"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-mcp-agent/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-mcp-agent/network/dependents"
   },
-  "estimated_downstream_reach": 382,
-  "blast_radius": 382,
+  "estimated_downstream_reach": 404,
+  "blast_radius": 404,
   "archived": false
 }

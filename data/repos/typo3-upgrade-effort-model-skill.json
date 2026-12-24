@@ -1,7 +1,7 @@
 {
   "name": "typo3-upgrade-effort-model-skill",
-  "full_name": "netresearch/typo3-upgrade-effort-model-skill",
-  "url": "https://github.com/netresearch/typo3-upgrade-effort-model-skill",
+  "full_name": "lufox-digital/typo3-upgrade-effort-model-skill",
+  "url": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill",
   "description": "Generic TYPO3 LTS upgrade effort model: risk multipliers, breaking-change deltas, version compatibility, baseline estimates. Calibration-free; pair with your own historical data for full estimation.",
   "language": null,
   "category": "skill",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-29T10:10:38Z",
-  "pushed_at": "2026-12-03T23:54:08Z",
+  "pushed_at": "2026-12-24T08:55:17Z",
   "updated_at": "2026-11-09T22:04:24Z",
   "composer_name": null,
   "lifetime": {
@@ -18,16 +18,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 169,
+    "open_issues_plus_prs": 1,
+    "commits": 208,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 72,
+    "prs_open": 0,
+    "prs_merged": 91,
     "prs_closed_unmerged": 3,
     "issues_total": 3,
-    "releases": 11,
-    "release_downloads": 32,
+    "releases": 12,
+    "release_downloads": 106,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -36,25 +36,20 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 22,
+    "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 12,
-    "releases": 0,
+    "prs_opened": 20,
+    "prs_merged": 20,
+    "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1683,
-    "clones_unique": 119,
-    "views_total": 12,
-    "views_unique": 12,
+    "clones_total": 3443,
+    "clones_unique": 251,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "referrer": "github.com",
         "count": 1,
@@ -63,82 +58,70 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill",
         "title": "Overview",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/59c033bf9b30ec40892920f62d73f6acc1cd0402/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/59c033bf9b30ec40892920f62d73f6acc1cd0402/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/AGENTS.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/AGENTS.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/README.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/README.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/risk-multipliers.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/risk-multipliers.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/rector-coverage.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/rector-coverage.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/relaunch-vs-portation.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/relaunch-vs-portation.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-upgrade-effort-model-skill/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
-        "title": "/blob/f2fe155051afbd0ff326ae47913df61b0a946e28/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
+        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/version-compatibility.md",
+        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/version-compatibility.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.4.2",
-    "tag_name": "v1.4.2",
-    "published_at": "2026-10-23T12:06:40Z",
-    "url": "https://github.com/netresearch/typo3-upgrade-effort-model-skill/releases/tag/v1.4.2"
+    "name": "v1.4.3",
+    "tag_name": "v1.4.3",
+    "published_at": "2026-12-06T16:11:34Z",
+    "url": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill/releases/tag/v1.4.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 89,
+      "contributions": 98,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 38,
+      "contributions": 57,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -148,7 +131,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 12,
+      "contributions": 23,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -162,9 +145,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-upgrade-effort-model-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill/network/dependents"
   },
-  "estimated_downstream_reach": 78,
-  "blast_radius": 78,
+  "estimated_downstream_reach": 97,
+  "blast_radius": 97,
   "archived": false
 }

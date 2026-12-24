@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-carrier-paket-returns",
-  "full_name": "netresearch/dhl-module-carrier-paket-returns",
-  "url": "https://github.com/netresearch/dhl-module-carrier-paket-returns",
+  "full_name": "lufox-digital/dhl-module-carrier-paket-returns",
+  "url": "https://github.com/lufox-digital/dhl-module-carrier-paket-returns",
   "description": "The DHL Paket Returns extension for Magento\u00ae 2 integrates the DHL Retoure API API into the order processing workflow.",
   "language": "PHP",
   "category": "commerce",
@@ -12,66 +12,84 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2019-12-16T13:37:36Z",
-  "pushed_at": "2026-07-14T12:23:25Z",
-  "updated_at": "2026-07-14T12:23:27Z",
+  "pushed_at": "2026-12-15T15:48:53Z",
+  "updated_at": "2026-12-15T15:55:01Z",
   "composer_name": "dhl/module-carrier-paket-returns",
   "lifetime": {
     "stars": 3,
     "forks": 0,
-    "watchers": 8,
+    "watchers": 7,
     "network": 0,
     "open_issues_plus_prs": 4,
-    "commits": 81,
+    "commits": 84,
     "issues_open": 4,
     "issues_closed": 3,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 2,
     "issues_total": 7,
-    "releases": 14,
+    "releases": 15,
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 294223,
+    "packagist_downloads": 298901,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 3,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 5873,
+    "releases": 1,
+    "packagist_downloads": 6497,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 14,
-    "clones_unique": 13,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 152,
+    "clones_unique": 59,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [
       {
-        "referrer": "github.com",
+        "referrer": "Google",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-carrier-paket-returns",
+        "path": "/lufox-digital/dhl-module-carrier-paket-returns",
         "title": "Overview",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket-returns/blob/2.7.0/CHANGELOG.md",
+        "title": "/blob/2.7.0/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket-returns/issues/3",
+        "title": "/issues/3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket-returns/releases/tag/2.7.0",
+        "title": "/releases/tag/2.7.0",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "2.6.1",
-    "tag_name": "2.6.1",
-    "published_at": "2026-07-14T12:28:20Z",
-    "url": "https://github.com/netresearch/dhl-module-carrier-paket-returns/releases/tag/2.6.1"
+    "name": "2.7.0",
+    "tag_name": "2.7.0",
+    "published_at": "2026-12-15T15:53:36Z",
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-paket-returns/releases/tag/2.7.0"
   },
   "top_contributors": [
     {
@@ -102,16 +120,16 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket-returns",
-    "total": 294223,
-    "monthly": 5873,
-    "daily": 212,
+    "total": 298901,
+    "monthly": 6497,
+    "daily": 170,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket-returns"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-carrier-paket-returns/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-paket-returns/network/dependents"
   },
   "estimated_downstream_reach": 17,
   "blast_radius": 17,

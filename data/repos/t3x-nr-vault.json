@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-vault",
-  "full_name": "netresearch/t3x-nr-vault",
-  "url": "https://github.com/netresearch/t3x-nr-vault",
+  "full_name": "lufox-digital/t3x-nr-vault",
+  "url": "https://github.com/lufox-digital/t3x-nr-vault",
   "description": "Secrets Vault for TYPO3 - Central, secure storage for API keys, credentials and other secrets with envelope encryption, access control, audit logging and a secure HTTP client.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -12,135 +12,140 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-28T09:41:02Z",
-  "pushed_at": "2026-12-04T00:52:55Z",
-  "updated_at": "2026-11-12T20:39:54Z",
+  "pushed_at": "2026-12-24T10:23:29Z",
+  "updated_at": "2026-12-05T10:14:42Z",
   "composer_name": "netresearch/nr-vault",
   "lifetime": {
-    "stars": 7,
+    "stars": 8,
     "forks": 0,
     "watchers": 2,
     "network": 0,
-    "open_issues_plus_prs": 20,
-    "commits": 2367,
-    "issues_open": 17,
-    "issues_closed": 57,
-    "prs_open": 3,
-    "prs_merged": 531,
-    "prs_closed_unmerged": 26,
-    "issues_total": 74,
-    "releases": 53,
-    "release_downloads": 810,
+    "open_issues_plus_prs": 16,
+    "commits": 2602,
+    "issues_open": 12,
+    "issues_closed": 81,
+    "prs_open": 4,
+    "prs_merged": 577,
+    "prs_closed_unmerged": 38,
+    "issues_total": 93,
+    "releases": 55,
+    "release_downloads": 1606,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 226563,
+    "packagist_downloads": 250530,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 434,
-    "issues_opened": 42,
-    "prs_opened": 100,
-    "prs_merged": 97,
-    "releases": 16,
-    "packagist_downloads": 51753,
+    "commits": 377,
+    "issues_opened": 43,
+    "prs_opened": 95,
+    "prs_merged": 82,
+    "releases": 4,
+    "packagist_downloads": 38001,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 12973,
-    "clones_unique": 669,
-    "views_total": 23,
-    "views_unique": 18,
+    "clones_total": 17013,
+    "clones_unique": 604,
+    "views_total": 41,
+    "views_unique": 35,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 5,
-        "uniques": 4
+        "count": 6,
+        "uniques": 5
       },
       {
         "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "lufox-digital.github.io",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-vault",
+        "path": "/lufox-digital/t3x-nr-vault",
         "title": "Overview",
-        "count": 7,
+        "count": 6,
         "uniques": 6
       },
       {
-        "path": "/netresearch/t3x-nr-vault/tree/main",
-        "title": "/tree/main",
-        "count": 3,
-        "uniques": 2
+        "path": "/netresearch/t3x-nr-vault",
+        "title": "Overview",
+        "count": 5,
+        "uniques": 4
       },
       {
-        "path": "/netresearch/t3x-nr-vault/blob/main/docs/database.md",
-        "title": "/blob/main/docs/database.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/issues",
-        "title": "/issues",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
-        "title": "/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/blob/main/Tests/Unit/Task/OrphanCleanupTaskTest.php",
-        "title": "/blob/main/Tests/Unit/Task/OrphanCleanupTaskTest.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/blob/main/docs/architecture.md",
+        "path": "/lufox-digital/t3x-nr-vault/blob/main/docs/architecture.md",
         "title": "/blob/main/docs/architecture.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/issues/created_by/633)).",
+        "title": "/issues/created_by/633)).",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/pull/621",
+        "title": "/pull/621",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/commit/2a4749369e1ed463dfa3db7250d7064911791e29",
+        "title": "/commit/2a4749369e1ed463dfa3db7250d7064911791e29",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/commits",
+        "title": "/commits",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/blob/HEAD/docs/api.md",
+        "title": "/blob/HEAD/docs/api.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-vault/issues/494",
-        "title": "/issues/494",
+        "path": "/lufox-digital/t3x-nr-vault/blob/HEAD/docs/use-cases.md",
+        "title": "/blob/HEAD/docs/use-cases.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-vault/issues/496",
-        "title": "/issues/496",
+        "path": "/lufox-digital/t3x-nr-vault/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.13.0",
-    "tag_name": "v1.13.0",
-    "published_at": "2026-12-01T07:45:11Z",
-    "url": "https://github.com/netresearch/t3x-nr-vault/releases/tag/v1.13.0"
+    "name": "v1.14.0",
+    "tag_name": "v1.14.0",
+    "published_at": "2026-12-23T14:35:34Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-vault/releases/tag/v1.14.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 2118,
+      "contributions": 2337,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 187,
+      "contributions": 200,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -150,7 +155,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 17,
+      "contributions": 20,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -161,18 +166,18 @@
   ],
   "packagist": {
     "name": "netresearch/nr-vault",
-    "total": 226563,
-    "monthly": 51753,
-    "daily": 893,
+    "total": 250530,
+    "monthly": 38001,
+    "daily": 1756,
     "url": "https://packagist.org/packages/netresearch/nr-vault"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-vault/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-vault/network/dependents"
   },
-  "estimated_downstream_reach": 605,
-  "blast_radius": 605,
+  "estimated_downstream_reach": 670,
+  "blast_radius": 670,
   "archived": false
 }

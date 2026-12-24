@@ -1,7 +1,7 @@
 {
   "name": "t3x-t3build",
-  "full_name": "netresearch/t3x-t3build",
-  "url": "https://github.com/netresearch/t3x-t3build",
+  "full_name": "lufox-digital/t3x-t3build",
+  "url": "https://github.com/lufox-digital/t3x-t3build",
   "description": "Set of tools to manage TYPO3 from CLI during automated deployments.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -45,8 +45,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2,
-    "clones_unique": 2,
+    "clones_total": 27,
+    "clones_unique": 21,
     "views_total": 0,
     "views_unique": 0,
     "top_referrers": [],
@@ -59,7 +59,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-t3build/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-t3build/network/dependents"
   },
   "estimated_downstream_reach": 0,
   "blast_radius": 0,

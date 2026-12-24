@@ -1,7 +1,7 @@
 {
   "name": "typo3-ddev-skill",
-  "full_name": "netresearch/typo3-ddev-skill",
-  "url": "https://github.com/netresearch/typo3-ddev-skill",
+  "full_name": "lufox-digital/typo3-ddev-skill",
+  "url": "https://github.com/lufox-digital/typo3-ddev-skill",
   "description": "Agent Skill for automating DDEV environment setup in TYPO3 extension projects | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-21T10:05:16Z",
-  "pushed_at": "2026-12-03T23:46:35Z",
+  "pushed_at": "2026-12-23T09:45:55Z",
   "updated_at": "2026-11-28T23:31:31Z",
   "composer_name": null,
   "lifetime": {
@@ -30,16 +30,16 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 376,
+    "open_issues_plus_prs": 1,
+    "commits": 423,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 111,
+    "prs_open": 0,
+    "prs_merged": 132,
     "prs_closed_unmerged": 4,
     "issues_total": 1,
-    "releases": 40,
-    "release_downloads": 122,
+    "releases": 42,
+    "release_downloads": 289,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -48,101 +48,114 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 31,
+    "commits": 59,
     "issues_opened": 0,
-    "prs_opened": 15,
-    "prs_merged": 15,
-    "releases": 0,
+    "prs_opened": 26,
+    "prs_merged": 26,
+    "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3031,
-    "clones_unique": 204,
-    "views_total": 18,
-    "views_unique": 15,
+    "clones_total": 7107,
+    "clones_unique": 288,
+    "views_total": 28,
+    "views_unique": 27,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 5
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "github.com",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "ecosia.org",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-ddev-skill",
+        "path": "/lufox-digital/typo3-ddev-skill",
         "title": "Overview",
-        "count": 11,
-        "uniques": 10
+        "count": 5,
+        "uniques": 5
       },
       {
-        "path": "/netresearch/typo3-ddev-skill/tree/main/skills/typo3-ddev",
-        "title": "/tree/main/skills/typo3-ddev",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-ddev-skill/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
+        "path": "/lufox-digital/typo3-ddev-skill/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
         "title": "/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ddev-skill/blob/main/LICENSE-CC-BY-SA-4.0",
-        "title": "/blob/main/LICENSE-CC-BY-SA-4.0",
+        "path": "/lufox-digital/typo3-ddev-skill/blob/3adbb0b0c7a0d5b19c3dd5d89b96c070899fa8bc/docs/ARCHITECTURE.md",
+        "title": "/blob/3adbb0b0c7a0d5b19c3dd5d89b96c070899fa8bc/docs/ARCHITECTURE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ddev-skill/blob/main/LICENSE-MIT",
-        "title": "/blob/main/LICENSE-MIT",
+        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/advanced-options.md",
+        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/advanced-options.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ddev-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/container-file-editing.md",
+        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/container-file-editing.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ddev-skill/blob/main/SKILL.md",
-        "title": "/blob/main/SKILL.md",
+        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/quickstart.md",
+        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/quickstart.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/HEAD/LICENSE-MIT",
+        "title": "/blob/HEAD/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0001-valkey-default-with-redis-alternative.md",
+        "title": "/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0001-valkey-default-with-redis-alternative.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0002-mariadb-default-with-database-alternatives.md",
+        "title": "/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0002-mariadb-default-with-database-alternatives.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.22.6",
-    "tag_name": "v1.22.6",
-    "published_at": "2026-10-23T12:02:04Z",
-    "url": "https://github.com/netresearch/typo3-ddev-skill/releases/tag/v1.22.6"
+    "name": "v1.22.8",
+    "tag_name": "v1.22.8",
+    "published_at": "2026-12-18T16:15:53Z",
+    "url": "https://github.com/lufox-digital/typo3-ddev-skill/releases/tag/v1.22.8"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 305,
+      "contributions": 324,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 38,
+      "contributions": 55,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 17,
+      "contributions": 28,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -156,9 +169,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-ddev-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-ddev-skill/network/dependents"
   },
-  "estimated_downstream_reach": 114,
-  "blast_radius": 114,
+  "estimated_downstream_reach": 135,
+  "blast_radius": 135,
   "archived": false
 }

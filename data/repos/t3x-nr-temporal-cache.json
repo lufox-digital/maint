@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-temporal-cache",
-  "full_name": "netresearch/t3x-nr-temporal-cache",
-  "url": "https://github.com/netresearch/t3x-nr-temporal-cache",
+  "full_name": "lufox-digital/t3x-nr-temporal-cache",
+  "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache",
   "description": "Temporal Cache Management for TYPO3 - Automatic cache invalidation for time-based content (starttime/endtime). The default global scoping expires all page caches on every transition; read the Performance chapter before deployment.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-30T15:16:56Z",
-  "pushed_at": "2026-12-03T23:46:21Z",
+  "pushed_at": "2026-12-24T09:02:11Z",
   "updated_at": "2026-11-12T09:58:43Z",
   "composer_name": "netresearch/nr-temporal-cache",
   "lifetime": {
@@ -21,107 +21,113 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 382,
+    "commits": 410,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 1,
-    "prs_merged": 114,
+    "prs_merged": 124,
     "prs_closed_unmerged": 14,
     "issues_total": 4,
-    "releases": 7,
-    "release_downloads": 103,
+    "releases": 8,
+    "release_downloads": 175,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 9,
+    "packagist_downloads": 10,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 24,
+    "commits": 36,
     "issues_opened": 0,
-    "prs_opened": 12,
-    "prs_merged": 10,
-    "releases": 0,
+    "prs_opened": 15,
+    "prs_merged": 14,
+    "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1490,
-    "clones_unique": 139,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 777,
+    "clones_unique": 76,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
         "title": "/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/actions/runs/23172997512",
-        "title": "/actions/runs/23172997512",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/Documentation/CLI-Commands.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/DDEV_SETUP.md",
+        "title": "/blob/main/DDEV_SETUP.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/Documentation/CLI-Commands.md",
         "title": "/blob/main/Documentation/CLI-Commands.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/ext_conf_template.txt",
+        "title": "/blob/main/ext_conf_template.txt",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/TRANSLATION_TASK_SUMMARY.md",
-        "title": "/blob/main/TRANSLATION_TASK_SUMMARY.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/pull/140",
+        "title": "/pull/140",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/releases/tag/v1.1.0",
+        "title": "/releases/tag/v1.1.0",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.0.4",
-    "tag_name": "v1.0.4",
-    "published_at": "2026-11-01T02:47:31Z",
-    "url": "https://github.com/netresearch/t3x-nr-temporal-cache/releases/tag/v1.0.4"
+    "name": "v1.1.0",
+    "tag_name": "v1.1.0",
+    "published_at": "2026-12-10T02:21:19Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/releases/tag/v1.1.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 333,
+      "contributions": 357,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 43,
+      "contributions": 46,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 4,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 3,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 3,
-      "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": {
     "name": "netresearch/nr-temporal-cache",
-    "total": 9,
+    "total": 10,
     "monthly": 1,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-temporal-cache"
@@ -130,9 +136,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-temporal-cache/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/network/dependents"
   },
-  "estimated_downstream_reach": 118,
-  "blast_radius": 118,
+  "estimated_downstream_reach": 128,
+  "blast_radius": 128,
   "archived": false
 }

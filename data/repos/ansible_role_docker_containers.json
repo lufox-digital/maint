@@ -1,7 +1,7 @@
 {
   "name": "ansible_role_docker_containers",
-  "full_name": "netresearch/ansible_role_docker_containers",
-  "url": "https://github.com/netresearch/ansible_role_docker_containers",
+  "full_name": "lufox-digital/ansible_role_docker_containers",
+  "url": "https://github.com/lufox-digital/ansible_role_docker_containers",
   "description": "Ansible role for running Docker containers",
   "language": "Python",
   "category": "ansible",
@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-21T13:01:02Z",
-  "pushed_at": "2026-12-03T23:45:10Z",
+  "pushed_at": "2026-12-04T12:06:25Z",
   "updated_at": "2026-10-26T10:40:11Z",
   "composer_name": null,
   "lifetime": {
@@ -22,12 +22,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 81,
+    "open_issues_plus_prs": 1,
+    "commits": 87,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 33,
+    "prs_open": 0,
+    "prs_merged": 36,
     "prs_closed_unmerged": 2,
     "issues_total": 3,
     "releases": 18,
@@ -40,74 +40,86 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 6,
     "issues_opened": 0,
-    "prs_opened": 1,
-    "prs_merged": 0,
+    "prs_opened": 3,
+    "prs_merged": 3,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 123,
-    "clones_unique": 42,
-    "views_total": 15,
-    "views_unique": 15,
-    "top_referrers": [],
+    "clones_total": 332,
+    "clones_unique": 44,
+    "views_total": 34,
+    "views_unique": 34,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/ansible_role_docker_containers/tree/refs/heads/renovate/actions-setup-python-5.x",
-        "title": "/tree/refs/heads/renovate/actions-setup-python-5.x",
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/commits",
+        "title": "/pull/7/commits",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/molecule.yml",
+        "title": "/actions/workflows/molecule.yml",
         "count": 4,
         "uniques": 4
       },
       {
-        "path": "/netresearch/ansible_role_docker_containers",
-        "title": "Overview",
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.yamllint",
+        "title": "/blob/main/.yamllint",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/ansible_role_docker_containers/blob/main/.editorconfig",
-        "title": "/blob/main/.editorconfig",
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/checks",
+        "title": "/pull/7/checks",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers",
+        "title": "Overview",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/ansible_role_docker_containers/blob/main/.gitlab-ci.yml",
-        "title": "/blob/main/.gitlab-ci.yml",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/release.yml",
+        "title": "/actions/workflows/release.yml",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/ansible_role_docker_containers/commit/2295a18f836c35b7891f9dfb7c4de1fe98ee0c1a",
-        "title": "/commit/2295a18f836c35b7891f9dfb7c4de1fe98ee0c1a",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/files",
+        "title": "/pull/7/files",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/ansible_role_docker_containers/commit/23d16cbd5334f057e8dfffa7d3aead7b325461db",
-        "title": "/commit/23d16cbd5334f057e8dfffa7d3aead7b325461db",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible_role_docker_containers/issues/9",
-        "title": "/issues/9",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible_role_docker_containers/pull/7/commits/80ffd72c3f8598981f8a645876dc7236702440c1",
-        "title": "/pull/7/commits/80ffd72c3f8598981f8a645876dc7236702440c1",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible_role_docker_containers/tree/3d12f6d12d24e5db48e2ca1cd7700d4e881e1c4c/.github/workflows",
-        "title": "/tree/3d12f6d12d24e5db48e2ca1cd7700d4e881e1c4c/.github/workflows",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/ansible_role_docker_containers/releases/tag/v1.6.0",
+        "title": "/releases/tag/v1.6.0",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -115,12 +127,12 @@
     "name": "v1.9.0",
     "tag_name": "v1.9.0",
     "published_at": "2026-10-26T10:43:54Z",
-    "url": "https://github.com/netresearch/ansible_role_docker_containers/releases/tag/v1.9.0"
+    "url": "https://github.com/lufox-digital/ansible_role_docker_containers/releases/tag/v1.9.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 38,
+      "contributions": 44,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -149,9 +161,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/ansible_role_docker_containers/network/dependents"
+    "url": "https://github.com/lufox-digital/ansible_role_docker_containers/network/dependents"
   },
-  "estimated_downstream_reach": 42,
-  "blast_radius": 42,
+  "estimated_downstream_reach": 45,
+  "blast_radius": 45,
   "archived": false
 }

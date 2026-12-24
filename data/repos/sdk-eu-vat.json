@@ -1,7 +1,7 @@
 {
   "name": "sdk-eu-vat",
-  "full_name": "netresearch/sdk-eu-vat",
-  "url": "https://github.com/netresearch/sdk-eu-vat",
+  "full_name": "lufox-digital/sdk-eu-vat",
+  "url": "https://github.com/lufox-digital/sdk-eu-vat",
   "description": "PHP SDK for EU VAT Retrieval Service SOAP API",
   "language": "PHP",
   "category": "commerce",
@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-06-24T21:38:38Z",
-  "pushed_at": "2026-12-03T23:46:03Z",
+  "pushed_at": "2026-12-21T20:14:45Z",
   "updated_at": "2026-11-09T19:09:25Z",
   "composer_name": "netresearch/sdk-eu-vat",
   "lifetime": {
@@ -27,12 +27,12 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 5,
-    "commits": 95,
+    "open_issues_plus_prs": 4,
+    "commits": 101,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 4,
-    "prs_merged": 25,
+    "prs_open": 3,
+    "prs_merged": 31,
     "prs_closed_unmerged": 21,
     "issues_total": 3,
     "releases": 7,
@@ -45,54 +45,54 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 1,
+    "commits": 6,
     "issues_opened": 0,
-    "prs_opened": 2,
-    "prs_merged": 1,
+    "prs_opened": 7,
+    "prs_merged": 6,
     "releases": 0,
-    "packagist_downloads": 4,
+    "packagist_downloads": 3,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 115,
-    "clones_unique": 35,
-    "views_total": 8,
-    "views_unique": 8,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 221,
+    "clones_unique": 68,
+    "views_total": 7,
+    "views_unique": 7,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/sdk-eu-vat",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/sdk-eu-vat/releases",
-        "title": "/releases",
+        "path": "/lufox-digital/sdk-eu-vat/blob/4b54edf41d3fb836b46d6a1a860e49033961981b/docs/performance.md",
+        "title": "/blob/4b54edf41d3fb836b46d6a1a860e49033961981b/docs/performance.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/sdk-eu-vat/blob/HEAD/LICENSE",
-        "title": "/blob/HEAD/LICENSE",
+        "path": "/lufox-digital/sdk-eu-vat",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/sdk-eu-vat/forks",
-        "title": "/forks",
+        "path": "/lufox-digital/sdk-eu-vat/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
+        "title": "/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/sdk-eu-vat/graphs/code-frequency",
-        "title": "/graphs/code-frequency",
+        "path": "/lufox-digital/sdk-eu-vat/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/sdk-eu-vat/pulls",
+        "title": "/pulls",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/sdk-eu-vat/releases",
+        "title": "/releases",
         "count": 1,
         "uniques": 1
       }
@@ -102,7 +102,7 @@
     "name": "v4.1.0",
     "tag_name": "v4.1.0",
     "published_at": "2026-07-31T13:10:56Z",
-    "url": "https://github.com/netresearch/sdk-eu-vat/releases/tag/v4.1.0"
+    "url": "https://github.com/lufox-digital/sdk-eu-vat/releases/tag/v4.1.0"
   },
   "top_contributors": [
     {
@@ -112,19 +112,19 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 11,
+      "contributions": 15,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 6,
+      "contributions": 8,
       "url": "https://github.com/apps/renovate"
     }
   ],
   "packagist": {
     "name": "netresearch/sdk-eu-vat",
     "total": 16,
-    "monthly": 4,
+    "monthly": 3,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/sdk-eu-vat"
   },
@@ -132,9 +132,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/sdk-eu-vat/network/dependents"
+    "url": "https://github.com/lufox-digital/sdk-eu-vat/network/dependents"
   },
-  "estimated_downstream_reach": 28,
-  "blast_radius": 28,
+  "estimated_downstream_reach": 34,
+  "blast_radius": 34,
   "archived": false
 }

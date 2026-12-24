@@ -1,135 +1,118 @@
 {
   "name": "t3x-nr-passkeys-fe",
-  "full_name": "netresearch/t3x-nr-passkeys-fe",
-  "url": "https://github.com/netresearch/t3x-nr-passkeys-fe",
+  "full_name": "lufox-digital/t3x-nr-passkeys-fe",
+  "url": "https://github.com/lufox-digital/t3x-nr-passkeys-fe",
   "description": "Passkeys Frontend Authentication for TYPO3 - Passkey-first frontend login for fe_users (WebAuthn/FIDO2): passwordless sign-in with Touch ID, Face ID, YubiKey or Windows Hello.",
   "language": "PHP",
   "category": "typo3-extension",
   "license": "GPL-2.0",
   "topics": [],
-  "homepage": "https://www.netresearch.de/",
+  "homepage": "https://www.lufox.de/",
   "default_branch": "main",
   "created_at": "2026-03-15T19:35:10Z",
-  "pushed_at": "2026-12-03T23:46:19Z",
-  "updated_at": "2026-11-12T09:58:11Z",
+  "pushed_at": "2026-12-24T09:25:18Z",
+  "updated_at": "2026-12-15T20:24:27Z",
   "composer_name": "netresearch/nr-passkeys-fe",
   "lifetime": {
     "stars": 1,
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 11,
-    "commits": 584,
-    "issues_open": 10,
-    "issues_closed": 6,
-    "prs_open": 1,
-    "prs_merged": 115,
+    "open_issues_plus_prs": 8,
+    "commits": 651,
+    "issues_open": 8,
+    "issues_closed": 9,
+    "prs_open": 0,
+    "prs_merged": 142,
     "prs_closed_unmerged": 8,
-    "issues_total": 16,
-    "releases": 18,
-    "release_downloads": 248,
+    "issues_total": 17,
+    "releases": 20,
+    "release_downloads": 448,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 7874,
+    "packagist_downloads": 9260,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 109,
-    "issues_opened": 9,
-    "prs_opened": 24,
-    "prs_merged": 22,
-    "releases": 0,
-    "packagist_downloads": 2340,
+    "commits": 73,
+    "issues_opened": 10,
+    "prs_opened": 30,
+    "prs_merged": 30,
+    "releases": 2,
+    "packagist_downloads": 1946,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3450,
-    "clones_unique": 309,
-    "views_total": 12,
-    "views_unique": 6,
+    "clones_total": 6196,
+    "clones_unique": 199,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [
       {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "forge.typo3.org",
+        "referrer": "search.brave.com",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-passkeys-fe",
+        "path": "/lufox-digital/t3x-nr-passkeys-fe",
         "title": "Overview",
-        "count": 8,
-        "uniques": 6
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/CLAUDE.md",
-        "title": "/blob/main/CLAUDE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-passkeys-fe/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/t3x-nr-passkeys-fe/pull/163",
+        "title": "/pull/163",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v2.0.1",
-    "tag_name": "v2.0.1",
-    "published_at": "2026-10-31T14:16:53Z",
-    "url": "https://github.com/netresearch/t3x-nr-passkeys-fe/releases/tag/v2.0.1"
+    "name": "v3.1.0",
+    "tag_name": "v3.1.0",
+    "published_at": "2026-12-24T08:24:51Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-passkeys-fe/releases/tag/v3.1.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 527,
+      "contributions": 576,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 35,
+      "contributions": 48,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 15,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 12,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 10,
-      "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 7874,
-    "monthly": 2340,
-    "daily": 74,
+    "total": 9260,
+    "monthly": 1946,
+    "daily": 35,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-passkeys-fe/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-passkeys-fe/network/dependents"
   },
-  "estimated_downstream_reach": 131,
-  "blast_radius": 131,
+  "estimated_downstream_reach": 159,
+  "blast_radius": 159,
   "archived": false
 }

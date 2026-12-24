@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-saml-auth",
-  "full_name": "netresearch/t3x-nr-saml-auth",
-  "url": "https://github.com/netresearch/t3x-nr-saml-auth",
+  "full_name": "lufox-digital/t3x-nr-saml-auth",
+  "url": "https://github.com/lufox-digital/t3x-nr-saml-auth",
   "description": "SAML Frontend Authentication for TYPO3 - Single sign-on (SSO) for frontend users via SAML.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-27T11:57:45Z",
-  "pushed_at": "2026-12-03T23:46:20Z",
+  "pushed_at": "2026-12-21T19:59:39Z",
   "updated_at": "2026-11-12T09:23:53Z",
   "composer_name": "netresearch/nr-saml-auth",
   "lifetime": {
@@ -20,127 +20,122 @@
     "forks": 0,
     "watchers": 4,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 285,
+    "open_issues_plus_prs": 1,
+    "commits": 315,
     "issues_open": 1,
     "issues_closed": 34,
-    "prs_open": 1,
-    "prs_merged": 101,
+    "prs_open": 0,
+    "prs_merged": 113,
     "prs_closed_unmerged": 12,
     "issues_total": 35,
-    "releases": 16,
-    "release_downloads": 50,
+    "releases": 17,
+    "release_downloads": 113,
     "contributors": 6,
     "external_contributors": 2,
-    "packagist_downloads": 27,
+    "packagist_downloads": 29,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 47,
+    "commits": 58,
     "issues_opened": 0,
-    "prs_opened": 24,
-    "prs_merged": 23,
-    "releases": 5,
-    "packagist_downloads": 5,
+    "prs_opened": 28,
+    "prs_merged": 28,
+    "releases": 6,
+    "packagist_downloads": 7,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3243,
-    "clones_unique": 234,
-    "views_total": 24,
-    "views_unique": 9,
+    "clones_total": 583,
+    "clones_unique": 80,
+    "views_total": 10,
+    "views_unique": 7,
     "top_referrers": [
       {
-        "referrer": "extensions.typo3.org",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "referrer": "github.com",
+        "referrer": "Google",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-saml-auth",
-        "title": "Overview",
-        "count": 7,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/.gitleaks.toml",
-        "title": "/blob/main/.gitleaks.toml",
+        "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/CLAUDE.md",
-        "title": "/blob/main/CLAUDE.md",
+        "path": "/lufox-digital/t3x-nr-saml-auth/issues/19",
+        "title": "/issues/19",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/Classes/Middleware/AuthnRequestCookieMiddleware.php",
-        "title": "/blob/main/Classes/Middleware/AuthnRequestCookieMiddleware.php",
+        "path": "/lufox-digital/t3x-nr-saml-auth/issues/25",
+        "title": "/issues/25",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/Classes/Middleware/SingleLogoutSessionMiddleware.php",
-        "title": "/blob/main/Classes/Middleware/SingleLogoutSessionMiddleware.php",
+        "path": "/lufox-digital/t3x-nr-saml-auth/issues/38",
+        "title": "/issues/38",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/Classes/Service/SamlService.php",
-        "title": "/blob/main/Classes/Service/SamlService.php",
+        "path": "/lufox-digital/t3x-nr-saml-auth/releases/tag/10.0.10",
+        "title": "/releases/tag/10.0.10",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/Makefile",
-        "title": "/blob/main/Makefile",
+        "path": "/lufox-digital/t3x-nr-saml-auth/releases/tag/13.1.1",
+        "title": "/releases/tag/13.1.1",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/tree/main/Configuration",
+        "title": "/tree/main/Configuration",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/tree/main/Documentation",
+        "title": "/tree/main/Documentation",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/tree/main/Documentation/Installation",
+        "title": "/tree/main/Documentation/Installation",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "13.1.0",
-    "tag_name": "13.1.0",
-    "published_at": "2026-11-26T22:55:55Z",
-    "url": "https://github.com/netresearch/t3x-nr-saml-auth/releases/tag/13.1.0"
+    "name": "13.1.1",
+    "tag_name": "13.1.1",
+    "published_at": "2026-12-10T02:55:21Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/releases/tag/13.1.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 214,
+      "contributions": 240,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 31,
+      "contributions": 34,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -149,14 +144,14 @@
       "url": "https://github.com/Gitsko"
     },
     {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 5,
+      "url": "https://github.com/apps/netresearch-project-bot"
+    },
+    {
       "login": "github-actions[bot]",
       "contributions": 4,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 4,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "TechnicalAthere",
@@ -166,8 +161,8 @@
   ],
   "packagist": {
     "name": "netresearch/nr-saml-auth",
-    "total": 27,
-    "monthly": 5,
+    "total": 29,
+    "monthly": 7,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-saml-auth"
   },
@@ -175,9 +170,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-saml-auth/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/network/dependents"
   },
-  "estimated_downstream_reach": 142,
-  "blast_radius": 142,
+  "estimated_downstream_reach": 154,
+  "blast_radius": 154,
   "archived": false
 }

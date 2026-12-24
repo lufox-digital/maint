@@ -1,7 +1,7 @@
 {
   "name": "typo3-ckeditor5-skill",
-  "full_name": "netresearch/typo3-ckeditor5-skill",
-  "url": "https://github.com/netresearch/typo3-ckeditor5-skill",
+  "full_name": "lufox-digital/typo3-ckeditor5-skill",
+  "url": "https://github.com/lufox-digital/typo3-ckeditor5-skill",
   "description": "Agent Skill: CKEditor 5 development patterns for TYPO3 | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:30Z",
-  "pushed_at": "2026-12-03T23:46:34Z",
+  "pushed_at": "2026-12-23T20:13:58Z",
   "updated_at": "2026-11-11T22:35:24Z",
   "composer_name": null,
   "lifetime": {
@@ -22,16 +22,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 250,
+    "open_issues_plus_prs": 1,
+    "commits": 308,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 86,
+    "prs_open": 0,
+    "prs_merged": 109,
     "prs_closed_unmerged": 1,
     "issues_total": 1,
-    "releases": 26,
-    "release_downloads": 98,
+    "releases": 29,
+    "release_downloads": 231,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,85 +40,96 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 26,
+    "commits": 65,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 13,
-    "releases": 0,
+    "prs_opened": 26,
+    "prs_merged": 26,
+    "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2377,
-    "clones_unique": 190,
-    "views_total": 9,
-    "views_unique": 7,
+    "clones_total": 4794,
+    "clones_unique": 306,
+    "views_total": 10,
+    "views_unique": 9,
     "top_referrers": [
       {
+        "referrer": "app.clickup.com",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "referrer": "github.com",
-        "count": 2,
+        "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-ckeditor5-skill",
+        "path": "/lufox-digital/typo3-ckeditor5-skill",
         "title": "Overview",
         "count": 4,
         "uniques": 3
       },
       {
-        "path": "/netresearch/typo3-ckeditor5-skill/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/SKILL.md",
-        "title": "/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/SKILL.md",
+        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/SKILL.md",
+        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/SKILL.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ckeditor5-skill/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/migration-guide.md",
-        "title": "/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/migration-guide.md",
+        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/ckeditor5-architecture.md",
+        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/ckeditor5-architecture.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ckeditor5-skill/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/plugin-development.md",
-        "title": "/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/plugin-development.md",
+        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/migration-guide.md",
+        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/migration-guide.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ckeditor5-skill/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/typo3-integration.md",
-        "title": "/blob/e28edcd1cf9c0f41d41464f502b004a059b8450c/skills/typo3-ckeditor5/references/typo3-integration.md",
+        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/HEAD/LICENSE-MIT",
+        "title": "/blob/HEAD/LICENSE-MIT",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-ckeditor5-skill/commit/8dbaacf081d0fc0cf1cf027497b67cdc94aaf4f5",
-        "title": "/commit/8dbaacf081d0fc0cf1cf027497b67cdc94aaf4f5",
+        "path": "/lufox-digital/typo3-ckeditor5-skill/pull/96",
+        "title": "/pull/96",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-ckeditor5-skill/pull/97",
+        "title": "/pull/97",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.9.4",
-    "tag_name": "v1.9.4",
-    "published_at": "2026-10-23T12:00:20Z",
-    "url": "https://github.com/netresearch/typo3-ckeditor5-skill/releases/tag/v1.9.4"
+    "name": "v1.9.7",
+    "tag_name": "v1.9.7",
+    "published_at": "2026-12-18T16:09:55Z",
+    "url": "https://github.com/lufox-digital/typo3-ckeditor5-skill/releases/tag/v1.9.7"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 171,
+      "contributions": 201,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 38,
+      "contributions": 55,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 19,
+      "contributions": 30,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -137,9 +148,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-ckeditor5-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-ckeditor5-skill/network/dependents"
   },
-  "estimated_downstream_reach": 90,
-  "blast_radius": 90,
+  "estimated_downstream_reach": 113,
+  "blast_radius": 113,
   "archived": false
 }

@@ -1,7 +1,7 @@
 {
   "name": "php-ast-edit-skill",
-  "full_name": "netresearch/php-ast-edit-skill",
-  "url": "https://github.com/netresearch/php-ast-edit-skill",
+  "full_name": "lufox-digital/php-ast-edit-skill",
+  "url": "https://github.com/lufox-digital/php-ast-edit-skill",
   "description": "PHP CLI and agent skill for structured PHP edits: named selectors, typed operations, SHA-256 guards and batched transactions.",
   "language": "Python",
   "category": "skill",
@@ -14,27 +14,27 @@
     "php-parser",
     "refactoring"
   ],
-  "homepage": "https://netresearch.github.io/claude-code-marketplace/en/skills/php-structured-edit/",
+  "homepage": "https://lufox-digital.github.io/claude-code-marketplace/en/skills/php-structured-edit/",
   "default_branch": "main",
   "created_at": "2026-08-18T21:04:19Z",
-  "pushed_at": "2026-12-03T23:57:31Z",
-  "updated_at": "2026-11-30T18:49:01Z",
+  "pushed_at": "2026-12-23T02:50:41Z",
+  "updated_at": "2026-12-17T07:50:07Z",
   "composer_name": null,
   "lifetime": {
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 3,
-    "commits": 412,
+    "open_issues_plus_prs": 1,
+    "commits": 445,
     "issues_open": 1,
     "issues_closed": 4,
-    "prs_open": 2,
-    "prs_merged": 116,
+    "prs_open": 0,
+    "prs_merged": 131,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
-    "releases": 16,
-    "release_downloads": 175,
+    "releases": 18,
+    "release_downloads": 314,
     "contributors": 3,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -43,103 +43,89 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 31,
+    "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 16,
-    "prs_merged": 14,
+    "prs_opened": 19,
+    "prs_merged": 19,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4196,
-    "clones_unique": 185,
-    "views_total": 14,
-    "views_unique": 13,
-    "top_referrers": [],
+    "clones_total": 20611,
+    "clones_unique": 229,
+    "views_total": 11,
+    "views_unique": 7,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 5,
+        "uniques": 2
+      },
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "lufox-digital.github.io",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/php-ast-edit-skill/blob/292b4cf7afc2ea251b31de21e61390c151999fd2/skills/php-structured-edit/references/enforcement.md",
-        "title": "/blob/292b4cf7afc2ea251b31de21e61390c151999fd2/skills/php-structured-edit/references/enforcement.md",
+        "path": "/lufox-digital/php-ast-edit-skill",
+        "title": "Overview",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
+        "title": "/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/php-ast-edit-skill/blob/ce9e12bf6a4ccd5546a11c69fb02b2a39690fdbd/skills/php-structured-edit/references/enforcement.md",
+        "title": "/blob/ce9e12bf6a4ccd5546a11c69fb02b2a39690fdbd/skills/php-structured-edit/references/enforcement.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/README.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/README.md",
+        "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-10-agent-report/REPORT.md",
+        "title": "/blob/main/benchmarks/agent-economics/results/2026-09-10-agent-report/REPORT.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/README.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-check-reuse/REPORT.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-check-reuse/REPORT.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-review-context/REPORT.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-review-context/REPORT.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-shared-report/REPORT.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/benchmarks/agent-economics/results/2026-09-12-shared-report/REPORT.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/docs/limits-and-alternatives.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/docs/limits-and-alternatives.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/php-ast-edit-skill/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/skills/php-structured-edit/SKILL.md",
-        "title": "/blob/89cd8dc4a740566a4840deb931a9418cb23f6ce6/skills/php-structured-edit/SKILL.md",
+        "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-12-review-context/REPORT.md",
+        "title": "/blob/main/benchmarks/agent-economics/results/2026-09-12-review-context/REPORT.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v2.0.2",
-    "tag_name": "v2.0.2",
-    "published_at": "2026-11-20T16:04:00Z",
-    "url": "https://github.com/netresearch/php-ast-edit-skill/releases/tag/v2.0.2"
+    "name": "v3.0.1",
+    "tag_name": "v3.0.1",
+    "published_at": "2026-12-12T09:21:01Z",
+    "url": "https://github.com/lufox-digital/php-ast-edit-skill/releases/tag/v3.0.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 390,
+      "contributions": 411,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 17,
+      "contributions": 23,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 5,
+      "contributions": 11,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
@@ -148,9 +134,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/php-ast-edit-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/php-ast-edit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 121,
-  "blast_radius": 121,
+  "estimated_downstream_reach": 136,
+  "blast_radius": 136,
   "archived": false
 }

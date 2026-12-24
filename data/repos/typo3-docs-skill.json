@@ -1,7 +1,7 @@
 {
   "name": "typo3-docs-skill",
-  "full_name": "netresearch/typo3-docs-skill",
-  "url": "https://github.com/netresearch/typo3-docs-skill",
+  "full_name": "lufox-digital/typo3-docs-skill",
+  "url": "https://github.com/lufox-digital/typo3-docs-skill",
   "description": "Agent Skill for creating and maintaining TYPO3 extension documentation | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T07:02:25Z",
-  "pushed_at": "2026-12-03T23:46:38Z",
+  "pushed_at": "2026-12-24T09:07:15Z",
   "updated_at": "2026-11-12T00:31:12Z",
   "composer_name": null,
   "lifetime": {
@@ -30,16 +30,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 3,
-    "commits": 547,
+    "open_issues_plus_prs": 2,
+    "commits": 606,
     "issues_open": 2,
     "issues_closed": 9,
-    "prs_open": 1,
-    "prs_merged": 185,
+    "prs_open": 0,
+    "prs_merged": 211,
     "prs_closed_unmerged": 5,
     "issues_total": 11,
-    "releases": 66,
-    "release_downloads": 438,
+    "releases": 71,
+    "release_downloads": 730,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -48,130 +48,125 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 48,
+    "commits": 67,
     "issues_opened": 0,
-    "prs_opened": 22,
-    "prs_merged": 22,
-    "releases": 3,
+    "prs_opened": 30,
+    "prs_merged": 30,
+    "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4103,
-    "clones_unique": 283,
-    "views_total": 41,
-    "views_unique": 25,
+    "clones_total": 8510,
+    "clones_unique": 338,
+    "views_total": 19,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 6
-      },
-      {
-        "referrer": "netresearch.github.io",
         "count": 2,
-        "uniques": 2
-      },
-      {
-        "referrer": "ecosia.org",
-        "count": 1,
         "uniques": 1
       },
       {
         "referrer": "github.com",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "search.brave.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-docs-skill",
+        "path": "/lufox-digital/typo3-docs-skill",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 9,
+        "uniques": 7
       },
       {
-        "path": "/netresearch/typo3-docs-skill/releases/tag/v2.20.10",
-        "title": "/releases/tag/v2.20.10",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/typo3-docs-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/lufox-digital/typo3-docs-skill/releases/tag/v2.20.14",
+        "title": "/releases/tag/v2.20.14",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/typo3-docs-skill/blob/main/skills/typo3-docs/SKILL.md",
-        "title": "/blob/main/skills/typo3-docs/SKILL.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-docs-skill/blob/main/skills/typo3-docs/evals/evals.json",
-        "title": "/blob/main/skills/typo3-docs/evals/evals.json",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-docs-skill/tree/main/skills/typo3-docs",
-        "title": "/tree/main/skills/typo3-docs",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-docs-skill/blob/347131970ea9abfad7b336306314605541462a3b/docs/ARCHITECTURE.md",
-        "title": "/blob/347131970ea9abfad7b336306314605541462a3b/docs/ARCHITECTURE.md",
+        "path": "/lufox-digital/typo3-docs-skill/blob/HEAD/AGENTS.md",
+        "title": "/blob/HEAD/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-docs-skill/blob/347131970ea9abfad7b336306314605541462a3b/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/347131970ea9abfad7b336306314605541462a3b/docs/SECURITY-ASSURANCE.md",
+        "path": "/lufox-digital/typo3-docs-skill/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
+        "title": "/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-docs-skill/blob/main/.claude-plugin/plugin.json",
-        "title": "/blob/main/.claude-plugin/plugin.json",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-docs-skill/blob/main/LICENSE-CC-BY-SA-4.0",
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/LICENSE-CC-BY-SA-4.0",
         "title": "/blob/main/LICENSE-CC-BY-SA-4.0",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/SKILL.md",
+        "title": "/blob/main/skills/typo3-docs/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/intercept-deployment.md",
+        "title": "/blob/main/skills/typo3-docs/references/intercept-deployment.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/releases/tag/v2.15.1",
+        "title": "/releases/tag/v2.15.1",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v2.20.10",
-    "tag_name": "v2.20.10",
-    "published_at": "2026-11-21T16:56:09Z",
-    "url": "https://github.com/netresearch/typo3-docs-skill/releases/tag/v2.20.10"
+    "name": "v2.20.15",
+    "tag_name": "v2.20.15",
+    "published_at": "2026-12-24T09:16:07Z",
+    "url": "https://github.com/lufox-digital/typo3-docs-skill/releases/tag/v2.20.15"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 466,
+      "contributions": 497,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 42,
+      "contributions": 60,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 29,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 19,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 19,
-      "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": null,
@@ -179,9 +174,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-docs-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-docs-skill/network/dependents"
   },
-  "estimated_downstream_reach": 196,
-  "blast_radius": 196,
+  "estimated_downstream_reach": 222,
+  "blast_radius": 222,
   "archived": false
 }

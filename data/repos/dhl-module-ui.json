@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-ui",
-  "full_name": "netresearch/dhl-module-ui",
-  "url": "https://github.com/netresearch/dhl-module-ui",
+  "full_name": "lufox-digital/dhl-module-ui",
+  "url": "https://github.com/lufox-digital/dhl-module-ui",
   "description": "Module for providing the presentation layer within the Magento application for custom functionality",
   "language": "JavaScript",
   "category": "commerce",
@@ -45,45 +45,27 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10,
-    "clones_unique": 9,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 23,
+    "clones_unique": 21,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-ui/blob/master/README.md",
-        "title": "/blob/master/README.md",
+        "path": "/lufox-digital/dhl-module-ui/issues/4",
+        "title": "/issues/4",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-ui",
+        "path": "/lufox-digital/dhl-module-ui",
         "title": "Overview",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-ui/issues/2",
-        "title": "/issues/2",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-ui/issues/3",
+        "path": "/lufox-digital/dhl-module-ui/issues/3",
         "title": "/issues/3",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-ui/issues/4",
-        "title": "/issues/4",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-ui/issues/8",
-        "title": "/issues/8",
         "count": 1,
         "uniques": 1
       }
@@ -93,7 +75,7 @@
     "name": "1.2.3",
     "tag_name": "1.2.3",
     "published_at": "2021-03-01T08:42:01Z",
-    "url": "https://github.com/netresearch/dhl-module-ui/releases/tag/1.2.3"
+    "url": "https://github.com/lufox-digital/dhl-module-ui/releases/tag/1.2.3"
   },
   "top_contributors": [
     {
@@ -142,7 +124,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-ui/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-ui/network/dependents"
   },
   "estimated_downstream_reach": 24,
   "blast_radius": 24,

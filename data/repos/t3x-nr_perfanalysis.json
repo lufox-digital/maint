@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr_perfanalysis",
-  "full_name": "netresearch/t3x-nr_perfanalysis",
-  "url": "https://github.com/netresearch/t3x-nr_perfanalysis",
+  "full_name": "lufox-digital/t3x-nr_perfanalysis",
+  "url": "https://github.com/lufox-digital/t3x-nr_perfanalysis",
   "description": "Performance analysis for TYPO3 - Show SQL statistics for frontend rendering directly in the frontend.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -31,8 +31,8 @@
     "issues_total": 5,
     "releases": 4,
     "release_downloads": 0,
-    "contributors": 6,
-    "external_contributors": 3,
+    "contributors": 5,
+    "external_contributors": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
@@ -48,33 +48,21 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6,
-    "clones_unique": 6,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 23,
+    "clones_unique": 17,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr_perfanalysis/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-nr_perfanalysis",
+        "path": "/lufox-digital/t3x-nr_perfanalysis",
         "title": "Overview",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr_perfanalysis/blob/master/ext_conf_template.txt",
-        "title": "/blob/master/ext_conf_template.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr_perfanalysis/issues/3",
-        "title": "/issues/3",
+        "path": "/lufox-digital/t3x-nr_perfanalysis/issues/5",
+        "title": "/issues/5",
         "count": 1,
         "uniques": 1
       }
@@ -84,14 +72,9 @@
     "name": "1.2.2",
     "tag_name": "1.2.2",
     "published_at": "2025-11-17T10:20:31Z",
-    "url": "https://github.com/netresearch/t3x-nr_perfanalysis/releases/tag/1.2.2"
+    "url": "https://github.com/lufox-digital/t3x-nr_perfanalysis/releases/tag/1.2.2"
   },
   "top_contributors": [
-    {
-      "login": "ngolatka",
-      "contributions": 12,
-      "url": "https://github.com/ngolatka"
-    },
     {
       "login": "renovate[bot]",
       "contributions": 9,
@@ -123,9 +106,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr_perfanalysis/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr_perfanalysis/network/dependents"
   },
-  "estimated_downstream_reach": 31,
-  "blast_radius": 31,
+  "estimated_downstream_reach": 28,
+  "blast_radius": 28,
   "archived": true
 }

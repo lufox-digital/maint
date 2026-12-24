@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-shipping-core",
-  "full_name": "netresearch/dhl-module-shipping-core",
-  "url": "https://github.com/netresearch/dhl-module-shipping-core",
+  "full_name": "lufox-digital/dhl-module-shipping-core",
+  "url": "https://github.com/lufox-digital/dhl-module-shipping-core",
   "description": "DHL Global Web Services core module. Supplies interface definitions shared across all carriers, mediates between UI and carriers, etc.",
   "language": "PHP",
   "category": "commerce",
@@ -12,51 +12,46 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2019-12-16T13:41:42Z",
-  "pushed_at": "2026-07-14T12:24:25Z",
-  "updated_at": "2026-07-14T12:24:41Z",
+  "pushed_at": "2026-12-15T15:50:48Z",
+  "updated_at": "2026-12-15T15:54:59Z",
   "composer_name": "dhl/module-shipping-core",
   "lifetime": {
     "stars": 4,
     "forks": 0,
-    "watchers": 8,
+    "watchers": 7,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 473,
+    "commits": 476,
     "issues_open": 1,
     "issues_closed": 8,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 2,
     "issues_total": 9,
-    "releases": 11,
+    "releases": 12,
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 344669,
+    "packagist_downloads": 349439,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 3,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 5978,
+    "releases": 1,
+    "packagist_downloads": 6635,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 16,
-    "clones_unique": 15,
-    "views_total": 6,
-    "views_unique": 4,
+    "clones_total": 139,
+    "clones_unique": 62,
+    "views_total": 7,
+    "views_unique": 6,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "referrer": "github.com",
         "count": 1,
@@ -65,36 +60,54 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-shipping-core",
+        "path": "/lufox-digital/dhl-module-shipping-core",
         "title": "Overview",
-        "count": 3,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-core/issues",
+        "path": "/lufox-digital/dhl-module-shipping-core/issues",
         "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-core/issues/5",
-        "title": "/issues/5",
+        "path": "/lufox-digital/dhl-module-shipping-core/issues/2",
+        "title": "/issues/2",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-core/releases",
+        "path": "/lufox-digital/dhl-module-shipping-core/issues/7",
+        "title": "/issues/7",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-core/issues/8",
+        "title": "/issues/8",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-core/releases",
         "title": "/releases",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-core/tree/main",
+        "title": "/tree/main",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "2.7.1",
-    "tag_name": "2.7.1",
-    "published_at": "2026-07-14T12:28:20Z",
-    "url": "https://github.com/netresearch/dhl-module-shipping-core/releases/tag/2.7.1"
+    "name": "2.7.2",
+    "tag_name": "2.7.2",
+    "published_at": "2026-12-15T15:53:40Z",
+    "url": "https://github.com/lufox-digital/dhl-module-shipping-core/releases/tag/2.7.2"
   },
   "top_contributors": [
     {
@@ -125,16 +138,16 @@
   ],
   "packagist": {
     "name": "dhl/module-shipping-core",
-    "total": 344669,
-    "monthly": 5978,
-    "daily": 207,
+    "total": 349439,
+    "monthly": 6635,
+    "daily": 235,
     "url": "https://packagist.org/packages/dhl/module-shipping-core"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-shipping-core/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-shipping-core/network/dependents"
   },
   "estimated_downstream_reach": 19,
   "blast_radius": 19,

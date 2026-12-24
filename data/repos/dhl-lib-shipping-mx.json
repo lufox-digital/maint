@@ -1,7 +1,7 @@
 {
   "name": "dhl-lib-shipping-mx",
-  "full_name": "netresearch/dhl-lib-shipping-mx",
-  "url": "https://github.com/netresearch/dhl-lib-shipping-mx",
+  "full_name": "lufox-digital/dhl-lib-shipping-mx",
+  "url": "https://github.com/lufox-digital/dhl-lib-shipping-mx",
   "description": "Library for DHL shipping API access",
   "language": "PHP",
   "category": "commerce",
@@ -28,9 +28,9 @@
     "issues_total": 2,
     "releases": 8,
     "release_downloads": 0,
-    "contributors": 9,
-    "external_contributors": 5,
-    "packagist_downloads": 39987,
+    "contributors": 8,
+    "external_contributors": 4,
+    "packagist_downloads": 39988,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -41,29 +41,22 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4,
+    "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 19,
-    "clones_unique": 13,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 30,
+    "clones_unique": 26,
+    "views_total": 0,
+    "views_unique": 0,
     "top_referrers": [],
-    "top_paths": [
-      {
-        "path": "/netresearch/dhl-lib-shipping-mx",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 2
-      }
-    ]
+    "top_paths": []
   },
   "latest_release": {
     "name": "0.11.1",
     "tag_name": "0.11.1",
     "published_at": "2019-04-18T10:50:42Z",
-    "url": "https://github.com/netresearch/dhl-lib-shipping-mx/releases/tag/0.11.1"
+    "url": "https://github.com/lufox-digital/dhl-lib-shipping-mx/releases/tag/0.11.1"
   },
   "top_contributors": [
     {
@@ -97,11 +90,6 @@
       "url": "https://github.com/moehrenzahn"
     },
     {
-      "login": "ngolatka",
-      "contributions": 1,
-      "url": "https://github.com/ngolatka"
-    },
-    {
       "login": "CybotTM",
       "contributions": 1,
       "url": "https://github.com/CybotTM"
@@ -114,8 +102,8 @@
   ],
   "packagist": {
     "name": "dhl/lib-shipping-mx",
-    "total": 39987,
-    "monthly": 4,
+    "total": 39988,
+    "monthly": 1,
     "daily": 0,
     "url": "https://packagist.org/packages/dhl/lib-shipping-mx"
   },
@@ -123,9 +111,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-lib-shipping-mx/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-lib-shipping-mx/network/dependents"
   },
-  "estimated_downstream_reach": 28,
-  "blast_radius": 28,
+  "estimated_downstream_reach": 25,
+  "blast_radius": 25,
   "archived": true
 }

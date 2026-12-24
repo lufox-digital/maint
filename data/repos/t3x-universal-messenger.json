@@ -1,7 +1,7 @@
 {
   "name": "t3x-universal-messenger",
-  "full_name": "netresearch/t3x-universal-messenger",
-  "url": "https://github.com/netresearch/t3x-universal-messenger",
+  "full_name": "lufox-digital/t3x-universal-messenger",
+  "url": "https://github.com/lufox-digital/t3x-universal-messenger",
   "description": "Universal Messenger for TYPO3 - Backend module to send newsletters with the Universal Messenger API.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-04-24T13:18:29Z",
-  "pushed_at": "2026-12-03T23:46:28Z",
+  "pushed_at": "2026-12-22T01:34:52Z",
   "updated_at": "2026-11-12T11:58:41Z",
   "composer_name": "netresearch/universal-messenger",
   "lifetime": {
@@ -24,65 +24,101 @@
     "forks": 0,
     "watchers": 3,
     "network": 0,
-    "open_issues_plus_prs": 12,
-    "commits": 441,
-    "issues_open": 11,
-    "issues_closed": 59,
-    "prs_open": 1,
-    "prs_merged": 134,
+    "open_issues_plus_prs": 10,
+    "commits": 475,
+    "issues_open": 10,
+    "issues_closed": 60,
+    "prs_open": 0,
+    "prs_merged": 148,
     "prs_closed_unmerged": 16,
     "issues_total": 70,
-    "releases": 13,
-    "release_downloads": 14,
+    "releases": 14,
+    "release_downloads": 98,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 49,
+    "packagist_downloads": 51,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
     "commits": 41,
-    "issues_opened": 2,
+    "issues_opened": 0,
     "prs_opened": 17,
-    "prs_merged": 16,
+    "prs_merged": 17,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1451,
-    "clones_unique": 152,
+    "clones_total": 1636,
+    "clones_unique": 106,
     "views_total": 13,
     "views_unique": 13,
     "top_referrers": [
       {
-        "referrer": "github.com",
+        "referrer": "extensions.typo3.org",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-universal-messenger",
+        "path": "/lufox-digital/t3x-universal-messenger",
         "title": "Overview",
-        "count": 9,
-        "uniques": 9
-      },
-      {
-        "path": "/netresearch/t3x-universal-messenger/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/t3x-universal-messenger/milestones",
-        "title": "/milestones",
+        "path": "/lufox-digital/t3x-universal-messenger/activity",
+        "title": "/activity",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
+        "title": "/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/commit/67d1f4a855f67c3e40f796f07f0655aa9a7e23f5",
+        "title": "/commit/67d1f4a855f67c3e40f796f07f0655aa9a7e23f5",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-universal-messenger/tree/3ee31f63b08f53b279fe03827a581f8c9e310c03",
+        "path": "/lufox-digital/t3x-universal-messenger/commit/a0158c8c96d1b08371e2fa47df0ad010a6bbfc1a",
+        "title": "/commit/a0158c8c96d1b08371e2fa47df0ad010a6bbfc1a",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/graphs/commit-activity",
+        "title": "/graphs/commit-activity",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/pull/230",
+        "title": "/pull/230",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/pulse",
+        "title": "/pulse",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/v3.1.1",
+        "title": "/releases/tag/v3.1.1",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/tree/3ee31f63b08f53b279fe03827a581f8c9e310c03",
         "title": "/tree/3ee31f63b08f53b279fe03827a581f8c9e310c03",
         "count": 1,
         "uniques": 1
@@ -90,10 +126,10 @@
     ]
   },
   "latest_release": {
-    "name": "v3.1.0",
-    "tag_name": "v3.1.0",
-    "published_at": "2026-11-05T12:12:25Z",
-    "url": "https://github.com/netresearch/t3x-universal-messenger/releases/tag/v3.1.0"
+    "name": "v3.1.1",
+    "tag_name": "v3.1.1",
+    "published_at": "2026-12-10T00:24:09Z",
+    "url": "https://github.com/lufox-digital/t3x-universal-messenger/releases/tag/v3.1.1"
   },
   "top_contributors": [
     {
@@ -103,17 +139,17 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 175,
+      "contributions": 197,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 34,
+      "contributions": 43,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 6,
+      "contributions": 9,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -129,7 +165,7 @@
   ],
   "packagist": {
     "name": "netresearch/universal-messenger",
-    "total": 49,
+    "total": 51,
     "monthly": 2,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/universal-messenger"
@@ -138,9 +174,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-universal-messenger/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-universal-messenger/network/dependents"
   },
-  "estimated_downstream_reach": 204,
-  "blast_radius": 204,
+  "estimated_downstream_reach": 218,
+  "blast_radius": 218,
   "archived": false
 }

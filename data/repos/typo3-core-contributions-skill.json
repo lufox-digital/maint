@@ -1,7 +1,7 @@
 {
   "name": "typo3-core-contributions-skill",
-  "full_name": "netresearch/typo3-core-contributions-skill",
-  "url": "https://github.com/netresearch/typo3-core-contributions-skill",
+  "full_name": "lufox-digital/typo3-core-contributions-skill",
+  "url": "https://github.com/lufox-digital/typo3-core-contributions-skill",
   "description": "Agent Skill for TYPO3 Core contributions - Gerrit workflow, CI/CD, quality automation | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-27T12:47:18Z",
-  "pushed_at": "2026-12-04T00:08:36Z",
+  "pushed_at": "2026-12-24T10:12:47Z",
   "updated_at": "2026-11-11T22:55:00Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 3,
-    "commits": 413,
+    "open_issues_plus_prs": 2,
+    "commits": 496,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 2,
-    "prs_merged": 131,
+    "prs_open": 1,
+    "prs_merged": 159,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 44,
-    "release_downloads": 348,
+    "releases": 48,
+    "release_downloads": 549,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,103 +46,109 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 72,
+    "commits": 87,
     "issues_opened": 0,
-    "prs_opened": 30,
-    "prs_merged": 29,
-    "releases": 6,
+    "prs_opened": 31,
+    "prs_merged": 30,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2780,
-    "clones_unique": 251,
-    "views_total": 12,
-    "views_unique": 11,
-    "top_referrers": [],
+    "clones_total": 6145,
+    "clones_unique": 343,
+    "views_total": 19,
+    "views_unique": 18,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-core-contributions-skill",
+        "path": "/lufox-digital/typo3-core-contributions-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 4,
+        "uniques": 4
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/docs/SECURITY-ASSURANCE.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/LICENSE-CC-BY-SA-4.0",
+        "title": "/blob/HEAD/LICENSE-CC-BY-SA-4.0",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/SKILL.md",
-        "title": "/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/SKILL.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/skills/typo3-core-contributions/references/troubleshooting.md",
+        "title": "/blob/HEAD/skills/typo3-core-contributions/references/troubleshooting.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/commit-message-format.md",
-        "title": "/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/commit-message-format.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
+        "title": "/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/commit-msg-hook.md",
-        "title": "/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/commit-msg-hook.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/README.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/security-proof-harness.md",
-        "title": "/blob/955bd11642ebaf5518eac479744ed19e410f1c1a/skills/typo3-core-contributions/references/security-proof-harness.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/commit-message-format.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/commit-message-format.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/blob/main/skills/typo3-core-contributions/references/security-proof-harness.md",
-        "title": "/blob/main/skills/typo3-core-contributions/references/security-proof-harness.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/forge-api.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/forge-api.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/commits/main/README.md",
-        "title": "/commits/main/README.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-core-contributions-skill/discussions",
-        "title": "/discussions",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/modern-typo3-patterns.md",
+        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/modern-typo3-patterns.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.19.5",
-    "tag_name": "v1.19.5",
-    "published_at": "2026-11-20T16:05:42Z",
-    "url": "https://github.com/netresearch/typo3-core-contributions-skill/releases/tag/v1.19.5"
+    "name": "v1.20.0",
+    "tag_name": "v1.20.0",
+    "published_at": "2026-12-24T09:54:32Z",
+    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.20.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 341,
+      "contributions": 396,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 45,
+      "contributions": 61,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 22,
+      "contributions": 34,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -156,9 +162,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-core-contributions-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/network/dependents"
   },
-  "estimated_downstream_reach": 132,
-  "blast_radius": 132,
+  "estimated_downstream_reach": 160,
+  "blast_radius": 160,
   "archived": false
 }

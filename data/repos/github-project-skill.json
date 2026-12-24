@@ -1,7 +1,7 @@
 {
   "name": "github-project-skill",
-  "full_name": "netresearch/github-project-skill",
-  "url": "https://github.com/netresearch/github-project-skill",
+  "full_name": "lufox-digital/github-project-skill",
+  "url": "https://github.com/lufox-digital/github-project-skill",
   "description": "Agent Skill for GitHub repository setup and platform-specific features | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T13:14:49Z",
-  "pushed_at": "2026-12-04T01:26:45Z",
+  "pushed_at": "2026-12-23T12:23:40Z",
   "updated_at": "2026-12-03T20:24:55Z",
   "composer_name": null,
   "lifetime": {
@@ -22,16 +22,16 @@
     "forks": 3,
     "watchers": 1,
     "network": 3,
-    "open_issues_plus_prs": 4,
-    "commits": 923,
+    "open_issues_plus_prs": 2,
+    "commits": 1034,
     "issues_open": 2,
     "issues_closed": 4,
-    "prs_open": 2,
-    "prs_merged": 310,
+    "prs_open": 0,
+    "prs_merged": 349,
     "prs_closed_unmerged": 2,
     "issues_total": 6,
-    "releases": 72,
-    "release_downloads": 1174,
+    "releases": 78,
+    "release_downloads": 1813,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,119 +40,119 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 117,
-    "issues_opened": 1,
-    "prs_opened": 44,
-    "prs_merged": 44,
+    "commits": 143,
+    "issues_opened": 0,
+    "prs_opened": 51,
+    "prs_merged": 51,
     "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5304,
-    "clones_unique": 459,
-    "views_total": 91,
-    "views_unique": 70,
+    "clones_total": 9725,
+    "clones_unique": 525,
+    "views_total": 82,
+    "views_unique": 53,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 31,
-        "uniques": 27
-      },
-      {
-        "referrer": "github.com",
-        "count": 15,
-        "uniques": 6
+        "count": 14,
+        "uniques": 12
       },
       {
         "referrer": "search.brave.com",
-        "count": 2,
-        "uniques": 2
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/github-project-skill",
+        "path": "/lufox-digital/github-project-skill",
         "title": "Overview",
-        "count": 69,
-        "uniques": 54
+        "count": 24,
+        "uniques": 20
       },
       {
-        "path": "/netresearch/github-project-skill/blob/main/skills/github-project/references/actionlint-guide.md",
+        "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/issues",
+        "title": "/issues",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/actionlint-guide.md",
         "title": "/blob/main/skills/github-project/references/actionlint-guide.md",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/github-project-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/reu",
+        "title": "/blob/main/skills/github-project/references/reu",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/netresearch/github-project-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/github-project-skill/blob/main/skills/github-project/references/reusable-workflow-pitfalls.md",
-        "title": "/blob/main/skills/github-project/references/reusable-workflow-pitfalls.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/github-project-skill/blob/7b58c6b5fcf645388047586076f7196192a97371/README.md",
-        "title": "/blob/7b58c6b5fcf645388047586076f7196192a97371/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/github-project-skill/blob/7b58c6b5fcf645388047586076f7196192a97371/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/7b58c6b5fcf645388047586076f7196192a97371/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/github-project-skill/blob/HEAD/skills/github-project/references/actionlint-guide.md",
-        "title": "/blob/HEAD/skills/github-project/references/actionlint-guide.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/github-project-skill/blob/HEAD/skills/github-project/references/repository-structure.md",
+        "path": "/lufox-digital/github-project-skill/blob/HEAD/skills/github-project/references/repository-structure.md",
         "title": "/blob/HEAD/skills/github-project/references/repository-structure.md",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/github-project-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/github-project-skill/blob/ffffd81acec0f56e0e5c314df231afa36dc49bfd/skills/github-project/references/repository-structure.md",
+        "title": "/blob/ffffd81acec0f56e0e5c314df231afa36dc49bfd/skills/github-project/references/repository-structure.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/SKILL.md",
+        "title": "/blob/main/skills/github-project/SKILL.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/merge",
+        "title": "/blob/main/skills/github-project/references/merge",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/rep",
+        "title": "/blob/main/skills/github-project/references/rep",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v2.22.5",
-    "tag_name": "v2.22.5",
-    "published_at": "2026-11-21T16:52:23Z",
-    "url": "https://github.com/netresearch/github-project-skill/releases/tag/v2.22.5"
+    "name": "v2.23.1",
+    "tag_name": "v2.23.1",
+    "published_at": "2026-12-20T07:13:17Z",
+    "url": "https://github.com/lufox-digital/github-project-skill/releases/tag/v2.23.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 830,
+      "contributions": 911,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 57,
+      "contributions": 75,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 26,
+      "contributions": 38,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -166,9 +166,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/github-project-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/github-project-skill/network/dependents"
   },
-  "estimated_downstream_reach": 322,
-  "blast_radius": 322,
+  "estimated_downstream_reach": 361,
+  "blast_radius": 361,
   "archived": false
 }

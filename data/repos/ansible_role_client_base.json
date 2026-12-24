@@ -1,7 +1,7 @@
 {
   "name": "ansible_role_client_base",
-  "full_name": "netresearch/ansible_role_client_base",
-  "url": "https://github.com/netresearch/ansible_role_client_base",
+  "full_name": "lufox-digital/ansible_role_client_base",
+  "url": "https://github.com/lufox-digital/ansible_role_client_base",
   "description": "",
   "language": "Shell",
   "category": "ansible",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-12-05T11:07:56Z",
-  "pushed_at": "2026-12-03T23:45:10Z",
+  "pushed_at": "2026-12-23T21:52:00Z",
   "updated_at": "2026-10-22T09:09:00Z",
   "composer_name": null,
   "lifetime": {
@@ -18,12 +18,12 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 174,
+    "open_issues_plus_prs": 1,
+    "commits": 182,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 1,
-    "prs_merged": 133,
+    "prs_open": 0,
+    "prs_merged": 136,
     "prs_closed_unmerged": 4,
     "issues_total": 4,
     "releases": 0,
@@ -31,53 +31,35 @@
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 2559,
+    "ghcr_downloads": 2615,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 8,
     "issues_opened": 0,
-    "prs_opened": 1,
-    "prs_merged": 0,
+    "prs_opened": 3,
+    "prs_merged": 3,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 0
+    "ghcr_downloads": 56
   },
   "traffic_14d": {
-    "clones_total": 59,
-    "clones_unique": 45,
-    "views_total": 7,
-    "views_unique": 6,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 33,
+    "clones_unique": 22,
+    "views_total": 2,
+    "views_unique": 2,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/ansible_role_client_base",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/ansible_role_client_base/actions/workflows/ghcr.yml",
+        "path": "/lufox-digital/ansible_role_client_base/actions/workflows/ghcr.yml",
         "title": "/actions/workflows/ghcr.yml",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
-        "path": "/netresearch/ansible_role_client_base/blob/main/requirements.txt",
-        "title": "/blob/main/requirements.txt",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/ansible_role_client_base/commits/main/requirements.txt",
-        "title": "/commits/main/requirements.txt",
+        "path": "/lufox-digital/ansible_role_client_base/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       }
@@ -92,7 +74,7 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 35,
+      "contributions": 43,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -111,20 +93,26 @@
     "packages": [
       {
         "package": "ansible_role_client_base",
-        "url": "https://github.com/netresearch/ansible_role_client_base/pkgs/container/ansible_role_client_base",
-        "total": 2559,
-        "thirty_day": 0
+        "url": "https://github.com/orgs/lufox-digital/packages/container/package/ansible_role_client_base",
+        "total": 48,
+        "thirty_day": 48
+      },
+      {
+        "package": "ansible_role_client_base",
+        "url": "https://github.com/orgs/netresearch/packages/container/package/ansible_role_client_base",
+        "total": 2567,
+        "thirty_day": 8
       }
     ],
-    "total": 2559,
-    "thirty_day": 0
+    "total": 2615,
+    "thirty_day": 56
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/ansible_role_client_base/network/dependents"
+    "url": "https://github.com/lufox-digital/ansible_role_client_base/network/dependents"
   },
-  "estimated_downstream_reach": 139,
-  "blast_radius": 139,
+  "estimated_downstream_reach": 142,
+  "blast_radius": 142,
   "archived": false
 }

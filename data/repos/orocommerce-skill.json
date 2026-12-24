@@ -1,7 +1,7 @@
 {
   "name": "orocommerce-skill",
-  "full_name": "netresearch/orocommerce-skill",
-  "url": "https://github.com/netresearch/orocommerce-skill",
+  "full_name": "lufox-digital/orocommerce-skill",
+  "url": "https://github.com/lufox-digital/orocommerce-skill",
   "description": "Claude Code skills for OroCommerce v6.1 development \u2014 entities, grids, API, workflows, frontend, security, integration, and bundle scaffolding",
   "language": "Shell",
   "category": "skill",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-07T11:28:33Z",
-  "pushed_at": "2026-12-03T23:45:55Z",
+  "pushed_at": "2026-12-23T12:46:50Z",
   "updated_at": "2026-12-01T15:14:04Z",
   "composer_name": null,
   "lifetime": {
@@ -18,16 +18,16 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 183,
+    "open_issues_plus_prs": 1,
+    "commits": 223,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 70,
+    "prs_open": 0,
+    "prs_merged": 90,
     "prs_closed_unmerged": 3,
     "issues_total": 3,
-    "releases": 12,
-    "release_downloads": 36,
+    "releases": 13,
+    "release_downloads": 426,
     "contributors": 8,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -36,86 +36,80 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 26,
+    "commits": 47,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 13,
-    "releases": 0,
+    "prs_opened": 23,
+    "prs_merged": 23,
+    "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1091,
-    "clones_unique": 150,
-    "views_total": 9,
-    "views_unique": 4,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 1462,
+    "clones_unique": 203,
+    "views_total": 7,
+    "views_unique": 7,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/orocommerce-skill",
+        "path": "/lufox-digital/orocommerce-skill",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/orocommerce-skill/blob/main/skills/oro-bundle/SKILL.md",
-        "title": "/blob/main/skills/oro-bundle/SKILL.md",
+        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-ci/references/compose-fanout.md",
+        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-ci/references/compose-fanout.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/orocommerce-skill/blob/main/skills/oro-security/SKILL.md",
-        "title": "/blob/main/skills/oro-security/SKILL.md",
+        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-debugging/references/performance-tmpfs.md",
+        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-debugging/references/performance-tmpfs.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/orocommerce-skill/tree/main/skills",
-        "title": "/tree/main/skills",
+        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-e2e-testing/references/remote-db.md",
+        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-e2e-testing/references/remote-db.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/orocommerce-skill/tree/main/skills/oro-bundle",
-        "title": "/tree/main/skills/oro-bundle",
+        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
+        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/orocommerce-skill/tree/main/skills/oro-security",
-        "title": "/tree/main/skills/oro-security",
+        "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-k6-testing/SKILL.md",
+        "title": "/blob/main/skills/oro-k6-testing/SKILL.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.4.4",
-    "tag_name": "v1.4.4",
-    "published_at": "2026-10-23T11:56:58Z",
-    "url": "https://github.com/netresearch/orocommerce-skill/releases/tag/v1.4.4"
+    "name": "v1.4.5",
+    "tag_name": "v1.4.5",
+    "published_at": "2026-12-06T15:25:54Z",
+    "url": "https://github.com/lufox-digital/orocommerce-skill/releases/tag/v1.4.5"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 89,
+      "contributions": 101,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 43,
+      "contributions": 60,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 23,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "powli",
@@ -126,11 +120,6 @@
       "login": "github-actions[bot]",
       "contributions": 13,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 12,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "Sebastian80",
@@ -153,9 +142,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/orocommerce-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/orocommerce-skill/network/dependents"
   },
-  "estimated_downstream_reach": 81,
-  "blast_radius": 81,
+  "estimated_downstream_reach": 101,
+  "blast_radius": 101,
   "archived": false
 }

@@ -1,7 +1,7 @@
 {
   "name": "node-red-contrib-magento-eqp",
-  "full_name": "netresearch/node-red-contrib-magento-eqp",
-  "url": "https://github.com/netresearch/node-red-contrib-magento-eqp",
+  "full_name": "lufox-digital/node-red-contrib-magento-eqp",
+  "url": "https://github.com/lufox-digital/node-red-contrib-magento-eqp",
   "description": "Node-RED module to parse Magento EQP callbacks",
   "language": "TypeScript",
   "category": "commerce",
@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2021-04-07T08:07:39Z",
-  "pushed_at": "2026-12-03T23:45:51Z",
+  "pushed_at": "2026-12-21T08:37:00Z",
   "updated_at": "2026-11-04T23:48:10Z",
   "composer_name": null,
   "lifetime": {
@@ -24,13 +24,13 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 604,
+    "open_issues_plus_prs": 1,
+    "commits": 616,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 401,
-    "prs_closed_unmerged": 76,
+    "prs_open": 0,
+    "prs_merged": 406,
+    "prs_closed_unmerged": 77,
     "issues_total": 2,
     "releases": 25,
     "release_downloads": 66,
@@ -42,48 +42,78 @@
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 6,
+    "commits": 12,
     "issues_opened": 0,
-    "prs_opened": 4,
-    "prs_merged": 3,
+    "prs_opened": 6,
+    "prs_merged": 5,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 157,
-    "clones_unique": 45,
-    "views_total": 6,
-    "views_unique": 6,
+    "clones_total": 262,
+    "clones_unique": 74,
+    "views_total": 31,
+    "views_unique": 31,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/node-red-contrib-magento-eqp/releases",
-        "title": "/releases",
+        "path": "/netresearch/node-red-contrib-magento-eqp/labels",
+        "title": "abels",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/node-red-contrib-magento-eqp/blob/main/CONTRIBUTING.md",
+        "path": "/lufox-digital/node-red-contrib-magento-eqp",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/CONTRIBUTING.md",
         "title": "/blob/main/CONTRIBUTING.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/node-red-contrib-magento-eqp/blob/main/README.md",
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/node-red-contrib-magento-eqp/labels",
-        "title": "/labels",
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/packages",
+        "title": "/packages",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/node-red-contrib-magento-eqp/pulls",
-        "title": "/pulls",
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/117",
+        "title": "/pull/117",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/118",
+        "title": "/pull/118",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/119",
+        "title": "/pull/119",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/122",
+        "title": "/pull/122",
         "count": 1,
         "uniques": 1
       }
@@ -93,17 +123,17 @@
     "name": "v4.1.0",
     "tag_name": "v4.1.0",
     "published_at": "2026-02-17T06:43:30Z",
-    "url": "https://github.com/netresearch/node-red-contrib-magento-eqp/releases/tag/v4.1.0"
+    "url": "https://github.com/lufox-digital/node-red-contrib-magento-eqp/releases/tag/v4.1.0"
   },
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 406,
+      "contributions": 408,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "CybotTM",
-      "contributions": 65,
+      "contributions": 75,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -137,9 +167,9 @@
   "dependents": {
     "repositories": 2,
     "packages": 3,
-    "url": "https://github.com/netresearch/node-red-contrib-magento-eqp/network/dependents"
+    "url": "https://github.com/lufox-digital/node-red-contrib-magento-eqp/network/dependents"
   },
-  "estimated_downstream_reach": 415,
-  "blast_radius": 415,
+  "estimated_downstream_reach": 420,
+  "blast_radius": 420,
   "archived": false
 }

@@ -1,7 +1,7 @@
 {
   "name": "timetracker-ui",
-  "full_name": "netresearch/timetracker-ui",
-  "url": "https://github.com/netresearch/timetracker-ui",
+  "full_name": "lufox-digital/timetracker-ui",
+  "url": "https://github.com/lufox-digital/timetracker-ui",
   "description": "User interface for timetracker (yet only serving stats but maybe a general alternative interface in the future)",
   "language": "Vue",
   "category": "tool",
@@ -17,9 +17,9 @@
   "composer_name": null,
   "lifetime": {
     "stars": 4,
-    "forks": 1,
+    "forks": 3,
     "watchers": 3,
-    "network": 1,
+    "network": 3,
     "open_issues_plus_prs": 0,
     "commits": 622,
     "issues_open": 0,
@@ -47,39 +47,69 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 26,
-    "clones_unique": 21,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 48,
+    "clones_unique": 20,
+    "views_total": 29,
+    "views_unique": 29,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/timetracker-ui",
-        "title": "Overview",
+        "path": "/lufox-digital/timetracker-ui/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/issues/268",
+        "title": "/issues/268",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/717",
+        "title": "/pull/717",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/blob/main/.editorconfig",
+        "title": "/blob/main/.editorconfig",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/timetracker-ui/blob/main/LICENSE",
+        "path": "/lufox-digital/timetracker-ui/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/blob/main/Dockerfile",
+        "title": "/blob/main/Dockerfile",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/blob/main/LICENSE",
         "title": "/blob/main/LICENSE",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/timetracker-ui/blob/main/RELEASE_NOTES_v2.0.0.md",
-        "title": "/blob/main/RELEASE_NOTES_v2.0.0.md",
+        "path": "/lufox-digital/timetracker-ui/pull/350",
+        "title": "/pull/350",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/timetracker-ui/blob/main/index.html",
-        "title": "/blob/main/index.html",
+        "path": "/lufox-digital/timetracker-ui/pull/354",
+        "title": "/pull/354",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/timetracker-ui/issues/457",
-        "title": "/issues/457",
+        "path": "/lufox-digital/timetracker-ui/pull/355",
+        "title": "/pull/355",
         "count": 1,
         "uniques": 1
       }
@@ -89,7 +119,7 @@
     "name": "v3.0.0 \u2014 timetracker v5 backend support",
     "tag_name": "v3.0.0",
     "published_at": "2026-06-12T06:46:52Z",
-    "url": "https://github.com/netresearch/timetracker-ui/releases/tag/v3.0.0"
+    "url": "https://github.com/lufox-digital/timetracker-ui/releases/tag/v3.0.0"
   },
   "top_contributors": [
     {
@@ -138,9 +168,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/timetracker-ui/network/dependents"
+    "url": "https://github.com/lufox-digital/timetracker-ui/network/dependents"
   },
-  "estimated_downstream_reach": 522,
-  "blast_radius": 522,
+  "estimated_downstream_reach": 526,
+  "blast_radius": 526,
   "archived": true
 }

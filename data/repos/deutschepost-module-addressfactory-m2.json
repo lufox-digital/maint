@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-module-addressfactory-m2",
-  "full_name": "netresearch/deutschepost-module-addressfactory-m2",
-  "url": "https://github.com/netresearch/deutschepost-module-addressfactory-m2",
+  "full_name": "lufox-digital/deutschepost-module-addressfactory-m2",
+  "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-m2",
   "description": "The module Addressfactory for Magento 2 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.",
   "language": "PHP",
   "category": "commerce",
@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 7,
-    "packagist_downloads": 250674,
+    "packagist_downloads": 253938,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,25 +43,37 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4352,
+    "packagist_downloads": 4608,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 24,
-    "clones_unique": 21,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 52,
+    "clones_unique": 43,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/deutschepost-module-addressfactory-m2/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/deutschepost-module-addressfactory-m2/issues/4",
-        "title": "/issues/4",
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki",
+        "title": "/wiki",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/6ca446f0e5ce7582056412875651099ca90a2e8b",
+        "title": "/wiki/Documentation-German/6ca446f0e5ce7582056412875651099ca90a2e8b",
         "count": 1,
         "uniques": 1
       }
@@ -71,7 +83,7 @@
     "name": "1.7.0",
     "tag_name": "1.7.0",
     "published_at": "2026-06-17T09:02:20Z",
-    "url": "https://github.com/netresearch/deutschepost-module-addressfactory-m2/releases/tag/1.7.0"
+    "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-m2/releases/tag/1.7.0"
   },
   "top_contributors": [
     {
@@ -117,16 +129,16 @@
   ],
   "packagist": {
     "name": "deutschepost/module-addressfactory-m2",
-    "total": 250674,
-    "monthly": 4352,
-    "daily": 120,
+    "total": 253938,
+    "monthly": 4608,
+    "daily": 110,
     "url": "https://packagist.org/packages/deutschepost/module-addressfactory-m2"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-module-addressfactory-m2/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-m2/network/dependents"
   },
   "estimated_downstream_reach": 34,
   "blast_radius": 34,

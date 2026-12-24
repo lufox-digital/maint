@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-unified-tracking",
-  "full_name": "netresearch/dhl-module-unified-tracking",
-  "url": "https://github.com/netresearch/dhl-module-unified-tracking",
+  "full_name": "lufox-digital/dhl-module-unified-tracking",
+  "url": "https://github.com/lufox-digital/dhl-module-unified-tracking",
   "description": "Magento2 module to consume the DHL group tracking API and provide it as a service.",
   "language": "PHP",
   "category": "commerce",
@@ -12,60 +12,66 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2020-03-31T08:44:02Z",
-  "pushed_at": "2026-07-10T16:41:38Z",
-  "updated_at": "2026-07-10T16:43:03Z",
+  "pushed_at": "2026-12-15T15:48:52Z",
+  "updated_at": "2026-12-15T15:55:15Z",
   "composer_name": "dhl/module-unified-tracking",
   "lifetime": {
     "stars": 2,
     "forks": 0,
-    "watchers": 7,
+    "watchers": 6,
     "network": 0,
     "open_issues_plus_prs": 0,
-    "commits": 76,
+    "commits": 79,
     "issues_open": 0,
     "issues_closed": 1,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 7,
+    "releases": 8,
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 320283,
+    "packagist_downloads": 324769,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 3,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 5503,
+    "releases": 1,
+    "packagist_downloads": 6202,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 14,
-    "clones_unique": 13,
-    "views_total": 1,
-    "views_unique": 1,
+    "clones_total": 126,
+    "clones_unique": 56,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-unified-tracking",
+        "path": "/lufox-digital/dhl-module-unified-tracking",
         "title": "Overview",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/dhl-module-unified-tracking/releases/tag/2.6.0",
+        "title": "/releases/tag/2.6.0",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "2.5.0",
-    "tag_name": "2.5.0",
-    "published_at": "2026-07-13T14:06:52Z",
-    "url": "https://github.com/netresearch/dhl-module-unified-tracking/releases/tag/2.5.0"
+    "name": "2.6.0",
+    "tag_name": "2.6.0",
+    "published_at": "2026-12-15T15:53:42Z",
+    "url": "https://github.com/lufox-digital/dhl-module-unified-tracking/releases/tag/2.6.0"
   },
   "top_contributors": [
     {
@@ -96,16 +102,16 @@
   ],
   "packagist": {
     "name": "dhl/module-unified-tracking",
-    "total": 320283,
-    "monthly": 5503,
-    "daily": 191,
+    "total": 324769,
+    "monthly": 6202,
+    "daily": 150,
     "url": "https://packagist.org/packages/dhl/module-unified-tracking"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-unified-tracking/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-unified-tracking/network/dependents"
   },
   "estimated_downstream_reach": 11,
   "blast_radius": 11,

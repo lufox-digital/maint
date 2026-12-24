@@ -1,7 +1,7 @@
 {
   "name": "dhl-sdk-api-location-finder",
-  "full_name": "netresearch/dhl-sdk-api-location-finder",
-  "url": "https://github.com/netresearch/dhl-sdk-api-location-finder",
+  "full_name": "lufox-digital/dhl-sdk-api-location-finder",
+  "url": "https://github.com/lufox-digital/dhl-sdk-api-location-finder",
   "description": "Library package for calling the DHL Standortsuche web service",
   "language": "PHP",
   "category": "commerce",
@@ -54,12 +54,54 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11,
-    "clones_unique": 9,
-    "views_total": 4,
-    "views_unique": 4,
-    "top_referrers": [],
+    "clones_total": 27,
+    "clones_unique": 24,
+    "views_total": 28,
+    "views_unique": 22,
+    "top_referrers": [
+      {
+        "referrer": "DuckDuckGo",
+        "count": 7,
+        "uniques": 7
+      }
+    ],
     "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder",
+        "title": "Overview",
+        "count": 18,
+        "uniques": 17
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src",
+        "title": "/tree/master/src",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src/Service",
+        "title": "/tree/master/src/Service",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/blob/master/README.md",
+        "title": "/blob/master/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/blob/master/src/Service/ServiceFactory.php",
+        "title": "/blob/master/src/Service/ServiceFactory.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/issues/1",
+        "title": "/issues/1",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/netresearch/dhl-sdk-api-location-finder",
         "title": "Overview",
@@ -68,19 +110,7 @@
       },
       {
         "path": "/netresearch/dhl-sdk-api-location-finder/blob/master/README.md",
-        "title": "/blob/master/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-location-finder/issues/1",
-        "title": "/issues/1",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-location-finder/pulls",
-        "title": "/pulls",
+        "title": "lob/master/README.md",
         "count": 1,
         "uniques": 1
       }
@@ -90,7 +120,7 @@
     "name": "1.0.0",
     "tag_name": "1.0.0",
     "published_at": "2020-01-27T14:57:47Z",
-    "url": "https://github.com/netresearch/dhl-sdk-api-location-finder/releases/tag/1.0.0"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-location-finder/releases/tag/1.0.0"
   },
   "top_contributors": [
     {
@@ -135,7 +165,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-sdk-api-location-finder/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-location-finder/network/dependents"
   },
   "estimated_downstream_reach": 14,
   "blast_radius": 14,

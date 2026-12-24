@@ -1,7 +1,7 @@
 {
   "name": "ansible-certificates-from-vault",
-  "full_name": "netresearch/ansible-certificates-from-vault",
-  "url": "https://github.com/netresearch/ansible-certificates-from-vault",
+  "full_name": "lufox-digital/ansible-certificates-from-vault",
+  "url": "https://github.com/lufox-digital/ansible-certificates-from-vault",
   "description": "Fetch SSL/TLS certificates from Hashicorp's Vault and store them on a host's filesystem.",
   "language": null,
   "category": "ansible",
@@ -15,7 +15,7 @@
   "homepage": "https://galaxy.ansible.com/netresearch/certificates_from_vault",
   "default_branch": "master",
   "created_at": "2019-06-24T07:51:00Z",
-  "pushed_at": "2021-12-28T09:39:42Z",
+  "pushed_at": "2026-12-04T10:03:04Z",
   "updated_at": "2026-01-05T15:41:00Z",
   "composer_name": null,
   "lifetime": {
@@ -24,11 +24,11 @@
     "watchers": 1,
     "network": 5,
     "open_issues_plus_prs": 0,
-    "commits": 11,
+    "commits": 13,
     "issues_open": 0,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 2,
+    "prs_merged": 3,
     "prs_closed_unmerged": 0,
     "issues_total": 0,
     "releases": 3,
@@ -41,72 +41,60 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 2,
     "issues_opened": 0,
-    "prs_opened": 0,
-    "prs_merged": 0,
+    "prs_opened": 1,
+    "prs_merged": 1,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5,
-    "clones_unique": 5,
-    "views_total": 21,
-    "views_unique": 21,
-    "top_referrers": [],
+    "clones_total": 14,
+    "clones_unique": 13,
+    "views_total": 9,
+    "views_unique": 7,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 2,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/ansible-certificates-from-vault/pulls",
-        "title": "/pulls",
-        "count": 11,
-        "uniques": 11
-      },
-      {
-        "path": "/netresearch/ansible-certificates-from-vault/blob/master/CHANGELOG.md",
-        "title": "/blob/master/CHANGELOG.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/ansible-certificates-from-vault",
+        "path": "/lufox-digital/ansible-certificates-from-vault",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/ansible-certificates-from-vault/blob/master/README.md",
+        "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/README.md",
         "title": "/blob/master/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/kitchen.yml",
+        "title": "/blob/master/kitchen.yml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/ansible-certificates-from-vault/commits/master",
-        "title": "/commits/master",
+        "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/tasks/main.yml",
+        "title": "/blob/master/tasks/main.yml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/ansible-certificates-from-vault/discussions",
+        "path": "/lufox-digital/ansible-certificates-from-vault/discussions",
         "title": "/discussions",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/ansible-certificates-from-vault/forks",
-        "title": "/forks",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-certificates-from-vault/issues",
-        "title": "/issues",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/ansible-certificates-from-vault/labels",
-        "title": "/labels",
+        "path": "/lufox-digital/ansible-certificates-from-vault/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -116,18 +104,18 @@
     "name": "v3.0.0",
     "tag_name": "v3.0.0",
     "published_at": "2021-12-28T09:42:28Z",
-    "url": "https://github.com/netresearch/ansible-certificates-from-vault/releases/tag/v3.0.0"
+    "url": "https://github.com/lufox-digital/ansible-certificates-from-vault/releases/tag/v3.0.0"
   },
   "top_contributors": [
+    {
+      "login": "CybotTM",
+      "contributions": 4,
+      "url": "https://github.com/CybotTM"
+    },
     {
       "login": "tripleawwy",
       "contributions": 3,
       "url": "https://github.com/tripleawwy"
-    },
-    {
-      "login": "CybotTM",
-      "contributions": 2,
-      "url": "https://github.com/CybotTM"
     }
   ],
   "packagist": null,
@@ -135,9 +123,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/ansible-certificates-from-vault/network/dependents"
+    "url": "https://github.com/lufox-digital/ansible-certificates-from-vault/network/dependents"
   },
-  "estimated_downstream_reach": 15,
-  "blast_radius": 15,
+  "estimated_downstream_reach": 16,
+  "blast_radius": 16,
   "archived": false
 }

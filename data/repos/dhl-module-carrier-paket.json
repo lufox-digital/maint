@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-carrier-paket",
-  "full_name": "netresearch/dhl-module-carrier-paket",
-  "url": "https://github.com/netresearch/dhl-module-carrier-paket",
+  "full_name": "lufox-digital/dhl-module-carrier-paket",
+  "url": "https://github.com/lufox-digital/dhl-module-carrier-paket",
   "description": "The DHL Paket extension for Magento\u00ae 2 integrates the DHL Business Customer Shipping API into the order processing workflow.",
   "language": "PHP",
   "category": "commerce",
@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2019-12-16T13:43:04Z",
-  "pushed_at": "2026-10-21T14:50:09Z",
+  "pushed_at": "2026-12-16T14:09:28Z",
   "updated_at": "2026-10-21T14:51:17Z",
   "composer_name": "dhl/module-carrier-paket",
   "lifetime": {
@@ -25,104 +25,111 @@
     "watchers": 9,
     "network": 3,
     "open_issues_plus_prs": 1,
-    "commits": 458,
+    "commits": 485,
     "issues_open": 1,
     "issues_closed": 13,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 3,
     "issues_total": 14,
-    "releases": 33,
+    "releases": 35,
     "release_downloads": 0,
-    "contributors": 7,
-    "external_contributors": 5,
-    "packagist_downloads": 279170,
+    "contributors": 6,
+    "external_contributors": 4,
+    "packagist_downloads": 283624,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 2
   },
   "recent_30d": {
-    "commits": 0,
+    "commits": 27,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 5464,
+    "releases": 2,
+    "packagist_downloads": 6153,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 59,
-    "clones_unique": 52,
-    "views_total": 14,
-    "views_unique": 9,
+    "clones_total": 221,
+    "clones_unique": 89,
+    "views_total": 17,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-carrier-paket",
-        "title": "Overview",
+        "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 5,
         "uniques": 4
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/dhl-module-carrier-paket",
+        "title": "Overview",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/wiki/Documentation-English",
-        "title": "/wiki/Documentation-English",
+        "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
         "count": 2,
-        "uniques": 1
+        "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/blob/main/CHANGELOG.md",
+        "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/issues",
+        "path": "/lufox-digital/dhl-module-carrier-paket/graphs/contributors",
+        "title": "/graphs/contributors",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket/issues",
         "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/issues/2",
-        "title": "/issues/2",
+        "path": "/lufox-digital/dhl-module-carrier-paket/issues/10",
+        "title": "/issues/10",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/wiki",
-        "title": "/wiki",
+        "path": "/lufox-digital/dhl-module-carrier-paket/tree/3647a7bfe3bd9c06ff988a282299da2f91e7dad3",
+        "title": "/tree/3647a7bfe3bd9c06ff988a282299da2f91e7dad3",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-carrier-paket/wiki/Documentation-German",
-        "title": "/wiki/Documentation-German",
+        "path": "/lufox-digital/dhl-module-carrier-paket/tree/main/Plugin",
+        "title": "/tree/main/Plugin",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket/wiki/Documentation-English",
+        "title": "/wiki/Documentation-English",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "3.6.4",
-    "tag_name": "3.6.4",
-    "published_at": "2026-10-21T14:54:00Z",
-    "url": "https://github.com/netresearch/dhl-module-carrier-paket/releases/tag/3.6.4"
+    "name": "3.7.1",
+    "tag_name": "3.7.1",
+    "published_at": "2026-12-16T14:10:13Z",
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-paket/releases/tag/3.7.1"
   },
   "top_contributors": [
     {
@@ -151,11 +158,6 @@
       "url": "https://github.com/powli"
     },
     {
-      "login": "ngolatka",
-      "contributions": 2,
-      "url": "https://github.com/ngolatka"
-    },
-    {
       "login": "tobstomar",
       "contributions": 1,
       "url": "https://github.com/tobstomar"
@@ -163,18 +165,18 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket",
-    "total": 279170,
-    "monthly": 5464,
-    "daily": 185,
+    "total": 283624,
+    "monthly": 6153,
+    "daily": 151,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 6,
     "packages": 2,
-    "url": "https://github.com/netresearch/dhl-module-carrier-paket/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-carrier-paket/network/dependents"
   },
-  "estimated_downstream_reach": 48,
-  "blast_radius": 48,
+  "estimated_downstream_reach": 45,
+  "blast_radius": 45,
   "archived": false
 }

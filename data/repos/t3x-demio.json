@@ -1,7 +1,7 @@
 {
   "name": "t3x-demio",
-  "full_name": "netresearch/t3x-demio",
-  "url": "https://github.com/netresearch/t3x-demio",
+  "full_name": "lufox-digital/t3x-demio",
+  "url": "https://github.com/lufox-digital/t3x-demio",
   "description": "TYPO3 extension to list Demio events",
   "language": "PHP",
   "category": "typo3-extension",
@@ -50,18 +50,25 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11,
-    "clones_unique": 10,
-    "views_total": 0,
-    "views_unique": 0,
+    "clones_total": 16,
+    "clones_unique": 15,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
-    "top_paths": []
+    "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-demio/wiki",
+        "title": "/wiki",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   },
   "latest_release": {
     "name": "1.1.2",
     "tag_name": "1.1.2",
     "published_at": "2025-11-17T19:21:59Z",
-    "url": "https://github.com/netresearch/t3x-demio/releases/tag/1.1.2"
+    "url": "https://github.com/lufox-digital/t3x-demio/releases/tag/1.1.2"
   },
   "top_contributors": [
     {
@@ -96,7 +103,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-demio/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-demio/network/dependents"
   },
   "estimated_downstream_reach": 19,
   "blast_radius": 19,

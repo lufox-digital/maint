@@ -1,7 +1,7 @@
 {
   "name": "typo3-vite-skill",
-  "full_name": "netresearch/typo3-vite-skill",
-  "url": "https://github.com/netresearch/typo3-vite-skill",
+  "full_name": "lufox-digital/typo3-vite-skill",
+  "url": "https://github.com/lufox-digital/typo3-vite-skill",
   "description": "Vite build setup, SCSS architecture, Bootstrap theming for TYPO3 v13+",
   "language": null,
   "category": "skill",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-08T20:40:23Z",
-  "pushed_at": "2026-12-03T23:54:10Z",
+  "pushed_at": "2026-12-23T20:45:28Z",
   "updated_at": "2026-11-12T02:07:21Z",
   "composer_name": null,
   "lifetime": {
@@ -18,16 +18,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 168,
+    "open_issues_plus_prs": 1,
+    "commits": 204,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 66,
-    "prs_closed_unmerged": 1,
+    "prs_open": 0,
+    "prs_merged": 84,
+    "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 9,
-    "release_downloads": 18,
+    "releases": 10,
+    "release_downloads": 100,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -36,93 +36,68 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 23,
+    "commits": 40,
     "issues_opened": 0,
-    "prs_opened": 12,
-    "prs_merged": 12,
-    "releases": 0,
+    "prs_opened": 21,
+    "prs_merged": 21,
+    "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1174,
-    "clones_unique": 166,
-    "views_total": 11,
-    "views_unique": 9,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
-      }
-    ],
+    "clones_total": 3014,
+    "clones_unique": 241,
+    "views_total": 4,
+    "views_unique": 4,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/typo3-vite-skill",
+        "path": "/lufox-digital/typo3-vite-skill",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/typo3-vite-skill/blob/094deac82ba34c068d22fed60bf57327fe033c0d/README.md",
-        "title": "/blob/094deac82ba34c068d22fed60bf57327fe033c0d/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-vite-skill/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/bootstrap-theming.md",
-        "title": "/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/bootstrap-theming.md",
+        "path": "/lufox-digital/typo3-vite-skill/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/scss-architecture.md",
+        "title": "/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/scss-architecture.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-vite-skill/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/scss-architecture.md",
-        "title": "/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/scss-architecture.md",
+        "path": "/lufox-digital/typo3-vite-skill/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/vite-configuration.md",
+        "title": "/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/vite-configuration.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/typo3-vite-skill/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/vite-configuration.md",
-        "title": "/blob/094deac82ba34c068d22fed60bf57327fe033c0d/skills/typo3-vite/references/vite-configuration.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-vite-skill/blob/main/skills/typo3-vite/references/scss-architecture.md",
-        "title": "/blob/main/skills/typo3-vite/references/scss-architecture.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-vite-skill/issues/14",
-        "title": "/issues/14",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/typo3-vite-skill/pulls",
-        "title": "/pulls",
+        "path": "/lufox-digital/typo3-vite-skill/blob/main/skills/typo3-vite/SKILL.md",
+        "title": "/blob/main/skills/typo3-vite/SKILL.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.8.2",
-    "tag_name": "v1.8.2",
-    "published_at": "2026-10-23T12:07:35Z",
-    "url": "https://github.com/netresearch/typo3-vite-skill/releases/tag/v1.8.2"
+    "name": "v1.8.3",
+    "tag_name": "v1.8.3",
+    "published_at": "2026-12-06T14:44:19Z",
+    "url": "https://github.com/lufox-digital/typo3-vite-skill/releases/tag/v1.8.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 79,
+      "contributions": 87,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 48,
+      "contributions": 66,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 21,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "Gitsko",
@@ -133,11 +108,6 @@
       "login": "github-actions[bot]",
       "contributions": 11,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 11,
-      "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": null,
@@ -145,9 +115,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/typo3-vite-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/typo3-vite-skill/network/dependents"
   },
-  "estimated_downstream_reach": 70,
-  "blast_radius": 70,
+  "estimated_downstream_reach": 88,
+  "blast_radius": 88,
   "archived": false
 }

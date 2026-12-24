@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-module-addressfactory-sw6",
-  "full_name": "netresearch/deutschepost-module-addressfactory-sw6",
-  "url": "https://github.com/netresearch/deutschepost-module-addressfactory-sw6",
+  "full_name": "lufox-digital/deutschepost-module-addressfactory-sw6",
+  "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-sw6",
   "description": "The ADDRESSFACTORY plugin for Shopware 6 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.",
   "language": "PHP",
   "category": "commerce",
@@ -45,17 +45,47 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15,
-    "clones_unique": 9,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [],
+    "clones_total": 24,
+    "clones_unique": 18,
+    "views_total": 6,
+    "views_unique": 5,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/deutschepost-module-addressfactory-sw6",
+        "path": "/lufox-digital/deutschepost-module-addressfactory-sw6",
         "title": "Overview",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-sw6/blob/master/CHANGELOG.md",
+        "title": "/blob/master/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-sw6/commits/master/CHANGELOG.md",
+        "title": "/commits/master/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-sw6/issues/40",
+        "title": "/issues/40",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-sw6/releases",
+        "title": "/releases",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -63,7 +93,7 @@
     "name": "2.7.0",
     "tag_name": "2.7.0",
     "published_at": "2026-04-27T09:52:39Z",
-    "url": "https://github.com/netresearch/deutschepost-module-addressfactory-sw6/releases/tag/2.7.0"
+    "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-sw6/releases/tag/2.7.0"
   },
   "top_contributors": [
     {
@@ -102,7 +132,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-module-addressfactory-sw6/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-module-addressfactory-sw6/network/dependents"
   },
   "estimated_downstream_reach": 26,
   "blast_radius": 26,

@@ -1,8 +1,8 @@
 {
   "name": "docker-development-skill",
-  "full_name": "netresearch/docker-development-skill",
-  "url": "https://github.com/netresearch/docker-development-skill",
-  "description": "Agent Skill: Docker image development patterns - Dockerfile best practices, CI testing, compose orchestration. By Netresearch.",
+  "full_name": "lufox-digital/docker-development-skill",
+  "url": "https://github.com/lufox-digital/docker-development-skill",
+  "description": "Agent Skill: Docker image development patterns - Dockerfile best practices, CI testing, compose orchestration. By Lufox.",
   "language": "Shell",
   "category": "skill",
   "license": "NOASSERTION",
@@ -19,24 +19,24 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-29T17:18:27Z",
-  "pushed_at": "2026-12-03T23:45:24Z",
-  "updated_at": "2026-11-23T15:30:43Z",
+  "pushed_at": "2026-12-23T13:02:01Z",
+  "updated_at": "2026-12-05T11:50:20Z",
   "composer_name": null,
   "lifetime": {
     "stars": 25,
     "forks": 3,
     "watchers": 1,
     "network": 3,
-    "open_issues_plus_prs": 2,
-    "commits": 413,
+    "open_issues_plus_prs": 1,
+    "commits": 463,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 149,
+    "prs_open": 0,
+    "prs_merged": 171,
     "prs_closed_unmerged": 4,
     "issues_total": 2,
-    "releases": 42,
-    "release_downloads": 371,
+    "releases": 44,
+    "release_downloads": 650,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -45,125 +45,135 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 58,
+    "commits": 57,
     "issues_opened": 0,
     "prs_opened": 25,
-    "prs_merged": 24,
-    "releases": 5,
+    "prs_merged": 25,
+    "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2805,
-    "clones_unique": 349,
-    "views_total": 74,
-    "views_unique": 42,
+    "clones_total": 5455,
+    "clones_unique": 385,
+    "views_total": 56,
+    "views_unique": 47,
     "top_referrers": [
       {
+        "referrer": "aiskill.market",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "referrer": "Google",
-        "count": 11,
-        "uniques": 10
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
+        "uniques": 1
       },
       {
         "referrer": "github.com",
-        "count": 6,
-        "uniques": 5
+        "count": 1,
+        "uniques": 1
       },
       {
         "referrer": "search.brave.com",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/docker-development-skill",
+        "path": "/lufox-digital/docker-development-skill",
         "title": "Overview",
-        "count": 28,
-        "uniques": 24
+        "count": 18,
+        "uniques": 17
       },
       {
-        "path": "/netresearch/docker-development-skill/tree/main/skills",
-        "title": "/tree/main/skills",
-        "count": 5,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/docker-development-skill/blob/main/skills/docker-development/SKILL.md",
-        "title": "/blob/main/skills/docker-development/SKILL.md",
-        "count": 4,
+        "path": "/lufox-digital/docker-development-skill/issues",
+        "title": "/issues",
+        "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/docker-development-skill/tree/main/skills/docker-development",
-        "title": "/tree/main/skills/docker-development",
+        "path": "/lufox-digital/docker-development-skill/releases/tag/v1.21.2",
+        "title": "/releases/tag/v1.21.2",
         "count": 3,
-        "uniques": 2
+        "uniques": 3
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/main/AGENTS.md",
+        "path": "/lufox-digital/docker-development-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "path": "/lufox-digital/docker-development-skill/blob/main/skills/docker-development/SKILL.md",
+        "title": "/blob/main/skills/docker-development/SKILL.md",
         "count": 2,
-        "uniques": 1
+        "uniques": 2
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/SKILL.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/SKILL.md",
+        "path": "/lufox-digital/docker-development-skill/blob/0d121a0f459cd88277d0a79ea191ce93d21ef1b5/skills/docker-development/SKILL.md",
+        "title": "/blob/0d121a0f459cd88277d0a79ea191ce93d21ef1b5/skills/docker-development/SKILL.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/bake-ci-cache.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/bake-ci-cache.md",
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/README.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/compose-config-and-env.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/compose-config-and-env.md",
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/dind-testing-patterns.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/dind-testing-patterns.md",
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/SKILL.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bake-ci-cache.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bake-ci-cache.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.21.0",
-    "tag_name": "v1.21.0",
-    "published_at": "2026-11-20T15:43:15Z",
-    "url": "https://github.com/netresearch/docker-development-skill/releases/tag/v1.21.0"
+    "name": "v1.21.2",
+    "tag_name": "v1.21.2",
+    "published_at": "2026-12-18T14:52:38Z",
+    "url": "https://github.com/lufox-digital/docker-development-skill/releases/tag/v1.21.2"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 327,
+      "contributions": 349,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 41,
+      "contributions": 58,
       "url": "https://github.com/apps/renovate"
+    },
+    {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 29,
+      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
       "contributions": 18,
       "url": "https://github.com/apps/github-actions"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 18,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "aseemann",
@@ -176,9 +186,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/docker-development-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/docker-development-skill/network/dependents"
   },
-  "estimated_downstream_reach": 160,
-  "blast_radius": 160,
+  "estimated_downstream_reach": 182,
+  "blast_radius": 182,
   "archived": false
 }

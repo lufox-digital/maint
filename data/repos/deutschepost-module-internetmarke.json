@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-module-internetmarke",
-  "full_name": "netresearch/deutschepost-module-internetmarke",
-  "url": "https://github.com/netresearch/deutschepost-module-internetmarke",
+  "full_name": "lufox-digital/deutschepost-module-internetmarke",
+  "url": "https://github.com/lufox-digital/deutschepost-module-internetmarke",
   "description": "Create shipping labels using Deutsche Post Internetmarke shipping products.",
   "language": "PHP",
   "category": "commerce",
@@ -12,121 +12,140 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2021-01-26T17:00:54Z",
-  "pushed_at": "2026-11-24T10:02:59Z",
-  "updated_at": "2026-07-14T12:25:00Z",
+  "pushed_at": "2026-12-16T10:36:14Z",
+  "updated_at": "2026-12-15T15:54:28Z",
   "composer_name": "deutschepost/module-internetmarke",
   "lifetime": {
     "stars": 1,
     "forks": 0,
-    "watchers": 7,
+    "watchers": 6,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 43,
+    "commits": 41,
     "issues_open": 1,
-    "issues_closed": 2,
+    "issues_closed": 3,
     "prs_open": 0,
     "prs_merged": 1,
     "prs_closed_unmerged": 2,
-    "issues_total": 3,
-    "releases": 23,
+    "issues_total": 4,
+    "releases": 25,
     "release_downloads": 0,
-    "contributors": 3,
-    "external_contributors": 3,
-    "packagist_downloads": 251603,
+    "contributors": 2,
+    "external_contributors": 2,
+    "packagist_downloads": 255962,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 2,
+    "commits": 9,
     "issues_opened": 1,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 1,
-    "packagist_downloads": 5379,
+    "releases": 3,
+    "packagist_downloads": 6039,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 141,
-    "clones_unique": 37,
-    "views_total": 6,
-    "views_unique": 4,
+    "clones_total": 314,
+    "clones_unique": 74,
+    "views_total": 45,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 2
       },
       {
-        "referrer": "jira.netresearch.de",
+        "referrer": "packagist.org",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/deutschepost-module-internetmarke",
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/7",
+        "title": "/issues/7",
+        "count": 14,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues",
+        "title": "/issues",
+        "count": 10,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke",
         "title": "Overview",
+        "count": 8,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/6",
+        "title": "/issues/6",
+        "count": 5,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/releases",
+        "title": "/releases",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/releases/tag/3.0.1",
+        "title": "/releases/tag/3.0.1",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/deutschepost-module-internetmarke/issues/6",
-        "title": "/issues/6",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/deutschepost-module-internetmarke/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/deutschepost-module-internetmarke/blob/main/composer.json",
+        "title": "/blob/main/composer.json",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/deutschepost-module-internetmarke/releases",
-        "title": "/releases",
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/new",
+        "title": "/issues/new",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "2.9.2",
-    "tag_name": "2.9.2",
-    "published_at": "2026-11-24T10:03:15Z",
-    "url": "https://github.com/netresearch/deutschepost-module-internetmarke/releases/tag/2.9.2"
+    "name": "3.0.1",
+    "tag_name": "3.0.1",
+    "published_at": "2026-12-16T10:36:40Z",
+    "url": "https://github.com/lufox-digital/deutschepost-module-internetmarke/releases/tag/3.0.1"
   },
   "top_contributors": [
     {
       "login": "Sebastian80",
-      "contributions": 23,
+      "contributions": 21,
       "url": "https://github.com/Sebastian80"
     },
     {
       "login": "mam08ixo",
-      "contributions": 19,
+      "contributions": 13,
       "url": "https://github.com/mam08ixo"
-    },
-    {
-      "login": "AndreasMueller75",
-      "contributions": 1,
-      "url": "https://github.com/AndreasMueller75"
     }
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 251603,
-    "monthly": 5379,
-    "daily": 185,
+    "total": 255962,
+    "monthly": 6039,
+    "daily": 145,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-module-internetmarke/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-module-internetmarke/network/dependents"
   },
-  "estimated_downstream_reach": 13,
-  "blast_radius": 13,
+  "estimated_downstream_reach": 11,
+  "blast_radius": 11,
   "archived": false
 }

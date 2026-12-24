@@ -1,7 +1,7 @@
 {
   "name": "deploy-rst",
-  "full_name": "netresearch/deploy-rst",
-  "url": "https://github.com/netresearch/deploy-rst",
+  "full_name": "lufox-digital/deploy-rst",
+  "url": "https://github.com/lufox-digital/deploy-rst",
   "description": "Deploy a reStructuredText document into a wiki, e.g. confluence",
   "language": "PHP",
   "category": "tool",
@@ -44,25 +44,37 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 1,
+    "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 13,
-    "clones_unique": 12,
-    "views_total": 1,
-    "views_unique": 1,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 33,
+    "clones_unique": 26,
+    "views_total": 5,
+    "views_unique": 5,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/deploy-rst",
+        "path": "/lufox-digital/deploy-rst",
         "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/deploy-rst/blob/main/README.rst",
+        "title": "/blob/main/README.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deploy-rst/forks",
+        "title": "/forks",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deploy-rst/issues/5",
+        "title": "/issues/5",
         "count": 1,
         "uniques": 1
       }
@@ -84,7 +96,7 @@
   "packagist": {
     "name": "netresearch/deploy-rst",
     "total": 30,
-    "monthly": 1,
+    "monthly": 0,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/deploy-rst"
   },
@@ -92,7 +104,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deploy-rst/network/dependents"
+    "url": "https://github.com/lufox-digital/deploy-rst/network/dependents"
   },
   "estimated_downstream_reach": 15,
   "blast_radius": 15,

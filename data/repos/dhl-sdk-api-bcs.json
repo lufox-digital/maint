@@ -1,7 +1,7 @@
 {
   "name": "dhl-sdk-api-bcs",
-  "full_name": "netresearch/dhl-sdk-api-bcs",
-  "url": "https://github.com/netresearch/dhl-sdk-api-bcs",
+  "full_name": "lufox-digital/dhl-sdk-api-bcs",
+  "url": "https://github.com/lufox-digital/dhl-sdk-api-bcs",
   "description": "Library package encapsulating API communication to the DHL Gesch\u00e4ftskundenversand 3.0 web service.",
   "language": "PHP",
   "category": "commerce",
@@ -42,7 +42,7 @@
     "release_downloads": 0,
     "contributors": 7,
     "external_contributors": 4,
-    "packagist_downloads": 331195,
+    "packagist_downloads": 331379,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -53,12 +53,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 330,
+    "packagist_downloads": 323,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 14,
-    "clones_unique": 11,
+    "clones_total": 49,
+    "clones_unique": 40,
     "views_total": 8,
     "views_unique": 8,
     "top_referrers": [
@@ -70,32 +70,32 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-sdk-api-bcs",
+        "path": "/lufox-digital/dhl-sdk-api-bcs",
         "title": "Overview",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/dhl-sdk-api-bcs/blob/1.2.0/README.md",
-        "title": "/blob/1.2.0/README.md",
+        "path": "/lufox-digital/dhl-sdk-api-bcs/blob/master/CHANGELOG.md",
+        "title": "/blob/master/CHANGELOG.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-sdk-api-bcs/blob/2.2.1/CHANGELOG.md",
-        "title": "/blob/2.2.1/CHANGELOG.md",
+        "path": "/lufox-digital/dhl-sdk-api-bcs/issues/16",
+        "title": "/issues/16",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-sdk-api-bcs/blob/master/README.md",
-        "title": "/blob/master/README.md",
+        "path": "/lufox-digital/dhl-sdk-api-bcs/issues/6",
+        "title": "/issues/6",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-sdk-api-bcs/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/dhl-sdk-api-bcs/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -105,7 +105,7 @@
     "name": "2.2.1",
     "tag_name": "2.2.1",
     "published_at": "2025-09-02T10:51:02Z",
-    "url": "https://github.com/netresearch/dhl-sdk-api-bcs/releases/tag/2.2.1"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-bcs/releases/tag/2.2.1"
   },
   "top_contributors": [
     {
@@ -146,16 +146,16 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-bcs",
-    "total": 331195,
-    "monthly": 330,
-    "daily": 15,
+    "total": 331379,
+    "monthly": 323,
+    "daily": 4,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-sdk-api-bcs/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-sdk-api-bcs/network/dependents"
   },
   "estimated_downstream_reach": 53,
   "blast_radius": 53,

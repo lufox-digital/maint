@@ -1,8 +1,8 @@
 {
   "name": "netresearch-branding-skill",
-  "full_name": "netresearch/netresearch-branding-skill",
-  "url": "https://github.com/netresearch/netresearch-branding-skill",
-  "description": "Agent Skill for implementing Netresearch brand guidelines - colors, typography, components | Claude Code compatible",
+  "full_name": "lufox-digital/netresearch-branding-skill",
+  "url": "https://github.com/lufox-digital/netresearch-branding-skill",
+  "description": "ARCHIVED 2026-12-09: Netresearch brand retired. Use lufox-branding (git.lufox.de/coding-ai/lufox-branding-skill) instead.",
   "language": "JavaScript",
   "category": "skill",
   "license": "NOASSERTION",
@@ -20,24 +20,24 @@
   "homepage": "https://netresearch.github.io/netresearch-branding-skill/",
   "default_branch": "main",
   "created_at": "2025-10-18T10:33:28Z",
-  "pushed_at": "2026-12-04T00:08:05Z",
-  "updated_at": "2026-11-23T15:30:34Z",
+  "pushed_at": "2026-12-09T08:41:43Z",
+  "updated_at": "2026-12-09T13:27:17Z",
   "composer_name": null,
   "lifetime": {
     "stars": 5,
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 5,
-    "commits": 563,
+    "open_issues_plus_prs": 3,
+    "commits": 578,
     "issues_open": 1,
     "issues_closed": 5,
-    "prs_open": 4,
-    "prs_merged": 168,
+    "prs_open": 2,
+    "prs_merged": 175,
     "prs_closed_unmerged": 4,
     "issues_total": 6,
-    "releases": 45,
-    "release_downloads": 346,
+    "releases": 46,
+    "release_downloads": 761,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -46,109 +46,97 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 75,
+    "commits": 21,
     "issues_opened": 0,
-    "prs_opened": 36,
-    "prs_merged": 34,
-    "releases": 5,
+    "prs_opened": 11,
+    "prs_merged": 11,
+    "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2703,
-    "clones_unique": 272,
-    "views_total": 33,
-    "views_unique": 27,
+    "clones_total": 516,
+    "clones_unique": 91,
+    "views_total": 15,
+    "views_unique": 14,
     "top_referrers": [
       {
-        "referrer": "Google",
-        "count": 5,
-        "uniques": 5
+        "referrer": "Baidu",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "referrer": "github.com",
-        "count": 4,
-        "uniques": 4
+        "referrer": "Google",
+        "count": 3,
+        "uniques": 3
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/netresearch-branding-skill",
+        "path": "/lufox-digital/netresearch-branding-skill",
         "title": "Overview",
-        "count": 12,
-        "uniques": 11
+        "count": 5,
+        "uniques": 5
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/co-branding.md",
-        "title": "/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/co-branding.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/netresearch-branding-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/colors.md",
+        "path": "/lufox-digital/netresearch-branding-skill/issues",
+        "title": "/issues",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/netresearch-branding-skill/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/colors.md",
         "title": "/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/colors.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/typo3-docs-branding.md",
-        "title": "/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/typo3-docs-branding.md",
+        "path": "/lufox-digital/netresearch-branding-skill/blob/HEAD/skills/netresearch-branding/references/typo3-docs-branding.md",
+        "title": "/blob/HEAD/skills/netresearch-branding/references/typo3-docs-branding.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/README.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/README.md",
+        "path": "/lufox-digital/netresearch-branding-skill/blob/c18fb9fbfb7803f13420abf99865213bba2c0fc3/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/c18fb9fbfb7803f13420abf99865213bba2c0fc3/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/SKILL.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/SKILL.md",
+        "path": "/lufox-digital/netresearch-branding-skill/blob/main/.yamllint.yml",
+        "title": "/blob/main/.yamllint.yml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/co-branding.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/co-branding.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/colors.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/colors.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/no-editorializing.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/no-editorializing.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/netresearch-branding-skill/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/typo3-docs-branding.md",
-        "title": "/blob/cc109df1ab424afb51c66d5555c09d4990084a06/skills/netresearch-branding/references/typo3-docs-branding.md",
+        "path": "/lufox-digital/netresearch-branding-skill/blob/main/skills/netresearch-branding/references/logo.md",
+        "title": "/blob/main/skills/netresearch-branding/references/logo.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v3.2.3",
-    "tag_name": "v3.2.3",
-    "published_at": "2026-11-20T16:02:37Z",
-    "url": "https://github.com/netresearch/netresearch-branding-skill/releases/tag/v3.2.3"
+    "name": "v3.2.4",
+    "tag_name": "v3.2.4",
+    "published_at": "2026-12-06T15:26:21Z",
+    "url": "https://github.com/lufox-digital/netresearch-branding-skill/releases/tag/v3.2.4"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 411,
+      "contributions": 418,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 74,
+      "contributions": 82,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -172,9 +160,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/netresearch-branding-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/netresearch-branding-skill/network/dependents"
   },
-  "estimated_downstream_reach": 179,
-  "blast_radius": 179,
-  "archived": false
+  "estimated_downstream_reach": 186,
+  "blast_radius": 186,
+  "archived": true
 }

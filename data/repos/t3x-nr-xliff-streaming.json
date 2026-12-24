@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-xliff-streaming",
-  "full_name": "netresearch/t3x-nr-xliff-streaming",
-  "url": "https://github.com/netresearch/t3x-nr-xliff-streaming",
+  "full_name": "lufox-digital/t3x-nr-xliff-streaming",
+  "url": "https://github.com/lufox-digital/t3x-nr-xliff-streaming",
   "description": "XLIFF Streaming Parser for TYPO3 - Reads XLIFF 1.0, 1.2 and 2.0 with XMLReader one translation unit at a time instead of building a SimpleXML tree of the whole document.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -19,7 +19,7 @@
   "homepage": "https://docs.typo3.org/p/netresearch/nr-xliff-streaming/main/en-us/",
   "default_branch": "main",
   "created_at": "2025-11-12T23:39:36Z",
-  "pushed_at": "2026-12-03T23:46:24Z",
+  "pushed_at": "2026-12-24T10:01:33Z",
   "updated_at": "2026-11-12T09:58:06Z",
   "composer_name": "netresearch/nr-xliff-streaming",
   "lifetime": {
@@ -28,11 +28,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 176,
+    "commits": 192,
     "issues_open": 1,
     "issues_closed": 4,
     "prs_open": 1,
-    "prs_merged": 56,
+    "prs_merged": 64,
     "prs_closed_unmerged": 12,
     "issues_total": 5,
     "releases": 0,
@@ -45,26 +45,26 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 20,
+    "commits": 22,
     "issues_opened": 0,
-    "prs_opened": 10,
-    "prs_merged": 9,
+    "prs_opened": 12,
+    "prs_merged": 11,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 960,
-    "clones_unique": 90,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 459,
+    "clones_unique": 46,
+    "views_total": 6,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-xliff-streaming",
+        "path": "/lufox-digital/t3x-nr-xliff-streaming",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 6,
+        "uniques": 1
       }
     ]
   },
@@ -72,17 +72,17 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 161,
+      "contributions": 173,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 6,
+      "contributions": 9,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 4,
+      "contributions": 5,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -101,9 +101,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-xliff-streaming/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-xliff-streaming/network/dependents"
   },
-  "estimated_downstream_reach": 61,
-  "blast_radius": 61,
+  "estimated_downstream_reach": 69,
+  "blast_radius": 69,
   "archived": false
 }

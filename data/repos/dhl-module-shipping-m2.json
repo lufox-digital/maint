@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-shipping-m2",
-  "full_name": "netresearch/dhl-module-shipping-m2",
-  "url": "https://github.com/netresearch/dhl-module-shipping-m2",
+  "full_name": "lufox-digital/dhl-module-shipping-m2",
+  "url": "https://github.com/lufox-digital/dhl-module-shipping-m2",
   "description": "This extension is in legacy status since 04/2020 and will run out of maintenance and support after a short transition period. You can find the official replacement extension here https://github.com/netresearch/dhl-shipping-m2. It includes the latest and greatest possible range of functions that DHL is currently offering.",
   "language": "PHP",
   "category": "commerce",
@@ -10,26 +10,26 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2017-03-29T10:19:14Z",
-  "pushed_at": "2026-05-21T10:15:52Z",
-  "updated_at": "2026-05-21T10:15:59Z",
+  "pushed_at": "2026-12-08T14:14:18Z",
+  "updated_at": "2026-12-08T14:14:20Z",
   "composer_name": "dhl/module-shipping-m2",
   "lifetime": {
     "stars": 32,
     "forks": 19,
     "watchers": 21,
     "network": 19,
-    "open_issues_plus_prs": 5,
+    "open_issues_plus_prs": 1,
     "commits": 573,
     "issues_open": 1,
     "issues_closed": 73,
-    "prs_open": 4,
+    "prs_open": 0,
     "prs_merged": 3,
-    "prs_closed_unmerged": 8,
+    "prs_closed_unmerged": 12,
     "issues_total": 74,
     "releases": 11,
-    "release_downloads": 14548,
-    "contributors": 11,
-    "external_contributors": 7,
+    "release_downloads": 14554,
+    "contributors": 10,
+    "external_contributors": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
@@ -45,75 +45,80 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 20,
-    "clones_unique": 16,
-    "views_total": 24,
-    "views_unique": 21,
+    "clones_total": 43,
+    "clones_unique": 37,
+    "views_total": 31,
+    "views_unique": 28,
     "top_referrers": [
       {
-        "referrer": "github.com",
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "dhl.com",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-shipping-m2",
+        "path": "/lufox-digital/dhl-module-shipping-m2",
         "title": "Overview",
-        "count": 5,
-        "uniques": 3
+        "count": 12,
+        "uniques": 10
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/20",
-        "title": "/issues/20",
+        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/README.md",
+        "title": "/blob/master/README.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/50",
-        "title": "/issues/50",
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/45",
+        "title": "/issues/45",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/blob/master/CHANGELOG.md",
-        "title": "/blob/master/CHANGELOG.md",
+        "path": "/lufox-digital/dhl-module-shipping-m2/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Model/Shipping/Carrier.php",
+        "title": "/blob/master/Model/Shipping/Carrier.php",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/blob/master/Webservice/BcsDataMapper.php",
-        "title": "/blob/master/Webservice/BcsDataMapper.php",
+        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Webservice/Client/BcsSoapClient.php",
+        "title": "/blob/master/Webservice/Client/BcsSoapClient.php",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/issues",
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues",
         "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/17",
-        "title": "/issues/17",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/2",
-        "title": "/issues/2",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/27",
-        "title": "/issues/27",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-shipping-m2/issues/29",
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/29",
         "title": "/issues/29",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/31",
+        "title": "/issues/31",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/34",
+        "title": "/issues/34",
         "count": 1,
         "uniques": 1
       }
@@ -123,7 +128,7 @@
     "name": "0.11.1",
     "tag_name": "0.11.1",
     "published_at": "2020-04-02T09:06:37Z",
-    "url": "https://github.com/netresearch/dhl-module-shipping-m2/releases/tag/0.11.1"
+    "url": "https://github.com/lufox-digital/dhl-module-shipping-m2/releases/tag/0.11.1"
   },
   "top_contributors": [
     {
@@ -145,11 +150,6 @@
       "login": "AndreasMueller75",
       "contributions": 84,
       "url": "https://github.com/AndreasMueller75"
-    },
-    {
-      "login": "ngolatka",
-      "contributions": 20,
-      "url": "https://github.com/ngolatka"
     },
     {
       "login": "magicsunday",
@@ -175,6 +175,11 @@
       "login": "gewaechshaus",
       "contributions": 1,
       "url": "https://github.com/gewaechshaus"
+    },
+    {
+      "login": "tuunit",
+      "contributions": 1,
+      "url": "https://github.com/tuunit"
     }
   ],
   "packagist": null,
@@ -182,9 +187,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-shipping-m2/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-shipping-m2/network/dependents"
   },
-  "estimated_downstream_reach": 136,
-  "blast_radius": 136,
+  "estimated_downstream_reach": 133,
+  "blast_radius": 133,
   "archived": true
 }

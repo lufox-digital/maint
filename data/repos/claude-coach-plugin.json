@@ -1,7 +1,7 @@
 {
   "name": "claude-coach-plugin",
-  "full_name": "netresearch/claude-coach-plugin",
-  "url": "https://github.com/netresearch/claude-coach-plugin",
+  "full_name": "lufox-digital/claude-coach-plugin",
+  "url": "https://github.com/lufox-digital/claude-coach-plugin",
   "description": "Agent Skill: Self-improving learning system - detects friction, proposes improvements | Claude Code compatible",
   "language": "Python",
   "category": "tool",
@@ -37,7 +37,7 @@
     "prs_closed_unmerged": 1,
     "issues_total": 2,
     "releases": 15,
-    "release_downloads": 52,
+    "release_downloads": 60,
     "contributors": 3,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -55,60 +55,45 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 96,
-    "clones_unique": 45,
-    "views_total": 24,
-    "views_unique": 20,
+    "clones_total": 110,
+    "clones_unique": 58,
+    "views_total": 11,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 8,
-        "uniques": 7
-      },
-      {
-        "referrer": "Bing",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "Yahoo",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/claude-coach-plugin",
+        "path": "/lufox-digital/claude-coach-plugin",
         "title": "Overview",
-        "count": 14,
-        "uniques": 12
-      },
-      {
-        "path": "/netresearch/claude-coach-plugin/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 4,
+        "count": 5,
         "uniques": 4
       },
       {
-        "path": "/netresearch/claude-coach-plugin/blob/main/skills/coach/SKILL.md",
-        "title": "/blob/main/skills/coach/SKILL.md",
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 3,
-        "uniques": 2
+        "uniques": 3
       },
       {
-        "path": "/netresearch/claude-coach-plugin/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
       },
       {
-        "path": "/netresearch/claude-coach-plugin/tree/main",
-        "title": "/tree/main",
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/commands/retro.md",
+        "title": "/blob/main/commands/retro.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/skills/coach/SKILL.md",
+        "title": "/blob/main/skills/coach/SKILL.md",
         "count": 1,
         "uniques": 1
       }
@@ -118,7 +103,7 @@
     "name": "v2.6.0",
     "tag_name": "v2.6.0",
     "published_at": "2026-08-13T16:06:23Z",
-    "url": "https://github.com/netresearch/claude-coach-plugin/releases/tag/v2.6.0"
+    "url": "https://github.com/lufox-digital/claude-coach-plugin/releases/tag/v2.6.0"
   },
   "top_contributors": [
     {
@@ -142,7 +127,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/claude-coach-plugin/network/dependents"
+    "url": "https://github.com/lufox-digital/claude-coach-plugin/network/dependents"
   },
   "estimated_downstream_reach": 36,
   "blast_radius": 36,

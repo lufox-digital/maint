@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-llm-compat",
-  "full_name": "netresearch/t3x-nr-llm-compat",
-  "url": "https://github.com/netresearch/t3x-nr-llm-compat",
+  "full_name": "lufox-digital/t3x-nr-llm-compat",
+  "url": "https://github.com/lufox-digital/t3x-nr-llm-compat",
   "description": "LLM Compatibility Layer for TYPO3 - Routes the LLM provider calls of third-party AI extensions through nr-llm at runtime, so its provider management, budgets and telemetry apply without modifying them.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-08-18T16:10:14Z",
-  "pushed_at": "2026-12-03T23:53:43Z",
+  "pushed_at": "2026-12-24T03:35:30Z",
   "updated_at": "2026-11-12T11:50:34Z",
   "composer_name": "netresearch/nr-llm-compat",
   "lifetime": {
@@ -19,90 +19,96 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 266,
+    "commits": 291,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 1,
-    "prs_merged": 97,
-    "prs_closed_unmerged": 7,
+    "prs_merged": 107,
+    "prs_closed_unmerged": 8,
     "issues_total": 4,
-    "releases": 28,
-    "release_downloads": 347,
+    "releases": 29,
+    "release_downloads": 637,
     "contributors": 2,
     "external_contributors": 0,
-    "packagist_downloads": 3038,
+    "packagist_downloads": 3467,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 102,
-    "issues_opened": 1,
-    "prs_opened": 41,
-    "prs_merged": 39,
-    "releases": 13,
-    "packagist_downloads": 1032,
+    "commits": 59,
+    "issues_opened": 0,
+    "prs_opened": 23,
+    "prs_merged": 21,
+    "releases": 3,
+    "packagist_downloads": 574,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4101,
-    "clones_unique": 258,
+    "clones_total": 1817,
+    "clones_unique": 119,
     "views_total": 3,
     "views_unique": 3,
-    "top_referrers": [],
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-llm-compat",
+        "path": "/lufox-digital/t3x-nr-llm-compat",
         "title": "Overview",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-llm-compat/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/t3x-nr-llm-compat/pull/115",
+        "title": "/pull/115",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-llm-compat/pull/107",
-        "title": "/pull/107",
+        "path": "/lufox-digital/t3x-nr-llm-compat/pull/115/changes",
+        "title": "/pull/115/changes",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v0.5.12",
-    "tag_name": "v0.5.12",
-    "published_at": "2026-11-28T01:49:09Z",
-    "url": "https://github.com/netresearch/t3x-nr-llm-compat/releases/tag/v0.5.12"
+    "name": "v0.5.13",
+    "tag_name": "v0.5.13",
+    "published_at": "2026-12-11T05:08:33Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/releases/tag/v0.5.13"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 256,
+      "contributions": 279,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 10,
+      "contributions": 12,
       "url": "https://github.com/apps/renovate"
     }
   ],
   "packagist": {
     "name": "netresearch/nr-llm-compat",
-    "total": 3038,
-    "monthly": 1032,
-    "daily": 19,
+    "total": 3467,
+    "monthly": 574,
+    "daily": 5,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-llm-compat/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/network/dependents"
   },
-  "estimated_downstream_reach": 101,
-  "blast_radius": 101,
+  "estimated_downstream_reach": 111,
+  "blast_radius": 111,
   "archived": false
 }

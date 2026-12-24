@@ -1,7 +1,7 @@
 {
   "name": "dhl-module-versenden-m1",
-  "full_name": "netresearch/dhl-module-versenden-m1",
-  "url": "https://github.com/netresearch/dhl-module-versenden-m1",
+  "full_name": "lufox-digital/dhl-module-versenden-m1",
+  "url": "https://github.com/lufox-digital/dhl-module-versenden-m1",
   "description": "DHL business customer shipping extension for Magento",
   "language": "PHP",
   "category": "commerce",
@@ -36,9 +36,9 @@
     "issues_total": 14,
     "releases": 19,
     "release_downloads": 14342,
-    "contributors": 6,
-    "external_contributors": 5,
-    "packagist_downloads": 31,
+    "contributors": 5,
+    "external_contributors": 4,
+    "packagist_downloads": 35,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,19 +49,19 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 0,
+    "packagist_downloads": 4,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 18,
-    "clones_unique": 16,
-    "views_total": 21,
-    "views_unique": 18,
+    "clones_total": 37,
+    "clones_unique": 32,
+    "views_total": 36,
+    "views_unique": 21,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "github.com",
@@ -71,62 +71,62 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/dhl-module-versenden-m1",
-        "title": "Overview",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/doc/src/EndKundenDoku.rst",
-        "title": "/blob/main/doc/src/EndKundenDoku.rst",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/CHANGELOG.md",
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1",
+        "title": "Overview",
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/doc/src/EndUserDoc.rst",
+        "title": "/blob/main/doc/src/EndUserDoc.rst",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/issues",
+        "title": "/issues",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-versenden-m1/activity",
-        "title": "/activity",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/readme.md",
+        "title": "/blob/main/readme.md",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/dhl-module-versenden-m1/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/doc/src/EndUserDoc.rst",
-        "title": "/blob/main/doc/src/EndUserDoc.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/modman",
-        "title": "/blob/main/modman",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-versenden-m1/blob/main/phpunit.xml",
-        "title": "/blob/main/phpunit.xml",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-module-versenden-m1/commit/2e41c7a510b8da9b3dec4aa0a37ecc61e0b75d4b",
+        "path": "/lufox-digital/dhl-module-versenden-m1/commit/2e41c7a510b8da9b3dec4aa0a37ecc61e0b75d4b",
         "title": "/commit/2e41c7a510b8da9b3dec4aa0a37ecc61e0b75d4b",
-        "count": 1,
+        "count": 2,
         "uniques": 1
       },
       {
-        "path": "/netresearch/dhl-module-versenden-m1/commit/8d1a1f3f17f487bec82574faee372286b830222f",
-        "title": "/commit/8d1a1f3f17f487bec82574faee372286b830222f",
+        "path": "/lufox-digital/dhl-module-versenden-m1/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/activity",
+        "title": "/activity",
         "count": 1,
         "uniques": 1
       }
@@ -136,7 +136,7 @@
     "name": "2.2.1",
     "tag_name": "2.2.1",
     "published_at": "2026-11-03T13:10:52Z",
-    "url": "https://github.com/netresearch/dhl-module-versenden-m1/releases/tag/2.2.1"
+    "url": "https://github.com/lufox-digital/dhl-module-versenden-m1/releases/tag/2.2.1"
   },
   "top_contributors": [
     {
@@ -155,11 +155,6 @@
       "url": "https://github.com/AndreasMueller75"
     },
     {
-      "login": "ngolatka",
-      "contributions": 39,
-      "url": "https://github.com/ngolatka"
-    },
-    {
       "login": "powli",
       "contributions": 28,
       "url": "https://github.com/powli"
@@ -172,18 +167,18 @@
   ],
   "packagist": {
     "name": "dhl/module-versenden-m1",
-    "total": 31,
-    "monthly": 0,
-    "daily": 0,
+    "total": 35,
+    "monthly": 4,
+    "daily": 1,
     "url": "https://packagist.org/packages/dhl/module-versenden-m1"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/dhl-module-versenden-m1/network/dependents"
+    "url": "https://github.com/lufox-digital/dhl-module-versenden-m1/network/dependents"
   },
-  "estimated_downstream_reach": 38,
-  "blast_radius": 38,
+  "estimated_downstream_reach": 35,
+  "blast_radius": 35,
   "archived": false
 }

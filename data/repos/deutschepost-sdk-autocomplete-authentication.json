@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-sdk-autocomplete-authentication",
-  "full_name": "netresearch/deutschepost-sdk-autocomplete-authentication",
-  "url": "https://github.com/netresearch/deutschepost-sdk-autocomplete-authentication",
+  "full_name": "lufox-digital/deutschepost-sdk-autocomplete-authentication",
+  "url": "https://github.com/lufox-digital/deutschepost-sdk-autocomplete-authentication",
   "description": "SDK to generate API tokens for DATAFACTORY Autocomplete web service access. ",
   "language": "PHP",
   "category": "commerce",
@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 285468,
+    "packagist_downloads": 289050,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,25 +49,61 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 5068,
+    "packagist_downloads": 5175,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9,
-    "clones_unique": 8,
-    "views_total": 3,
-    "views_unique": 3,
-    "top_referrers": [],
+    "clones_total": 37,
+    "clones_unique": 32,
+    "views_total": 11,
+    "views_unique": 6,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/deutschepost-sdk-autocomplete-authentication/blob/main/README.md",
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/README.md",
         "title": "/blob/main/README.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication",
+        "title": "Overview",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/deutschepost-sdk-autocomplete-authentication",
-        "title": "Overview",
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Api/AuthenticationServiceInterface.php",
+        "title": "/blob/main/src/Api/AuthenticationServiceInterface.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Http/HttpServiceFactory.php",
+        "title": "/blob/main/src/Http/HttpServiceFactory.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Service/AuthenticationService.php",
+        "title": "/blob/main/src/Service/AuthenticationService.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/tree/main/src",
+        "title": "/tree/main/src",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/tree/main/src/Service",
+        "title": "/tree/main/src/Service",
         "count": 1,
         "uniques": 1
       }
@@ -77,7 +113,7 @@
     "name": "1.4.0",
     "tag_name": "1.4.0",
     "published_at": "2025-06-13T10:43:31Z",
-    "url": "https://github.com/netresearch/deutschepost-sdk-autocomplete-authentication/releases/tag/1.4.0"
+    "url": "https://github.com/lufox-digital/deutschepost-sdk-autocomplete-authentication/releases/tag/1.4.0"
   },
   "top_contributors": [
     {
@@ -108,16 +144,16 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-autocomplete-authentication",
-    "total": 285468,
-    "monthly": 5068,
-    "daily": 150,
+    "total": 289050,
+    "monthly": 5175,
+    "daily": 119,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-autocomplete-authentication"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-sdk-autocomplete-authentication/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-sdk-autocomplete-authentication/network/dependents"
   },
   "estimated_downstream_reach": 11,
   "blast_radius": 11,

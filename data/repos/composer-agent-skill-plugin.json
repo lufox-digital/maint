@@ -1,7 +1,7 @@
 {
   "name": "composer-agent-skill-plugin",
-  "full_name": "netresearch/composer-agent-skill-plugin",
-  "url": "https://github.com/netresearch/composer-agent-skill-plugin",
+  "full_name": "lufox-digital/composer-agent-skill-plugin",
+  "url": "https://github.com/lufox-digital/composer-agent-skill-plugin",
   "description": "Composer plugin enabling universal Agent Skill distribution and management for PHP projects",
   "language": "PHP",
   "category": "tool",
@@ -19,85 +19,115 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-25T08:00:19Z",
-  "pushed_at": "2026-12-03T23:45:17Z",
-  "updated_at": "2026-11-09T22:37:40Z",
+  "pushed_at": "2026-12-22T00:06:41Z",
+  "updated_at": "2026-12-11T15:06:29Z",
   "composer_name": "netresearch/composer-agent-skill-plugin",
   "lifetime": {
-    "stars": 11,
+    "stars": 12,
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 249,
+    "open_issues_plus_prs": 1,
+    "commits": 258,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 89,
+    "prs_open": 0,
+    "prs_merged": 93,
     "prs_closed_unmerged": 14,
     "issues_total": 3,
     "releases": 9,
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 34074,
+    "packagist_downloads": 41222,
     "ghcr_downloads": 0,
-    "dependents_repos": 48,
+    "dependents_repos": 50,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 4,
+    "commits": 9,
     "issues_opened": 0,
-    "prs_opened": 3,
-    "prs_merged": 2,
+    "prs_opened": 4,
+    "prs_merged": 4,
     "releases": 0,
-    "packagist_downloads": 7278,
+    "packagist_downloads": 9486,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 698,
-    "clones_unique": 96,
-    "views_total": 17,
-    "views_unique": 14,
+    "clones_total": 473,
+    "clones_unique": 107,
+    "views_total": 22,
+    "views_unique": 16,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 7,
-        "uniques": 6
+        "uniques": 7
       },
       {
-        "referrer": "github.com",
-        "count": 5,
-        "uniques": 3
+        "referrer": "Bing",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/composer-agent-skill-plugin",
+        "path": "/lufox-digital/composer-agent-skill-plugin",
         "title": "Overview",
-        "count": 13,
+        "count": 10,
         "uniques": 10
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/main/CHANGELOG.md",
+        "path": "/lufox-digital/composer-agent-skill-plugin/tree/main/src",
+        "title": "/tree/main/src",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/bd1de271965f08ca55ab397a322a31bb9888e093/examples/database-analyzer-skill/SKILL.md",
+        "title": "/blob/bd1de271965f08ca55ab397a322a31bb9888e093/examples/database-analyzer-skill/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/main/phpstan.neon",
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/docs/adr/002-trust-prompt-allow-plugins.md",
+        "title": "/blob/main/docs/adr/002-trust-prompt-allow-plugins.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/examples/database-analyzer-skill/SKILL.md",
+        "title": "/blob/main/examples/database-analyzer-skill/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/phpstan.neon",
         "title": "/blob/main/phpstan.neon",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/src/Commands/CommandContextTrait.php",
+        "title": "/blob/main/src/Commands/CommandContextTrait.php",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/tree/main/tests",
-        "title": "/tree/main/tests",
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/tests/Fixtures/direct-skills/dup-b/SKILL.md",
+        "title": "/blob/main/tests/Fixtures/direct-skills/dup-b/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/tests/Fixtures/library-with-skill/SKILL.md",
+        "title": "/blob/main/tests/Fixtures/library-with-skill/SKILL.md",
         "count": 1,
         "uniques": 1
       }
@@ -107,17 +137,17 @@
     "name": "v2.1.1",
     "tag_name": "v2.1.1",
     "published_at": "2026-06-09T09:39:29Z",
-    "url": "https://github.com/netresearch/composer-agent-skill-plugin/releases/tag/v2.1.1"
+    "url": "https://github.com/lufox-digital/composer-agent-skill-plugin/releases/tag/v2.1.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 118,
+      "contributions": 123,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 61,
+      "contributions": 65,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -143,18 +173,18 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 34074,
-    "monthly": 7278,
-    "daily": 700,
+    "total": 41222,
+    "monthly": 9486,
+    "daily": 329,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,
   "dependents": {
-    "repositories": 48,
+    "repositories": 50,
     "packages": 0,
-    "url": "https://github.com/netresearch/composer-agent-skill-plugin/network/dependents"
+    "url": "https://github.com/lufox-digital/composer-agent-skill-plugin/network/dependents"
   },
-  "estimated_downstream_reach": 190,
-  "blast_radius": 190,
+  "estimated_downstream_reach": 198,
+  "blast_radius": 198,
   "archived": false
 }

@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr_dam_falmigration",
-  "full_name": "netresearch/t3x-nr_dam_falmigration",
-  "url": "https://github.com/netresearch/t3x-nr_dam_falmigration",
+  "full_name": "lufox-digital/t3x-nr_dam_falmigration",
+  "url": "https://github.com/lufox-digital/t3x-nr_dam_falmigration",
   "description": "TYPO3 DAM to FAL migration extension",
   "language": "PHP",
   "category": "typo3-extension",
@@ -48,17 +48,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2,
-    "clones_unique": 2,
-    "views_total": 1,
-    "views_unique": 1,
+    "clones_total": 16,
+    "clones_unique": 11,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr_dam_falmigration",
+        "path": "/lufox-digital/t3x-nr_dam_falmigration",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -90,7 +90,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr_dam_falmigration/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr_dam_falmigration/network/dependents"
   },
   "estimated_downstream_reach": 12,
   "blast_radius": 12,

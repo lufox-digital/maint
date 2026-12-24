@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-repurpose",
-  "full_name": "netresearch/t3x-nr-repurpose",
-  "url": "https://github.com/netresearch/t3x-nr-repurpose",
+  "full_name": "lufox-digital/t3x-nr-repurpose",
+  "url": "https://github.com/lufox-digital/t3x-nr-repurpose",
   "description": "Content Repurpose for TYPO3 - Turn a webpage or PDF into a podcast, a diagram, an Instagram story, documents and ready-to-use texts.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-06-08T21:31:58Z",
-  "pushed_at": "2026-12-03T23:46:20Z",
+  "pushed_at": "2026-12-24T07:26:50Z",
   "updated_at": "2026-11-12T11:28:11Z",
   "composer_name": "netresearch/nr-repurpose",
   "lifetime": {
@@ -19,102 +19,84 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 989,
+    "commits": 1039,
     "issues_open": 1,
     "issues_closed": 15,
     "prs_open": 2,
-    "prs_merged": 235,
+    "prs_merged": 253,
     "prs_closed_unmerged": 8,
     "issues_total": 16,
-    "releases": 57,
-    "release_downloads": 611,
+    "releases": 58,
+    "release_downloads": 1191,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 4397,
+    "packagist_downloads": 4987,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 146,
-    "issues_opened": 4,
-    "prs_opened": 53,
-    "prs_merged": 52,
-    "releases": 15,
-    "packagist_downloads": 1321,
+    "commits": 101,
+    "issues_opened": 3,
+    "prs_opened": 36,
+    "prs_merged": 36,
+    "releases": 4,
+    "packagist_downloads": 875,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5579,
-    "clones_unique": 359,
-    "views_total": 8,
-    "views_unique": 3,
+    "clones_total": 1256,
+    "clones_unique": 137,
+    "views_total": 6,
+    "views_unique": 4,
     "top_referrers": [
       {
-        "referrer": "extensions.typo3.org",
+        "referrer": "Google",
         "count": 3,
-        "uniques": 1
+        "uniques": 2
       },
       {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
+        "referrer": "extensions.typo3.org",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-repurpose",
+        "path": "/lufox-digital/t3x-nr-repurpose/releases",
+        "title": "/releases",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-repurpose",
         "title": "Overview",
         "count": 2,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-repurpose/blob/main/Classes/AGENTS.md",
-        "title": "/blob/main/Classes/AGENTS.md",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-repurpose/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-repurpose/blob/main/Classes/CLAUDE.md",
-        "title": "/blob/main/Classes/CLAUDE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-repurpose/graphs/commit-activity",
-        "title": "/graphs/commit-activity",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-repurpose/tree/main/Classes",
-        "title": "/tree/main/Classes",
+        "path": "/lufox-digital/t3x-nr-repurpose/pull/274",
+        "title": "/pull/274",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v0.17.1",
-    "tag_name": "v0.17.1",
-    "published_at": "2026-12-01T11:14:52Z",
-    "url": "https://github.com/netresearch/t3x-nr-repurpose/releases/tag/v0.17.1"
+    "name": "v0.18.0",
+    "tag_name": "v0.18.0",
+    "published_at": "2026-12-10T07:10:07Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-repurpose/releases/tag/v0.18.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 933,
+      "contributions": 973,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 32,
+      "contributions": 39,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -124,24 +106,24 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 8,
+      "contributions": 11,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
   "packagist": {
     "name": "netresearch/nr-repurpose",
-    "total": 4397,
-    "monthly": 1321,
-    "daily": 23,
+    "total": 4987,
+    "monthly": 875,
+    "daily": 5,
     "url": "https://packagist.org/packages/netresearch/nr-repurpose"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-repurpose/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-repurpose/network/dependents"
   },
-  "estimated_downstream_reach": 251,
-  "blast_radius": 251,
+  "estimated_downstream_reach": 269,
+  "blast_radius": 269,
   "archived": false
 }

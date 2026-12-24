@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-module-core",
-  "full_name": "netresearch/deutschepost-module-core",
-  "url": "https://github.com/netresearch/deutschepost-module-core",
+  "full_name": "lufox-digital/deutschepost-module-core",
+  "url": "https://github.com/lufox-digital/deutschepost-module-core",
   "description": "",
   "language": "PHP",
   "category": "commerce",
@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 4,
-    "packagist_downloads": 253446,
+    "packagist_downloads": 256732,
     "ghcr_downloads": 0,
     "dependents_repos": 4,
     "dependents_packages": 0
@@ -43,22 +43,29 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4373,
+    "packagist_downloads": 4641,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 13,
-    "clones_unique": 12,
-    "views_total": 0,
-    "views_unique": 0,
+    "clones_total": 38,
+    "clones_unique": 29,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
-    "top_paths": []
+    "top_paths": [
+      {
+        "path": "/lufox-digital/deutschepost-module-core",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      }
+    ]
   },
   "latest_release": {
     "name": "1.5.0",
     "tag_name": "1.5.0",
     "published_at": "2026-06-03T09:32:03Z",
-    "url": "https://github.com/netresearch/deutschepost-module-core/releases/tag/1.5.0"
+    "url": "https://github.com/lufox-digital/deutschepost-module-core/releases/tag/1.5.0"
   },
   "top_contributors": [
     {
@@ -89,16 +96,16 @@
   ],
   "packagist": {
     "name": "deutschepost/module-core",
-    "total": 253446,
-    "monthly": 4373,
-    "daily": 129,
+    "total": 256732,
+    "monthly": 4641,
+    "daily": 110,
     "url": "https://packagist.org/packages/deutschepost/module-core"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 4,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-module-core/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-module-core/network/dependents"
   },
   "estimated_downstream_reach": 22,
   "blast_radius": 22,

@@ -1,7 +1,7 @@
 {
   "name": "concourse-ci-skill",
-  "full_name": "netresearch/concourse-ci-skill",
-  "url": "https://github.com/netresearch/concourse-ci-skill",
+  "full_name": "lufox-digital/concourse-ci-skill",
+  "url": "https://github.com/lufox-digital/concourse-ci-skill",
   "description": "Agent Skill for Concourse CI pipeline development - writing, optimization, debugging | Claude Code compatible",
   "language": "Shell",
   "category": "skill",
@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-23T10:28:16Z",
-  "pushed_at": "2026-12-03T23:45:22Z",
+  "pushed_at": "2026-12-23T13:18:59Z",
   "updated_at": "2026-11-12T12:01:09Z",
   "composer_name": null,
   "lifetime": {
@@ -20,16 +20,16 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 316,
+    "open_issues_plus_prs": 1,
+    "commits": 387,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 118,
+    "prs_open": 0,
+    "prs_merged": 146,
     "prs_closed_unmerged": 2,
     "issues_total": 2,
-    "releases": 31,
-    "release_downloads": 284,
+    "releases": 34,
+    "release_downloads": 474,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -38,101 +38,119 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 45,
+    "commits": 81,
     "issues_opened": 0,
-    "prs_opened": 19,
-    "prs_merged": 19,
-    "releases": 2,
+    "prs_opened": 32,
+    "prs_merged": 32,
+    "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1543,
-    "clones_unique": 214,
-    "views_total": 12,
-    "views_unique": 12,
+    "clones_total": 4826,
+    "clones_unique": 336,
+    "views_total": 34,
+    "views_unique": 9,
     "top_referrers": [
       {
         "referrer": "Google",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "DuckDuckGo",
         "count": 1,
         "uniques": 1
       },
       {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "qwant.com",
+        "referrer": "chatgpt.com",
         "count": 1,
         "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/concourse-ci-skill",
+        "path": "/lufox-digital/concourse-ci-skill",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 8,
+        "uniques": 7
       },
       {
-        "path": "/netresearch/concourse-ci-skill/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/README.md",
-        "title": "/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/README.md",
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/SKILL.md",
+        "title": "/blob/main/skills/concourse-ci/SKILL.md",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/tree/main",
+        "title": "/tree/main",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/tree/main/skills/concourse-ci",
+        "title": "/tree/main/skills/concourse-ci",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/.envrc",
+        "title": "/blob/main/.envrc",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/concourse-ci-skill/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/best-practices.md",
-        "title": "/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/best-practices.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/concourse-ci-skill/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/pipeline-syntax.md",
-        "title": "/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/pipeline-syntax.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/concourse-ci-skill/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/resource-types-catalog.md",
-        "title": "/blob/e712119239866e8d6c131c36c6766601c7bb5bc9/skills/concourse-ci/references/resource-types-catalog.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/concourse-ci-skill/blob/main/AGENTS.md",
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/concourse-ci-skill/pull/121",
-        "title": "/pull/121",
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/docs/decisions/concourse-failure-evidence.md",
+        "title": "/blob/main/docs/decisions/concourse-failure-evidence.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/checkpoints.yaml",
+        "title": "/blob/main/skills/concourse-ci/checkpoints.yaml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/references/best-practices.md",
+        "title": "/blob/main/skills/concourse-ci/references/best-practices.md",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.11.8",
-    "tag_name": "v1.11.8",
-    "published_at": "2026-11-12T19:41:16Z",
-    "url": "https://github.com/netresearch/concourse-ci-skill/releases/tag/v1.11.8"
+    "name": "v1.11.11",
+    "tag_name": "v1.11.11",
+    "published_at": "2026-12-20T07:01:39Z",
+    "url": "https://github.com/lufox-digital/concourse-ci-skill/releases/tag/v1.11.11"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 228,
+      "contributions": 269,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 43,
+      "contributions": 61,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 20,
+      "contributions": 32,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -151,9 +169,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/concourse-ci-skill/network/dependents"
+    "url": "https://github.com/lufox-digital/concourse-ci-skill/network/dependents"
   },
-  "estimated_downstream_reach": 125,
-  "blast_radius": 125,
+  "estimated_downstream_reach": 153,
+  "blast_radius": 153,
   "archived": false
 }

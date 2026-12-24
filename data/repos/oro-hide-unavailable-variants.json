@@ -1,7 +1,7 @@
 {
   "name": "oro-hide-unavailable-variants",
-  "full_name": "netresearch/oro-hide-unavailable-variants",
-  "url": "https://github.com/netresearch/oro-hide-unavailable-variants",
+  "full_name": "lufox-digital/oro-hide-unavailable-variants",
+  "url": "https://github.com/lufox-digital/oro-hide-unavailable-variants",
   "description": "This OroCommerce bundle hides attribute combinations of configurable products in the storefront, if an applicable variant product does not exist.",
   "language": "PHP",
   "category": "commerce",
@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2023-05-26T11:43:07Z",
-  "pushed_at": "2026-12-03T23:45:53Z",
+  "pushed_at": "2026-12-11T21:02:41Z",
   "updated_at": "2026-10-19T12:33:02Z",
   "composer_name": "netresearch/oro-hide-unavailable-variants-bundle",
   "lifetime": {
@@ -23,13 +23,13 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 3,
-    "commits": 39,
-    "issues_open": 1,
+    "commits": 45,
+    "issues_open": 2,
     "issues_closed": 0,
-    "prs_open": 2,
-    "prs_merged": 10,
+    "prs_open": 1,
+    "prs_merged": 13,
     "prs_closed_unmerged": 4,
-    "issues_total": 1,
+    "issues_total": 2,
     "releases": 0,
     "release_downloads": 0,
     "contributors": 4,
@@ -40,47 +40,35 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 0,
-    "issues_opened": 0,
-    "prs_opened": 1,
-    "prs_merged": 0,
+    "commits": 6,
+    "issues_opened": 1,
+    "prs_opened": 3,
+    "prs_merged": 3,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 22,
-    "clones_unique": 16,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 106,
+    "clones_unique": 43,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/oro-hide-unavailable-variants",
-        "title": "Overview",
+        "path": "/lufox-digital/oro-hide-unavailable-variants/blob/master/README.md",
+        "title": "/blob/master/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/oro-hide-unavailable-variants/blob/master/CHANGELOG.md",
-        "title": "/blob/master/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/oro-hide-unavailable-variants/branches",
-        "title": "/branches",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/oro-hide-unavailable-variants/issues",
+        "path": "/lufox-digital/oro-hide-unavailable-variants/issues",
         "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/oro-hide-unavailable-variants/pulse",
+        "path": "/lufox-digital/oro-hide-unavailable-variants/pulse",
         "title": "/pulse",
         "count": 1,
         "uniques": 1
@@ -91,7 +79,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 21,
+      "contributions": 27,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -121,9 +109,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/oro-hide-unavailable-variants/network/dependents"
+    "url": "https://github.com/lufox-digital/oro-hide-unavailable-variants/network/dependents"
   },
-  "estimated_downstream_reach": 19,
-  "blast_radius": 19,
+  "estimated_downstream_reach": 23,
+  "blast_radius": 23,
   "archived": false
 }

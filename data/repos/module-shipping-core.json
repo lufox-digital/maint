@@ -1,7 +1,7 @@
 {
   "name": "module-shipping-core",
-  "full_name": "netresearch/module-shipping-core",
-  "url": "https://github.com/netresearch/module-shipping-core",
+  "full_name": "lufox-digital/module-shipping-core",
+  "url": "https://github.com/lufox-digital/module-shipping-core",
   "description": "The Netresearch shipping core package is the central component to offer generic functionality as required by all carriers. ",
   "language": "PHP",
   "category": "commerce",
@@ -16,71 +16,130 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2020-11-30T09:31:33Z",
-  "pushed_at": "2026-09-25T09:37:42Z",
-  "updated_at": "2026-09-25T09:37:44Z",
+  "pushed_at": "2026-12-16T11:12:52Z",
+  "updated_at": "2026-12-15T15:55:12Z",
   "composer_name": "netresearch/module-shipping-core",
   "lifetime": {
     "stars": 1,
-    "forks": 3,
-    "watchers": 8,
-    "network": 3,
-    "open_issues_plus_prs": 2,
-    "commits": 107,
+    "forks": 4,
+    "watchers": 7,
+    "network": 4,
+    "open_issues_plus_prs": 1,
+    "commits": 117,
     "issues_open": 1,
-    "issues_closed": 7,
-    "prs_open": 1,
+    "issues_closed": 8,
+    "prs_open": 0,
     "prs_merged": 1,
-    "prs_closed_unmerged": 5,
-    "issues_total": 8,
-    "releases": 25,
+    "prs_closed_unmerged": 7,
+    "issues_total": 9,
+    "releases": 27,
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 267031,
+    "packagist_downloads": 271973,
     "ghcr_downloads": 0,
     "dependents_repos": 18,
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 0,
-    "issues_opened": 0,
+    "commits": 10,
+    "issues_opened": 1,
     "prs_opened": 1,
     "prs_merged": 0,
-    "releases": 0,
-    "packagist_downloads": 6152,
+    "releases": 2,
+    "packagist_downloads": 6869,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 38,
-    "clones_unique": 28,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [],
+    "clones_total": 175,
+    "clones_unique": 74,
+    "views_total": 19,
+    "views_unique": 9,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "t.co",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
-        "path": "/netresearch/module-shipping-core",
+        "path": "/lufox-digital/module-shipping-core/pull/18",
+        "title": "/pull/18",
+        "count": 4,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core",
         "title": "Overview",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/issues/17",
+        "title": "/issues/17",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/5.2.0/CHANGELOG.md",
+        "title": "/blob/5.2.0/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/module-shipping-core/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
+        "path": "/lufox-digital/module-shipping-core/blob/5.2.0/Controller/Rma/Download.php",
+        "title": "/blob/5.2.0/Controller/Rma/Download.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/5.2.0/Controller/Rma/View.php",
+        "title": "/blob/5.2.0/Controller/Rma/View.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/main/composer.json",
+        "title": "/blob/main/composer.json",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/main/rector.php",
+        "title": "/blob/main/rector.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "5.0.1",
-    "tag_name": "5.0.1",
-    "published_at": "2026-09-25T09:38:49Z",
-    "url": "https://github.com/netresearch/module-shipping-core/releases/tag/5.0.1"
+    "name": "5.2.0",
+    "tag_name": "5.2.0",
+    "published_at": "2026-12-16T11:13:08Z",
+    "url": "https://github.com/lufox-digital/module-shipping-core/releases/tag/5.2.0"
   },
   "top_contributors": [
     {
       "login": "Sebastian80",
-      "contributions": 54,
+      "contributions": 57,
       "url": "https://github.com/Sebastian80"
     },
     {
@@ -96,18 +155,18 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-core",
-    "total": 267031,
-    "monthly": 6152,
-    "daily": 212,
+    "total": 271973,
+    "monthly": 6869,
+    "daily": 182,
     "url": "https://packagist.org/packages/netresearch/module-shipping-core"
   },
   "ghcr": null,
   "dependents": {
     "repositories": 18,
     "packages": 3,
-    "url": "https://github.com/netresearch/module-shipping-core/network/dependents"
+    "url": "https://github.com/lufox-digital/module-shipping-core/network/dependents"
   },
-  "estimated_downstream_reach": 57,
-  "blast_radius": 57,
+  "estimated_downstream_reach": 60,
+  "blast_radius": 60,
   "archived": false
 }

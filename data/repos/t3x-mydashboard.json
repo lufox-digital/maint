@@ -1,7 +1,7 @@
 {
   "name": "t3x-mydashboard",
-  "full_name": "netresearch/t3x-mydashboard",
-  "url": "https://github.com/netresearch/t3x-mydashboard",
+  "full_name": "lufox-digital/t3x-mydashboard",
+  "url": "https://github.com/lufox-digital/t3x-mydashboard",
   "description": "TYPO3 MyDashboard extension with some fixes and new features for 6.2",
   "language": "PHP",
   "category": "typo3-extension",
@@ -45,8 +45,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2,
-    "clones_unique": 2,
+    "clones_total": 21,
+    "clones_unique": 16,
     "views_total": 0,
     "views_unique": 0,
     "top_referrers": [],
@@ -59,7 +59,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-mydashboard/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-mydashboard/network/dependents"
   },
   "estimated_downstream_reach": 0,
   "blast_radius": 0,

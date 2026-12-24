@@ -1,7 +1,7 @@
 {
   "name": "deutschepost-module-autocomplete-sw6",
-  "full_name": "netresearch/deutschepost-module-autocomplete-sw6",
-  "url": "https://github.com/netresearch/deutschepost-module-autocomplete-sw6",
+  "full_name": "lufox-digital/deutschepost-module-autocomplete-sw6",
+  "url": "https://github.com/lufox-digital/deutschepost-module-autocomplete-sw6",
   "description": "This extension adds autocompletion functionality for customer addresses to your shop frontend (checkout and customer account) using the Deutsche Post Direkt Autocomplete API 2.0.",
   "language": "PHP",
   "category": "commerce",
@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 7,
     "external_contributors": 5,
-    "packagist_downloads": 192,
+    "packagist_downloads": 193,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -51,16 +51,11 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 54,
-    "clones_unique": 40,
-    "views_total": 11,
-    "views_unique": 11,
+    "clones_total": 63,
+    "clones_unique": 50,
+    "views_total": 10,
+    "views_unique": 9,
     "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
-      },
       {
         "referrer": "Google",
         "count": 1,
@@ -69,43 +64,37 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 2
       },
       {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/tree/master",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/pulls",
+        "title": "/pulls",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/tree/master",
         "title": "/tree/master",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/blob/master/.shopware-extension.yml",
-        "title": "/blob/master/.shopware-extension.yml",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/README.md",
+        "title": "/blob/master/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/blob/master/rector.php",
-        "title": "/blob/master/rector.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/blob/master/src/Resources/config/config.xml",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/src/Resources/config/config.xml",
         "title": "/blob/master/src/Resources/config/config.xml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/graphs/commit-activity",
-        "title": "/graphs/commit-activity",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/deutschepost-module-autocomplete-sw6/wiki/Documentation-English",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/wiki/Documentation-English",
         "title": "/wiki/Documentation-English",
         "count": 1,
         "uniques": 1
@@ -116,7 +105,7 @@
     "name": "1.9.0",
     "tag_name": "1.9.0",
     "published_at": "2026-04-27T09:20:52Z",
-    "url": "https://github.com/netresearch/deutschepost-module-autocomplete-sw6/releases/tag/1.9.0"
+    "url": "https://github.com/lufox-digital/deutschepost-module-autocomplete-sw6/releases/tag/1.9.0"
   },
   "top_contributors": [
     {
@@ -157,7 +146,7 @@
   ],
   "packagist": {
     "name": "netresearch/postdirekt-autocomplete",
-    "total": 192,
+    "total": 193,
     "monthly": 1,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/postdirekt-autocomplete"
@@ -166,7 +155,7 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/deutschepost-module-autocomplete-sw6/network/dependents"
+    "url": "https://github.com/lufox-digital/deutschepost-module-autocomplete-sw6/network/dependents"
   },
   "estimated_downstream_reach": 23,
   "blast_radius": 23,

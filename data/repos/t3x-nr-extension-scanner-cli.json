@@ -1,7 +1,7 @@
 {
   "name": "t3x-nr-extension-scanner-cli",
-  "full_name": "netresearch/t3x-nr-extension-scanner-cli",
-  "url": "https://github.com/netresearch/t3x-nr-extension-scanner-cli",
+  "full_name": "lufox-digital/t3x-nr-extension-scanner-cli",
+  "url": "https://github.com/lufox-digital/t3x-nr-extension-scanner-cli",
   "description": "Extension Scanner CLI for TYPO3 - CLI command to scan TYPO3 extensions for deprecated or removed API usage.",
   "language": "PHP",
   "category": "typo3-extension",
@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-09T20:38:14Z",
-  "pushed_at": "2026-12-03T23:46:13Z",
+  "pushed_at": "2026-12-21T21:00:43Z",
   "updated_at": "2026-11-12T08:55:50Z",
   "composer_name": "netresearch/extension-scanner-cli",
   "lifetime": {
@@ -20,12 +20,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 170,
+    "open_issues_plus_prs": 1,
+    "commits": 184,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 1,
-    "prs_merged": 57,
+    "prs_open": 0,
+    "prs_merged": 64,
     "prs_closed_unmerged": 9,
     "issues_total": 2,
     "releases": 0,
@@ -38,42 +38,30 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 17,
+    "commits": 18,
     "issues_opened": 0,
-    "prs_opened": 10,
-    "prs_merged": 7,
+    "prs_opened": 9,
+    "prs_merged": 9,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 783,
-    "clones_unique": 76,
-    "views_total": 5,
-    "views_unique": 1,
-    "top_referrers": [
-      {
-        "referrer": "forge.typo3.org",
-        "count": 3,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 538,
+    "clones_unique": 64,
+    "views_total": 2,
+    "views_unique": 2,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-extension-scanner-cli",
+        "path": "/lufox-digital/t3x-nr-extension-scanner-cli",
         "title": "Overview",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-extension-scanner-cli/blob/main/CLAUDE.md",
-        "title": "/blob/main/CLAUDE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-extension-scanner-cli/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
+        "path": "/lufox-digital/t3x-nr-extension-scanner-cli/issues/5",
+        "title": "/issues/5",
         "count": 1,
         "uniques": 1
       }
@@ -83,17 +71,17 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 155,
+      "contributions": 165,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 14,
+      "contributions": 17,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 1,
+      "contributions": 2,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
@@ -102,9 +90,9 @@
   "dependents": {
     "repositories": 0,
     "packages": 0,
-    "url": "https://github.com/netresearch/t3x-nr-extension-scanner-cli/network/dependents"
+    "url": "https://github.com/lufox-digital/t3x-nr-extension-scanner-cli/network/dependents"
   },
-  "estimated_downstream_reach": 59,
-  "blast_radius": 59,
+  "estimated_downstream_reach": 66,
+  "blast_radius": 66,
   "archived": false
 }

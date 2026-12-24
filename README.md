@@ -236,15 +236,15 @@ Runs `pytest tests/` on every pull request and on every push to `main`.
 Locally:
 
 ```bash
-python3.14 -m venv .venv && . .venv/bin/activate
+python3.15 -m venv .venv && . .venv/bin/activate
 pip install --only-binary :all: --require-hashes -r requirements/tests.txt
 pytest tests/ -v
 ```
 
 `beautifulsoup4`, `jinja2` and `pyyaml` are hard test dependencies. The latter two
 exercise the actual renderer and immutable citation output.
-Tests use Python 3.14, matching the dashboard runtime. PyYAML 6.0.3 has no
-Python 3.15 wheel, which the binary-only installation requires.
+Tests use Python 3.15, matching the dashboard runtime. The binary-only
+installation needs a wheel for that Python version of every pinned package.
 `beautifulsoup4` is required even for tests that never scrape:
 `tests/test_check_stars.py` imports `scripts/check-stars.py` at module scope, so
 without it pytest fails during collection.
@@ -253,7 +253,7 @@ To change a pinned version, regenerate the file rather than editing a hash by
 hand:
 
 ```bash
-uv pip compile --generate-hashes --python-version=3.14 \
+uv pip compile --generate-hashes --python-version=3.15 \
   --output-file=requirements/tests.txt requirements/tests.in
 ```
 

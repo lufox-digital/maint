@@ -23,7 +23,7 @@ env:
   # Pinned and binary-only: an unpinned install resolves to whatever was
   # published this morning, and a source distribution runs its own setup
   # script during installation.
-  DASHBOARD_DEPS: requests==2.34.2 PyYAML==6.0.3 Jinja2==3.1.6
+  DASHBOARD_DEPS: requests==2.34.2 PyYAML==6.0.5 Jinja2==3.1.6
 
 jobs:
   install-check:
@@ -80,8 +80,9 @@ jobs:
             cp -r "$dir" "$target"
           done
 
-      # 3.14, not 3.15: PyYAML 6.0.3 publishes no cp315 wheel, and the
-      # binary-only install refuses its source distribution.
+      # Keep python-version identical to the install-check job above. The
+      # binary-only install needs a wheel for this version of every package in
+      # DASHBOARD_DEPS.
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:

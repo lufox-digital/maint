@@ -3,6 +3,8 @@
   "extends": [
     "github>lufox-digital/renovate-config"
   ],
+  "description": "platformAutomerge is off because main has no required status checks: GitHub's native auto-merge has nothing to wait for there and merges while checks still run. Without it, Renovate and the auto-merge workflow merge only after all checks have passed.",
+  "platformAutomerge": false,
   "pip-compile": {
     "managerFilePatterns": [
       "/^requirements/[^/]+\\.txt$/"

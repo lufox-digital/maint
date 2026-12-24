@@ -80,6 +80,10 @@ _user_cache: dict[str, dict] = {}
 # process every repo the token CAN read, not to fail the schedule on the first
 # one it cannot.
 _inaccessible: dict[str, str] = {}
+# A token refused for at least this share of the active repos is a broken setup
+# rather than a narrow scope, and turns the run red. Archived repos are never
+# asked and do not count.
+TOKEN_REFUSED_SHARE = 0.9
 
 
 def note_inaccessible(repo_full_name: str, endpoint: str, detail: str) -> None:
@@ -94,6 +98,14 @@ class DigestNotSentError(Exception):
 
     Raised by main() after the scan, so the seen-stars data is NOT saved and the
     next run detects the same events again and sends them in its own digest.
+    """
+
+
+class TokenRefusedError(Exception):
+    """The token was refused for all or nearly all active repos.
+
+    Raised at the end of main(), after the scan has been saved, so the star
+    counts and dependents it did read are kept.
     """
 
 
@@ -1022,23 +1034,27 @@ def main():
         print(f"Found: {total_new['stars']} star(s), {total_new['forks']} fork(s), {total_new['watchers']} watcher(s), {total_new['dependents']} dependent(s)")
         print(f"Digest: {'sent' if digest_sent else 'not sent'} ({len(events)} event line(s))")
 
-    # Report — but do not fail on — repos whose social endpoints the token could
-    # not read. A ::warning:: keeps it visible in the Actions UI (so a token that
-    # can suddenly read NOTHING is noticeable) without turning the scheduled run
-    # red on every trigger, which is the whole point of degrading gracefully.
+    # Single repos the token could not read are a ::warning::, so that a narrower
+    # scope does not turn every scheduled run red. A token refused nearly
+    # everywhere is an error, because nobody reads the warning of a green run.
+    active = sum(1 for repo in repos if not repo.get("archived", False))
+    token_refused = bool(_inaccessible) and len(_inaccessible) >= TOKEN_REFUSED_SHARE * active
     if _inaccessible:
-        total = len(repos)
-        print(
-            f"::warning::Skipped {len(_inaccessible)} of {total} repo(s) whose social "
-            f"endpoints the token may not read (archived, private, or a narrowly-scoped "
-            f"token; see the 2026-06-30 API restriction). The rest were processed normally."
-        )
+        if not token_refused or send_error:
+            print(
+                f"::warning::Skipped {len(_inaccessible)} of {active} active repo(s) whose social "
+                f"endpoints the token may not read (a narrowly-scoped token; see the 2026-06-30 "
+                f"API restriction). The rest were processed normally."
+            )
         for name, reason in sorted(_inaccessible.items()):
             print(f"  - {name}: {reason}")
 
     if send_error:
         raise DigestNotSentError(f"The Matrix digest with {len(events)} event line(s) was not "
                                  f"delivered ({send_error}).")
+    if token_refused:
+        raise TokenRefusedError(f"GitHub refused STAR_NOTIFICATIONS_PAT the stargazers, forks or watchers "
+                                f"of {len(_inaccessible)} of {active} active repositories.")
 
 
 def run() -> int:
@@ -1086,6 +1102,10 @@ def run() -> int:
     except DigestNotSentError as e:
         print(f"::error::{e} The seen-stars data was not saved, so the next run sends these "
               f"events again.")
+        return 1
+    except TokenRefusedError as e:
+        print(f"::error::{e} It needs to be a fine-grained token with resource owner {ORG_NAME}, access to "
+              f"all repositories and the repository permission Metadata: read. What the run did read is saved.")
         return 1
     except AuthError as e:
         print(f"::error::{e}. Check that STAR_NOTIFICATIONS_PAT is set, unexpired, and grants "

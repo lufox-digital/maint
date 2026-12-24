@@ -29,7 +29,7 @@ uv pip compile --generate-hashes --python-version=3.15 \
 | Secret | Description |
 |--------|-------------|
 | `MATRIX_WEBHOOK_URL` | Matrix Hookshot webhook URL |
-| `STAR_NOTIFICATIONS_PAT` | Token for the stargazers, subscribers and forks endpoints, which GitHub restricts to a repository's admins and collaborators since 2026-06-30. Without read access the digest can only report how many stars a repository gained, not who starred it |
+| `STAR_NOTIFICATIONS_PAT` | Token for the stargazers, subscribers and forks endpoints, which GitHub restricts to a repository's admins and collaborators since 2026-06-30. Without read access the digest can only report how many stars a repository gained, not who starred it. It has to be a fine-grained token with resource owner `lufox-digital`, access to all repositories and the repository permission `Metadata: read`. A run whose token is refused for at least 90 % of the active repositories saves what it read and then fails; fewer refusals are a warning |
 
 #### How It Works
 

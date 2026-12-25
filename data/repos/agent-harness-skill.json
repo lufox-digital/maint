@@ -18,7 +18,7 @@
   "homepage": "https://github.com/netresearch/claude-code-marketplace",
   "default_branch": "main",
   "created_at": "2026-03-22T09:31:51Z",
-  "pushed_at": "2026-12-24T08:58:30Z",
+  "pushed_at": "2026-12-25T00:36:32Z",
   "updated_at": "2026-12-12T14:09:39Z",
   "composer_name": null,
   "lifetime": {
@@ -27,11 +27,11 @@
     "watchers": 1,
     "network": 2,
     "open_issues_plus_prs": 1,
-    "commits": 458,
+    "commits": 460,
     "issues_open": 1,
     "issues_closed": 8,
     "prs_open": 0,
-    "prs_merged": 164,
+    "prs_merged": 165,
     "prs_closed_unmerged": 5,
     "issues_total": 9,
     "releases": 26,
@@ -44,10 +44,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 131,
+    "commits": 133,
     "issues_opened": 7,
-    "prs_opened": 45,
-    "prs_merged": 44,
+    "prs_opened": 46,
+    "prs_merged": 45,
     "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -156,12 +156,12 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 77,
+      "contributions": 78,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 31,
+      "contributions": 32,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -192,7 +192,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/agent-harness-skill/network/dependents"
   },
-  "estimated_downstream_reach": 183,
-  "blast_radius": 183,
+  "estimated_downstream_reach": 184,
+  "blast_radius": 184,
   "archived": false
 }

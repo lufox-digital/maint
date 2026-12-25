@@ -15,7 +15,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-10-02T10:38:21Z",
-  "pushed_at": "2026-12-24T09:41:01Z",
+  "pushed_at": "2026-12-25T01:25:33Z",
   "updated_at": "2026-11-23T15:42:41Z",
   "composer_name": null,
   "lifetime": {
@@ -23,31 +23,31 @@
     "forks": 5,
     "watchers": 1,
     "network": 5,
-    "open_issues_plus_prs": 14,
-    "commits": 1969,
-    "issues_open": 10,
-    "issues_closed": 34,
-    "prs_open": 4,
-    "prs_merged": 754,
+    "open_issues_plus_prs": 9,
+    "commits": 1992,
+    "issues_open": 6,
+    "issues_closed": 38,
+    "prs_open": 3,
+    "prs_merged": 758,
     "prs_closed_unmerged": 56,
     "issues_total": 44,
-    "releases": 29,
-    "release_downloads": 1397,
+    "releases": 30,
+    "release_downloads": 1447,
     "contributors": 10,
     "external_contributors": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 40801,
+    "ghcr_downloads": 40860,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 375,
+    "commits": 396,
     "issues_opened": 32,
-    "prs_opened": 91,
-    "prs_merged": 85,
-    "releases": 3,
+    "prs_opened": 94,
+    "prs_merged": 89,
+    "releases": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 2172
+    "ghcr_downloads": 2195
   },
   "traffic_14d": {
     "clones_total": 9007,
@@ -145,15 +145,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.10.0",
-    "tag_name": "v1.10.0",
-    "published_at": "2026-12-22T21:29:02Z",
-    "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.10.0"
+    "name": "v1.11.0",
+    "tag_name": "v1.11.0",
+    "published_at": "2026-12-24T17:15:49Z",
+    "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.11.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1145,
+      "contributions": 1168,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -208,25 +208,25 @@
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ldap-manager",
-        "total": 808,
-        "thirty_day": 808
+        "total": 861,
+        "thirty_day": 861
       },
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-manager",
-        "total": 39993,
-        "thirty_day": 1364
+        "total": 39999,
+        "thirty_day": 1334
       }
     ],
-    "total": 40801,
-    "thirty_day": 2172
+    "total": 40860,
+    "thirty_day": 2195
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ldap-manager/network/dependents"
   },
-  "estimated_downstream_reach": 820,
-  "blast_radius": 820,
+  "estimated_downstream_reach": 824,
+  "blast_radius": 824,
   "archived": false
 }

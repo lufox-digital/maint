@@ -13,7 +13,7 @@
   "homepage": "https://github.com/lufox-digital/t3x-contexts_wurfl",
   "default_branch": "main",
   "created_at": "2013-04-12T08:21:51Z",
-  "pushed_at": "2026-12-24T10:01:18Z",
+  "pushed_at": "2026-12-24T13:59:57Z",
   "updated_at": "2026-12-15T20:24:28Z",
   "composer_name": "netresearch/contexts-wurfl",
   "lifetime": {
@@ -21,12 +21,12 @@
     "forks": 2,
     "watchers": 8,
     "network": 2,
-    "open_issues_plus_prs": 2,
-    "commits": 321,
+    "open_issues_plus_prs": 1,
+    "commits": 323,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 1,
-    "prs_merged": 79,
+    "prs_open": 0,
+    "prs_merged": 80,
     "prs_closed_unmerged": 21,
     "issues_total": 4,
     "releases": 3,
@@ -39,10 +39,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 31,
+    "commits": 33,
     "issues_opened": 0,
     "prs_opened": 14,
-    "prs_merged": 12,
+    "prs_merged": 13,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
@@ -125,7 +125,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 213,
+      "contributions": 215,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -172,7 +172,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-contexts_wurfl/network/dependents"
   },
-  "estimated_downstream_reach": 90,
-  "blast_radius": 90,
+  "estimated_downstream_reach": 91,
+  "blast_radius": 91,
   "archived": false
 }

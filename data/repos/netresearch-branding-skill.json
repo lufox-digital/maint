@@ -48,8 +48,8 @@
   "recent_30d": {
     "commits": 21,
     "issues_opened": 0,
-    "prs_opened": 11,
-    "prs_merged": 11,
+    "prs_opened": 10,
+    "prs_merged": 10,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0

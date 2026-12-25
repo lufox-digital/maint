@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 298901,
+    "packagist_downloads": 299018,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,7 +43,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6497,
+    "packagist_downloads": 6406,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -120,9 +120,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket-returns",
-    "total": 298901,
-    "monthly": 6497,
-    "daily": 170,
+    "total": 299018,
+    "monthly": 6406,
+    "daily": 130,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket-returns"
   },
   "ghcr": null,

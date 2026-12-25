@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2026-12-24T10:20:38Z",
+  "pushed_at": "2026-12-24T23:29:02Z",
   "updated_at": "2026-12-04T10:00:06Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -33,30 +33,30 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 11,
-    "commits": 5334,
+    "open_issues_plus_prs": 7,
+    "commits": 5342,
     "issues_open": 4,
     "issues_closed": 172,
-    "prs_open": 7,
-    "prs_merged": 1320,
-    "prs_closed_unmerged": 50,
+    "prs_open": 3,
+    "prs_merged": 1324,
+    "prs_closed_unmerged": 51,
     "issues_total": 176,
-    "releases": 137,
-    "release_downloads": 6702,
+    "releases": 138,
+    "release_downloads": 6716,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 112060,
+    "packagist_downloads": 112526,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 335,
+    "commits": 331,
     "issues_opened": 8,
-    "prs_opened": 106,
+    "prs_opened": 101,
     "prs_merged": 100,
     "releases": 6,
-    "packagist_downloads": 26099,
+    "packagist_downloads": 25763,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -150,20 +150,20 @@
     ]
   },
   "latest_release": {
-    "name": "v0.55.5",
-    "tag_name": "v0.55.5",
-    "published_at": "2026-12-17T16:15:34Z",
-    "url": "https://github.com/lufox-digital/t3x-nr-llm/releases/tag/v0.55.5"
+    "name": "v0.55.6",
+    "tag_name": "v0.55.6",
+    "published_at": "2026-12-24T17:24:13Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-llm/releases/tag/v0.55.6"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 5081,
+      "contributions": 5085,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 176,
+      "contributions": 178,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 9,
+      "contributions": 11,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -194,9 +194,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 112060,
-    "monthly": 26099,
-    "daily": 1353,
+    "total": 112526,
+    "monthly": 25763,
+    "daily": 1054,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,
@@ -205,7 +205,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-llm/network/dependents"
   },
-  "estimated_downstream_reach": 1518,
-  "blast_radius": 1518,
+  "estimated_downstream_reach": 1522,
+  "blast_radius": 1522,
   "archived": false
 }

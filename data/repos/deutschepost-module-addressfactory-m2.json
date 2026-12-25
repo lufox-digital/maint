@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 7,
-    "packagist_downloads": 253938,
+    "packagist_downloads": 254020,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,7 +43,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4608,
+    "packagist_downloads": 4533,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -129,9 +129,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-addressfactory-m2",
-    "total": 253938,
-    "monthly": 4608,
-    "daily": 110,
+    "total": 254020,
+    "monthly": 4533,
+    "daily": 90,
     "url": "https://packagist.org/packages/deutschepost/module-addressfactory-m2"
   },
   "ghcr": null,

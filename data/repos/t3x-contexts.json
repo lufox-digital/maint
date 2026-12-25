@@ -13,7 +13,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-03-11T14:10:52Z",
-  "pushed_at": "2026-12-24T09:58:10Z",
+  "pushed_at": "2026-12-24T13:09:11Z",
   "updated_at": "2026-12-04T10:39:02Z",
   "composer_name": "netresearch/contexts",
   "lifetime": {
@@ -21,30 +21,30 @@
     "forks": 11,
     "watchers": 8,
     "network": 11,
-    "open_issues_plus_prs": 3,
-    "commits": 717,
+    "open_issues_plus_prs": 2,
+    "commits": 719,
     "issues_open": 1,
     "issues_closed": 23,
-    "prs_open": 2,
-    "prs_merged": 197,
+    "prs_open": 1,
+    "prs_merged": 198,
     "prs_closed_unmerged": 38,
     "issues_total": 24,
     "releases": 15,
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 39463,
+    "packagist_downloads": 39646,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 48,
+    "commits": 50,
     "issues_opened": 0,
     "prs_opened": 23,
-    "prs_merged": 22,
+    "prs_merged": 23,
     "releases": 1,
-    "packagist_downloads": 5320,
+    "packagist_downloads": 5313,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -124,7 +124,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 321,
+      "contributions": 323,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -175,9 +175,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 39463,
-    "monthly": 5320,
-    "daily": 128,
+    "total": 39646,
+    "monthly": 5313,
+    "daily": 163,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,
@@ -186,7 +186,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-contexts/network/dependents"
   },
-  "estimated_downstream_reach": 274,
-  "blast_radius": 274,
+  "estimated_downstream_reach": 275,
+  "blast_radius": 275,
   "archived": false
 }

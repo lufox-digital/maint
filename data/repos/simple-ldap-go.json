@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-28T08:06:06Z",
-  "pushed_at": "2026-12-24T10:14:40Z",
+  "pushed_at": "2026-12-25T01:07:25Z",
   "updated_at": "2026-11-22T07:38:57Z",
   "composer_name": null,
   "lifetime": {
@@ -20,12 +20,12 @@
     "forks": 3,
     "watchers": 1,
     "network": 3,
-    "open_issues_plus_prs": 4,
-    "commits": 937,
-    "issues_open": 3,
-    "issues_closed": 32,
+    "open_issues_plus_prs": 3,
+    "commits": 942,
+    "issues_open": 2,
+    "issues_closed": 33,
     "prs_open": 1,
-    "prs_merged": 281,
+    "prs_merged": 282,
     "prs_closed_unmerged": 14,
     "issues_total": 35,
     "releases": 36,
@@ -38,10 +38,10 @@
     "dependents_packages": 7
   },
   "recent_30d": {
-    "commits": 197,
+    "commits": 202,
     "issues_opened": 15,
-    "prs_opened": 41,
-    "prs_merged": 36,
+    "prs_opened": 42,
+    "prs_merged": 37,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -135,7 +135,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 677,
+      "contributions": 682,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -186,7 +186,7 @@
     "packages": 7,
     "url": "https://github.com/lufox-digital/simple-ldap-go/network/dependents"
   },
-  "estimated_downstream_reach": 341,
-  "blast_radius": 341,
+  "estimated_downstream_reach": 342,
+  "blast_radius": 342,
   "archived": false
 }

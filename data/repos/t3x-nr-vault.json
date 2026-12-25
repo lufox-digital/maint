@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-28T09:41:02Z",
-  "pushed_at": "2026-12-24T10:23:29Z",
+  "pushed_at": "2026-12-25T01:01:31Z",
   "updated_at": "2026-12-05T10:14:42Z",
   "composer_name": "netresearch/nr-vault",
   "lifetime": {
@@ -20,30 +20,30 @@
     "forks": 0,
     "watchers": 2,
     "network": 0,
-    "open_issues_plus_prs": 16,
-    "commits": 2602,
-    "issues_open": 12,
+    "open_issues_plus_prs": 17,
+    "commits": 2613,
+    "issues_open": 13,
     "issues_closed": 81,
     "prs_open": 4,
-    "prs_merged": 577,
-    "prs_closed_unmerged": 38,
-    "issues_total": 93,
-    "releases": 55,
-    "release_downloads": 1606,
+    "prs_merged": 580,
+    "prs_closed_unmerged": 39,
+    "issues_total": 94,
+    "releases": 56,
+    "release_downloads": 1626,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 250530,
+    "packagist_downloads": 251346,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 377,
-    "issues_opened": 43,
-    "prs_opened": 95,
-    "prs_merged": 82,
-    "releases": 4,
-    "packagist_downloads": 38001,
+    "commits": 386,
+    "issues_opened": 42,
+    "prs_opened": 96,
+    "prs_merged": 84,
+    "releases": 5,
+    "packagist_downloads": 37632,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -132,15 +132,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.14.0",
-    "tag_name": "v1.14.0",
-    "published_at": "2026-12-23T14:35:34Z",
-    "url": "https://github.com/lufox-digital/t3x-nr-vault/releases/tag/v1.14.0"
+    "name": "v1.15.0",
+    "tag_name": "v1.15.0",
+    "published_at": "2026-12-24T20:56:44Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-vault/releases/tag/v1.15.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 2337,
+      "contributions": 2348,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -166,9 +166,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-vault",
-    "total": 250530,
-    "monthly": 38001,
-    "daily": 1756,
+    "total": 251346,
+    "monthly": 37632,
+    "daily": 1425,
     "url": "https://packagist.org/packages/netresearch/nr-vault"
   },
   "ghcr": null,
@@ -177,7 +177,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-vault/network/dependents"
   },
-  "estimated_downstream_reach": 670,
-  "blast_radius": 670,
+  "estimated_downstream_reach": 674,
+  "blast_radius": 674,
   "archived": false
 }

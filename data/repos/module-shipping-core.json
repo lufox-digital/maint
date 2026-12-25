@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 271973,
+    "packagist_downloads": 272098,
     "ghcr_downloads": 0,
     "dependents_repos": 18,
     "dependents_packages": 3
@@ -47,7 +47,7 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6869,
+    "packagist_downloads": 6766,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -155,9 +155,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-core",
-    "total": 271973,
-    "monthly": 6869,
-    "daily": 182,
+    "total": 272098,
+    "monthly": 6766,
+    "daily": 140,
     "url": "https://packagist.org/packages/netresearch/module-shipping-core"
   },
   "ghcr": null,

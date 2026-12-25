@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-06-08T21:31:58Z",
-  "pushed_at": "2026-12-24T07:26:50Z",
+  "pushed_at": "2026-12-24T16:58:20Z",
   "updated_at": "2026-11-12T11:28:11Z",
   "composer_name": "netresearch/nr-repurpose",
   "lifetime": {
@@ -19,29 +19,29 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 1039,
+    "commits": 1041,
     "issues_open": 1,
     "issues_closed": 15,
     "prs_open": 2,
-    "prs_merged": 253,
+    "prs_merged": 254,
     "prs_closed_unmerged": 8,
     "issues_total": 16,
     "releases": 58,
     "release_downloads": 1191,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 4987,
+    "packagist_downloads": 5002,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 101,
+    "commits": 99,
     "issues_opened": 3,
-    "prs_opened": 36,
-    "prs_merged": 36,
+    "prs_opened": 35,
+    "prs_merged": 35,
     "releases": 4,
-    "packagist_downloads": 875,
+    "packagist_downloads": 872,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -91,7 +91,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 973,
+      "contributions": 975,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -112,9 +112,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-repurpose",
-    "total": 4987,
-    "monthly": 875,
-    "daily": 5,
+    "total": 5002,
+    "monthly": 872,
+    "daily": 16,
     "url": "https://packagist.org/packages/netresearch/nr-repurpose"
   },
   "ghcr": null,
@@ -123,7 +123,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-repurpose/network/dependents"
   },
-  "estimated_downstream_reach": 269,
-  "blast_radius": 269,
+  "estimated_downstream_reach": 270,
+  "blast_radius": 270,
   "archived": false
 }

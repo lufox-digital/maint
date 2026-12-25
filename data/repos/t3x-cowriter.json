@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-01-14T19:41:07Z",
-  "pushed_at": "2026-12-23T23:58:59Z",
+  "pushed_at": "2026-12-24T23:07:35Z",
   "updated_at": "2026-11-12T11:40:28Z",
   "composer_name": "netresearch/t3-cowriter",
   "lifetime": {
@@ -28,29 +28,29 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 3,
-    "commits": 994,
+    "commits": 996,
     "issues_open": 1,
     "issues_closed": 20,
     "prs_open": 2,
-    "prs_merged": 286,
+    "prs_merged": 287,
     "prs_closed_unmerged": 20,
     "issues_total": 21,
     "releases": 75,
     "release_downloads": 1361,
     "contributors": 13,
     "external_contributors": 8,
-    "packagist_downloads": 17731,
+    "packagist_downloads": 17749,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 64,
+    "commits": 62,
     "issues_opened": 0,
-    "prs_opened": 28,
-    "prs_merged": 29,
+    "prs_opened": 27,
+    "prs_merged": 28,
     "releases": 2,
-    "packagist_downloads": 1358,
+    "packagist_downloads": 1355,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -142,7 +142,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 90,
+      "contributions": 91,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 8,
+      "contributions": 9,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -188,9 +188,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 17731,
-    "monthly": 1358,
-    "daily": 23,
+    "total": 17749,
+    "monthly": 1355,
+    "daily": 16,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,
@@ -199,7 +199,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-cowriter/network/dependents"
   },
-  "estimated_downstream_reach": 333,
-  "blast_radius": 333,
+  "estimated_downstream_reach": 334,
+  "blast_radius": 334,
   "archived": false
 }

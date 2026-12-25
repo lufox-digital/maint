@@ -44,7 +44,7 @@
     "release_downloads": 278,
     "contributors": 8,
     "external_contributors": 2,
-    "packagist_downloads": 5779,
+    "packagist_downloads": 5788,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
@@ -55,7 +55,7 @@
     "prs_opened": 23,
     "prs_merged": 24,
     "releases": 6,
-    "packagist_downloads": 832,
+    "packagist_downloads": 822,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -177,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-textdb",
-    "total": 5779,
-    "monthly": 832,
-    "daily": 12,
+    "total": 5788,
+    "monthly": 822,
+    "daily": 15,
     "url": "https://packagist.org/packages/netresearch/nr-textdb"
   },
   "ghcr": null,

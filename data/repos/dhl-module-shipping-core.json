@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 349439,
+    "packagist_downloads": 349587,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,7 +43,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6635,
+    "packagist_downloads": 6571,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -138,9 +138,9 @@
   ],
   "packagist": {
     "name": "dhl/module-shipping-core",
-    "total": 349439,
-    "monthly": 6635,
-    "daily": 235,
+    "total": 349587,
+    "monthly": 6571,
+    "daily": 137,
     "url": "https://packagist.org/packages/dhl/module-shipping-core"
   },
   "ghcr": null,

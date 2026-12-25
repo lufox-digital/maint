@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 4,
-    "packagist_downloads": 816,
+    "packagist_downloads": 823,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,7 +49,7 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 66,
+    "packagist_downloads": 70,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -127,9 +127,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-inventory",
-    "total": 816,
-    "monthly": 66,
-    "daily": 0,
+    "total": 823,
+    "monthly": 70,
+    "daily": 6,
     "url": "https://packagist.org/packages/netresearch/module-shipping-inventory"
   },
   "ghcr": null,

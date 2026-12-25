@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:56:45+00:00",
+  "generated_at": "2026-12-25T03:10:20+00:00",
   "org": "lufox-digital",
   "traffic_available": true,
   "categories": {
@@ -30,30 +30,30 @@
   },
   "totals": {
     "repos": 159,
-    "stars": 1696,
+    "stars": 1698,
     "forks": 456,
     "watchers": 578,
-    "commits": 68239,
-    "issues_open": 262,
-    "issues_closed": 2123,
-    "issues": 2385,
-    "prs_open": 127,
-    "prs_merged": 20391,
-    "releases": 3290,
-    "release_downloads": 99487,
+    "commits": 68477,
+    "issues_open": 258,
+    "issues_closed": 2130,
+    "issues": 2388,
+    "prs_open": 110,
+    "prs_merged": 20480,
+    "releases": 3298,
+    "release_downloads": 99776,
     "contributors": 959,
     "external_contributors": 431,
-    "packagist_downloads": 8455134,
-    "ghcr_downloads": 1058833,
+    "packagist_downloads": 8459546,
+    "ghcr_downloads": 1060500,
     "dependents_repos": 394,
     "dependents_packages": 151,
-    "commits_30d": 8192,
-    "issues_opened_30d": 278,
-    "prs_opened_30d": 2712,
-    "prs_merged_30d": 2605,
-    "releases_30d": 262,
-    "packagist_downloads_30d": 276628,
-    "ghcr_downloads_30d": 122237
+    "commits_30d": 8354,
+    "issues_opened_30d": 279,
+    "prs_opened_30d": 2749,
+    "prs_merged_30d": 2662,
+    "releases_30d": 267,
+    "packagist_downloads_30d": 271739,
+    "ghcr_downloads_30d": 115981
   },
   "repos": [
     {
@@ -76,7 +76,7 @@
       "homepage": "https://github.com/netresearch/claude-code-marketplace",
       "default_branch": "main",
       "created_at": "2026-03-22T09:31:51Z",
-      "pushed_at": "2026-12-24T08:58:30Z",
+      "pushed_at": "2026-12-25T00:36:32Z",
       "updated_at": "2026-12-12T14:09:39Z",
       "composer_name": null,
       "lifetime": {
@@ -85,11 +85,11 @@
         "watchers": 1,
         "network": 2,
         "open_issues_plus_prs": 1,
-        "commits": 458,
+        "commits": 460,
         "issues_open": 1,
         "issues_closed": 8,
         "prs_open": 0,
-        "prs_merged": 164,
+        "prs_merged": 165,
         "prs_closed_unmerged": 5,
         "issues_total": 9,
         "releases": 26,
@@ -102,10 +102,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 131,
+        "commits": 133,
         "issues_opened": 7,
-        "prs_opened": 45,
-        "prs_merged": 44,
+        "prs_opened": 46,
+        "prs_merged": 45,
         "releases": 9,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -214,12 +214,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 77,
+          "contributions": 78,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 31,
+          "contributions": 32,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -250,8 +250,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/agent-harness-skill/network/dependents"
       },
-      "estimated_downstream_reach": 183,
-      "blast_radius": 183,
+      "estimated_downstream_reach": 184,
+      "blast_radius": 184,
       "archived": false
     },
     {
@@ -276,20 +276,20 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-18T19:35:16Z",
-      "pushed_at": "2026-12-24T08:58:32Z",
-      "updated_at": "2026-12-10T10:09:03Z",
+      "pushed_at": "2026-12-24T18:58:31Z",
+      "updated_at": "2026-12-24T14:37:18Z",
       "composer_name": null,
       "lifetime": {
-        "stars": 95,
+        "stars": 96,
         "forks": 12,
         "watchers": 1,
         "network": 12,
         "open_issues_plus_prs": 1,
-        "commits": 664,
+        "commits": 666,
         "issues_open": 1,
         "issues_closed": 18,
         "prs_open": 0,
-        "prs_merged": 195,
+        "prs_merged": 196,
         "prs_closed_unmerged": 4,
         "issues_total": 19,
         "releases": 70,
@@ -302,10 +302,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 98,
+        "commits": 100,
         "issues_opened": 2,
-        "prs_opened": 37,
-        "prs_merged": 37,
+        "prs_opened": 38,
+        "prs_merged": 38,
         "releases": 4,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -429,12 +429,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 63,
+          "contributions": 64,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -460,8 +460,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/agent-rules-skill/network/dependents"
       },
-      "estimated_downstream_reach": 238,
-      "blast_radius": 238,
+      "estimated_downstream_reach": 239,
+      "blast_radius": 239,
       "archived": false
     },
     {
@@ -476,7 +476,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-12-22T17:54:06Z",
-      "pushed_at": "2026-12-24T09:06:19Z",
+      "pushed_at": "2026-12-24T12:49:00Z",
       "updated_at": "2026-12-22T18:12:21Z",
       "composer_name": null,
       "lifetime": {
@@ -485,11 +485,11 @@
         "watchers": 0,
         "network": 0,
         "open_issues_plus_prs": 2,
-        "commits": 22,
+        "commits": 25,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 1,
-        "prs_merged": 0,
+        "prs_merged": 1,
         "prs_closed_unmerged": 0,
         "issues_total": 1,
         "releases": 0,
@@ -497,18 +497,18 @@
         "contributors": 1,
         "external_contributors": 0,
         "packagist_downloads": 0,
-        "ghcr_downloads": 28,
+        "ghcr_downloads": 101,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 22,
+        "commits": 25,
         "issues_opened": 1,
-        "prs_opened": 1,
-        "prs_merged": 0,
+        "prs_opened": 2,
+        "prs_merged": 1,
         "releases": 0,
         "packagist_downloads": 0,
-        "ghcr_downloads": 28
+        "ghcr_downloads": 101
       },
       "traffic_14d": {
         "clones_total": 101,
@@ -522,7 +522,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 22,
+          "contributions": 25,
           "url": "https://github.com/CybotTM"
         }
       ],
@@ -532,20 +532,20 @@
           {
             "package": "agent-skills-mcp",
             "url": "https://github.com/orgs/lufox-digital/packages/container/package/agent-skills-mcp",
-            "total": 28,
-            "thirty_day": 28
+            "total": 101,
+            "thirty_day": 101
           }
         ],
-        "total": 28,
-        "thirty_day": 28
+        "total": 101,
+        "thirty_day": 101
       },
       "dependents": {
         "repositories": 0,
         "packages": 0,
         "url": "https://github.com/lufox-digital/agent-skills-mcp/network/dependents"
       },
-      "estimated_downstream_reach": 1,
-      "blast_radius": 1,
+      "estimated_downstream_reach": 2,
+      "blast_radius": 2,
       "archived": false
     },
     {
@@ -1088,7 +1088,7 @@
         "contributors": 4,
         "external_contributors": 0,
         "packagist_downloads": 0,
-        "ghcr_downloads": 2615,
+        "ghcr_downloads": 2617,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
@@ -1099,7 +1099,7 @@
         "prs_merged": 3,
         "releases": 0,
         "packagist_downloads": 0,
-        "ghcr_downloads": 56
+        "ghcr_downloads": 58
       },
       "traffic_14d": {
         "clones_total": 33,
@@ -1151,8 +1151,8 @@
           {
             "package": "ansible_role_client_base",
             "url": "https://github.com/orgs/lufox-digital/packages/container/package/ansible_role_client_base",
-            "total": 48,
-            "thirty_day": 48
+            "total": 50,
+            "thirty_day": 50
           },
           {
             "package": "ansible_role_client_base",
@@ -1161,8 +1161,8 @@
             "thirty_day": 8
           }
         ],
-        "total": 2615,
-        "thirty_day": 56
+        "total": 2617,
+        "thirty_day": 58
       },
       "dependents": {
         "repositories": 0,
@@ -1492,7 +1492,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-01-30T19:41:25Z",
-      "pushed_at": "2026-12-24T08:34:40Z",
+      "pushed_at": "2026-12-24T20:58:51Z",
       "updated_at": "2026-12-05T11:50:23Z",
       "composer_name": null,
       "lifetime": {
@@ -1501,11 +1501,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 537,
+        "commits": 539,
         "issues_open": 1,
         "issues_closed": 11,
         "prs_open": 0,
-        "prs_merged": 180,
+        "prs_merged": 181,
         "prs_closed_unmerged": 2,
         "issues_total": 12,
         "releases": 45,
@@ -1518,10 +1518,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 100,
+        "commits": 102,
         "issues_opened": 1,
-        "prs_opened": 38,
-        "prs_merged": 38,
+        "prs_opened": 39,
+        "prs_merged": 39,
         "releases": 5,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -1603,7 +1603,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 64,
+          "contributions": 65,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -1613,7 +1613,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 24,
+          "contributions": 25,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -1629,8 +1629,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/automated-assessment-skill/network/dependents"
       },
-      "estimated_downstream_reach": 192,
-      "blast_radius": 192,
+      "estimated_downstream_reach": 193,
+      "blast_radius": 193,
       "archived": false
     },
     {
@@ -2171,7 +2171,7 @@
         "release_downloads": 0,
         "contributors": 6,
         "external_contributors": 0,
-        "packagist_downloads": 41222,
+        "packagist_downloads": 41359,
         "ghcr_downloads": 0,
         "dependents_repos": 50,
         "dependents_packages": 0
@@ -2182,7 +2182,7 @@
         "prs_opened": 4,
         "prs_merged": 4,
         "releases": 0,
-        "packagist_downloads": 9486,
+        "packagist_downloads": 9459,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -2305,9 +2305,9 @@
       ],
       "packagist": {
         "name": "netresearch/composer-agent-skill-plugin",
-        "total": 41222,
-        "monthly": 9486,
-        "daily": 329,
+        "total": 41359,
+        "monthly": 9459,
+        "daily": 213,
         "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
       },
       "ghcr": null,
@@ -2356,7 +2356,7 @@
         "release_downloads": 0,
         "contributors": 16,
         "external_contributors": 12,
-        "packagist_downloads": 287745,
+        "packagist_downloads": 287791,
         "ghcr_downloads": 0,
         "dependents_repos": 49,
         "dependents_packages": 8
@@ -2367,7 +2367,7 @@
         "prs_opened": 3,
         "prs_merged": 3,
         "releases": 0,
-        "packagist_downloads": 3004,
+        "packagist_downloads": 2933,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -2510,9 +2510,9 @@
       ],
       "packagist": {
         "name": "netresearch/composer-patches-plugin",
-        "total": 287745,
-        "monthly": 3004,
-        "daily": 81,
+        "total": 287791,
+        "monthly": 2933,
+        "daily": 63,
         "url": "https://packagist.org/packages/netresearch/composer-patches-plugin"
       },
       "ghcr": null,
@@ -2539,7 +2539,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-01-23T10:28:16Z",
-      "pushed_at": "2026-12-23T13:18:59Z",
+      "pushed_at": "2026-12-25T00:35:43Z",
       "updated_at": "2026-11-12T12:01:09Z",
       "composer_name": null,
       "lifetime": {
@@ -2548,11 +2548,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 387,
+        "commits": 389,
         "issues_open": 1,
         "issues_closed": 1,
         "prs_open": 0,
-        "prs_merged": 146,
+        "prs_merged": 147,
         "prs_closed_unmerged": 2,
         "issues_total": 2,
         "releases": 34,
@@ -2565,10 +2565,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 81,
+        "commits": 83,
         "issues_opened": 0,
-        "prs_opened": 32,
-        "prs_merged": 32,
+        "prs_opened": 33,
+        "prs_merged": 33,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -2672,12 +2672,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 61,
+          "contributions": 62,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 32,
+          "contributions": 33,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -2698,8 +2698,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/concourse-ci-skill/network/dependents"
       },
-      "estimated_downstream_reach": 153,
-      "blast_radius": 153,
+      "estimated_downstream_reach": 154,
+      "blast_radius": 154,
       "archived": false
     },
     {
@@ -2739,7 +2739,7 @@
         "release_downloads": 0,
         "contributors": 8,
         "external_contributors": 4,
-        "packagist_downloads": 408734,
+        "packagist_downloads": 408876,
         "ghcr_downloads": 0,
         "dependents_repos": 20,
         "dependents_packages": 3
@@ -2750,7 +2750,7 @@
         "prs_opened": 6,
         "prs_merged": 6,
         "releases": 0,
-        "packagist_downloads": 8189,
+        "packagist_downloads": 8067,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -2853,9 +2853,9 @@
       ],
       "packagist": {
         "name": "netresearch/config-fields-m2",
-        "total": 408734,
-        "monthly": 8189,
-        "daily": 290,
+        "total": 408876,
+        "monthly": 8067,
+        "daily": 192,
         "url": "https://packagist.org/packages/netresearch/config-fields-m2"
       },
       "ghcr": null,
@@ -2882,7 +2882,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-23T21:54:50Z",
-      "pushed_at": "2026-12-23T21:08:54Z",
+      "pushed_at": "2026-12-24T20:44:20Z",
       "updated_at": "2026-12-07T12:02:02Z",
       "composer_name": null,
       "lifetime": {
@@ -2891,11 +2891,11 @@
         "watchers": 1,
         "network": 8,
         "open_issues_plus_prs": 1,
-        "commits": 291,
+        "commits": 293,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 114,
+        "prs_merged": 115,
         "prs_closed_unmerged": 2,
         "issues_total": 1,
         "releases": 26,
@@ -2908,10 +2908,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 56,
+        "commits": 58,
         "issues_opened": 0,
-        "prs_opened": 25,
-        "prs_merged": 25,
+        "prs_opened": 26,
+        "prs_merged": 26,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -3040,12 +3040,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 65,
+          "contributions": 66,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -3061,8 +3061,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/context7-skill/network/dependents"
       },
-      "estimated_downstream_reach": 131,
-      "blast_radius": 131,
+      "estimated_downstream_reach": 132,
+      "blast_radius": 132,
       "archived": false
     },
     {
@@ -3079,7 +3079,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-02-25T11:46:20Z",
-      "pushed_at": "2026-12-24T09:21:45Z",
+      "pushed_at": "2026-12-24T19:43:26Z",
       "updated_at": "2026-11-23T15:30:48Z",
       "composer_name": null,
       "lifetime": {
@@ -3088,15 +3088,15 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 444,
+        "commits": 446,
         "issues_open": 1,
         "issues_closed": 8,
         "prs_open": 0,
-        "prs_merged": 163,
+        "prs_merged": 164,
         "prs_closed_unmerged": 2,
         "issues_total": 9,
         "releases": 38,
-        "release_downloads": 552,
+        "release_downloads": 558,
         "contributors": 4,
         "external_contributors": 0,
         "packagist_downloads": 0,
@@ -3105,10 +3105,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 109,
+        "commits": 111,
         "issues_opened": 4,
-        "prs_opened": 38,
-        "prs_merged": 38,
+        "prs_opened": 39,
+        "prs_merged": 39,
         "releases": 6,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -3202,12 +3202,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 67,
+          "contributions": 68,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 28,
+          "contributions": 29,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -3223,8 +3223,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/data-tools-skill/network/dependents"
       },
-      "estimated_downstream_reach": 172,
-      "blast_radius": 172,
+      "estimated_downstream_reach": 173,
+      "blast_radius": 173,
       "archived": false
     },
     {
@@ -3487,7 +3487,7 @@
         "release_downloads": 0,
         "contributors": 8,
         "external_contributors": 7,
-        "packagist_downloads": 253938,
+        "packagist_downloads": 254020,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -3498,7 +3498,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 4608,
+        "packagist_downloads": 4533,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -3584,9 +3584,9 @@
       ],
       "packagist": {
         "name": "deutschepost/module-addressfactory-m2",
-        "total": 253938,
-        "monthly": 4608,
-        "daily": 110,
+        "total": 254020,
+        "monthly": 4533,
+        "daily": 90,
         "url": "https://packagist.org/packages/deutschepost/module-addressfactory-m2"
       },
       "ghcr": null,
@@ -3925,7 +3925,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 4,
-        "packagist_downloads": 254570,
+        "packagist_downloads": 254652,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -3936,7 +3936,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 4622,
+        "packagist_downloads": 4550,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4013,9 +4013,9 @@
       ],
       "packagist": {
         "name": "deutschepost/module-autocomplete-m2",
-        "total": 254570,
-        "monthly": 4622,
-        "daily": 109,
+        "total": 254652,
+        "monthly": 4550,
+        "daily": 90,
         "url": "https://packagist.org/packages/deutschepost/module-autocomplete-m2"
       },
       "ghcr": null,
@@ -4225,7 +4225,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 4,
-        "packagist_downloads": 256732,
+        "packagist_downloads": 256814,
         "ghcr_downloads": 0,
         "dependents_repos": 4,
         "dependents_packages": 0
@@ -4236,7 +4236,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 4641,
+        "packagist_downloads": 4566,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4289,9 +4289,9 @@
       ],
       "packagist": {
         "name": "deutschepost/module-core",
-        "total": 256732,
-        "monthly": 4641,
-        "daily": 110,
+        "total": 256814,
+        "monthly": 4566,
+        "daily": 90,
         "url": "https://packagist.org/packages/deutschepost/module-core"
       },
       "ghcr": null,
@@ -4338,18 +4338,18 @@
         "release_downloads": 0,
         "contributors": 2,
         "external_contributors": 2,
-        "packagist_downloads": 255962,
+        "packagist_downloads": 256083,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 9,
+        "commits": 8,
         "issues_opened": 1,
         "prs_opened": 0,
         "prs_merged": 0,
-        "releases": 3,
-        "packagist_downloads": 6039,
+        "releases": 2,
+        "packagist_downloads": 5947,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4440,9 +4440,9 @@
       ],
       "packagist": {
         "name": "deutschepost/module-internetmarke",
-        "total": 255962,
-        "monthly": 6039,
-        "daily": 145,
+        "total": 256083,
+        "monthly": 5947,
+        "daily": 132,
         "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
       },
       "ghcr": null,
@@ -4494,7 +4494,7 @@
         "release_downloads": 0,
         "contributors": 8,
         "external_contributors": 5,
-        "packagist_downloads": 457444,
+        "packagist_downloads": 457542,
         "ghcr_downloads": 0,
         "dependents_repos": 6,
         "dependents_packages": 0
@@ -4505,7 +4505,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 11522,
+        "packagist_downloads": 11131,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4614,9 +4614,9 @@
       ],
       "packagist": {
         "name": "deutschepost/sdk-api-addressfactory",
-        "total": 457444,
-        "monthly": 11522,
-        "daily": 205,
+        "total": 457542,
+        "monthly": 11131,
+        "daily": 116,
         "url": "https://packagist.org/packages/deutschepost/sdk-api-addressfactory"
       },
       "ghcr": null,
@@ -4663,7 +4663,7 @@
         "release_downloads": 0,
         "contributors": 1,
         "external_contributors": 1,
-        "packagist_downloads": 25867,
+        "packagist_downloads": 25941,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -4674,7 +4674,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 4319,
+        "packagist_downloads": 4293,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4713,9 +4713,9 @@
       ],
       "packagist": {
         "name": "deutschepost/sdk-api-internetmarke",
-        "total": 25867,
-        "monthly": 4319,
-        "daily": 98,
+        "total": 25941,
+        "monthly": 4293,
+        "daily": 84,
         "url": "https://packagist.org/packages/deutschepost/sdk-api-internetmarke"
       },
       "ghcr": null,
@@ -4767,7 +4767,7 @@
         "release_downloads": 0,
         "contributors": 4,
         "external_contributors": 2,
-        "packagist_downloads": 254339,
+        "packagist_downloads": 254434,
         "ghcr_downloads": 0,
         "dependents_repos": 3,
         "dependents_packages": 0
@@ -4778,7 +4778,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 5911,
+        "packagist_downloads": 5802,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4832,9 +4832,9 @@
       ],
       "packagist": {
         "name": "deutschepost/sdk-api-prodws",
-        "total": 254339,
-        "monthly": 5911,
-        "daily": 132,
+        "total": 254434,
+        "monthly": 5802,
+        "daily": 110,
         "url": "https://packagist.org/packages/deutschepost/sdk-api-prodws"
       },
       "ghcr": null,
@@ -4887,7 +4887,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 3,
-        "packagist_downloads": 289050,
+        "packagist_downloads": 289131,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -4898,7 +4898,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 5175,
+        "packagist_downloads": 5032,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -4993,9 +4993,9 @@
       ],
       "packagist": {
         "name": "deutschepost/sdk-api-autocomplete-authentication",
-        "total": 289050,
-        "monthly": 5175,
-        "daily": 119,
+        "total": 289131,
+        "monthly": 5032,
+        "daily": 92,
         "url": "https://packagist.org/packages/deutschepost/sdk-api-autocomplete-authentication"
       },
       "ghcr": null,
@@ -5281,7 +5281,7 @@
         "release_downloads": 0,
         "contributors": 6,
         "external_contributors": 4,
-        "packagist_downloads": 283624,
+        "packagist_downloads": 283750,
         "ghcr_downloads": 0,
         "dependents_repos": 6,
         "dependents_packages": 2
@@ -5292,7 +5292,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 2,
-        "packagist_downloads": 6153,
+        "packagist_downloads": 6070,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -5410,9 +5410,9 @@
       ],
       "packagist": {
         "name": "dhl/module-carrier-paket",
-        "total": 283624,
-        "monthly": 6153,
-        "daily": 151,
+        "total": 283750,
+        "monthly": 6070,
+        "daily": 141,
         "url": "https://packagist.org/packages/dhl/module-carrier-paket"
       },
       "ghcr": null,
@@ -5459,7 +5459,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 3,
-        "packagist_downloads": 298901,
+        "packagist_downloads": 299018,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -5470,7 +5470,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6497,
+        "packagist_downloads": 6406,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -5547,9 +5547,9 @@
       ],
       "packagist": {
         "name": "dhl/module-carrier-paket-returns",
-        "total": 298901,
-        "monthly": 6497,
-        "daily": 170,
+        "total": 299018,
+        "monthly": 6406,
+        "daily": 130,
         "url": "https://packagist.org/packages/dhl/module-carrier-paket-returns"
       },
       "ghcr": null,
@@ -5602,7 +5602,7 @@
         "release_downloads": 0,
         "contributors": 2,
         "external_contributors": 2,
-        "packagist_downloads": 3083,
+        "packagist_downloads": 3085,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -5613,7 +5613,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 184,
+        "packagist_downloads": 172,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -5663,8 +5663,8 @@
       ],
       "packagist": {
         "name": "dhl/module-carrier-update",
-        "total": 3083,
-        "monthly": 184,
+        "total": 3085,
+        "monthly": 172,
         "daily": 5,
         "url": "https://packagist.org/packages/dhl/module-carrier-update"
       },
@@ -5844,7 +5844,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 3,
-        "packagist_downloads": 349439,
+        "packagist_downloads": 349587,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -5855,7 +5855,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6635,
+        "packagist_downloads": 6571,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -5950,9 +5950,9 @@
       ],
       "packagist": {
         "name": "dhl/module-shipping-core",
-        "total": 349439,
-        "monthly": 6635,
-        "daily": 235,
+        "total": 349587,
+        "monthly": 6571,
+        "daily": 137,
         "url": "https://packagist.org/packages/dhl/module-shipping-core"
       },
       "ghcr": null,
@@ -6326,7 +6326,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 3,
-        "packagist_downloads": 324769,
+        "packagist_downloads": 324887,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -6337,7 +6337,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6202,
+        "packagist_downloads": 6109,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -6396,9 +6396,9 @@
       ],
       "packagist": {
         "name": "dhl/module-unified-tracking",
-        "total": 324769,
-        "monthly": 6202,
-        "daily": 150,
+        "total": 324887,
+        "monthly": 6109,
+        "daily": 135,
         "url": "https://packagist.org/packages/dhl/module-unified-tracking"
       },
       "ghcr": null,
@@ -6582,7 +6582,7 @@
         "name": "dhl/module-versenden-m1",
         "total": 35,
         "monthly": 4,
-        "daily": 1,
+        "daily": 0,
         "url": "https://packagist.org/packages/dhl/module-versenden-m1"
       },
       "ghcr": null,
@@ -6790,7 +6790,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 323,
+        "packagist_downloads": 292,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -6884,8 +6884,8 @@
       "packagist": {
         "name": "dhl/sdk-api-bcs",
         "total": 331379,
-        "monthly": 323,
-        "daily": 4,
+        "monthly": 292,
+        "daily": 0,
         "url": "https://packagist.org/packages/dhl/sdk-api-bcs"
       },
       "ghcr": null,
@@ -6949,7 +6949,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 0,
-        "packagist_downloads": 663,
+        "packagist_downloads": 626,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7038,8 +7038,8 @@
       "packagist": {
         "name": "dhl/sdk-api-bcs-returns",
         "total": 249676,
-        "monthly": 663,
-        "daily": 6,
+        "monthly": 626,
+        "daily": 0,
         "url": "https://packagist.org/packages/dhl/sdk-api-bcs-returns"
       },
       "ghcr": null,
@@ -7266,7 +7266,7 @@
         "release_downloads": 0,
         "contributors": 2,
         "external_contributors": 1,
-        "packagist_downloads": 134042,
+        "packagist_downloads": 134202,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -7277,7 +7277,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 8791,
+        "packagist_downloads": 8671,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7390,9 +7390,9 @@
       ],
       "packagist": {
         "name": "dhl/sdk-api-parcel-de",
-        "total": 134042,
-        "monthly": 8791,
-        "daily": 269,
+        "total": 134202,
+        "monthly": 8671,
+        "daily": 186,
         "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de"
       },
       "ghcr": null,
@@ -7447,7 +7447,7 @@
         "release_downloads": 0,
         "contributors": 2,
         "external_contributors": 2,
-        "packagist_downloads": 103352,
+        "packagist_downloads": 103470,
         "ghcr_downloads": 0,
         "dependents_repos": 1,
         "dependents_packages": 0
@@ -7458,7 +7458,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 7467,
+        "packagist_downloads": 7371,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7508,9 +7508,9 @@
       ],
       "packagist": {
         "name": "dhl/sdk-api-parcel-de-returns",
-        "total": 103352,
-        "monthly": 7467,
-        "daily": 210,
+        "total": 103470,
+        "monthly": 7371,
+        "daily": 165,
         "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de-returns"
       },
       "ghcr": null,
@@ -7565,7 +7565,7 @@
         "release_downloads": 0,
         "contributors": 5,
         "external_contributors": 3,
-        "packagist_downloads": 386670,
+        "packagist_downloads": 386794,
         "ghcr_downloads": 0,
         "dependents_repos": 9,
         "dependents_packages": 0
@@ -7576,7 +7576,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6630,
+        "packagist_downloads": 6534,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7647,9 +7647,9 @@
       ],
       "packagist": {
         "name": "dhl/sdk-api-parcel-management",
-        "total": 386670,
-        "monthly": 6630,
-        "daily": 200,
+        "total": 386794,
+        "monthly": 6534,
+        "daily": 149,
         "url": "https://packagist.org/packages/dhl/sdk-api-parcel-management"
       },
       "ghcr": null,
@@ -7705,7 +7705,7 @@
         "release_downloads": 0,
         "contributors": 3,
         "external_contributors": 2,
-        "packagist_downloads": 355281,
+        "packagist_downloads": 355409,
         "ghcr_downloads": 0,
         "dependents_repos": 4,
         "dependents_packages": 0
@@ -7716,7 +7716,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6775,
+        "packagist_downloads": 6678,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7795,9 +7795,9 @@
       ],
       "packagist": {
         "name": "dhl/sdk-api-unified-location-finder",
-        "total": 355281,
-        "monthly": 6775,
-        "daily": 200,
+        "total": 355409,
+        "monthly": 6678,
+        "daily": 153,
         "url": "https://packagist.org/packages/dhl/sdk-api-unified-location-finder"
       },
       "ghcr": null,
@@ -7854,7 +7854,7 @@
         "release_downloads": 0,
         "contributors": 6,
         "external_contributors": 4,
-        "packagist_downloads": 373933,
+        "packagist_downloads": 374061,
         "ghcr_downloads": 0,
         "dependents_repos": 3,
         "dependents_packages": 0
@@ -7865,7 +7865,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6902,
+        "packagist_downloads": 6799,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -7940,9 +7940,9 @@
       ],
       "packagist": {
         "name": "dhl/sdk-api-unified-tracking",
-        "total": 373933,
-        "monthly": 6902,
-        "daily": 201,
+        "total": 374061,
+        "monthly": 6799,
+        "daily": 153,
         "url": "https://packagist.org/packages/dhl/sdk-api-unified-tracking"
       },
       "ghcr": null,
@@ -8158,7 +8158,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-01-29T17:18:27Z",
-      "pushed_at": "2026-12-23T13:02:01Z",
+      "pushed_at": "2026-12-24T21:00:21Z",
       "updated_at": "2026-12-05T11:50:20Z",
       "composer_name": null,
       "lifetime": {
@@ -8167,11 +8167,11 @@
         "watchers": 1,
         "network": 3,
         "open_issues_plus_prs": 1,
-        "commits": 463,
+        "commits": 465,
         "issues_open": 1,
         "issues_closed": 1,
         "prs_open": 0,
-        "prs_merged": 171,
+        "prs_merged": 172,
         "prs_closed_unmerged": 4,
         "issues_total": 2,
         "releases": 44,
@@ -8184,10 +8184,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 57,
+        "commits": 59,
         "issues_opened": 0,
-        "prs_opened": 25,
-        "prs_merged": 25,
+        "prs_opened": 26,
+        "prs_merged": 26,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -8301,12 +8301,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 58,
+          "contributions": 59,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -8327,8 +8327,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/docker-development-skill/network/dependents"
       },
-      "estimated_downstream_reach": 182,
-      "blast_radius": 182,
+      "estimated_downstream_reach": 183,
+      "blast_radius": 183,
       "archived": false
     },
     {
@@ -8355,7 +8355,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-11-29T17:57:15Z",
-      "pushed_at": "2026-12-23T12:22:09Z",
+      "pushed_at": "2026-12-24T19:43:48Z",
       "updated_at": "2026-11-23T15:30:07Z",
       "composer_name": null,
       "lifetime": {
@@ -8364,11 +8364,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 604,
+        "commits": 606,
         "issues_open": 1,
         "issues_closed": 3,
         "prs_open": 0,
-        "prs_merged": 204,
+        "prs_merged": 205,
         "prs_closed_unmerged": 3,
         "issues_total": 4,
         "releases": 59,
@@ -8381,10 +8381,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 61,
+        "commits": 63,
         "issues_opened": 0,
-        "prs_opened": 26,
-        "prs_merged": 26,
+        "prs_opened": 27,
+        "prs_merged": 27,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -8483,12 +8483,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 61,
+          "contributions": 62,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -8509,8 +8509,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/enterprise-readiness-skill/network/dependents"
       },
-      "estimated_downstream_reach": 213,
-      "blast_radius": 213,
+      "estimated_downstream_reach": 214,
+      "blast_radius": 214,
       "archived": false
     },
     {
@@ -8527,7 +8527,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-02-25T11:46:13Z",
-      "pushed_at": "2026-12-23T12:27:01Z",
+      "pushed_at": "2026-12-25T00:36:33Z",
       "updated_at": "2026-12-01T18:24:16Z",
       "composer_name": null,
       "lifetime": {
@@ -8536,11 +8536,11 @@
         "watchers": 1,
         "network": 6,
         "open_issues_plus_prs": 1,
-        "commits": 407,
+        "commits": 409,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 156,
+        "prs_merged": 157,
         "prs_closed_unmerged": 2,
         "issues_total": 1,
         "releases": 24,
@@ -8553,10 +8553,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 79,
+        "commits": 81,
         "issues_opened": 0,
-        "prs_opened": 32,
-        "prs_merged": 32,
+        "prs_opened": 33,
+        "prs_merged": 33,
         "releases": 4,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -8675,7 +8675,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 94,
+          "contributions": 95,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -8685,7 +8685,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 27,
+          "contributions": 28,
           "url": "https://github.com/apps/netresearch-project-bot"
         }
       ],
@@ -8696,8 +8696,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/file-search-skill/network/dependents"
       },
-      "estimated_downstream_reach": 169,
-      "blast_radius": 169,
+      "estimated_downstream_reach": 170,
+      "blast_radius": 170,
       "archived": false
     },
     {
@@ -8826,7 +8826,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-24T16:10:31Z",
-      "pushed_at": "2026-12-23T20:28:45Z",
+      "pushed_at": "2026-12-24T20:44:23Z",
       "updated_at": "2026-12-15T12:56:54Z",
       "composer_name": null,
       "lifetime": {
@@ -8835,11 +8835,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 248,
+        "commits": 250,
         "issues_open": 1,
         "issues_closed": 2,
         "prs_open": 0,
-        "prs_merged": 107,
+        "prs_merged": 108,
         "prs_closed_unmerged": 2,
         "issues_total": 3,
         "releases": 18,
@@ -8852,10 +8852,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 40,
+        "commits": 42,
         "issues_opened": 0,
-        "prs_opened": 19,
-        "prs_merged": 19,
+        "prs_opened": 20,
+        "prs_merged": 20,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -8969,12 +8969,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 60,
+          "contributions": 61,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -9000,8 +9000,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/german-technical-writing-skill/network/dependents"
       },
-      "estimated_downstream_reach": 118,
-      "blast_radius": 118,
+      "estimated_downstream_reach": 119,
+      "blast_radius": 119,
       "archived": false
     },
     {
@@ -9020,7 +9020,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T11:57:34Z",
-      "pushed_at": "2026-12-24T08:58:36Z",
+      "pushed_at": "2026-12-24T20:50:16Z",
       "updated_at": "2026-12-03T01:22:27Z",
       "composer_name": null,
       "lifetime": {
@@ -9029,11 +9029,11 @@
         "watchers": 1,
         "network": 15,
         "open_issues_plus_prs": 3,
-        "commits": 1649,
+        "commits": 1651,
         "issues_open": 1,
         "issues_closed": 35,
         "prs_open": 2,
-        "prs_merged": 528,
+        "prs_merged": 529,
         "prs_closed_unmerged": 3,
         "issues_total": 36,
         "releases": 85,
@@ -9046,10 +9046,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 264,
+        "commits": 266,
         "issues_opened": 3,
-        "prs_opened": 80,
-        "prs_merged": 78,
+        "prs_opened": 81,
+        "prs_merged": 79,
         "releases": 8,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -9173,12 +9173,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 79,
+          "contributions": 80,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 39,
+          "contributions": 40,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -9209,8 +9209,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/git-workflow-skill/network/dependents"
       },
-      "estimated_downstream_reach": 603,
-      "blast_radius": 603,
+      "estimated_downstream_reach": 604,
+      "blast_radius": 604,
       "archived": false
     },
     {
@@ -9229,7 +9229,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T13:14:49Z",
-      "pushed_at": "2026-12-23T12:23:40Z",
+      "pushed_at": "2026-12-24T23:57:55Z",
       "updated_at": "2026-12-03T20:24:55Z",
       "composer_name": null,
       "lifetime": {
@@ -9238,11 +9238,11 @@
         "watchers": 1,
         "network": 3,
         "open_issues_plus_prs": 2,
-        "commits": 1034,
+        "commits": 1036,
         "issues_open": 2,
         "issues_closed": 4,
         "prs_open": 0,
-        "prs_merged": 349,
+        "prs_merged": 350,
         "prs_closed_unmerged": 2,
         "issues_total": 6,
         "releases": 78,
@@ -9255,7 +9255,7 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 143,
+        "commits": 145,
         "issues_opened": 0,
         "prs_opened": 51,
         "prs_merged": 51,
@@ -9362,12 +9362,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 75,
+          "contributions": 76,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 38,
+          "contributions": 39,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -9383,8 +9383,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/github-project-skill/network/dependents"
       },
-      "estimated_downstream_reach": 361,
-      "blast_radius": 361,
+      "estimated_downstream_reach": 362,
+      "blast_radius": 362,
       "archived": false
     },
     {
@@ -9399,7 +9399,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-10T11:16:02Z",
-      "pushed_at": "2026-12-24T09:04:57Z",
+      "pushed_at": "2026-12-24T19:16:10Z",
       "updated_at": "2026-11-23T15:27:35Z",
       "composer_name": null,
       "lifetime": {
@@ -9408,11 +9408,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 745,
+        "commits": 747,
         "issues_open": 1,
         "issues_closed": 15,
         "prs_open": 0,
-        "prs_merged": 279,
+        "prs_merged": 280,
         "prs_closed_unmerged": 3,
         "issues_total": 16,
         "releases": 47,
@@ -9425,10 +9425,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 151,
+        "commits": 153,
         "issues_opened": 1,
-        "prs_opened": 50,
-        "prs_merged": 50,
+        "prs_opened": 51,
+        "prs_merged": 51,
         "releases": 5,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -9527,12 +9527,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 80,
+          "contributions": 81,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 36,
+          "contributions": 37,
           "url": "https://github.com/apps/netresearch-project-bot"
         }
       ],
@@ -9543,8 +9543,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/github-release-skill/network/dependents"
       },
-      "estimated_downstream_reach": 295,
-      "blast_radius": 295,
+      "estimated_downstream_reach": 296,
+      "blast_radius": 296,
       "archived": false
     },
     {
@@ -9805,7 +9805,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T11:56:59Z",
-      "pushed_at": "2026-12-24T08:58:40Z",
+      "pushed_at": "2026-12-24T18:58:38Z",
       "updated_at": "2026-11-23T15:24:40Z",
       "composer_name": null,
       "lifetime": {
@@ -9813,12 +9813,12 @@
         "forks": 2,
         "watchers": 2,
         "network": 2,
-        "open_issues_plus_prs": 1,
-        "commits": 467,
+        "open_issues_plus_prs": 2,
+        "commits": 469,
         "issues_open": 1,
         "issues_closed": 4,
-        "prs_open": 0,
-        "prs_merged": 171,
+        "prs_open": 1,
+        "prs_merged": 172,
         "prs_closed_unmerged": 1,
         "issues_total": 5,
         "releases": 48,
@@ -9831,10 +9831,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 70,
+        "commits": 72,
         "issues_opened": 0,
-        "prs_opened": 30,
-        "prs_merged": 30,
+        "prs_opened": 32,
+        "prs_merged": 31,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -9933,12 +9933,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 57,
+          "contributions": 58,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 31,
+          "contributions": 32,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -9954,8 +9954,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/go-development-skill/network/dependents"
       },
-      "estimated_downstream_reach": 180,
-      "blast_radius": 180,
+      "estimated_downstream_reach": 181,
+      "blast_radius": 181,
       "archived": false
     },
     {
@@ -10140,7 +10140,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-11-07T10:15:13Z",
-      "pushed_at": "2026-12-24T09:25:07Z",
+      "pushed_at": "2026-12-24T20:46:24Z",
       "updated_at": "2026-12-21T02:54:13Z",
       "composer_name": null,
       "lifetime": {
@@ -10149,11 +10149,11 @@
         "watchers": 1,
         "network": 26,
         "open_issues_plus_prs": 1,
-        "commits": 1235,
+        "commits": 1237,
         "issues_open": 1,
         "issues_closed": 38,
         "prs_open": 0,
-        "prs_merged": 357,
+        "prs_merged": 358,
         "prs_closed_unmerged": 9,
         "issues_total": 39,
         "releases": 96,
@@ -10166,10 +10166,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 165,
+        "commits": 167,
         "issues_opened": 4,
-        "prs_opened": 60,
-        "prs_merged": 60,
+        "prs_opened": 61,
+        "prs_merged": 61,
         "releases": 10,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -10313,12 +10313,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 74,
+          "contributions": 75,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -10359,8 +10359,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/jira-skill/network/dependents"
       },
-      "estimated_downstream_reach": 490,
-      "blast_radius": 490,
+      "estimated_downstream_reach": 491,
+      "blast_radius": 491,
       "archived": false
     },
     {
@@ -10418,10 +10418,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 69,
+        "commits": 62,
         "issues_opened": 2,
-        "prs_opened": 28,
-        "prs_merged": 30,
+        "prs_opened": 24,
+        "prs_merged": 26,
         "releases": 0,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -10567,10 +10567,10 @@
       "default_branch": "main",
       "created_at": "2026-06-22T22:47:47Z",
       "pushed_at": "2026-12-21T20:50:04Z",
-      "updated_at": "2026-12-06T08:37:00Z",
+      "updated_at": "2026-12-25T02:21:36Z",
       "composer_name": null,
       "lifetime": {
-        "stars": 25,
+        "stars": 26,
         "forks": 4,
         "watchers": 1,
         "network": 4,
@@ -10756,7 +10756,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-10-02T10:38:21Z",
-      "pushed_at": "2026-12-24T09:41:01Z",
+      "pushed_at": "2026-12-25T01:25:33Z",
       "updated_at": "2026-11-23T15:42:41Z",
       "composer_name": null,
       "lifetime": {
@@ -10764,31 +10764,31 @@
         "forks": 5,
         "watchers": 1,
         "network": 5,
-        "open_issues_plus_prs": 14,
-        "commits": 1969,
-        "issues_open": 10,
-        "issues_closed": 34,
-        "prs_open": 4,
-        "prs_merged": 754,
+        "open_issues_plus_prs": 9,
+        "commits": 1992,
+        "issues_open": 6,
+        "issues_closed": 38,
+        "prs_open": 3,
+        "prs_merged": 758,
         "prs_closed_unmerged": 56,
         "issues_total": 44,
-        "releases": 29,
-        "release_downloads": 1397,
+        "releases": 30,
+        "release_downloads": 1447,
         "contributors": 10,
         "external_contributors": 4,
         "packagist_downloads": 0,
-        "ghcr_downloads": 40801,
+        "ghcr_downloads": 40860,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 375,
+        "commits": 396,
         "issues_opened": 32,
-        "prs_opened": 91,
-        "prs_merged": 85,
-        "releases": 3,
+        "prs_opened": 94,
+        "prs_merged": 89,
+        "releases": 4,
         "packagist_downloads": 0,
-        "ghcr_downloads": 2172
+        "ghcr_downloads": 2195
       },
       "traffic_14d": {
         "clones_total": 9007,
@@ -10886,15 +10886,15 @@
         ]
       },
       "latest_release": {
-        "name": "v1.10.0",
-        "tag_name": "v1.10.0",
-        "published_at": "2026-12-22T21:29:02Z",
-        "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.10.0"
+        "name": "v1.11.0",
+        "tag_name": "v1.11.0",
+        "published_at": "2026-12-24T17:15:49Z",
+        "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.11.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1145,
+          "contributions": 1168,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -10949,26 +10949,26 @@
           {
             "package": "ldap-manager",
             "url": "https://github.com/orgs/lufox-digital/packages/container/package/ldap-manager",
-            "total": 808,
-            "thirty_day": 808
+            "total": 861,
+            "thirty_day": 861
           },
           {
             "package": "ldap-manager",
             "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-manager",
-            "total": 39993,
-            "thirty_day": 1364
+            "total": 39999,
+            "thirty_day": 1334
           }
         ],
-        "total": 40801,
-        "thirty_day": 2172
+        "total": 40860,
+        "thirty_day": 2195
       },
       "dependents": {
         "repositories": 0,
         "packages": 0,
         "url": "https://github.com/lufox-digital/ldap-manager/network/dependents"
       },
-      "estimated_downstream_reach": 820,
-      "blast_radius": 820,
+      "estimated_downstream_reach": 824,
+      "blast_radius": 824,
       "archived": false
     },
     {
@@ -10997,7 +10997,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-06-22T12:59:00Z",
-      "pushed_at": "2026-12-24T02:50:20Z",
+      "pushed_at": "2026-12-25T03:21:00Z",
       "updated_at": "2026-12-01T04:19:26Z",
       "composer_name": null,
       "lifetime": {
@@ -11006,11 +11006,11 @@
         "watchers": 1,
         "network": 3,
         "open_issues_plus_prs": 5,
-        "commits": 1663,
+        "commits": 1665,
         "issues_open": 2,
         "issues_closed": 18,
         "prs_open": 3,
-        "prs_merged": 715,
+        "prs_merged": 716,
         "prs_closed_unmerged": 43,
         "issues_total": 20,
         "releases": 28,
@@ -11018,18 +11018,18 @@
         "contributors": 9,
         "external_contributors": 3,
         "packagist_downloads": 0,
-        "ghcr_downloads": 33390,
+        "ghcr_downloads": 33394,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 215,
+        "commits": 217,
         "issues_opened": 5,
-        "prs_opened": 41,
-        "prs_merged": 35,
+        "prs_opened": 42,
+        "prs_merged": 36,
         "releases": 1,
         "packagist_downloads": 0,
-        "ghcr_downloads": 846
+        "ghcr_downloads": 836
       },
       "traffic_14d": {
         "clones_total": 5322,
@@ -11155,7 +11155,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 637,
+          "contributions": 638,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -11175,7 +11175,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -11206,20 +11206,20 @@
           {
             "package": "ldap-selfservice-password-changer",
             "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-selfservice-password-changer",
-            "total": 33330,
-            "thirty_day": 786
+            "total": 33334,
+            "thirty_day": 776
           }
         ],
-        "total": 33390,
-        "thirty_day": 846
+        "total": 33394,
+        "thirty_day": 836
       },
       "dependents": {
         "repositories": 0,
         "packages": 0,
         "url": "https://github.com/lufox-digital/ldap-selfservice-password-changer/network/dependents"
       },
-      "estimated_downstream_reach": 750,
-      "blast_radius": 750,
+      "estimated_downstream_reach": 751,
+      "blast_radius": 751,
       "archived": false
     },
     {
@@ -11333,7 +11333,7 @@
       "homepage": "https://github.com/netresearch/markdown-to-pdf-skill",
       "default_branch": "main",
       "created_at": "2026-04-29T10:04:58Z",
-      "pushed_at": "2026-12-23T13:50:26Z",
+      "pushed_at": "2026-12-24T19:57:18Z",
       "updated_at": "2026-12-05T12:38:30Z",
       "composer_name": null,
       "lifetime": {
@@ -11342,11 +11342,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 238,
+        "commits": 240,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 103,
+        "prs_merged": 104,
         "prs_closed_unmerged": 1,
         "issues_total": 1,
         "releases": 12,
@@ -11359,10 +11359,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 56,
+        "commits": 58,
         "issues_opened": 0,
-        "prs_opened": 26,
-        "prs_merged": 26,
+        "prs_opened": 27,
+        "prs_merged": 27,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -11466,12 +11466,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 87,
+          "contributions": 88,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 31,
+          "contributions": 32,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -11487,8 +11487,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/markdown-to-pdf-skill/network/dependents"
       },
-      "estimated_downstream_reach": 106,
-      "blast_radius": 106,
+      "estimated_downstream_reach": 107,
+      "blast_radius": 107,
       "archived": false
     },
     {
@@ -11520,7 +11520,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-01-31T12:42:05Z",
-      "pushed_at": "2026-12-24T08:58:42Z",
+      "pushed_at": "2026-12-24T20:00:58Z",
       "updated_at": "2026-12-14T17:57:07Z",
       "composer_name": null,
       "lifetime": {
@@ -11529,11 +11529,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 2,
-        "commits": 821,
+        "commits": 823,
         "issues_open": 2,
         "issues_closed": 23,
         "prs_open": 0,
-        "prs_merged": 250,
+        "prs_merged": 251,
         "prs_closed_unmerged": 2,
         "issues_total": 25,
         "releases": 80,
@@ -11548,7 +11548,7 @@
       "recent_30d": {
         "commits": 177,
         "issues_opened": 0,
-        "prs_opened": 50,
+        "prs_opened": 49,
         "prs_merged": 50,
         "releases": 9,
         "packagist_downloads": 0,
@@ -11648,12 +11648,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 68,
+          "contributions": 69,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -11679,8 +11679,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/matrix-skill/network/dependents"
       },
-      "estimated_downstream_reach": 278,
-      "blast_radius": 278,
+      "estimated_downstream_reach": 279,
+      "blast_radius": 279,
       "archived": false
     },
     {
@@ -11722,7 +11722,7 @@
         "release_downloads": 0,
         "contributors": 2,
         "external_contributors": 2,
-        "packagist_downloads": 182072,
+        "packagist_downloads": 182188,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -11733,7 +11733,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 5896,
+        "packagist_downloads": 5820,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -11777,9 +11777,9 @@
       ],
       "packagist": {
         "name": "netresearch/module-admin-notification-feed",
-        "total": 182072,
-        "monthly": 5896,
-        "daily": 144,
+        "total": 182188,
+        "monthly": 5820,
+        "daily": 129,
         "url": "https://packagist.org/packages/netresearch/module-admin-notification-feed"
       },
       "ghcr": null,
@@ -11829,7 +11829,7 @@
         "release_downloads": 0,
         "contributors": 3,
         "external_contributors": 3,
-        "packagist_downloads": 214768,
+        "packagist_downloads": 214886,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -11840,7 +11840,7 @@
         "prs_opened": 0,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 6035,
+        "packagist_downloads": 5947,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -11889,9 +11889,9 @@
       ],
       "packagist": {
         "name": "netresearch/module-interactive-batch-processing",
-        "total": 214768,
-        "monthly": 6035,
-        "daily": 146,
+        "total": 214886,
+        "monthly": 5947,
+        "daily": 131,
         "url": "https://packagist.org/packages/netresearch/module-interactive-batch-processing"
       },
       "ghcr": null,
@@ -11942,7 +11942,7 @@
         "release_downloads": 0,
         "contributors": 3,
         "external_contributors": 2,
-        "packagist_downloads": 271973,
+        "packagist_downloads": 272098,
         "ghcr_downloads": 0,
         "dependents_repos": 18,
         "dependents_packages": 3
@@ -11953,7 +11953,7 @@
         "prs_opened": 1,
         "prs_merged": 0,
         "releases": 2,
-        "packagist_downloads": 6869,
+        "packagist_downloads": 6766,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -12061,9 +12061,9 @@
       ],
       "packagist": {
         "name": "netresearch/module-shipping-core",
-        "total": 271973,
-        "monthly": 6869,
-        "daily": 182,
+        "total": 272098,
+        "monthly": 6766,
+        "daily": 140,
         "url": "https://packagist.org/packages/netresearch/module-shipping-core"
       },
       "ghcr": null,
@@ -12227,7 +12227,7 @@
         "release_downloads": 0,
         "contributors": 4,
         "external_contributors": 4,
-        "packagist_downloads": 816,
+        "packagist_downloads": 823,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -12238,7 +12238,7 @@
         "prs_opened": 1,
         "prs_merged": 0,
         "releases": 1,
-        "packagist_downloads": 66,
+        "packagist_downloads": 70,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -12316,9 +12316,9 @@
       ],
       "packagist": {
         "name": "netresearch/module-shipping-inventory",
-        "total": 816,
-        "monthly": 66,
-        "daily": 0,
+        "total": 823,
+        "monthly": 70,
+        "daily": 6,
         "url": "https://packagist.org/packages/netresearch/module-shipping-inventory"
       },
       "ghcr": null,
@@ -12534,8 +12534,8 @@
       "recent_30d": {
         "commits": 21,
         "issues_opened": 0,
-        "prs_opened": 11,
-        "prs_merged": 11,
+        "prs_opened": 10,
+        "prs_merged": 10,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -13030,7 +13030,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2022-05-30T12:58:03Z",
-      "pushed_at": "2026-12-24T09:34:22Z",
+      "pushed_at": "2026-12-24T17:17:36Z",
       "updated_at": "2026-12-23T14:46:59Z",
       "composer_name": null,
       "lifetime": {
@@ -13039,30 +13039,30 @@
         "watchers": 1,
         "network": 214,
         "open_issues_plus_prs": 26,
-        "commits": 2456,
+        "commits": 2460,
         "issues_open": 26,
         "issues_closed": 204,
         "prs_open": 0,
-        "prs_merged": 757,
+        "prs_merged": 758,
         "prs_closed_unmerged": 81,
         "issues_total": 230,
         "releases": 62,
-        "release_downloads": 5755,
+        "release_downloads": 5904,
         "contributors": 49,
         "external_contributors": 42,
         "packagist_downloads": 0,
-        "ghcr_downloads": 906011,
+        "ghcr_downloads": 907400,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 249,
+        "commits": 253,
         "issues_opened": 14,
-        "prs_opened": 71,
-        "prs_merged": 68,
+        "prs_opened": 72,
+        "prs_merged": 69,
         "releases": 2,
         "packagist_downloads": 0,
-        "ghcr_downloads": 113787
+        "ghcr_downloads": 108129
       },
       "traffic_14d": {
         "clones_total": 6760,
@@ -13178,7 +13178,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1950,
+          "contributions": 1954,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -13233,26 +13233,26 @@
           {
             "package": "ofelia",
             "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-            "total": 1320,
-            "thirty_day": 1320
+            "total": 1434,
+            "thirty_day": 1434
           },
           {
             "package": "ofelia",
             "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-            "total": 904691,
-            "thirty_day": 112467
+            "total": 905966,
+            "thirty_day": 106695
           }
         ],
-        "total": 906011,
-        "thirty_day": 113787
+        "total": 907400,
+        "thirty_day": 108129
       },
       "dependents": {
         "repositories": 0,
         "packages": 0,
         "url": "https://github.com/lufox-digital/ofelia/network/dependents"
       },
-      "estimated_downstream_reach": 1133,
-      "blast_radius": 1133,
+      "estimated_downstream_reach": 1134,
+      "blast_radius": 1134,
       "archived": false
     },
     {
@@ -13384,7 +13384,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-07T11:28:33Z",
-      "pushed_at": "2026-12-23T12:46:50Z",
+      "pushed_at": "2026-12-24T23:43:36Z",
       "updated_at": "2026-12-01T15:14:04Z",
       "composer_name": null,
       "lifetime": {
@@ -13393,11 +13393,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 223,
+        "commits": 225,
         "issues_open": 1,
         "issues_closed": 2,
         "prs_open": 0,
-        "prs_merged": 90,
+        "prs_merged": 91,
         "prs_closed_unmerged": 3,
         "issues_total": 3,
         "releases": 13,
@@ -13410,10 +13410,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 47,
+        "commits": 49,
         "issues_opened": 0,
-        "prs_opened": 23,
-        "prs_merged": 23,
+        "prs_opened": 24,
+        "prs_merged": 24,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -13477,12 +13477,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 60,
+          "contributions": 61,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 23,
+          "contributions": 24,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -13518,8 +13518,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/orocommerce-skill/network/dependents"
       },
-      "estimated_downstream_reach": 101,
-      "blast_radius": 101,
+      "estimated_downstream_reach": 102,
+      "blast_radius": 102,
       "archived": false
     },
     {
@@ -13658,7 +13658,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-27T07:58:22Z",
-      "pushed_at": "2026-12-24T06:27:25Z",
+      "pushed_at": "2026-12-24T19:15:29Z",
       "updated_at": "2026-11-11T22:12:14Z",
       "composer_name": null,
       "lifetime": {
@@ -13667,11 +13667,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 323,
+        "commits": 325,
         "issues_open": 1,
         "issues_closed": 4,
         "prs_open": 0,
-        "prs_merged": 130,
+        "prs_merged": 131,
         "prs_closed_unmerged": 2,
         "issues_total": 5,
         "releases": 21,
@@ -13684,10 +13684,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 60,
+        "commits": 62,
         "issues_opened": 0,
-        "prs_opened": 28,
-        "prs_merged": 28,
+        "prs_opened": 29,
+        "prs_merged": 29,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -13757,12 +13757,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 71,
+          "contributions": 72,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 16,
+          "contributions": 17,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -13783,8 +13783,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/peer-qa-review-skill/network/dependents"
       },
-      "estimated_downstream_reach": 138,
-      "blast_radius": 138,
+      "estimated_downstream_reach": 139,
+      "blast_radius": 139,
       "archived": false
     },
     {
@@ -13945,7 +13945,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T11:57:20Z",
-      "pushed_at": "2026-12-23T10:14:23Z",
+      "pushed_at": "2026-12-24T20:19:44Z",
       "updated_at": "2026-12-23T09:21:03Z",
       "composer_name": null,
       "lifetime": {
@@ -13954,15 +13954,15 @@
         "watchers": 2,
         "network": 5,
         "open_issues_plus_prs": 2,
-        "commits": 710,
+        "commits": 712,
         "issues_open": 2,
         "issues_closed": 2,
         "prs_open": 0,
-        "prs_merged": 237,
+        "prs_merged": 238,
         "prs_closed_unmerged": 4,
         "issues_total": 4,
         "releases": 58,
-        "release_downloads": 1081,
+        "release_downloads": 1082,
         "contributors": 5,
         "external_contributors": 1,
         "packagist_downloads": 0,
@@ -13971,10 +13971,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 103,
+        "commits": 105,
         "issues_opened": 1,
-        "prs_opened": 39,
-        "prs_merged": 39,
+        "prs_opened": 40,
+        "prs_merged": 40,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -14103,12 +14103,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 73,
+          "contributions": 74,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 36,
+          "contributions": 37,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -14129,8 +14129,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/php-modernization-skill/network/dependents"
       },
-      "estimated_downstream_reach": 254,
-      "blast_radius": 254,
+      "estimated_downstream_reach": 255,
+      "blast_radius": 255,
       "archived": false
     },
     {
@@ -14151,7 +14151,7 @@
       "homepage": "",
       "default_branch": "master",
       "created_at": "2020-04-03T12:23:14Z",
-      "pushed_at": "2026-12-24T07:41:08Z",
+      "pushed_at": "2026-12-24T21:16:33Z",
       "updated_at": "2026-12-04T09:23:36Z",
       "composer_name": null,
       "lifetime": {
@@ -14159,12 +14159,12 @@
         "forks": 1,
         "watchers": 5,
         "network": 1,
-        "open_issues_plus_prs": 11,
-        "commits": 220,
+        "open_issues_plus_prs": 12,
+        "commits": 221,
         "issues_open": 1,
         "issues_closed": 1,
-        "prs_open": 10,
-        "prs_merged": 176,
+        "prs_open": 11,
+        "prs_merged": 177,
         "prs_closed_unmerged": 67,
         "issues_total": 2,
         "releases": 2,
@@ -14177,10 +14177,10 @@
         "dependents_packages": 4
       },
       "recent_30d": {
-        "commits": 28,
+        "commits": 27,
         "issues_opened": 0,
         "prs_opened": 30,
-        "prs_merged": 28,
+        "prs_merged": 27,
         "releases": 0,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -14251,7 +14251,7 @@
       "top_contributors": [
         {
           "login": "renovate[bot]",
-          "contributions": 147,
+          "contributions": 148,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -14297,8 +14297,8 @@
         "packages": 4,
         "url": "https://github.com/lufox-digital/postdirekt-autocomplete-monorepo/network/dependents"
       },
-      "estimated_downstream_reach": 196,
-      "blast_radius": 196,
+      "estimated_downstream_reach": 197,
+      "blast_radius": 197,
       "archived": false
     },
     {
@@ -14319,7 +14319,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-06-13T13:42:10Z",
-      "pushed_at": "2026-12-21T19:03:20Z",
+      "pushed_at": "2026-12-25T01:43:25Z",
       "updated_at": "2026-11-08T18:26:57Z",
       "composer_name": null,
       "lifetime": {
@@ -14524,7 +14524,7 @@
       "homepage": "https://github.com/netresearch/retro-skill",
       "default_branch": "main",
       "created_at": "2026-05-12T13:08:08Z",
-      "pushed_at": "2026-12-24T10:18:17Z",
+      "pushed_at": "2026-12-24T20:48:01Z",
       "updated_at": "2026-12-20T08:33:54Z",
       "composer_name": null,
       "lifetime": {
@@ -14532,16 +14532,16 @@
         "forks": 14,
         "watchers": 1,
         "network": 14,
-        "open_issues_plus_prs": 5,
-        "commits": 1230,
+        "open_issues_plus_prs": 4,
+        "commits": 1238,
         "issues_open": 3,
         "issues_closed": 23,
-        "prs_open": 2,
-        "prs_merged": 337,
+        "prs_open": 1,
+        "prs_merged": 340,
         "prs_closed_unmerged": 12,
         "issues_total": 26,
-        "releases": 56,
-        "release_downloads": 950,
+        "releases": 57,
+        "release_downloads": 956,
         "contributors": 11,
         "external_contributors": 6,
         "packagist_downloads": 0,
@@ -14550,11 +14550,11 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 378,
+        "commits": 376,
         "issues_opened": 5,
-        "prs_opened": 94,
-        "prs_merged": 92,
-        "releases": 10,
+        "prs_opened": 93,
+        "prs_merged": 93,
+        "releases": 11,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
       },
@@ -14659,25 +14659,25 @@
         ]
       },
       "latest_release": {
-        "name": "v3.14.1",
-        "tag_name": "v3.14.1",
-        "published_at": "2026-12-23T18:38:18Z",
-        "url": "https://github.com/lufox-digital/retro-skill/releases/tag/v3.14.1"
+        "name": "v3.15.0",
+        "tag_name": "v3.15.0",
+        "published_at": "2026-12-24T13:51:45Z",
+        "url": "https://github.com/lufox-digital/retro-skill/releases/tag/v3.15.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1126,
+          "contributions": 1132,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 54,
+          "contributions": 55,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 24,
+          "contributions": 25,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -14723,8 +14723,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/retro-skill/network/dependents"
       },
-      "estimated_downstream_reach": 409,
-      "blast_radius": 409,
+      "estimated_downstream_reach": 412,
+      "blast_radius": 412,
       "archived": false
     },
     {
@@ -14761,7 +14761,7 @@
         "release_downloads": 0,
         "contributors": 4,
         "external_contributors": 0,
-        "packagist_downloads": 1510,
+        "packagist_downloads": 1511,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -14844,9 +14844,9 @@
       ],
       "packagist": {
         "name": "netresearch/sdk-api-central-station",
-        "total": 1510,
+        "total": 1511,
         "monthly": 413,
-        "daily": 4,
+        "daily": 3,
         "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
       },
       "ghcr": null,
@@ -15140,7 +15140,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T11:57:25Z",
-      "pushed_at": "2026-12-23T21:34:47Z",
+      "pushed_at": "2026-12-24T19:56:11Z",
       "updated_at": "2026-12-22T07:37:52Z",
       "composer_name": null,
       "lifetime": {
@@ -15148,12 +15148,12 @@
         "forks": 7,
         "watchers": 1,
         "network": 7,
-        "open_issues_plus_prs": 3,
-        "commits": 660,
-        "issues_open": 3,
-        "issues_closed": 3,
+        "open_issues_plus_prs": 2,
+        "commits": 664,
+        "issues_open": 2,
+        "issues_closed": 4,
         "prs_open": 0,
-        "prs_merged": 220,
+        "prs_merged": 222,
         "prs_closed_unmerged": 7,
         "issues_total": 6,
         "releases": 51,
@@ -15166,10 +15166,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 152,
+        "commits": 156,
         "issues_opened": 2,
-        "prs_opened": 46,
-        "prs_merged": 46,
+        "prs_opened": 48,
+        "prs_merged": 48,
         "releases": 7,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -15303,17 +15303,17 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 533,
+          "contributions": 535,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 67,
+          "contributions": 68,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 31,
+          "contributions": 32,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -15339,8 +15339,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/security-audit-skill/network/dependents"
       },
-      "estimated_downstream_reach": 243,
-      "blast_radius": 243,
+      "estimated_downstream_reach": 245,
+      "blast_radius": 245,
       "archived": false
     },
     {
@@ -15357,7 +15357,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-06-28T08:06:06Z",
-      "pushed_at": "2026-12-24T10:14:40Z",
+      "pushed_at": "2026-12-25T01:07:25Z",
       "updated_at": "2026-11-22T07:38:57Z",
       "composer_name": null,
       "lifetime": {
@@ -15365,12 +15365,12 @@
         "forks": 3,
         "watchers": 1,
         "network": 3,
-        "open_issues_plus_prs": 4,
-        "commits": 937,
-        "issues_open": 3,
-        "issues_closed": 32,
+        "open_issues_plus_prs": 3,
+        "commits": 942,
+        "issues_open": 2,
+        "issues_closed": 33,
         "prs_open": 1,
-        "prs_merged": 281,
+        "prs_merged": 282,
         "prs_closed_unmerged": 14,
         "issues_total": 35,
         "releases": 36,
@@ -15383,10 +15383,10 @@
         "dependents_packages": 7
       },
       "recent_30d": {
-        "commits": 197,
+        "commits": 202,
         "issues_opened": 15,
-        "prs_opened": 41,
-        "prs_merged": 36,
+        "prs_opened": 42,
+        "prs_merged": 37,
         "releases": 7,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -15480,7 +15480,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 677,
+          "contributions": 682,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -15531,8 +15531,8 @@
         "packages": 7,
         "url": "https://github.com/lufox-digital/simple-ldap-go/network/dependents"
       },
-      "estimated_downstream_reach": 341,
-      "blast_radius": 341,
+      "estimated_downstream_reach": 342,
+      "blast_radius": 342,
       "archived": false
     },
     {
@@ -15551,7 +15551,7 @@
       "homepage": "https://netresearch.github.io/skill-repo-skill/",
       "default_branch": "main",
       "created_at": "2025-12-16T10:15:03Z",
-      "pushed_at": "2026-12-24T10:21:24Z",
+      "pushed_at": "2026-12-24T19:58:55Z",
       "updated_at": "2026-11-23T15:24:50Z",
       "composer_name": null,
       "lifetime": {
@@ -15559,16 +15559,16 @@
         "forks": 4,
         "watchers": 1,
         "network": 4,
-        "open_issues_plus_prs": 8,
-        "commits": 1399,
+        "open_issues_plus_prs": 4,
+        "commits": 1419,
         "issues_open": 2,
         "issues_closed": 51,
-        "prs_open": 6,
-        "prs_merged": 491,
+        "prs_open": 2,
+        "prs_merged": 497,
         "prs_closed_unmerged": 9,
         "issues_total": 53,
-        "releases": 112,
-        "release_downloads": 1850,
+        "releases": 113,
+        "release_downloads": 1856,
         "contributors": 7,
         "external_contributors": 1,
         "packagist_downloads": 0,
@@ -15577,11 +15577,11 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 214,
+        "commits": 232,
         "issues_opened": 10,
-        "prs_opened": 72,
-        "prs_merged": 66,
-        "releases": 14,
+        "prs_opened": 74,
+        "prs_merged": 72,
+        "releases": 15,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
       },
@@ -15676,20 +15676,20 @@
         ]
       },
       "latest_release": {
-        "name": "v5.0.0",
-        "tag_name": "v5.0.0",
-        "published_at": "2026-12-24T06:34:35Z",
-        "url": "https://github.com/lufox-digital/skill-repo-skill/releases/tag/v5.0.0"
+        "name": "v5.1.0",
+        "tag_name": "v5.1.0",
+        "published_at": "2026-12-24T15:46:12Z",
+        "url": "https://github.com/lufox-digital/skill-repo-skill/releases/tag/v5.1.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1085,
+          "contributions": 1103,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 163,
+          "contributions": 164,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -15699,7 +15699,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 38,
+          "contributions": 39,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -15725,8 +15725,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/skill-repo-skill/network/dependents"
       },
-      "estimated_downstream_reach": 651,
-      "blast_radius": 651,
+      "estimated_downstream_reach": 657,
+      "blast_radius": 657,
       "archived": false
     },
     {
@@ -15744,7 +15744,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2013-03-11T14:10:52Z",
-      "pushed_at": "2026-12-24T09:58:10Z",
+      "pushed_at": "2026-12-24T13:09:11Z",
       "updated_at": "2026-12-04T10:39:02Z",
       "composer_name": "netresearch/contexts",
       "lifetime": {
@@ -15752,30 +15752,30 @@
         "forks": 11,
         "watchers": 8,
         "network": 11,
-        "open_issues_plus_prs": 3,
-        "commits": 717,
+        "open_issues_plus_prs": 2,
+        "commits": 719,
         "issues_open": 1,
         "issues_closed": 23,
-        "prs_open": 2,
-        "prs_merged": 197,
+        "prs_open": 1,
+        "prs_merged": 198,
         "prs_closed_unmerged": 38,
         "issues_total": 24,
         "releases": 15,
         "release_downloads": 260,
         "contributors": 14,
         "external_contributors": 7,
-        "packagist_downloads": 39463,
+        "packagist_downloads": 39646,
         "ghcr_downloads": 0,
         "dependents_repos": 5,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 48,
+        "commits": 50,
         "issues_opened": 0,
         "prs_opened": 23,
-        "prs_merged": 22,
+        "prs_merged": 23,
         "releases": 1,
-        "packagist_downloads": 5320,
+        "packagist_downloads": 5313,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -15855,7 +15855,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 321,
+          "contributions": 323,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -15906,9 +15906,9 @@
       ],
       "packagist": {
         "name": "netresearch/contexts",
-        "total": 39463,
-        "monthly": 5320,
-        "daily": 128,
+        "total": 39646,
+        "monthly": 5313,
+        "daily": 163,
         "url": "https://packagist.org/packages/netresearch/contexts"
       },
       "ghcr": null,
@@ -15917,8 +15917,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-contexts/network/dependents"
       },
-      "estimated_downstream_reach": 274,
-      "blast_radius": 274,
+      "estimated_downstream_reach": 275,
+      "blast_radius": 275,
       "archived": false
     },
     {
@@ -15941,7 +15941,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2013-04-26T09:53:17Z",
-      "pushed_at": "2026-12-24T10:01:11Z",
+      "pushed_at": "2026-12-24T14:03:22Z",
       "updated_at": "2026-12-04T09:23:52Z",
       "composer_name": "netresearch/contexts-geolocation",
       "lifetime": {
@@ -15949,12 +15949,12 @@
         "forks": 7,
         "watchers": 8,
         "network": 7,
-        "open_issues_plus_prs": 2,
-        "commits": 348,
+        "open_issues_plus_prs": 1,
+        "commits": 350,
         "issues_open": 1,
         "issues_closed": 3,
-        "prs_open": 1,
-        "prs_merged": 77,
+        "prs_open": 0,
+        "prs_merged": 78,
         "prs_closed_unmerged": 17,
         "issues_total": 4,
         "releases": 6,
@@ -15967,10 +15967,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 31,
+        "commits": 33,
         "issues_opened": 0,
         "prs_opened": 14,
-        "prs_merged": 13,
+        "prs_merged": 14,
         "releases": 1,
         "packagist_downloads": 1,
         "ghcr_downloads": 0
@@ -16053,7 +16053,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 239,
+          "contributions": 241,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -16115,8 +16115,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-contexts_geolocation/network/dependents"
       },
-      "estimated_downstream_reach": 107,
-      "blast_radius": 107,
+      "estimated_downstream_reach": 108,
+      "blast_radius": 108,
       "archived": false
     },
     {
@@ -16134,7 +16134,7 @@
       "homepage": "https://github.com/lufox-digital/t3x-contexts_wurfl",
       "default_branch": "main",
       "created_at": "2013-04-12T08:21:51Z",
-      "pushed_at": "2026-12-24T10:01:18Z",
+      "pushed_at": "2026-12-24T13:59:57Z",
       "updated_at": "2026-12-15T20:24:28Z",
       "composer_name": "netresearch/contexts-wurfl",
       "lifetime": {
@@ -16142,12 +16142,12 @@
         "forks": 2,
         "watchers": 8,
         "network": 2,
-        "open_issues_plus_prs": 2,
-        "commits": 321,
+        "open_issues_plus_prs": 1,
+        "commits": 323,
         "issues_open": 1,
         "issues_closed": 3,
-        "prs_open": 1,
-        "prs_merged": 79,
+        "prs_open": 0,
+        "prs_merged": 80,
         "prs_closed_unmerged": 21,
         "issues_total": 4,
         "releases": 3,
@@ -16160,10 +16160,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 31,
+        "commits": 33,
         "issues_opened": 0,
         "prs_opened": 14,
-        "prs_merged": 12,
+        "prs_merged": 13,
         "releases": 1,
         "packagist_downloads": 1,
         "ghcr_downloads": 0
@@ -16246,7 +16246,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 213,
+          "contributions": 215,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -16293,8 +16293,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-contexts_wurfl/network/dependents"
       },
-      "estimated_downstream_reach": 90,
-      "blast_radius": 90,
+      "estimated_downstream_reach": 91,
+      "blast_radius": 91,
       "archived": false
     },
     {
@@ -16318,7 +16318,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-01-14T19:41:07Z",
-      "pushed_at": "2026-12-23T23:58:59Z",
+      "pushed_at": "2026-12-24T23:07:35Z",
       "updated_at": "2026-11-12T11:40:28Z",
       "composer_name": "netresearch/t3-cowriter",
       "lifetime": {
@@ -16327,29 +16327,29 @@
         "watchers": 5,
         "network": 1,
         "open_issues_plus_prs": 3,
-        "commits": 994,
+        "commits": 996,
         "issues_open": 1,
         "issues_closed": 20,
         "prs_open": 2,
-        "prs_merged": 286,
+        "prs_merged": 287,
         "prs_closed_unmerged": 20,
         "issues_total": 21,
         "releases": 75,
         "release_downloads": 1361,
         "contributors": 13,
         "external_contributors": 8,
-        "packagist_downloads": 17731,
+        "packagist_downloads": 17749,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 64,
+        "commits": 62,
         "issues_opened": 0,
-        "prs_opened": 28,
-        "prs_merged": 29,
+        "prs_opened": 27,
+        "prs_merged": 28,
         "releases": 2,
-        "packagist_downloads": 1358,
+        "packagist_downloads": 1355,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -16441,7 +16441,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 90,
+          "contributions": 91,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -16471,7 +16471,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 8,
+          "contributions": 9,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -16487,9 +16487,9 @@
       ],
       "packagist": {
         "name": "netresearch/t3-cowriter",
-        "total": 17731,
-        "monthly": 1358,
-        "daily": 23,
+        "total": 17749,
+        "monthly": 1355,
+        "daily": 16,
         "url": "https://packagist.org/packages/netresearch/t3-cowriter"
       },
       "ghcr": null,
@@ -16498,8 +16498,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-cowriter/network/dependents"
       },
-      "estimated_downstream_reach": 333,
-      "blast_radius": 333,
+      "estimated_downstream_reach": 334,
+      "blast_radius": 334,
       "archived": false
     },
     {
@@ -16797,7 +16797,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-12-21T13:03:54Z",
-      "pushed_at": "2026-12-23T12:18:30Z",
+      "pushed_at": "2026-12-24T12:41:34Z",
       "updated_at": "2026-12-23T10:23:03Z",
       "composer_name": "lufox/lf-be-email-confirm",
       "lifetime": {
@@ -16805,11 +16805,11 @@
         "forks": 0,
         "watchers": 0,
         "network": 0,
-        "open_issues_plus_prs": 0,
+        "open_issues_plus_prs": 1,
         "commits": 52,
         "issues_open": 0,
         "issues_closed": 0,
-        "prs_open": 0,
+        "prs_open": 1,
         "prs_merged": 3,
         "prs_closed_unmerged": 0,
         "issues_total": 0,
@@ -16825,7 +16825,7 @@
       "recent_30d": {
         "commits": 52,
         "issues_opened": 0,
-        "prs_opened": 3,
+        "prs_opened": 4,
         "prs_merged": 3,
         "releases": 1,
         "packagist_downloads": 3,
@@ -16856,7 +16856,7 @@
         "name": "lufox/lf-be-email-confirm",
         "total": 3,
         "monthly": 3,
-        "daily": 2,
+        "daily": 0,
         "url": "https://packagist.org/packages/lufox/lf-be-email-confirm"
       },
       "ghcr": null,
@@ -16963,7 +16963,7 @@
       "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
       "default_branch": "main",
       "created_at": "2026-07-28T14:31:41Z",
-      "pushed_at": "2026-12-22T02:04:12Z",
+      "pushed_at": "2026-12-25T01:02:17Z",
       "updated_at": "2026-12-04T10:00:11Z",
       "composer_name": null,
       "lifetime": {
@@ -16971,12 +16971,12 @@
         "forks": 0,
         "watchers": 0,
         "network": 0,
-        "open_issues_plus_prs": 3,
-        "commits": 443,
+        "open_issues_plus_prs": 4,
+        "commits": 445,
         "issues_open": 1,
         "issues_closed": 5,
-        "prs_open": 2,
-        "prs_merged": 156,
+        "prs_open": 3,
+        "prs_merged": 157,
         "prs_closed_unmerged": 5,
         "issues_total": 6,
         "releases": 10,
@@ -16989,10 +16989,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 79,
+        "commits": 81,
         "issues_opened": 0,
-        "prs_opened": 34,
-        "prs_merged": 34,
+        "prs_opened": 36,
+        "prs_merged": 35,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -17069,7 +17069,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 320,
+          "contributions": 322,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -17100,8 +17100,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/network/dependents"
       },
-      "estimated_downstream_reach": 162,
-      "blast_radius": 162,
+      "estimated_downstream_reach": 163,
+      "blast_radius": 163,
       "archived": false
     },
     {
@@ -17219,7 +17219,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-09T20:38:14Z",
-      "pushed_at": "2026-12-21T21:00:43Z",
+      "pushed_at": "2026-12-24T17:13:54Z",
       "updated_at": "2026-11-12T08:55:50Z",
       "composer_name": "netresearch/extension-scanner-cli",
       "lifetime": {
@@ -17228,11 +17228,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 184,
+        "commits": 186,
         "issues_open": 1,
         "issues_closed": 1,
         "prs_open": 0,
-        "prs_merged": 64,
+        "prs_merged": 65,
         "prs_closed_unmerged": 9,
         "issues_total": 2,
         "releases": 0,
@@ -17245,10 +17245,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 18,
+        "commits": 20,
         "issues_opened": 0,
-        "prs_opened": 9,
-        "prs_merged": 9,
+        "prs_opened": 10,
+        "prs_merged": 10,
         "releases": 0,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -17278,7 +17278,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 165,
+          "contributions": 167,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -17299,8 +17299,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-extension-scanner-cli/network/dependents"
       },
-      "estimated_downstream_reach": 66,
-      "blast_radius": 66,
+      "estimated_downstream_reach": 67,
+      "blast_radius": 67,
       "archived": false
     },
     {
@@ -17342,7 +17342,7 @@
         "release_downloads": 171,
         "contributors": 9,
         "external_contributors": 3,
-        "packagist_downloads": 4069,
+        "packagist_downloads": 4073,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -17353,7 +17353,7 @@
         "prs_opened": 20,
         "prs_merged": 19,
         "releases": 1,
-        "packagist_downloads": 601,
+        "packagist_downloads": 588,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -17479,8 +17479,8 @@
       ],
       "packagist": {
         "name": "netresearch/nr-image-optimize",
-        "total": 4069,
-        "monthly": 601,
+        "total": 4073,
+        "monthly": 588,
         "daily": 12,
         "url": "https://packagist.org/packages/netresearch/nr-image-optimize"
       },
@@ -17514,7 +17514,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2024-09-03T11:26:07Z",
-      "pushed_at": "2026-12-24T10:01:26Z",
+      "pushed_at": "2026-12-24T13:40:55Z",
       "updated_at": "2026-11-12T11:55:35Z",
       "composer_name": "netresearch/nr-image-sitemap",
       "lifetime": {
@@ -17522,30 +17522,30 @@
         "forks": 0,
         "watchers": 2,
         "network": 0,
-        "open_issues_plus_prs": 2,
-        "commits": 236,
+        "open_issues_plus_prs": 1,
+        "commits": 238,
         "issues_open": 1,
         "issues_closed": 3,
-        "prs_open": 1,
-        "prs_merged": 78,
+        "prs_open": 0,
+        "prs_merged": 79,
         "prs_closed_unmerged": 10,
         "issues_total": 4,
         "releases": 9,
         "release_downloads": 80,
         "contributors": 6,
         "external_contributors": 1,
-        "packagist_downloads": 6053,
+        "packagist_downloads": 6062,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 28,
+        "commits": 30,
         "issues_opened": 0,
         "prs_opened": 13,
-        "prs_merged": 12,
+        "prs_merged": 13,
         "releases": 1,
-        "packagist_downloads": 513,
+        "packagist_downloads": 504,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -17596,7 +17596,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 178,
+          "contributions": 180,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -17627,9 +17627,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-image-sitemap",
-        "total": 6053,
-        "monthly": 513,
-        "daily": 5,
+        "total": 6062,
+        "monthly": 504,
+        "daily": 10,
         "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
       },
       "ghcr": null,
@@ -17638,8 +17638,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-image-sitemap/network/dependents"
       },
-      "estimated_downstream_reach": 85,
-      "blast_radius": 85,
+      "estimated_downstream_reach": 86,
+      "blast_radius": 86,
       "archived": false
     },
     {
@@ -17669,7 +17669,7 @@
       "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
       "default_branch": "main",
       "created_at": "2025-12-22T23:35:44Z",
-      "pushed_at": "2026-12-24T10:20:38Z",
+      "pushed_at": "2026-12-24T23:29:02Z",
       "updated_at": "2026-12-04T10:00:06Z",
       "composer_name": "netresearch/nr-llm",
       "lifetime": {
@@ -17677,30 +17677,30 @@
         "forks": 2,
         "watchers": 2,
         "network": 2,
-        "open_issues_plus_prs": 11,
-        "commits": 5334,
+        "open_issues_plus_prs": 7,
+        "commits": 5342,
         "issues_open": 4,
         "issues_closed": 172,
-        "prs_open": 7,
-        "prs_merged": 1320,
-        "prs_closed_unmerged": 50,
+        "prs_open": 3,
+        "prs_merged": 1324,
+        "prs_closed_unmerged": 51,
         "issues_total": 176,
-        "releases": 137,
-        "release_downloads": 6702,
+        "releases": 138,
+        "release_downloads": 6716,
         "contributors": 7,
         "external_contributors": 2,
-        "packagist_downloads": 112060,
+        "packagist_downloads": 112526,
         "ghcr_downloads": 0,
         "dependents_repos": 6,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 335,
+        "commits": 331,
         "issues_opened": 8,
-        "prs_opened": 106,
+        "prs_opened": 101,
         "prs_merged": 100,
         "releases": 6,
-        "packagist_downloads": 26099,
+        "packagist_downloads": 25763,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -17794,20 +17794,20 @@
         ]
       },
       "latest_release": {
-        "name": "v0.55.5",
-        "tag_name": "v0.55.5",
-        "published_at": "2026-12-17T16:15:34Z",
-        "url": "https://github.com/lufox-digital/t3x-nr-llm/releases/tag/v0.55.5"
+        "name": "v0.55.6",
+        "tag_name": "v0.55.6",
+        "published_at": "2026-12-24T17:24:13Z",
+        "url": "https://github.com/lufox-digital/t3x-nr-llm/releases/tag/v0.55.6"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 5081,
+          "contributions": 5085,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 176,
+          "contributions": 178,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -17822,7 +17822,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 9,
+          "contributions": 11,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -17838,9 +17838,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-llm",
-        "total": 112060,
-        "monthly": 26099,
-        "daily": 1353,
+        "total": 112526,
+        "monthly": 25763,
+        "daily": 1054,
         "url": "https://packagist.org/packages/netresearch/nr-llm"
       },
       "ghcr": null,
@@ -17849,8 +17849,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-llm/network/dependents"
       },
-      "estimated_downstream_reach": 1518,
-      "blast_radius": 1518,
+      "estimated_downstream_reach": 1522,
+      "blast_radius": 1522,
       "archived": false
     },
     {
@@ -17865,7 +17865,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-08-18T16:10:14Z",
-      "pushed_at": "2026-12-24T03:35:30Z",
+      "pushed_at": "2026-12-24T12:39:11Z",
       "updated_at": "2026-11-12T11:50:34Z",
       "composer_name": "netresearch/nr-llm-compat",
       "lifetime": {
@@ -17873,11 +17873,11 @@
         "forks": 0,
         "watchers": 0,
         "network": 0,
-        "open_issues_plus_prs": 2,
+        "open_issues_plus_prs": 3,
         "commits": 291,
         "issues_open": 1,
         "issues_closed": 3,
-        "prs_open": 1,
+        "prs_open": 2,
         "prs_merged": 107,
         "prs_closed_unmerged": 8,
         "issues_total": 4,
@@ -17885,18 +17885,18 @@
         "release_downloads": 637,
         "contributors": 2,
         "external_contributors": 0,
-        "packagist_downloads": 3467,
+        "packagist_downloads": 3477,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 59,
+        "commits": 55,
         "issues_opened": 0,
-        "prs_opened": 23,
-        "prs_merged": 21,
+        "prs_opened": 20,
+        "prs_merged": 17,
         "releases": 3,
-        "packagist_downloads": 574,
+        "packagist_downloads": 566,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -17952,9 +17952,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-llm-compat",
-        "total": 3467,
-        "monthly": 574,
-        "daily": 5,
+        "total": 3477,
+        "monthly": 566,
+        "daily": 11,
         "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
       },
       "ghcr": null,
@@ -17990,7 +17990,7 @@
       "homepage": "https://lufox-digital.github.io/t3x-nr-mcp-agent/",
       "default_branch": "main",
       "created_at": "2026-03-22T17:16:16Z",
-      "pushed_at": "2026-12-24T09:36:10Z",
+      "pushed_at": "2026-12-24T14:40:36Z",
       "updated_at": "2026-12-04T10:00:08Z",
       "composer_name": "netresearch/nr-mcp-agent",
       "lifetime": {
@@ -17998,30 +17998,30 @@
         "forks": 0,
         "watchers": 1,
         "network": 0,
-        "open_issues_plus_prs": 6,
-        "commits": 1366,
+        "open_issues_plus_prs": 3,
+        "commits": 1372,
         "issues_open": 1,
         "issues_closed": 14,
-        "prs_open": 5,
-        "prs_merged": 386,
+        "prs_open": 2,
+        "prs_merged": 389,
         "prs_closed_unmerged": 8,
         "issues_total": 15,
         "releases": 101,
         "release_downloads": 2960,
         "contributors": 6,
         "external_contributors": 1,
-        "packagist_downloads": 5476,
+        "packagist_downloads": 5491,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 75,
+        "commits": 73,
         "issues_opened": 0,
-        "prs_opened": 37,
-        "prs_merged": 35,
+        "prs_opened": 34,
+        "prs_merged": 34,
         "releases": 2,
-        "packagist_downloads": 1306,
+        "packagist_downloads": 1302,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -18106,7 +18106,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1083,
+          "contributions": 1087,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -18116,12 +18116,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 82,
+          "contributions": 83,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 15,
+          "contributions": 16,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -18137,9 +18137,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-mcp-agent",
-        "total": 5476,
-        "monthly": 1306,
-        "daily": 25,
+        "total": 5491,
+        "monthly": 1302,
+        "daily": 15,
         "url": "https://packagist.org/packages/netresearch/nr-mcp-agent"
       },
       "ghcr": null,
@@ -18148,8 +18148,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-mcp-agent/network/dependents"
       },
-      "estimated_downstream_reach": 404,
-      "blast_radius": 404,
+      "estimated_downstream_reach": 407,
+      "blast_radius": 407,
       "archived": false
     },
     {
@@ -18173,7 +18173,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-02-09T16:08:11Z",
-      "pushed_at": "2026-12-24T10:08:10Z",
+      "pushed_at": "2026-12-25T01:08:01Z",
       "updated_at": "2026-11-12T10:12:38Z",
       "composer_name": "netresearch/nr-passkeys-be",
       "lifetime": {
@@ -18181,30 +18181,30 @@
         "forks": 2,
         "watchers": 1,
         "network": 2,
-        "open_issues_plus_prs": 10,
-        "commits": 1025,
-        "issues_open": 6,
+        "open_issues_plus_prs": 8,
+        "commits": 1045,
+        "issues_open": 7,
         "issues_closed": 9,
-        "prs_open": 4,
-        "prs_merged": 237,
+        "prs_open": 1,
+        "prs_merged": 243,
         "prs_closed_unmerged": 12,
-        "issues_total": 15,
-        "releases": 32,
-        "release_downloads": 485,
+        "issues_total": 16,
+        "releases": 33,
+        "release_downloads": 495,
         "contributors": 7,
         "external_contributors": 2,
-        "packagist_downloads": 36319,
+        "packagist_downloads": 36377,
         "ghcr_downloads": 0,
         "dependents_repos": 3,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 249,
-        "issues_opened": 6,
+        "commits": 254,
+        "issues_opened": 7,
         "prs_opened": 55,
-        "prs_merged": 53,
+        "prs_merged": 56,
         "releases": 5,
-        "packagist_downloads": 10131,
+        "packagist_downloads": 10108,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -18293,15 +18293,15 @@
         ]
       },
       "latest_release": {
-        "name": "v1.4.0",
-        "tag_name": "v1.4.0",
-        "published_at": "2026-12-23T09:50:34Z",
-        "url": "https://github.com/lufox-digital/t3x-nr-passkeys-be/releases/tag/v1.4.0"
+        "name": "v1.4.1",
+        "tag_name": "v1.4.1",
+        "published_at": "2026-12-24T18:23:18Z",
+        "url": "https://github.com/lufox-digital/t3x-nr-passkeys-be/releases/tag/v1.4.1"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 939,
+          "contributions": 959,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -18337,9 +18337,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-passkeys-be",
-        "total": 36319,
-        "monthly": 10131,
-        "daily": 398,
+        "total": 36377,
+        "monthly": 10108,
+        "daily": 297,
         "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
       },
       "ghcr": null,
@@ -18348,8 +18348,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-passkeys-be/network/dependents"
       },
-      "estimated_downstream_reach": 268,
-      "blast_radius": 268,
+      "estimated_downstream_reach": 275,
+      "blast_radius": 275,
       "archived": false
     },
     {
@@ -18364,7 +18364,7 @@
       "homepage": "https://www.lufox.de/",
       "default_branch": "main",
       "created_at": "2026-03-15T19:35:10Z",
-      "pushed_at": "2026-12-24T09:25:18Z",
+      "pushed_at": "2026-12-25T01:08:12Z",
       "updated_at": "2026-12-15T20:24:27Z",
       "composer_name": "netresearch/nr-passkeys-fe",
       "lifetime": {
@@ -18372,11 +18372,11 @@
         "forks": 0,
         "watchers": 1,
         "network": 0,
-        "open_issues_plus_prs": 8,
+        "open_issues_plus_prs": 9,
         "commits": 651,
         "issues_open": 8,
         "issues_closed": 9,
-        "prs_open": 0,
+        "prs_open": 1,
         "prs_merged": 142,
         "prs_closed_unmerged": 8,
         "issues_total": 17,
@@ -18384,7 +18384,7 @@
         "release_downloads": 448,
         "contributors": 4,
         "external_contributors": 0,
-        "packagist_downloads": 9260,
+        "packagist_downloads": 9268,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -18392,10 +18392,10 @@
       "recent_30d": {
         "commits": 73,
         "issues_opened": 10,
-        "prs_opened": 30,
+        "prs_opened": 31,
         "prs_merged": 30,
         "releases": 2,
-        "packagist_downloads": 1946,
+        "packagist_downloads": 1894,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -18455,9 +18455,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-passkeys-fe",
-        "total": 9260,
-        "monthly": 1946,
-        "daily": 35,
+        "total": 9268,
+        "monthly": 1894,
+        "daily": 14,
         "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
       },
       "ghcr": null,
@@ -18482,7 +18482,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-06-08T21:31:58Z",
-      "pushed_at": "2026-12-24T07:26:50Z",
+      "pushed_at": "2026-12-24T16:58:20Z",
       "updated_at": "2026-11-12T11:28:11Z",
       "composer_name": "netresearch/nr-repurpose",
       "lifetime": {
@@ -18491,29 +18491,29 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 3,
-        "commits": 1039,
+        "commits": 1041,
         "issues_open": 1,
         "issues_closed": 15,
         "prs_open": 2,
-        "prs_merged": 253,
+        "prs_merged": 254,
         "prs_closed_unmerged": 8,
         "issues_total": 16,
         "releases": 58,
         "release_downloads": 1191,
         "contributors": 4,
         "external_contributors": 0,
-        "packagist_downloads": 4987,
+        "packagist_downloads": 5002,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 101,
+        "commits": 99,
         "issues_opened": 3,
-        "prs_opened": 36,
-        "prs_merged": 36,
+        "prs_opened": 35,
+        "prs_merged": 35,
         "releases": 4,
-        "packagist_downloads": 875,
+        "packagist_downloads": 872,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -18563,7 +18563,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 973,
+          "contributions": 975,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -18584,9 +18584,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-repurpose",
-        "total": 4987,
-        "monthly": 875,
-        "daily": 5,
+        "total": 5002,
+        "monthly": 872,
+        "daily": 16,
         "url": "https://packagist.org/packages/netresearch/nr-repurpose"
       },
       "ghcr": null,
@@ -18595,8 +18595,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-repurpose/network/dependents"
       },
-      "estimated_downstream_reach": 269,
-      "blast_radius": 269,
+      "estimated_downstream_reach": 270,
+      "blast_radius": 270,
       "archived": false
     },
     {
@@ -18613,7 +18613,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2023-06-27T11:57:45Z",
-      "pushed_at": "2026-12-21T19:59:39Z",
+      "pushed_at": "2026-12-24T17:09:23Z",
       "updated_at": "2026-11-12T09:23:53Z",
       "composer_name": "netresearch/nr-saml-auth",
       "lifetime": {
@@ -18622,11 +18622,11 @@
         "watchers": 4,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 315,
+        "commits": 317,
         "issues_open": 1,
         "issues_closed": 34,
         "prs_open": 0,
-        "prs_merged": 113,
+        "prs_merged": 114,
         "prs_closed_unmerged": 12,
         "issues_total": 35,
         "releases": 17,
@@ -18639,10 +18639,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 58,
+        "commits": 60,
         "issues_opened": 0,
-        "prs_opened": 28,
-        "prs_merged": 28,
+        "prs_opened": 29,
+        "prs_merged": 29,
         "releases": 6,
         "packagist_downloads": 7,
         "ghcr_downloads": 0
@@ -18731,7 +18731,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 240,
+          "contributions": 242,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -18773,8 +18773,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/network/dependents"
       },
-      "estimated_downstream_reach": 154,
-      "blast_radius": 154,
+      "estimated_downstream_reach": 155,
+      "blast_radius": 155,
       "archived": false
     },
     {
@@ -18791,7 +18791,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-30T15:16:56Z",
-      "pushed_at": "2026-12-24T09:02:11Z",
+      "pushed_at": "2026-12-24T12:55:46Z",
       "updated_at": "2026-11-12T09:58:43Z",
       "composer_name": "netresearch/nr-temporal-cache",
       "lifetime": {
@@ -18799,12 +18799,12 @@
         "forks": 0,
         "watchers": 1,
         "network": 0,
-        "open_issues_plus_prs": 2,
-        "commits": 410,
+        "open_issues_plus_prs": 1,
+        "commits": 412,
         "issues_open": 1,
         "issues_closed": 3,
-        "prs_open": 1,
-        "prs_merged": 124,
+        "prs_open": 0,
+        "prs_merged": 125,
         "prs_closed_unmerged": 14,
         "issues_total": 4,
         "releases": 8,
@@ -18817,10 +18817,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 36,
+        "commits": 38,
         "issues_opened": 0,
         "prs_opened": 15,
-        "prs_merged": 14,
+        "prs_merged": 15,
         "releases": 1,
         "packagist_downloads": 1,
         "ghcr_downloads": 0
@@ -18885,7 +18885,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 357,
+          "contributions": 359,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -18917,8 +18917,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/network/dependents"
       },
-      "estimated_downstream_reach": 128,
-      "blast_radius": 128,
+      "estimated_downstream_reach": 129,
+      "blast_radius": 129,
       "archived": false
     },
     {
@@ -18967,7 +18967,7 @@
         "release_downloads": 278,
         "contributors": 8,
         "external_contributors": 2,
-        "packagist_downloads": 5779,
+        "packagist_downloads": 5788,
         "ghcr_downloads": 0,
         "dependents_repos": 1,
         "dependents_packages": 0
@@ -18978,7 +18978,7 @@
         "prs_opened": 23,
         "prs_merged": 24,
         "releases": 6,
-        "packagist_downloads": 832,
+        "packagist_downloads": 822,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -19100,9 +19100,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-textdb",
-        "total": 5779,
-        "monthly": 832,
-        "daily": 12,
+        "total": 5788,
+        "monthly": 822,
+        "daily": 15,
         "url": "https://packagist.org/packages/netresearch/nr-textdb"
       },
       "ghcr": null,
@@ -19129,7 +19129,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-28T09:41:02Z",
-      "pushed_at": "2026-12-24T10:23:29Z",
+      "pushed_at": "2026-12-25T01:01:31Z",
       "updated_at": "2026-12-05T10:14:42Z",
       "composer_name": "netresearch/nr-vault",
       "lifetime": {
@@ -19137,30 +19137,30 @@
         "forks": 0,
         "watchers": 2,
         "network": 0,
-        "open_issues_plus_prs": 16,
-        "commits": 2602,
-        "issues_open": 12,
+        "open_issues_plus_prs": 17,
+        "commits": 2613,
+        "issues_open": 13,
         "issues_closed": 81,
         "prs_open": 4,
-        "prs_merged": 577,
-        "prs_closed_unmerged": 38,
-        "issues_total": 93,
-        "releases": 55,
-        "release_downloads": 1606,
+        "prs_merged": 580,
+        "prs_closed_unmerged": 39,
+        "issues_total": 94,
+        "releases": 56,
+        "release_downloads": 1626,
         "contributors": 5,
         "external_contributors": 0,
-        "packagist_downloads": 250530,
+        "packagist_downloads": 251346,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 377,
-        "issues_opened": 43,
-        "prs_opened": 95,
-        "prs_merged": 82,
-        "releases": 4,
-        "packagist_downloads": 38001,
+        "commits": 386,
+        "issues_opened": 42,
+        "prs_opened": 96,
+        "prs_merged": 84,
+        "releases": 5,
+        "packagist_downloads": 37632,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -19249,15 +19249,15 @@
         ]
       },
       "latest_release": {
-        "name": "v1.14.0",
-        "tag_name": "v1.14.0",
-        "published_at": "2026-12-23T14:35:34Z",
-        "url": "https://github.com/lufox-digital/t3x-nr-vault/releases/tag/v1.14.0"
+        "name": "v1.15.0",
+        "tag_name": "v1.15.0",
+        "published_at": "2026-12-24T20:56:44Z",
+        "url": "https://github.com/lufox-digital/t3x-nr-vault/releases/tag/v1.15.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 2337,
+          "contributions": 2348,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -19283,9 +19283,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-vault",
-        "total": 250530,
-        "monthly": 38001,
-        "daily": 1756,
+        "total": 251346,
+        "monthly": 37632,
+        "daily": 1425,
         "url": "https://packagist.org/packages/netresearch/nr-vault"
       },
       "ghcr": null,
@@ -19294,8 +19294,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-vault/network/dependents"
       },
-      "estimated_downstream_reach": 670,
-      "blast_radius": 670,
+      "estimated_downstream_reach": 674,
+      "blast_radius": 674,
       "archived": false
     },
     {
@@ -19330,7 +19330,7 @@
         "release_downloads": 0,
         "contributors": 3,
         "external_contributors": 0,
-        "packagist_downloads": 329,
+        "packagist_downloads": 330,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
@@ -19341,7 +19341,7 @@
         "prs_opened": 6,
         "prs_merged": 6,
         "releases": 0,
-        "packagist_downloads": 103,
+        "packagist_downloads": 100,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -19372,9 +19372,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-wellknown",
-        "total": 329,
-        "monthly": 103,
-        "daily": 0,
+        "total": 330,
+        "monthly": 100,
+        "daily": 1,
         "url": "https://packagist.org/packages/netresearch/nr-wellknown"
       },
       "ghcr": null,
@@ -19408,7 +19408,7 @@
       "homepage": "https://docs.typo3.org/p/netresearch/nr-xliff-streaming/main/en-us/",
       "default_branch": "main",
       "created_at": "2025-11-12T23:39:36Z",
-      "pushed_at": "2026-12-24T10:01:33Z",
+      "pushed_at": "2026-12-24T13:57:54Z",
       "updated_at": "2026-11-12T09:58:06Z",
       "composer_name": "netresearch/nr-xliff-streaming",
       "lifetime": {
@@ -19416,12 +19416,12 @@
         "forks": 0,
         "watchers": 1,
         "network": 0,
-        "open_issues_plus_prs": 2,
-        "commits": 192,
+        "open_issues_plus_prs": 1,
+        "commits": 194,
         "issues_open": 1,
         "issues_closed": 4,
-        "prs_open": 1,
-        "prs_merged": 64,
+        "prs_open": 0,
+        "prs_merged": 65,
         "prs_closed_unmerged": 12,
         "issues_total": 5,
         "releases": 0,
@@ -19434,10 +19434,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 22,
+        "commits": 24,
         "issues_opened": 0,
         "prs_opened": 12,
-        "prs_merged": 11,
+        "prs_merged": 12,
         "releases": 0,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -19461,7 +19461,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 173,
+          "contributions": 175,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -19492,8 +19492,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-nr-xliff-streaming/network/dependents"
       },
-      "estimated_downstream_reach": 69,
-      "blast_radius": 69,
+      "estimated_downstream_reach": 70,
+      "blast_radius": 70,
       "archived": false
     },
     {
@@ -20285,7 +20285,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2017-05-12T13:29:43Z",
-      "pushed_at": "2026-12-24T10:01:40Z",
+      "pushed_at": "2026-12-25T00:45:08Z",
       "updated_at": "2026-11-24T12:10:38Z",
       "composer_name": "netresearch/rte-ckeditor-image",
       "lifetime": {
@@ -20293,30 +20293,30 @@
         "forks": 69,
         "watchers": 6,
         "network": 69,
-        "open_issues_plus_prs": 5,
-        "commits": 2248,
+        "open_issues_plus_prs": 4,
+        "commits": 2254,
         "issues_open": 2,
         "issues_closed": 299,
-        "prs_open": 3,
-        "prs_merged": 647,
+        "prs_open": 2,
+        "prs_merged": 650,
         "prs_closed_unmerged": 71,
         "issues_total": 301,
         "releases": 74,
         "release_downloads": 598,
         "contributors": 51,
         "external_contributors": 44,
-        "packagist_downloads": 1226032,
+        "packagist_downloads": 1226247,
         "ghcr_downloads": 0,
         "dependents_repos": 47,
         "dependents_packages": 3
       },
       "recent_30d": {
-        "commits": 99,
+        "commits": 105,
         "issues_opened": 6,
-        "prs_opened": 43,
-        "prs_merged": 41,
+        "prs_opened": 45,
+        "prs_merged": 44,
         "releases": 3,
-        "packagist_downloads": 35745,
+        "packagist_downloads": 34107,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -20423,12 +20423,12 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 1618,
+          "contributions": 1620,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 226,
+          "contributions": 228,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -20474,9 +20474,9 @@
       ],
       "packagist": {
         "name": "netresearch/rte-ckeditor-image",
-        "total": 1226032,
-        "monthly": 35745,
-        "daily": 642,
+        "total": 1226247,
+        "monthly": 34107,
+        "daily": 339,
         "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
       },
       "ghcr": null,
@@ -20485,8 +20485,8 @@
         "packages": 3,
         "url": "https://github.com/lufox-digital/t3x-rte_ckeditor_image/network/dependents"
       },
-      "estimated_downstream_reach": 1312,
-      "blast_radius": 1312,
+      "estimated_downstream_reach": 1315,
+      "blast_radius": 1315,
       "archived": false
     },
     {
@@ -20503,7 +20503,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-01-10T12:01:19Z",
-      "pushed_at": "2026-12-22T01:57:37Z",
+      "pushed_at": "2026-12-24T17:30:22Z",
       "updated_at": "2026-11-12T10:07:23Z",
       "composer_name": "netresearch/nr-scheduler",
       "lifetime": {
@@ -20512,29 +20512,29 @@
         "watchers": 2,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 235,
+        "commits": 237,
         "issues_open": 1,
         "issues_closed": 1,
         "prs_open": 0,
-        "prs_merged": 80,
+        "prs_merged": 81,
         "prs_closed_unmerged": 8,
         "issues_total": 2,
         "releases": 8,
         "release_downloads": 66,
         "contributors": 5,
         "external_contributors": 0,
-        "packagist_downloads": 8728,
+        "packagist_downloads": 8737,
         "ghcr_downloads": 0,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 30,
+        "commits": 32,
         "issues_opened": 0,
-        "prs_opened": 13,
-        "prs_merged": 13,
+        "prs_opened": 14,
+        "prs_merged": 14,
         "releases": 1,
-        "packagist_downloads": 1404,
+        "packagist_downloads": 1382,
         "ghcr_downloads": 0
       },
       "traffic_14d": {
@@ -20608,7 +20608,7 @@
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 170,
+          "contributions": 172,
           "url": "https://github.com/CybotTM"
         },
         {
@@ -20634,9 +20634,9 @@
       ],
       "packagist": {
         "name": "netresearch/nr-scheduler",
-        "total": 8728,
-        "monthly": 1404,
-        "daily": 9,
+        "total": 8737,
+        "monthly": 1382,
+        "daily": 12,
         "url": "https://packagist.org/packages/netresearch/nr-scheduler"
       },
       "ghcr": null,
@@ -20645,8 +20645,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/t3x-scheduler/network/dependents"
       },
-      "estimated_downstream_reach": 82,
-      "blast_radius": 82,
+      "estimated_downstream_reach": 83,
+      "blast_radius": 83,
       "archived": false
     },
     {
@@ -21437,7 +21437,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2016-05-12T13:47:03Z",
-      "pushed_at": "2026-12-24T09:58:52Z",
+      "pushed_at": "2026-12-24T23:35:00Z",
       "updated_at": "2026-12-01T08:55:58Z",
       "composer_name": "netresearch/timetracker",
       "lifetime": {
@@ -21445,31 +21445,31 @@
         "forks": 28,
         "watchers": 4,
         "network": 28,
-        "open_issues_plus_prs": 26,
-        "commits": 4073,
+        "open_issues_plus_prs": 27,
+        "commits": 4094,
         "issues_open": 17,
-        "issues_closed": 139,
-        "prs_open": 9,
-        "prs_merged": 897,
-        "prs_closed_unmerged": 166,
-        "issues_total": 156,
-        "releases": 51,
-        "release_downloads": 594,
+        "issues_closed": 140,
+        "prs_open": 10,
+        "prs_merged": 900,
+        "prs_closed_unmerged": 167,
+        "issues_total": 157,
+        "releases": 52,
+        "release_downloads": 615,
         "contributors": 12,
         "external_contributors": 6,
         "packagist_downloads": 0,
-        "ghcr_downloads": 68532,
+        "ghcr_downloads": 68672,
         "dependents_repos": 0,
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 778,
-        "issues_opened": 71,
-        "prs_opened": 193,
-        "prs_merged": 173,
-        "releases": 14,
+        "commits": 798,
+        "issues_opened": 72,
+        "prs_opened": 197,
+        "prs_merged": 176,
+        "releases": 15,
         "packagist_downloads": 0,
-        "ghcr_downloads": 5040
+        "ghcr_downloads": 4354
       },
       "traffic_14d": {
         "clones_total": 17427,
@@ -21552,20 +21552,20 @@
         ]
       },
       "latest_release": {
-        "name": "v7.1.1",
-        "tag_name": "v7.1.1",
-        "published_at": "2026-12-18T16:19:01Z",
-        "url": "https://github.com/lufox-digital/timetracker/releases/tag/v7.1.1"
+        "name": "v7.2.0",
+        "tag_name": "v7.2.0",
+        "published_at": "2026-12-24T18:07:24Z",
+        "url": "https://github.com/lufox-digital/timetracker/releases/tag/v7.2.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 3420,
+          "contributions": 3439,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 176,
+          "contributions": 178,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -21615,26 +21615,26 @@
           {
             "package": "timetracker",
             "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-            "total": 2905,
-            "thirty_day": 2905
+            "total": 3045,
+            "thirty_day": 3045
           },
           {
             "package": "timetracker",
             "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
             "total": 65627,
-            "thirty_day": 2135
+            "thirty_day": 1309
           }
         ],
-        "total": 68532,
-        "thirty_day": 5040
+        "total": 68672,
+        "thirty_day": 4354
       },
       "dependents": {
         "repositories": 0,
         "packages": 0,
         "url": "https://github.com/lufox-digital/timetracker/network/dependents"
       },
-      "estimated_downstream_reach": 1127,
-      "blast_radius": 1127,
+      "estimated_downstream_reach": 1131,
+      "blast_radius": 1131,
       "archived": false
     },
     {
@@ -21825,7 +21825,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-08T20:40:10Z",
-      "pushed_at": "2026-12-23T18:38:06Z",
+      "pushed_at": "2026-12-24T20:16:23Z",
       "updated_at": "2026-11-09T20:38:16Z",
       "composer_name": null,
       "lifetime": {
@@ -21834,11 +21834,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 233,
+        "commits": 235,
         "issues_open": 1,
         "issues_closed": 1,
         "prs_open": 0,
-        "prs_merged": 93,
+        "prs_merged": 94,
         "prs_closed_unmerged": 2,
         "issues_total": 2,
         "releases": 12,
@@ -21851,10 +21851,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 51,
+        "commits": 53,
         "issues_opened": 0,
-        "prs_opened": 22,
-        "prs_merged": 22,
+        "prs_opened": 23,
+        "prs_merged": 23,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -21912,12 +21912,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 70,
+          "contributions": 71,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 24,
+          "contributions": 25,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -21938,8 +21938,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-a11y-skill/network/dependents"
       },
-      "estimated_downstream_reach": 98,
-      "blast_radius": 98,
+      "estimated_downstream_reach": 99,
+      "blast_radius": 99,
       "archived": false
     },
     {
@@ -21958,7 +21958,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-13T11:57:30Z",
-      "pushed_at": "2026-12-23T20:13:58Z",
+      "pushed_at": "2026-12-24T20:36:00Z",
       "updated_at": "2026-11-11T22:35:24Z",
       "composer_name": null,
       "lifetime": {
@@ -21967,11 +21967,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 308,
+        "commits": 310,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 109,
+        "prs_merged": 110,
         "prs_closed_unmerged": 1,
         "issues_total": 1,
         "releases": 29,
@@ -21984,10 +21984,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 65,
+        "commits": 67,
         "issues_opened": 0,
-        "prs_opened": 26,
-        "prs_merged": 26,
+        "prs_opened": 27,
+        "prs_merged": 27,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -22068,12 +22068,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 55,
+          "contributions": 56,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22094,8 +22094,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-ckeditor5-skill/network/dependents"
       },
-      "estimated_downstream_reach": 113,
-      "blast_radius": 113,
+      "estimated_downstream_reach": 114,
+      "blast_radius": 114,
       "archived": false
     },
     {
@@ -22121,7 +22121,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-18T10:14:23Z",
-      "pushed_at": "2026-12-23T20:22:15Z",
+      "pushed_at": "2026-12-24T19:43:01Z",
       "updated_at": "2026-12-04T22:37:01Z",
       "composer_name": null,
       "lifetime": {
@@ -22130,11 +22130,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 681,
+        "commits": 683,
         "issues_open": 1,
         "issues_closed": 6,
         "prs_open": 0,
-        "prs_merged": 215,
+        "prs_merged": 216,
         "prs_closed_unmerged": 7,
         "issues_total": 7,
         "releases": 70,
@@ -22147,10 +22147,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 70,
+        "commits": 72,
         "issues_opened": 0,
-        "prs_opened": 28,
-        "prs_merged": 28,
+        "prs_opened": 29,
+        "prs_merged": 29,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -22249,12 +22249,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 62,
+          "contributions": 63,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 32,
+          "contributions": 33,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22275,8 +22275,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-conformance-skill/network/dependents"
       },
-      "estimated_downstream_reach": 225,
-      "blast_radius": 225,
+      "estimated_downstream_reach": 226,
+      "blast_radius": 226,
       "archived": false
     },
     {
@@ -22301,7 +22301,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-27T12:47:18Z",
-      "pushed_at": "2026-12-24T10:12:47Z",
+      "pushed_at": "2026-12-24T20:18:50Z",
       "updated_at": "2026-11-11T22:55:00Z",
       "composer_name": null,
       "lifetime": {
@@ -22309,16 +22309,16 @@
         "forks": 0,
         "watchers": 1,
         "network": 0,
-        "open_issues_plus_prs": 2,
-        "commits": 496,
+        "open_issues_plus_prs": 1,
+        "commits": 506,
         "issues_open": 1,
         "issues_closed": 0,
-        "prs_open": 1,
-        "prs_merged": 159,
+        "prs_open": 0,
+        "prs_merged": 163,
         "prs_closed_unmerged": 2,
         "issues_total": 1,
-        "releases": 48,
-        "release_downloads": 549,
+        "releases": 49,
+        "release_downloads": 555,
         "contributors": 4,
         "external_contributors": 0,
         "packagist_downloads": 0,
@@ -22327,11 +22327,11 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 87,
+        "commits": 97,
         "issues_opened": 0,
-        "prs_opened": 31,
-        "prs_merged": 30,
-        "releases": 4,
+        "prs_opened": 34,
+        "prs_merged": 34,
+        "releases": 5,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
       },
@@ -22411,25 +22411,25 @@
         ]
       },
       "latest_release": {
-        "name": "v1.20.0",
-        "tag_name": "v1.20.0",
-        "published_at": "2026-12-24T09:54:32Z",
-        "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.20.0"
+        "name": "v1.21.0",
+        "tag_name": "v1.21.0",
+        "published_at": "2026-12-24T16:15:28Z",
+        "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.21.0"
       },
       "top_contributors": [
         {
           "login": "CybotTM",
-          "contributions": 396,
+          "contributions": 404,
           "url": "https://github.com/CybotTM"
         },
         {
           "login": "renovate[bot]",
-          "contributions": 61,
+          "contributions": 62,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 34,
+          "contributions": 35,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22445,8 +22445,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/network/dependents"
       },
-      "estimated_downstream_reach": 160,
-      "blast_radius": 160,
+      "estimated_downstream_reach": 164,
+      "blast_radius": 164,
       "archived": false
     },
     {
@@ -22473,7 +22473,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-21T10:05:16Z",
-      "pushed_at": "2026-12-23T09:45:55Z",
+      "pushed_at": "2026-12-24T19:42:58Z",
       "updated_at": "2026-11-28T23:31:31Z",
       "composer_name": null,
       "lifetime": {
@@ -22482,11 +22482,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 423,
+        "commits": 425,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 132,
+        "prs_merged": 133,
         "prs_closed_unmerged": 4,
         "issues_total": 1,
         "releases": 42,
@@ -22499,10 +22499,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 59,
+        "commits": 61,
         "issues_opened": 0,
-        "prs_opened": 26,
-        "prs_merged": 26,
+        "prs_opened": 27,
+        "prs_merged": 27,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -22601,12 +22601,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 55,
+          "contributions": 56,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 28,
+          "contributions": 29,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22622,8 +22622,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-ddev-skill/network/dependents"
       },
-      "estimated_downstream_reach": 135,
-      "blast_radius": 135,
+      "estimated_downstream_reach": 136,
+      "blast_radius": 136,
       "archived": false
     },
     {
@@ -22650,7 +22650,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-18T07:02:25Z",
-      "pushed_at": "2026-12-24T09:07:15Z",
+      "pushed_at": "2026-12-24T23:15:42Z",
       "updated_at": "2026-11-12T00:31:12Z",
       "composer_name": null,
       "lifetime": {
@@ -22659,11 +22659,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 2,
-        "commits": 606,
+        "commits": 608,
         "issues_open": 2,
         "issues_closed": 9,
         "prs_open": 0,
-        "prs_merged": 211,
+        "prs_merged": 212,
         "prs_closed_unmerged": 5,
         "issues_total": 11,
         "releases": 71,
@@ -22676,10 +22676,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 67,
+        "commits": 69,
         "issues_opened": 0,
-        "prs_opened": 30,
-        "prs_merged": 30,
+        "prs_opened": 31,
+        "prs_merged": 31,
         "releases": 5,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -22783,12 +22783,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 60,
+          "contributions": 61,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 29,
+          "contributions": 30,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22804,8 +22804,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-docs-skill/network/dependents"
       },
-      "estimated_downstream_reach": 222,
-      "blast_radius": 222,
+      "estimated_downstream_reach": 223,
+      "blast_radius": 223,
       "archived": false
     },
     {
@@ -22824,7 +22824,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-12-06T00:27:24Z",
-      "pushed_at": "2026-12-23T11:36:50Z",
+      "pushed_at": "2026-12-24T19:16:59Z",
       "updated_at": "2026-12-17T15:10:26Z",
       "composer_name": null,
       "lifetime": {
@@ -22833,11 +22833,11 @@
         "watchers": 1,
         "network": 1,
         "open_issues_plus_prs": 1,
-        "commits": 452,
+        "commits": 454,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 163,
+        "prs_merged": 164,
         "prs_closed_unmerged": 3,
         "issues_total": 1,
         "releases": 46,
@@ -22850,10 +22850,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 59,
+        "commits": 61,
         "issues_opened": 0,
-        "prs_opened": 25,
-        "prs_merged": 25,
+        "prs_opened": 26,
+        "prs_merged": 26,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -22967,12 +22967,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 55,
+          "contributions": 56,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -22993,8 +22993,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-extension-upgrade-skill/network/dependents"
       },
-      "estimated_downstream_reach": 166,
-      "blast_radius": 166,
+      "estimated_downstream_reach": 167,
+      "blast_radius": 167,
       "archived": false
     },
     {
@@ -23105,7 +23105,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-03-15T01:15:05Z",
-      "pushed_at": "2026-12-23T12:46:39Z",
+      "pushed_at": "2026-12-24T22:44:38Z",
       "updated_at": "2026-11-27T05:35:34Z",
       "composer_name": null,
       "lifetime": {
@@ -23114,11 +23114,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 233,
+        "commits": 235,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 94,
+        "prs_merged": 95,
         "prs_closed_unmerged": 2,
         "issues_total": 1,
         "releases": 14,
@@ -23131,10 +23131,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 41,
+        "commits": 43,
         "issues_opened": 0,
-        "prs_opened": 20,
-        "prs_merged": 20,
+        "prs_opened": 21,
+        "prs_merged": 21,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -23220,12 +23220,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 67,
+          "contributions": 68,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 27,
+          "contributions": 28,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -23241,8 +23241,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-project-upgrade-skill/network/dependents"
       },
-      "estimated_downstream_reach": 95,
-      "blast_radius": 95,
+      "estimated_downstream_reach": 96,
+      "blast_radius": 96,
       "archived": false
     },
     {
@@ -23397,7 +23397,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2025-10-18T08:31:58Z",
-      "pushed_at": "2026-12-24T08:09:18Z",
+      "pushed_at": "2026-12-24T19:59:42Z",
       "updated_at": "2026-12-22T11:19:10Z",
       "composer_name": null,
       "lifetime": {
@@ -23406,12 +23406,12 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 2,
-        "commits": 907,
+        "commits": 909,
         "issues_open": 1,
         "issues_closed": 3,
         "prs_open": 1,
-        "prs_merged": 296,
-        "prs_closed_unmerged": 8,
+        "prs_merged": 297,
+        "prs_closed_unmerged": 7,
         "issues_total": 4,
         "releases": 78,
         "release_downloads": 993,
@@ -23423,10 +23423,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 109,
+        "commits": 111,
         "issues_opened": 0,
         "prs_opened": 42,
-        "prs_merged": 40,
+        "prs_merged": 41,
         "releases": 3,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -23530,12 +23530,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 71,
+          "contributions": 72,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 52,
+          "contributions": 53,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -23561,8 +23561,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-testing-skill/network/dependents"
       },
-      "estimated_downstream_reach": 306,
-      "blast_radius": 306,
+      "estimated_downstream_reach": 307,
+      "blast_radius": 307,
       "archived": false
     },
     {
@@ -23583,7 +23583,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-03-02T10:00:54Z",
-      "pushed_at": "2026-12-24T08:58:45Z",
+      "pushed_at": "2026-12-24T23:15:09Z",
       "updated_at": "2026-11-12T03:31:18Z",
       "composer_name": null,
       "lifetime": {
@@ -23592,11 +23592,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 277,
+        "commits": 279,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 96,
+        "prs_merged": 97,
         "prs_closed_unmerged": 3,
         "issues_total": 1,
         "releases": 18,
@@ -23609,10 +23609,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 48,
+        "commits": 50,
         "issues_opened": 0,
-        "prs_opened": 21,
-        "prs_merged": 21,
+        "prs_opened": 22,
+        "prs_merged": 22,
         "releases": 2,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -23646,7 +23646,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 58,
+          "contributions": 59,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -23656,7 +23656,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 28,
+          "contributions": 29,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -23672,8 +23672,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-typoscript-ref-skill/network/dependents"
       },
-      "estimated_downstream_reach": 100,
-      "blast_radius": 100,
+      "estimated_downstream_reach": 101,
+      "blast_radius": 101,
       "archived": false
     },
     {
@@ -23688,7 +23688,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-29T10:10:38Z",
-      "pushed_at": "2026-12-24T08:55:17Z",
+      "pushed_at": "2026-12-24T18:43:47Z",
       "updated_at": "2026-11-09T22:04:24Z",
       "composer_name": null,
       "lifetime": {
@@ -23697,11 +23697,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 208,
+        "commits": 210,
         "issues_open": 1,
         "issues_closed": 2,
         "prs_open": 0,
-        "prs_merged": 91,
+        "prs_merged": 92,
         "prs_closed_unmerged": 3,
         "issues_total": 3,
         "releases": 12,
@@ -23714,10 +23714,10 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 41,
+        "commits": 43,
         "issues_opened": 0,
-        "prs_opened": 20,
-        "prs_merged": 20,
+        "prs_opened": 21,
+        "prs_merged": 21,
         "releases": 1,
         "packagist_downloads": 0,
         "ghcr_downloads": 0
@@ -23799,7 +23799,7 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 57,
+          "contributions": 58,
           "url": "https://github.com/apps/renovate"
         },
         {
@@ -23809,7 +23809,7 @@
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 23,
+          "contributions": 24,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -23825,8 +23825,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill/network/dependents"
       },
-      "estimated_downstream_reach": 97,
-      "blast_radius": 97,
+      "estimated_downstream_reach": 98,
+      "blast_radius": 98,
       "archived": false
     },
     {
@@ -23841,7 +23841,7 @@
       "homepage": "",
       "default_branch": "main",
       "created_at": "2026-04-08T20:40:23Z",
-      "pushed_at": "2026-12-23T20:45:28Z",
+      "pushed_at": "2026-12-24T22:26:23Z",
       "updated_at": "2026-11-12T02:07:21Z",
       "composer_name": null,
       "lifetime": {
@@ -23850,11 +23850,11 @@
         "watchers": 1,
         "network": 0,
         "open_issues_plus_prs": 1,
-        "commits": 204,
+        "commits": 206,
         "issues_open": 1,
         "issues_closed": 0,
         "prs_open": 0,
-        "prs_merged": 84,
+        "prs_merged": 85,
         "prs_closed_unmerged": 2,
         "issues_total": 1,
         "releases": 10,
@@ -23867,9 +23867,9 @@
         "dependents_packages": 0
       },
       "recent_30d": {
-        "commits": 40,
+        "commits": 42,
         "issues_opened": 0,
-        "prs_opened": 21,
+        "prs_opened": 22,
         "prs_merged": 21,
         "releases": 1,
         "packagist_downloads": 0,
@@ -23922,12 +23922,12 @@
         },
         {
           "login": "renovate[bot]",
-          "contributions": 66,
+          "contributions": 67,
           "url": "https://github.com/apps/renovate"
         },
         {
           "login": "netresearch-project-bot[bot]",
-          "contributions": 21,
+          "contributions": 22,
           "url": "https://github.com/apps/netresearch-project-bot"
         },
         {
@@ -23948,8 +23948,8 @@
         "packages": 0,
         "url": "https://github.com/lufox-digital/typo3-vite-skill/network/dependents"
       },
-      "estimated_downstream_reach": 88,
-      "blast_radius": 88,
+      "estimated_downstream_reach": 89,
+      "blast_radius": 89,
       "archived": false
     },
     {

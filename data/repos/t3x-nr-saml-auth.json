@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-27T11:57:45Z",
-  "pushed_at": "2026-12-21T19:59:39Z",
+  "pushed_at": "2026-12-24T17:09:23Z",
   "updated_at": "2026-11-12T09:23:53Z",
   "composer_name": "netresearch/nr-saml-auth",
   "lifetime": {
@@ -21,11 +21,11 @@
     "watchers": 4,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 315,
+    "commits": 317,
     "issues_open": 1,
     "issues_closed": 34,
     "prs_open": 0,
-    "prs_merged": 113,
+    "prs_merged": 114,
     "prs_closed_unmerged": 12,
     "issues_total": 35,
     "releases": 17,
@@ -38,10 +38,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 58,
+    "commits": 60,
     "issues_opened": 0,
-    "prs_opened": 28,
-    "prs_merged": 28,
+    "prs_opened": 29,
+    "prs_merged": 29,
     "releases": 6,
     "packagist_downloads": 7,
     "ghcr_downloads": 0
@@ -130,7 +130,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 240,
+      "contributions": 242,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -172,7 +172,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/network/dependents"
   },
-  "estimated_downstream_reach": 154,
-  "blast_radius": 154,
+  "estimated_downstream_reach": 155,
+  "blast_radius": 155,
   "archived": false
 }

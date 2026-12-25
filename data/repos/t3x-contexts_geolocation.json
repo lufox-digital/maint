@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-04-26T09:53:17Z",
-  "pushed_at": "2026-12-24T10:01:11Z",
+  "pushed_at": "2026-12-24T14:03:22Z",
   "updated_at": "2026-12-04T09:23:52Z",
   "composer_name": "netresearch/contexts-geolocation",
   "lifetime": {
@@ -26,12 +26,12 @@
     "forks": 7,
     "watchers": 8,
     "network": 7,
-    "open_issues_plus_prs": 2,
-    "commits": 348,
+    "open_issues_plus_prs": 1,
+    "commits": 350,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 1,
-    "prs_merged": 77,
+    "prs_open": 0,
+    "prs_merged": 78,
     "prs_closed_unmerged": 17,
     "issues_total": 4,
     "releases": 6,
@@ -44,10 +44,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 31,
+    "commits": 33,
     "issues_opened": 0,
     "prs_opened": 14,
-    "prs_merged": 13,
+    "prs_merged": 14,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
@@ -130,7 +130,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 239,
+      "contributions": 241,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -192,7 +192,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-contexts_geolocation/network/dependents"
   },
-  "estimated_downstream_reach": 107,
-  "blast_radius": 107,
+  "estimated_downstream_reach": 108,
+  "blast_radius": 108,
   "archived": false
 }

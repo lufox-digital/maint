@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-10T11:16:02Z",
-  "pushed_at": "2026-12-24T09:04:57Z",
+  "pushed_at": "2026-12-24T19:16:10Z",
   "updated_at": "2026-11-23T15:27:35Z",
   "composer_name": null,
   "lifetime": {
@@ -19,11 +19,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 745,
+    "commits": 747,
     "issues_open": 1,
     "issues_closed": 15,
     "prs_open": 0,
-    "prs_merged": 279,
+    "prs_merged": 280,
     "prs_closed_unmerged": 3,
     "issues_total": 16,
     "releases": 47,
@@ -36,10 +36,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 151,
+    "commits": 153,
     "issues_opened": 1,
-    "prs_opened": 50,
-    "prs_merged": 50,
+    "prs_opened": 51,
+    "prs_merged": 51,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -138,12 +138,12 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 80,
+      "contributions": 81,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 36,
+      "contributions": 37,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
@@ -154,7 +154,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/github-release-skill/network/dependents"
   },
-  "estimated_downstream_reach": 295,
-  "blast_radius": 295,
+  "estimated_downstream_reach": 296,
+  "blast_radius": 296,
   "archived": false
 }

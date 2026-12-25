@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 41222,
+    "packagist_downloads": 41359,
     "ghcr_downloads": 0,
     "dependents_repos": 50,
     "dependents_packages": 0
@@ -50,7 +50,7 @@
     "prs_opened": 4,
     "prs_merged": 4,
     "releases": 0,
-    "packagist_downloads": 9486,
+    "packagist_downloads": 9459,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -173,9 +173,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 41222,
-    "monthly": 9486,
-    "daily": 329,
+    "total": 41359,
+    "monthly": 9459,
+    "daily": 213,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,

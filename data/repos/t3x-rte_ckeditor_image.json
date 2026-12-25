@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2017-05-12T13:29:43Z",
-  "pushed_at": "2026-12-24T10:01:40Z",
+  "pushed_at": "2026-12-25T00:45:08Z",
   "updated_at": "2026-11-24T12:10:38Z",
   "composer_name": "netresearch/rte-ckeditor-image",
   "lifetime": {
@@ -26,30 +26,30 @@
     "forks": 69,
     "watchers": 6,
     "network": 69,
-    "open_issues_plus_prs": 5,
-    "commits": 2248,
+    "open_issues_plus_prs": 4,
+    "commits": 2254,
     "issues_open": 2,
     "issues_closed": 299,
-    "prs_open": 3,
-    "prs_merged": 647,
+    "prs_open": 2,
+    "prs_merged": 650,
     "prs_closed_unmerged": 71,
     "issues_total": 301,
     "releases": 74,
     "release_downloads": 598,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1226032,
+    "packagist_downloads": 1226247,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 99,
+    "commits": 105,
     "issues_opened": 6,
-    "prs_opened": 43,
-    "prs_merged": 41,
+    "prs_opened": 45,
+    "prs_merged": 44,
     "releases": 3,
-    "packagist_downloads": 35745,
+    "packagist_downloads": 34107,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -156,12 +156,12 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1618,
+      "contributions": 1620,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 226,
+      "contributions": 228,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -207,9 +207,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1226032,
-    "monthly": 35745,
-    "daily": 642,
+    "total": 1226247,
+    "monthly": 34107,
+    "daily": 339,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,
@@ -218,7 +218,7 @@
     "packages": 3,
     "url": "https://github.com/lufox-digital/t3x-rte_ckeditor_image/network/dependents"
   },
-  "estimated_downstream_reach": 1312,
-  "blast_radius": 1312,
+  "estimated_downstream_reach": 1315,
+  "blast_radius": 1315,
   "archived": false
 }

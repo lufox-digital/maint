@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-27T12:47:18Z",
-  "pushed_at": "2026-12-24T10:12:47Z",
+  "pushed_at": "2026-12-24T20:18:50Z",
   "updated_at": "2026-11-11T22:55:00Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 496,
+    "open_issues_plus_prs": 1,
+    "commits": 506,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 159,
+    "prs_open": 0,
+    "prs_merged": 163,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 48,
-    "release_downloads": 549,
+    "releases": 49,
+    "release_downloads": 555,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,11 +46,11 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 87,
+    "commits": 97,
     "issues_opened": 0,
-    "prs_opened": 31,
-    "prs_merged": 30,
-    "releases": 4,
+    "prs_opened": 34,
+    "prs_merged": 34,
+    "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
@@ -130,25 +130,25 @@
     ]
   },
   "latest_release": {
-    "name": "v1.20.0",
-    "tag_name": "v1.20.0",
-    "published_at": "2026-12-24T09:54:32Z",
-    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.20.0"
+    "name": "v1.21.0",
+    "tag_name": "v1.21.0",
+    "published_at": "2026-12-24T16:15:28Z",
+    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.21.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 396,
+      "contributions": 404,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 61,
+      "contributions": 62,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 34,
+      "contributions": 35,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -164,7 +164,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/network/dependents"
   },
-  "estimated_downstream_reach": 160,
-  "blast_radius": 160,
+  "estimated_downstream_reach": 164,
+  "blast_radius": 164,
   "archived": false
 }

@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 4,
-    "packagist_downloads": 254570,
+    "packagist_downloads": 254652,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,7 +43,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4622,
+    "packagist_downloads": 4550,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -120,9 +120,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-autocomplete-m2",
-    "total": 254570,
-    "monthly": 4622,
-    "daily": 109,
+    "total": 254652,
+    "monthly": 4550,
+    "daily": 90,
     "url": "https://packagist.org/packages/deutschepost/module-autocomplete-m2"
   },
   "ghcr": null,

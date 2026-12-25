@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-09-03T11:26:07Z",
-  "pushed_at": "2026-12-24T10:01:26Z",
+  "pushed_at": "2026-12-24T13:40:55Z",
   "updated_at": "2026-11-12T11:55:35Z",
   "composer_name": "netresearch/nr-image-sitemap",
   "lifetime": {
@@ -26,30 +26,30 @@
     "forks": 0,
     "watchers": 2,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 236,
+    "open_issues_plus_prs": 1,
+    "commits": 238,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 1,
-    "prs_merged": 78,
+    "prs_open": 0,
+    "prs_merged": 79,
     "prs_closed_unmerged": 10,
     "issues_total": 4,
     "releases": 9,
     "release_downloads": 80,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6053,
+    "packagist_downloads": 6062,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 28,
+    "commits": 30,
     "issues_opened": 0,
     "prs_opened": 13,
-    "prs_merged": 12,
+    "prs_merged": 13,
     "releases": 1,
-    "packagist_downloads": 513,
+    "packagist_downloads": 504,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -100,7 +100,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 178,
+      "contributions": 180,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -131,9 +131,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6053,
-    "monthly": 513,
-    "daily": 5,
+    "total": 6062,
+    "monthly": 504,
+    "daily": 10,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,
@@ -142,7 +142,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-image-sitemap/network/dependents"
   },
-  "estimated_downstream_reach": 85,
-  "blast_radius": 85,
+  "estimated_downstream_reach": 86,
+  "blast_radius": 86,
   "archived": false
 }

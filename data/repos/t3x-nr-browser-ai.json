@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "default_branch": "main",
   "created_at": "2026-07-28T14:31:41Z",
-  "pushed_at": "2026-12-22T02:04:12Z",
+  "pushed_at": "2026-12-25T01:02:17Z",
   "updated_at": "2026-12-04T10:00:11Z",
   "composer_name": null,
   "lifetime": {
@@ -33,12 +33,12 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 3,
-    "commits": 443,
+    "open_issues_plus_prs": 4,
+    "commits": 445,
     "issues_open": 1,
     "issues_closed": 5,
-    "prs_open": 2,
-    "prs_merged": 156,
+    "prs_open": 3,
+    "prs_merged": 157,
     "prs_closed_unmerged": 5,
     "issues_total": 6,
     "releases": 10,
@@ -51,10 +51,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 79,
+    "commits": 81,
     "issues_opened": 0,
-    "prs_opened": 34,
-    "prs_merged": 34,
+    "prs_opened": 36,
+    "prs_merged": 35,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -131,7 +131,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 320,
+      "contributions": 322,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -162,7 +162,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/network/dependents"
   },
-  "estimated_downstream_reach": 162,
-  "blast_radius": 162,
+  "estimated_downstream_reach": 163,
+  "blast_radius": 163,
   "archived": false
 }

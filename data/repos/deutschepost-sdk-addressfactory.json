@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 5,
-    "packagist_downloads": 457444,
+    "packagist_downloads": 457542,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
@@ -48,7 +48,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 11522,
+    "packagist_downloads": 11131,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -157,9 +157,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-addressfactory",
-    "total": 457444,
-    "monthly": 11522,
-    "daily": 205,
+    "total": 457542,
+    "monthly": 11131,
+    "daily": 116,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-addressfactory"
   },
   "ghcr": null,

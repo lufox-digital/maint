@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-01-10T12:01:19Z",
-  "pushed_at": "2026-12-22T01:57:37Z",
+  "pushed_at": "2026-12-24T17:30:22Z",
   "updated_at": "2026-11-12T10:07:23Z",
   "composer_name": "netresearch/nr-scheduler",
   "lifetime": {
@@ -21,29 +21,29 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 235,
+    "commits": 237,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 80,
+    "prs_merged": 81,
     "prs_closed_unmerged": 8,
     "issues_total": 2,
     "releases": 8,
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8728,
+    "packagist_downloads": 8737,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 30,
+    "commits": 32,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 13,
+    "prs_opened": 14,
+    "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 1404,
+    "packagist_downloads": 1382,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -117,7 +117,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 170,
+      "contributions": 172,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -143,9 +143,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8728,
-    "monthly": 1404,
-    "daily": 9,
+    "total": 8737,
+    "monthly": 1382,
+    "daily": 12,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,
@@ -154,7 +154,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-scheduler/network/dependents"
   },
-  "estimated_downstream_reach": 82,
-  "blast_radius": 82,
+  "estimated_downstream_reach": 83,
+  "blast_radius": 83,
   "archived": false
 }

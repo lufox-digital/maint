@@ -32,18 +32,18 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 255962,
+    "packagist_downloads": 256083,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 9,
+    "commits": 8,
     "issues_opened": 1,
     "prs_opened": 0,
     "prs_merged": 0,
-    "releases": 3,
-    "packagist_downloads": 6039,
+    "releases": 2,
+    "packagist_downloads": 5947,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -134,9 +134,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 255962,
-    "monthly": 6039,
-    "daily": 145,
+    "total": 256083,
+    "monthly": 5947,
+    "daily": 132,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,

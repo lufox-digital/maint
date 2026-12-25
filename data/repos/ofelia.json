@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2022-05-30T12:58:03Z",
-  "pushed_at": "2026-12-24T09:34:22Z",
+  "pushed_at": "2026-12-24T17:17:36Z",
   "updated_at": "2026-12-23T14:46:59Z",
   "composer_name": null,
   "lifetime": {
@@ -30,30 +30,30 @@
     "watchers": 1,
     "network": 214,
     "open_issues_plus_prs": 26,
-    "commits": 2456,
+    "commits": 2460,
     "issues_open": 26,
     "issues_closed": 204,
     "prs_open": 0,
-    "prs_merged": 757,
+    "prs_merged": 758,
     "prs_closed_unmerged": 81,
     "issues_total": 230,
     "releases": 62,
-    "release_downloads": 5755,
+    "release_downloads": 5904,
     "contributors": 49,
     "external_contributors": 42,
     "packagist_downloads": 0,
-    "ghcr_downloads": 906011,
+    "ghcr_downloads": 907400,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 249,
+    "commits": 253,
     "issues_opened": 14,
-    "prs_opened": 71,
-    "prs_merged": 68,
+    "prs_opened": 72,
+    "prs_merged": 69,
     "releases": 2,
     "packagist_downloads": 0,
-    "ghcr_downloads": 113787
+    "ghcr_downloads": 108129
   },
   "traffic_14d": {
     "clones_total": 6760,
@@ -169,7 +169,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1950,
+      "contributions": 1954,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -224,25 +224,25 @@
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-        "total": 1320,
-        "thirty_day": 1320
+        "total": 1434,
+        "thirty_day": 1434
       },
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-        "total": 904691,
-        "thirty_day": 112467
+        "total": 905966,
+        "thirty_day": 106695
       }
     ],
-    "total": 906011,
-    "thirty_day": 113787
+    "total": 907400,
+    "thirty_day": 108129
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ofelia/network/dependents"
   },
-  "estimated_downstream_reach": 1133,
-  "blast_radius": 1133,
+  "estimated_downstream_reach": 1134,
+  "blast_radius": 1134,
   "archived": false
 }

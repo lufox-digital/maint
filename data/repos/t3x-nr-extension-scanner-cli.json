@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-09T20:38:14Z",
-  "pushed_at": "2026-12-21T21:00:43Z",
+  "pushed_at": "2026-12-24T17:13:54Z",
   "updated_at": "2026-11-12T08:55:50Z",
   "composer_name": "netresearch/extension-scanner-cli",
   "lifetime": {
@@ -21,11 +21,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 184,
+    "commits": 186,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 64,
+    "prs_merged": 65,
     "prs_closed_unmerged": 9,
     "issues_total": 2,
     "releases": 0,
@@ -38,10 +38,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 18,
+    "commits": 20,
     "issues_opened": 0,
-    "prs_opened": 9,
-    "prs_merged": 9,
+    "prs_opened": 10,
+    "prs_merged": 10,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -71,7 +71,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 165,
+      "contributions": 167,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -92,7 +92,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-extension-scanner-cli/network/dependents"
   },
-  "estimated_downstream_reach": 66,
-  "blast_radius": 66,
+  "estimated_downstream_reach": 67,
+  "blast_radius": 67,
   "archived": false
 }

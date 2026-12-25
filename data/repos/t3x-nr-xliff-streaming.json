@@ -19,7 +19,7 @@
   "homepage": "https://docs.typo3.org/p/netresearch/nr-xliff-streaming/main/en-us/",
   "default_branch": "main",
   "created_at": "2025-11-12T23:39:36Z",
-  "pushed_at": "2026-12-24T10:01:33Z",
+  "pushed_at": "2026-12-24T13:57:54Z",
   "updated_at": "2026-11-12T09:58:06Z",
   "composer_name": "netresearch/nr-xliff-streaming",
   "lifetime": {
@@ -27,12 +27,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 192,
+    "open_issues_plus_prs": 1,
+    "commits": 194,
     "issues_open": 1,
     "issues_closed": 4,
-    "prs_open": 1,
-    "prs_merged": 64,
+    "prs_open": 0,
+    "prs_merged": 65,
     "prs_closed_unmerged": 12,
     "issues_total": 5,
     "releases": 0,
@@ -45,10 +45,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 22,
+    "commits": 24,
     "issues_opened": 0,
     "prs_opened": 12,
-    "prs_merged": 11,
+    "prs_merged": 12,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -72,7 +72,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 173,
+      "contributions": 175,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -103,7 +103,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-xliff-streaming/network/dependents"
   },
-  "estimated_downstream_reach": 69,
-  "blast_radius": 69,
+  "estimated_downstream_reach": 70,
+  "blast_radius": 70,
   "archived": false
 }

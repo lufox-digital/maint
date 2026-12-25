@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 283624,
+    "packagist_downloads": 283750,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 2
@@ -47,7 +47,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6153,
+    "packagist_downloads": 6070,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -165,9 +165,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket",
-    "total": 283624,
-    "monthly": 6153,
-    "daily": 151,
+    "total": 283750,
+    "monthly": 6070,
+    "daily": 141,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket"
   },
   "ghcr": null,

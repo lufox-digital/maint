@@ -169,7 +169,7 @@
     "name": "dhl/module-versenden-m1",
     "total": 35,
     "monthly": 4,
-    "daily": 1,
+    "daily": 0,
     "url": "https://packagist.org/packages/dhl/module-versenden-m1"
   },
   "ghcr": null,

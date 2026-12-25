@@ -40,7 +40,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 386670,
+    "packagist_downloads": 386794,
     "ghcr_downloads": 0,
     "dependents_repos": 9,
     "dependents_packages": 0
@@ -51,7 +51,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6630,
+    "packagist_downloads": 6534,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -122,9 +122,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-management",
-    "total": 386670,
-    "monthly": 6630,
-    "daily": 200,
+    "total": 386794,
+    "monthly": 6534,
+    "daily": 149,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-management"
   },
   "ghcr": null,

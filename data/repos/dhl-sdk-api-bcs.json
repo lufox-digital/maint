@@ -53,7 +53,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 323,
+    "packagist_downloads": 292,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -147,8 +147,8 @@
   "packagist": {
     "name": "dhl/sdk-api-bcs",
     "total": 331379,
-    "monthly": 323,
-    "daily": 4,
+    "monthly": 292,
+    "daily": 0,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs"
   },
   "ghcr": null,

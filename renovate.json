@@ -9,5 +9,17 @@
     "managerFilePatterns": [
       "/^requirements/[^/]+\\.txt$/"
     ]
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Renovate reads no release date for a refresh of a compiled lock file, so its waiting time would never end. Each file in requirements/ is compiled with --exclude-newer=P3D instead: uv itself leaves out every version younger than three days. A test checks the header.",
+      "matchManagers": [
+        "pip-compile"
+      ],
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "minimumReleaseAge": null
+    }
+  ]
 }

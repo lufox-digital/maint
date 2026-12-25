@@ -20,7 +20,7 @@ Monitors all public repositories in the lufox-digital organization for new stars
 wheels-only. Regenerate it rather than editing a hash by hand:
 
 ```bash
-uv pip compile --generate-hashes --python-version=3.15 \
+uv pip compile --generate-hashes --exclude-newer=P3D --python-version=3.15 \
   --output-file=requirements/star-notifications.txt requirements/star-notifications.in
 ```
 
@@ -255,7 +255,7 @@ To change a pinned version, regenerate the file rather than editing a hash by
 hand:
 
 ```bash
-uv pip compile --generate-hashes --python-version=3.15 \
+uv pip compile --generate-hashes --exclude-newer=P3D --python-version=3.15 \
   --output-file=requirements/tests.txt requirements/tests.in
 ```
 
@@ -263,6 +263,14 @@ Renovate keeps both lock files current through its `pip-compile` manager, which
 re-runs the command from the file header. That manager accepts only the
 `--option=value` form and needs the `.in` file as input, so keep the header in
 that shape.
+
+`--exclude-newer=P3D` leaves out versions younger than three days. It stands in
+for Renovate's own waiting time, from which `renovate.json` exempts this refresh.
+For an urgent security fix, compile once with
+`--exclude-newer-package=NAME=false --upgrade-package=NAME` added. uv writes the
+first option into the header. Remove it there once the version is three days old:
+until then every refresh takes the newest version of that package, and no test
+reports the leftover option.
 
 ## Adding New Automation Tasks
 

@@ -22,7 +22,8 @@ STATE_FILE = Path("state/stars-state.json")
 # always carries the full counts; past this many lines the details end in a
 # "+N more" pointer to the run log instead of growing the Matrix event.
 MAX_DIGEST_LINES = 50
-HELP_URL = "https://github.com/lufox-digital/maint"
+# Target of the "?" in the digest's first line: what each count means.
+HELP_URL = "https://github.com/lufox-digital/maint#event-types"
 FEED_URL = "https://github.com/lufox-digital/maint/actions/workflows/star-notifications.yml"
 
 # Reuse connections throughout a scan. Keep authenticated API traffic separate
@@ -885,7 +886,7 @@ def main():
                         # Only notify if not first run AND dependents were already being tracked for this repo
                         if not is_first_run and had_dependents_tracking:
                             dependent = enrich_dependent(dependent)
-                            msg = f"📦 [{repo['name']}]({repo['url']}) new dependent: [{dependent['full_name']}]({dependent['url']}) ({dependent['stars']} ⭐, {dependent['forks']} 🍴)"
+                            msg = f"📦 [{repo['name']}]({repo['url']}) is now used by [{dependent['full_name']}]({dependent['url']}) ({dependent['stars']} ⭐, {dependent['forks']} 🍴)"
                             events.append({"kind": "dependent", "count": 1, "line": msg})
                             print(f"Dependent: {dependent['full_name']} -> {repo_name}")
                         total_new["dependents"] += 1

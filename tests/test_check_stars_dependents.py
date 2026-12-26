@@ -74,7 +74,7 @@ def test_only_new_dependent_is_enriched_with_the_same_message(scan):
     assert len(messages) == 1
     text, html_body = messages[0]
     assert text.splitlines()[1] == (
-        "📦 [example](https://github.com/lufox-digital/example) new dependent: "
+        "📦 [example](https://github.com/lufox-digital/example) is now used by "
         "[consumer/new](https://github.com/consumer/new) (7 ⭐, 2 🍴)")
     assert "📦 1 dependent" in text.splitlines()[0]
     assert '<a href="https://github.com/consumer/new">consumer/new</a> (7 ⭐, 2 🍴)' in html_body

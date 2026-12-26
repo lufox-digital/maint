@@ -1,5 +1,8 @@
 """Shape of the daily Matrix digest built by scripts/check-stars.py."""
 
+import re
+from pathlib import Path
+
 from test_check_stars import check_stars
 
 REPO = "[ofelia](https://github.com/netresearch/ofelia)"
@@ -42,3 +45,12 @@ def test_event_lines_become_links_and_profile_text_is_escaped():
 def test_markdown_link_with_a_query_string_keeps_its_href_valid():
     rendered = check_stars.markdown_links_to_html("[log](https://example.org/run?a=1&b=2)")
     assert rendered == '<a href="https://example.org/run?a=1&amp;b=2">log</a>'
+
+
+def test_help_link_opens_the_readme_section_that_defines_the_counts():
+    readme = (Path(__file__).parent.parent / "README.md").read_text()
+    # GitHub's anchor for the heading "Event Types"
+    assert check_stars.HELP_URL == "https://github.com/lufox-digital/maint#event-types"
+    section = re.search(r"^#+ Event Types\n(.*?)(?=^#|\Z)", readme, re.M | re.S)
+    for kind in ("Stars", "Forks", "Dependents"):
+        assert f" {kind}:**" in section[1]

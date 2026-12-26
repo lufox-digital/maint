@@ -54,8 +54,8 @@ jobs:
         # threshold is red by design — with the default `success()` that count
         # would be the one thing never persisted, freezing the streak one below
         # the threshold and understating it in every later error message. A run
-        # that fails because the forks of nearly all repositories could not be
-        # read has saved a complete scan, which has to be kept too. Every other
+        # that fails because the forks or the dependents of nearly all repositories
+        # could not be read has saved a complete scan, which has to be kept too. Every other
         # failed run never reaches save_state(): the file it uploads is the
         # downloaded one plus that counter. Cancellation is excluded, as it can
         # land mid-write and upload a truncated file.

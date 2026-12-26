@@ -52,6 +52,8 @@ def scan(monkeypatch, tmp_path):
         response._content = document.encode()
         monkeypatch.setattr(check_stars._html_session, "get", lambda *_a, **_k: response)
         monkeypatch.setattr(check_stars, "DEPENDENTS_PAGE_INTERVAL", 0)
+        # A single repo would always be "nearly all" of them
+        monkeypatch.setattr(check_stars, "UNREAD_DEPENDENTS_SHARE", 2)
         try:
             check_stars.main()
         finally:

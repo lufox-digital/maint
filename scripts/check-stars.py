@@ -80,6 +80,14 @@ _unread_forks: dict[str, str] = {}
 # a broken setup or an outage, not a single repository. Archived repos are not
 # asked and do not count.
 UNREAD_FORKS_SHARE = 0.9
+# The same for the dependents, over the listed repos with dependents in the saved state.
+# A page that suddenly shows none counts as unread, because GitHub can change
+# the page in a way that only hides the rows from this script.
+UNREAD_DEPENDENTS_SHARE = 0.9
+# A listing with less than this share of the repos in the saved state fails the
+# run before the scan. Such a listing is a wrong organisation name or an
+# incomplete answer, and its run looks like a day without events.
+MIN_LISTED_SHARE = 0.5
 
 # --- Request budget ----------------------------------------------------------
 # The workflow token has 1,000 API requests an hour, shared by all workflows of
@@ -105,11 +113,19 @@ class DigestNotSentError(Exception):
     """
 
 
-class ForksUnreadError(Exception):
-    """The forks of all or nearly all active repos could not be read.
+class NearlyAllUnreadError(Exception):
+    """The forks or the dependents of all or nearly all repos could not be read.
 
     Raised at the end of main(), after the scan has been saved, so what the run
     did read is kept.
+    """
+
+
+class ListingTooSmallError(Exception):
+    """The organisation listing holds far fewer repos than the saved state.
+
+    Raised by main() before the scan, so the saved state stays as it is and the
+    next run compares with it again.
     """
 
 
@@ -814,6 +830,10 @@ def main():
     repos = get_org_repos()
     previous_run = state.get("last_run")
     is_first_run = not previous_run
+    saved_repos = len(state.get("repos", {}))
+    if len(repos) < MIN_LISTED_SHARE * saved_repos:
+        raise ListingTooSmallError(f"GitHub lists {len(repos)} public repositories of {ORG_NAME}, but the saved "
+                                   f"state holds {saved_repos}.")
     # A scan takes about 20 minutes and lists the repositories first, so a repo
     # created during the previous scan is newer than its start, not its end.
     previous_scan_start = state.get("last_scan_start") or previous_run
@@ -821,6 +841,7 @@ def main():
 
     total_new = {"stars": 0, "forks": 0, "dependents": 0}
     events = []
+    repos_with_dependents = unread_dependents = 0
 
     for repo in repos:
         repo_name = repo["full_name"]
@@ -875,6 +896,9 @@ def main():
         known_dependents = set(repo_state.get("dependents", []))
         dependents_scope_to_save = repo_state.get("dependents_scope")
         dependents = get_dependents(repo_name, repo_is_empty=repo.get("is_empty", False))
+        if known_dependents:
+            repos_with_dependents += 1
+            unread_dependents += not dependents
         if dependents is not None:
             current_dependents = {d["full_name"] for d in dependents}
             if is_suspicious_empty(current_dependents, known_dependents, "dependents", repo_name):
@@ -946,11 +970,23 @@ def main():
         for name, reason in sorted(_unread_forks.items()):
             print(f"  - {name}: {reason}")
 
+    dependents_failure = None
+    if unread_dependents and unread_dependents >= UNREAD_DEPENDENTS_SHARE * repos_with_dependents:
+        dependents_failure = (f"The dependents of {unread_dependents} of {repos_with_dependents} repositories with "
+                              f"known dependents could not be read")
+        if send_error:
+            print(f"::warning::{dependents_failure}.")
+
     if send_error:
         raise DigestNotSentError(f"The Matrix digest with {len(events)} event line(s) was not "
                                  f"delivered ({send_error}).")
+    failures = []
     if nearly_all_unread:
-        raise ForksUnreadError(f"{unread_summary}, for example {next(iter(_unread_forks.values()))}.")
+        failures.append(f"{unread_summary}, for example {next(iter(_unread_forks.values()))}.")
+    if dependents_failure:
+        failures.append(f"{dependents_failure}, the reasons are in the log.")
+    if failures:
+        raise NearlyAllUnreadError(" ".join(failures))
 
 
 def run() -> int:
@@ -999,8 +1035,12 @@ def run() -> int:
         print(f"::error::{e} The seen-stars data was not saved, so the next run sends these "
               f"events again.")
         return 1
-    except ForksUnreadError as e:
+    except NearlyAllUnreadError as e:
         print(f"::error::{e} What the run did read is saved.")
+        return 1
+    except ListingTooSmallError as e:
+        print(f"::error::{e} Nothing was scanned or saved. Check the organisation name. If the organisation "
+              f"really is that small now, delete all artifacts named stars-state: the next run then starts anew.")
         return 1
     except AuthError as e:
         print(f"::error::{e}. The run uses the workflow's own GITHUB_TOKEN; it needs a value and must be able "

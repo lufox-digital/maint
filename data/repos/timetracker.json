@@ -28,7 +28,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2016-05-12T13:47:03Z",
-  "pushed_at": "2026-12-24T23:35:00Z",
+  "pushed_at": "2026-12-26T00:03:44Z",
   "updated_at": "2026-12-01T08:55:58Z",
   "composer_name": "netresearch/timetracker",
   "lifetime": {
@@ -36,42 +36,42 @@
     "forks": 28,
     "watchers": 4,
     "network": 28,
-    "open_issues_plus_prs": 27,
-    "commits": 4094,
-    "issues_open": 17,
-    "issues_closed": 140,
-    "prs_open": 10,
-    "prs_merged": 900,
+    "open_issues_plus_prs": 25,
+    "commits": 4103,
+    "issues_open": 16,
+    "issues_closed": 141,
+    "prs_open": 9,
+    "prs_merged": 903,
     "prs_closed_unmerged": 167,
     "issues_total": 157,
-    "releases": 52,
-    "release_downloads": 615,
+    "releases": 53,
+    "release_downloads": 636,
     "contributors": 12,
     "external_contributors": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 68672,
+    "ghcr_downloads": 68859,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 798,
+    "commits": 752,
     "issues_opened": 72,
-    "prs_opened": 197,
-    "prs_merged": 176,
-    "releases": 15,
+    "prs_opened": 171,
+    "prs_merged": 156,
+    "releases": 14,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4354
+    "ghcr_downloads": 4333
   },
   "traffic_14d": {
-    "clones_total": 17427,
-    "clones_unique": 1131,
-    "views_total": 88,
-    "views_unique": 85,
+    "clones_total": 15825,
+    "clones_unique": 1090,
+    "views_total": 98,
+    "views_unique": 87,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
+        "count": 6,
+        "uniques": 5
       },
       {
         "referrer": "Google",
@@ -83,14 +83,14 @@
       {
         "path": "/lufox-digital/timetracker",
         "title": "Overview",
-        "count": 8,
+        "count": 9,
         "uniques": 8
       },
       {
-        "path": "/lufox-digital/timetracker/pull/971",
-        "title": "/pull/971",
-        "count": 3,
-        "uniques": 3
+        "path": "/lufox-digital/timetracker/blob/main/.github/workflows/release.yml).",
+        "title": "/blob/main/.github/workflows/release.yml).",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/netresearch/timetracker",
@@ -105,8 +105,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/timetracker/blob/main/CONTRIBUTING.md",
-        "title": "/blob/main/CONTRIBUTING.md",
+        "path": "/lufox-digital/timetracker/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 2,
         "uniques": 2
       },
@@ -135,28 +135,28 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/timetracker/tree/main/bin",
-        "title": "/tree/main/bin",
+        "path": "/lufox-digital/timetracker/blob/main/docs/images/hero-split.png",
+        "title": "/blob/main/docs/images/hero-split.png",
         "count": 2,
         "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v7.2.0",
-    "tag_name": "v7.2.0",
-    "published_at": "2026-12-24T18:07:24Z",
-    "url": "https://github.com/lufox-digital/timetracker/releases/tag/v7.2.0"
+    "name": "v7.2.1",
+    "tag_name": "v7.2.1",
+    "published_at": "2026-12-26T00:14:54Z",
+    "url": "https://github.com/lufox-digital/timetracker/releases/tag/v7.2.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 3439,
+      "contributions": 3446,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 178,
+      "contributions": 179,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 23,
+      "contributions": 24,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -206,25 +206,25 @@
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-        "total": 3045,
-        "thirty_day": 3045
+        "total": 3232,
+        "thirty_day": 3232
       },
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
         "total": 65627,
-        "thirty_day": 1309
+        "thirty_day": 1101
       }
     ],
-    "total": 68672,
-    "thirty_day": 4354
+    "total": 68859,
+    "thirty_day": 4333
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/timetracker/network/dependents"
   },
-  "estimated_downstream_reach": 1131,
-  "blast_radius": 1131,
+  "estimated_downstream_reach": 1134,
+  "blast_radius": 1134,
   "archived": false
 }

@@ -50,9 +50,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 14,
-    "clones_unique": 13,
-    "views_total": 9,
+    "clones_total": 12,
+    "clones_unique": 12,
+    "views_total": 10,
     "views_unique": 7,
     "top_referrers": [
       {
@@ -69,10 +69,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/README.md",
-        "title": "/blob/master/README.md",
+        "path": "/lufox-digital/ansible-certificates-from-vault/pulls",
+        "title": "/pulls",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/README.md",
+        "title": "/blob/master/README.md",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/kitchen.yml",
@@ -93,8 +99,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/ansible-certificates-from-vault/pulls",
-        "title": "/pulls",
+        "path": "/lufox-digital/ansible-certificates-from-vault/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       }

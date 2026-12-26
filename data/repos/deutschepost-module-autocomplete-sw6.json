@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 63,
-    "clones_unique": 50,
-    "views_total": 10,
-    "views_unique": 9,
+    "clones_total": 64,
+    "clones_unique": 51,
+    "views_total": 9,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -67,12 +67,6 @@
         "path": "/lufox-digital/deutschepost-module-autocomplete-sw6",
         "title": "Overview",
         "count": 3,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/pulls",
-        "title": "/pulls",
-        "count": 2,
         "uniques": 2
       },
       {
@@ -90,6 +84,12 @@
       {
         "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/src/Resources/config/config.xml",
         "title": "/blob/master/src/Resources/config/config.xml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       },

@@ -49,12 +49,18 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 106,
-    "clones_unique": 43,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 104,
+    "clones_unique": 42,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/oro-hide-unavailable-variants",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/oro-hide-unavailable-variants/blob/master/README.md",
         "title": "/blob/master/README.md",

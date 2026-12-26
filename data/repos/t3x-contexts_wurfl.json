@@ -13,7 +13,7 @@
   "homepage": "https://github.com/lufox-digital/t3x-contexts_wurfl",
   "default_branch": "main",
   "created_at": "2013-04-12T08:21:51Z",
-  "pushed_at": "2026-12-24T13:59:57Z",
+  "pushed_at": "2026-12-25T20:14:48Z",
   "updated_at": "2026-12-15T20:24:28Z",
   "composer_name": "netresearch/contexts-wurfl",
   "lifetime": {
@@ -22,11 +22,11 @@
     "watchers": 8,
     "network": 2,
     "open_issues_plus_prs": 1,
-    "commits": 323,
+    "commits": 325,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 80,
+    "prs_merged": 81,
     "prs_closed_unmerged": 21,
     "issues_total": 4,
     "releases": 3,
@@ -39,80 +39,50 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 33,
+    "commits": 35,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 13,
+    "prs_opened": 15,
+    "prs_merged": 14,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 615,
-    "clones_unique": 94,
-    "views_total": 43,
-    "views_unique": 34,
+    "clones_total": 563,
+    "clones_unique": 79,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/.github/workflows/ci.yml",
-        "title": "/blob/main/.github/workflows/ci.yml",
-        "count": 5,
-        "uniques": 5
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/.github/workflows/checks.yml",
-        "title": "/blob/main/.github/workflows/checks.yml",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/Build/phpstan.neon.",
-        "title": "/blob/main/Build/phpstan.neon.",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/CONTRIBUTING.md",
-        "title": "/blob/main/CONTRIBUTING.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/LICENSE",
-        "title": "/blob/main/LICENSE",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/SECURITY.md",
-        "title": "/blob/main/SECURITY.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/issues",
-        "title": "/issues",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/tags",
-        "title": "/tags",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
+        "path": "/lufox-digital/t3x-contexts_wurfl/tree/main/Documentation",
+        "title": "/tree/main/Documentation",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_wurfl/blob/main/infection.json5",
+        "title": "/blob/main/infection.json5",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_wurfl/commits/master",
+        "title": "/commits/master",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_wurfl/discussions",
+        "title": "/discussions",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_wurfl/issues/30",
+        "title": "/issues/30",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -125,7 +95,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 215,
+      "contributions": 217,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -172,7 +142,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-contexts_wurfl/network/dependents"
   },
-  "estimated_downstream_reach": 91,
-  "blast_radius": 91,
+  "estimated_downstream_reach": 92,
+  "blast_radius": 92,
   "archived": false
 }

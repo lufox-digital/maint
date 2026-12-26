@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-01-14T19:41:07Z",
-  "pushed_at": "2026-12-24T23:07:35Z",
+  "pushed_at": "2026-12-25T22:53:26Z",
   "updated_at": "2026-11-12T11:40:28Z",
   "composer_name": "netresearch/t3-cowriter",
   "lifetime": {
@@ -28,46 +28,46 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 3,
-    "commits": 996,
+    "commits": 998,
     "issues_open": 1,
     "issues_closed": 20,
     "prs_open": 2,
-    "prs_merged": 287,
+    "prs_merged": 288,
     "prs_closed_unmerged": 20,
     "issues_total": 21,
     "releases": 75,
     "release_downloads": 1361,
     "contributors": 13,
     "external_contributors": 8,
-    "packagist_downloads": 17749,
+    "packagist_downloads": 17837,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 62,
+    "commits": 63,
     "issues_opened": 0,
     "prs_opened": 27,
-    "prs_merged": 28,
-    "releases": 2,
-    "packagist_downloads": 1355,
+    "prs_merged": 27,
+    "releases": 1,
+    "packagist_downloads": 1428,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2706,
-    "clones_unique": 235,
-    "views_total": 18,
-    "views_unique": 15,
+    "clones_total": 1934,
+    "clones_unique": 224,
+    "views_total": 16,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 4,
-        "uniques": 4
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-cowriter/blob/main/README.md",
+        "path": "/lufox-digital/t3x-cowriter/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 3,
         "uniques": 3
@@ -79,8 +79,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-cowriter/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/t3x-cowriter/blob/main/ext_conf_template.txt",
+        "title": "/blob/main/ext_conf_template.txt",
         "count": 2,
         "uniques": 2
       },
@@ -97,18 +97,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-cowriter/blob/main/ext_conf_template.txt",
-        "title": "/blob/main/ext_conf_template.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-cowriter/forks",
-        "title": "/forks",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-cowriter/issues/1",
         "title": "/issues/1",
         "count": 1,
@@ -121,8 +109,20 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-cowriter/issues/16",
+        "title": "/issues/16",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-cowriter/issues/8",
         "title": "/issues/8",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-cowriter/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -137,7 +137,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 792,
+      "contributions": 794,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -188,9 +188,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 17749,
-    "monthly": 1355,
-    "daily": 16,
+    "total": 17837,
+    "monthly": 1428,
+    "daily": 79,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,
@@ -199,7 +199,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-cowriter/network/dependents"
   },
-  "estimated_downstream_reach": 334,
-  "blast_radius": 334,
+  "estimated_downstream_reach": 335,
+  "blast_radius": 335,
   "archived": false
 }

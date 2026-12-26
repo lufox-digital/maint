@@ -55,17 +55,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2828,
-    "clones_unique": 191,
-    "views_total": 6,
-    "views_unique": 6,
+    "clones_total": 3034,
+    "clones_unique": 213,
+    "views_total": 7,
+    "views_unique": 7,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-site-conformance-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/typo3-site-conformance-skill/blob/a0c369827ceb2171bf40bbbfb6fae629d37a8275/skills/typo3-site-conformance/references/database-seeds.md",

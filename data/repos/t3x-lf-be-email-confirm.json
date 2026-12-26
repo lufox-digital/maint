@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-12-21T13:03:54Z",
-  "pushed_at": "2026-12-24T12:41:34Z",
+  "pushed_at": "2026-12-25T17:22:13Z",
   "updated_at": "2026-12-23T10:23:03Z",
   "composer_name": "lufox/lf-be-email-confirm",
   "lifetime": {
@@ -18,12 +18,12 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 1,
-    "commits": 52,
+    "open_issues_plus_prs": 0,
+    "commits": 54,
     "issues_open": 0,
     "issues_closed": 0,
-    "prs_open": 1,
-    "prs_merged": 3,
+    "prs_open": 0,
+    "prs_merged": 4,
     "prs_closed_unmerged": 0,
     "issues_total": 0,
     "releases": 1,
@@ -36,21 +36,40 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 52,
+    "commits": 54,
     "issues_opened": 0,
     "prs_opened": 4,
-    "prs_merged": 3,
+    "prs_merged": 4,
     "releases": 1,
     "packagist_downloads": 3,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 94,
-    "clones_unique": 32,
-    "views_total": 0,
-    "views_unique": 0,
+    "clones_total": 686,
+    "clones_unique": 106,
+    "views_total": 3,
+    "views_unique": 1,
     "top_referrers": [],
-    "top_paths": []
+    "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-lf-be-email-confirm",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-lf-be-email-confirm/blob/main/Documentation/guides.xml",
+        "title": "/blob/main/Documentation/guides.xml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-lf-be-email-confirm/tree/main/Documentation",
+        "title": "/tree/main/Documentation",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   },
   "latest_release": {
     "name": "v0.1.0",
@@ -61,7 +80,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 52,
+      "contributions": 54,
       "url": "https://github.com/CybotTM"
     }
   ],
@@ -78,7 +97,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-lf-be-email-confirm/network/dependents"
   },
-  "estimated_downstream_reach": 3,
-  "blast_radius": 3,
+  "estimated_downstream_reach": 4,
+  "blast_radius": 4,
   "archived": false
 }

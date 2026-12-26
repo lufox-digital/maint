@@ -13,7 +13,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-03-11T14:10:52Z",
-  "pushed_at": "2026-12-24T13:09:11Z",
+  "pushed_at": "2026-12-25T19:59:08Z",
   "updated_at": "2026-12-04T10:39:02Z",
   "composer_name": "netresearch/contexts",
   "lifetime": {
@@ -22,36 +22,36 @@
     "watchers": 8,
     "network": 11,
     "open_issues_plus_prs": 2,
-    "commits": 719,
+    "commits": 721,
     "issues_open": 1,
     "issues_closed": 23,
     "prs_open": 1,
-    "prs_merged": 198,
+    "prs_merged": 199,
     "prs_closed_unmerged": 38,
     "issues_total": 24,
     "releases": 15,
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 39646,
+    "packagist_downloads": 39803,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 50,
+    "commits": 52,
     "issues_opened": 0,
-    "prs_opened": 23,
-    "prs_merged": 23,
+    "prs_opened": 24,
+    "prs_merged": 24,
     "releases": 1,
-    "packagist_downloads": 5313,
+    "packagist_downloads": 5430,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1697,
-    "clones_unique": 143,
-    "views_total": 20,
-    "views_unique": 15,
+    "clones_total": 1281,
+    "clones_unique": 139,
+    "views_total": 15,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -68,8 +68,8 @@
       {
         "path": "/lufox-digital/t3x-contexts",
         "title": "Overview",
-        "count": 9,
-        "uniques": 6
+        "count": 6,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/t3x-contexts/releases",
@@ -96,18 +96,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts/issues/11",
-        "title": "/issues/11",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts/pull/255",
-        "title": "/pull/255",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-contexts/releases/tag/v0.4.3",
         "title": "/releases/tag/v0.4.3",
         "count": 1,
@@ -124,7 +112,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 323,
+      "contributions": 325,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -175,9 +163,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 39646,
-    "monthly": 5313,
-    "daily": 163,
+    "total": 39803,
+    "monthly": 5430,
+    "daily": 141,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,
@@ -186,7 +174,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-contexts/network/dependents"
   },
-  "estimated_downstream_reach": 275,
-  "blast_radius": 275,
+  "estimated_downstream_reach": 276,
+  "blast_radius": 276,
   "archived": false
 }

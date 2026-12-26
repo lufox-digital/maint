@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 256083,
+    "packagist_downloads": 256169,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,19 +43,19 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 5947,
+    "packagist_downloads": 5831,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 314,
-    "clones_unique": 74,
-    "views_total": 45,
-    "views_unique": 15,
+    "clones_total": 302,
+    "clones_unique": 71,
+    "views_total": 44,
+    "views_unique": 16,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 2
+        "count": 2,
+        "uniques": 1
       },
       {
         "referrer": "packagist.org",
@@ -73,30 +73,30 @@
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/issues",
         "title": "/issues",
-        "count": 10,
-        "uniques": 3
+        "count": 9,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke",
         "title": "Overview",
-        "count": 8,
-        "uniques": 6
+        "count": 7,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/releases/tag/3.0.1",
+        "title": "/releases/tag/3.0.1",
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/issues/6",
         "title": "/issues/6",
-        "count": 5,
+        "count": 4,
         "uniques": 2
       },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/releases",
         "title": "/releases",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-internetmarke/releases/tag/3.0.1",
-        "title": "/releases/tag/3.0.1",
         "count": 2,
         "uniques": 2
       },
@@ -134,9 +134,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 256083,
-    "monthly": 5947,
-    "daily": 132,
+    "total": 256169,
+    "monthly": 5831,
+    "daily": 84,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,

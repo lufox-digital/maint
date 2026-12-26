@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 261,
-    "clones_unique": 64,
-    "views_total": 40,
-    "views_unique": 38,
+    "clones_total": 291,
+    "clones_unique": 76,
+    "views_total": 44,
+    "views_unique": 42,
     "top_referrers": [],
     "top_paths": [
       {
@@ -88,12 +88,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/actions/runs/29162114006",
-        "title": "/actions/runs/29162114006",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/node-magento-eqp/blob/2e0a597bcef0bc5966f73e7bcb2560099872bb24/.github/workflows/codeql.yml",
         "title": "/blob/2e0a597bcef0bc5966f73e7bcb2560099872bb24/.github/workflows/codeql.yml",
         "count": 1,
@@ -114,6 +108,12 @@
       {
         "path": "/lufox-digital/node-magento-eqp/commits/main/README.md",
         "title": "/commits/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/pull/175",
+        "title": "/pull/175",
         "count": 1,
         "uniques": 1
       }

@@ -21,7 +21,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-mcp-agent/",
   "default_branch": "main",
   "created_at": "2026-03-22T17:16:16Z",
-  "pushed_at": "2026-12-24T14:40:36Z",
+  "pushed_at": "2026-12-26T01:41:45Z",
   "updated_at": "2026-12-04T10:00:08Z",
   "composer_name": "netresearch/nr-mcp-agent",
   "lifetime": {
@@ -30,42 +30,37 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 1372,
+    "commits": 1376,
     "issues_open": 1,
     "issues_closed": 14,
     "prs_open": 2,
-    "prs_merged": 389,
+    "prs_merged": 391,
     "prs_closed_unmerged": 8,
     "issues_total": 15,
     "releases": 101,
     "release_downloads": 2960,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 5491,
+    "packagist_downloads": 5579,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 73,
+    "commits": 76,
     "issues_opened": 0,
-    "prs_opened": 34,
+    "prs_opened": 35,
     "prs_merged": 34,
-    "releases": 2,
-    "packagist_downloads": 1302,
+    "releases": 1,
+    "packagist_downloads": 1377,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6683,
-    "clones_unique": 209,
-    "views_total": 15,
-    "views_unique": 10,
+    "clones_total": 5645,
+    "clones_unique": 202,
+    "views_total": 11,
+    "views_unique": 8,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 3,
-        "uniques": 1
-      },
       {
         "referrer": "extensions.typo3.org",
         "count": 2,
@@ -85,18 +80,6 @@
         "uniques": 5
       },
       {
-        "path": "/netresearch/t3x-nr-mcp-agent/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-mcp-agent/issues",
-        "title": "/issues",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/t3x-nr-mcp-agent/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "count": 1,
@@ -111,6 +94,12 @@
       {
         "path": "/lufox-digital/t3x-nr-mcp-agent/blob/main/Makefile",
         "title": "/blob/main/Makefile",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-mcp-agent/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
@@ -137,7 +126,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1087,
+      "contributions": 1091,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -168,9 +157,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-mcp-agent",
-    "total": 5491,
-    "monthly": 1302,
-    "daily": 15,
+    "total": 5579,
+    "monthly": 1377,
+    "daily": 79,
     "url": "https://packagist.org/packages/netresearch/nr-mcp-agent"
   },
   "ghcr": null,
@@ -179,7 +168,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-mcp-agent/network/dependents"
   },
-  "estimated_downstream_reach": 407,
-  "blast_radius": 407,
+  "estimated_downstream_reach": 409,
+  "blast_radius": 409,
   "archived": false
 }

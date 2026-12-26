@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4720,
-    "clones_unique": 284,
-    "views_total": 6,
-    "views_unique": 6,
+    "clones_total": 4379,
+    "clones_unique": 264,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
@@ -66,18 +66,6 @@
       {
         "path": "/lufox-digital/typo3-a11y-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-a11y-skill/pull/83",
-        "title": "/pull/83",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-a11y-skill/pull/84",
-        "title": "/pull/84",
         "count": 1,
         "uniques": 1
       }

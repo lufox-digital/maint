@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-01-10T12:01:19Z",
-  "pushed_at": "2026-12-24T17:30:22Z",
+  "pushed_at": "2026-12-25T21:03:58Z",
   "updated_at": "2026-11-12T10:07:23Z",
   "composer_name": "netresearch/nr-scheduler",
   "lifetime": {
@@ -21,88 +21,47 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 237,
+    "commits": 239,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 81,
+    "prs_merged": 82,
     "prs_closed_unmerged": 8,
     "issues_total": 2,
     "releases": 8,
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8737,
+    "packagist_downloads": 8794,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 32,
+    "commits": 34,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 14,
+    "prs_opened": 15,
+    "prs_merged": 15,
     "releases": 1,
-    "packagist_downloads": 1382,
+    "packagist_downloads": 1432,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 767,
-    "clones_unique": 80,
-    "views_total": 11,
-    "views_unique": 7,
-    "top_referrers": [
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 644,
+    "clones_unique": 76,
+    "views_total": 3,
+    "views_unique": 3,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-scheduler",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/t3x-scheduler/tree/main",
-        "title": "/tree/main",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-scheduler/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-scheduler/blob/main/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-scheduler/pull/88",
-        "title": "/pull/88",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-scheduler/releases",
-        "title": "/releases",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-scheduler/tags",
-        "title": "/tags",
         "count": 1,
         "uniques": 1
       }
@@ -117,7 +76,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 172,
+      "contributions": 174,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -143,9 +102,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8737,
-    "monthly": 1382,
-    "daily": 12,
+    "total": 8794,
+    "monthly": 1432,
+    "daily": 52,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,
@@ -154,7 +113,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-scheduler/network/dependents"
   },
-  "estimated_downstream_reach": 83,
-  "blast_radius": 83,
+  "estimated_downstream_reach": 84,
+  "blast_radius": 84,
   "archived": false
 }

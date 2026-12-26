@@ -46,7 +46,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 167,
+    "commits": 166,
     "issues_opened": 4,
     "prs_opened": 61,
     "prs_merged": 61,
@@ -55,25 +55,30 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10053,
-    "clones_unique": 1225,
-    "views_total": 427,
-    "views_unique": 184,
+    "clones_total": 9240,
+    "clones_unique": 1157,
+    "views_total": 459,
+    "views_unique": 199,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 55,
-        "uniques": 44
+        "count": 51,
+        "uniques": 40
       },
       {
         "referrer": "github.com",
-        "count": 12,
-        "uniques": 9
+        "count": 14,
+        "uniques": 11
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "Bing",
-        "count": 4,
-        "uniques": 3
+        "count": 3,
+        "uniques": 2
       },
       {
         "referrer": "packagist.org",
@@ -84,11 +89,6 @@
         "referrer": "teams.public.onecdn.static.microsoft",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "chatgpt.com",
-        "count": 2,
-        "uniques": 1
       },
       {
         "referrer": "search.brave.com",
@@ -115,62 +115,62 @@
       {
         "path": "/lufox-digital/jira-skill",
         "title": "Overview",
-        "count": 110,
-        "uniques": 90
+        "count": 111,
+        "uniques": 92
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main",
         "title": "/tree/main",
-        "count": 36,
-        "uniques": 13
+        "count": 37,
+        "uniques": 12
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/skills",
         "title": "/tree/main/skills",
-        "count": 29,
-        "uniques": 18
+        "count": 30,
+        "uniques": 19
       },
       {
         "path": "/lufox-digital/jira-skill/blob/main/scripts/detect_jira_issues.py",
         "title": "/blob/main/scripts/detect_jira_issues.py",
-        "count": 21,
-        "uniques": 5
+        "count": 24,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/scripts",
         "title": "/tree/main/scripts",
+        "count": 22,
+        "uniques": 9
+      },
+      {
+        "path": "/lufox-digital/jira-skill/blob/main/scripts/verify-harness.sh",
+        "title": "/blob/main/scripts/verify-harness.sh",
         "count": 19,
-        "uniques": 7
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/skills/jira-communication",
         "title": "/tree/main/skills/jira-communication",
-        "count": 17,
+        "count": 18,
         "uniques": 13
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/skills/jira-syntax",
         "title": "/tree/main/skills/jira-syntax",
-        "count": 17,
-        "uniques": 11
+        "count": 16,
+        "uniques": 10
       },
       {
-        "path": "/lufox-digital/jira-skill/blob/main/scripts/verify-harness.sh",
-        "title": "/blob/main/scripts/verify-harness.sh",
-        "count": 17,
-        "uniques": 3
+        "path": "/lufox-digital/jira-skill/pull/358",
+        "title": "/pull/358",
+        "count": 15,
+        "uniques": 13
       },
       {
         "path": "/lufox-digital/jira-skill/blob/main/skills/jira-communication/SKILL.md",
         "title": "/blob/main/skills/jira-communication/SKILL.md",
         "count": 10,
         "uniques": 9
-      },
-      {
-        "path": "/lufox-digital/jira-skill/releases",
-        "title": "/releases",
-        "count": 7,
-        "uniques": 7
       }
     ]
   },

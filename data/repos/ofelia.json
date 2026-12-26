@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2022-05-30T12:58:03Z",
-  "pushed_at": "2026-12-24T17:17:36Z",
+  "pushed_at": "2026-12-26T01:03:22Z",
   "updated_at": "2026-12-23T14:46:59Z",
   "composer_name": null,
   "lifetime": {
@@ -30,46 +30,41 @@
     "watchers": 1,
     "network": 214,
     "open_issues_plus_prs": 26,
-    "commits": 2460,
+    "commits": 2485,
     "issues_open": 26,
-    "issues_closed": 204,
+    "issues_closed": 205,
     "prs_open": 0,
-    "prs_merged": 758,
+    "prs_merged": 764,
     "prs_closed_unmerged": 81,
-    "issues_total": 230,
-    "releases": 62,
-    "release_downloads": 5904,
+    "issues_total": 231,
+    "releases": 63,
+    "release_downloads": 6128,
     "contributors": 49,
     "external_contributors": 42,
     "packagist_downloads": 0,
-    "ghcr_downloads": 907400,
+    "ghcr_downloads": 908737,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 253,
-    "issues_opened": 14,
-    "prs_opened": 72,
-    "prs_merged": 69,
-    "releases": 2,
+    "commits": 278,
+    "issues_opened": 15,
+    "prs_opened": 78,
+    "prs_merged": 75,
+    "releases": 3,
     "packagist_downloads": 0,
-    "ghcr_downloads": 108129
+    "ghcr_downloads": 102460
   },
   "traffic_14d": {
-    "clones_total": 6760,
-    "clones_unique": 617,
-    "views_total": 303,
-    "views_unique": 141,
+    "clones_total": 9224,
+    "clones_unique": 713,
+    "views_total": 327,
+    "views_unique": 165,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 19,
-        "uniques": 17
-      },
-      {
-        "referrer": "wx.mail.qq.com",
-        "count": 9,
-        "uniques": 1
+        "count": 18,
+        "uniques": 15
       },
       {
         "referrer": "ofelia02.web.veselka.club",
@@ -78,8 +73,13 @@
       },
       {
         "referrer": "awesome-go.com",
-        "count": 2,
-        "uniques": 2
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "wx.mail.qq.com",
+        "count": 4,
+        "uniques": 1
       },
       {
         "referrer": "Google",
@@ -95,13 +95,18 @@
         "referrer": "accessibleweb.com",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "pkg.go.dev",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/ofelia",
         "title": "Overview",
-        "count": 78,
+        "count": 76,
         "uniques": 45
       },
       {
@@ -113,14 +118,8 @@
       {
         "path": "/lufox-digital/ofelia/blob/main/docs/CONFIGURATION.md",
         "title": "/blob/main/docs/CONFIGURATION.md",
-        "count": 11,
-        "uniques": 8
-      },
-      {
-        "path": "/lufox-digital/ofelia/pull/995",
-        "title": "/pull/995",
-        "count": 9,
-        "uniques": 1
+        "count": 8,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/ofelia/commits/main",
@@ -129,52 +128,58 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/ofelia/blob/main/docs/jobs.md",
+        "title": "/blob/main/docs/jobs.md",
+        "count": 5,
+        "uniques": 5
+      },
+      {
         "path": "/lufox-digital/ofelia/pull/972",
         "title": "/pull/972",
         "count": 5,
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/ofelia/releases",
-        "title": "/releases",
-        "count": 5,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/ofelia/releases/tag/v1.2.1",
         "title": "/releases/tag/v1.2.1",
-        "count": 5,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/ofelia",
-        "title": "Overview",
         "count": 5,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ofelia/issues/946",
-        "title": "/issues/946",
+        "path": "/lufox-digital/ofelia/pull/995",
+        "title": "/pull/995",
         "count": 5,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/ofelia/pulls",
+        "title": "/pulls",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ofelia/releases",
+        "title": "/releases",
+        "count": 4,
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v2.1.0",
-    "tag_name": "v2.1.0",
-    "published_at": "2026-12-24T10:10:49Z",
-    "url": "https://github.com/lufox-digital/ofelia/releases/tag/v2.1.0"
+    "name": "v2.1.1",
+    "tag_name": "v2.1.1",
+    "published_at": "2026-12-26T00:21:34Z",
+    "url": "https://github.com/lufox-digital/ofelia/releases/tag/v2.1.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1954,
+      "contributions": 1977,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 125,
+      "contributions": 126,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -189,7 +194,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 51,
+      "contributions": 52,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -224,25 +229,25 @@
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-        "total": 1434,
-        "thirty_day": 1434
+        "total": 1629,
+        "thirty_day": 1629
       },
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-        "total": 905966,
-        "thirty_day": 106695
+        "total": 907108,
+        "thirty_day": 100831
       }
     ],
-    "total": 907400,
-    "thirty_day": 108129
+    "total": 908737,
+    "thirty_day": 102460
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ofelia/network/dependents"
   },
-  "estimated_downstream_reach": 1134,
-  "blast_radius": 1134,
+  "estimated_downstream_reach": 1141,
+  "blast_radius": 1141,
   "archived": false
 }

@@ -27,7 +27,7 @@
     "prs_closed_unmerged": 12,
     "issues_total": 74,
     "releases": 11,
-    "release_downloads": 14554,
+    "release_downloads": 14556,
     "contributors": 10,
     "external_contributors": 6,
     "packagist_downloads": 0,
@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 43,
+    "clones_total": 41,
     "clones_unique": 37,
-    "views_total": 31,
-    "views_unique": 28,
+    "views_total": 33,
+    "views_unique": 30,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -75,16 +75,10 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues/45",
-        "title": "/issues/45",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
+        "title": "/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Model/Shipping/Carrier.php",
@@ -99,8 +93,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/11",
+        "title": "/issues/11",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/2",
+        "title": "/issues/2",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/25",
+        "title": "/issues/25",
         "count": 1,
         "uniques": 1
       },
@@ -113,12 +119,6 @@
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/issues/31",
         "title": "/issues/31",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues/34",
-        "title": "/issues/34",
         "count": 1,
         "uniques": 1
       }

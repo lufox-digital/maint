@@ -51,17 +51,23 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5438,
-    "clones_unique": 225,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [],
+    "clones_total": 5526,
+    "clones_unique": 249,
+    "views_total": 3,
+    "views_unique": 3,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-typoscript-ref-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       }
     ]
   },

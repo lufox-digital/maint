@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 3085,
+    "packagist_downloads": 3087,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,16 +49,22 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 172,
+    "packagist_downloads": 164,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
     "clones_total": 64,
     "clones_unique": 32,
-    "views_total": 3,
-    "views_unique": 3,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-module-carrier-update/releases/tag/1.5.1",
+        "title": "/releases/tag/1.5.1",
+        "count": 4,
+        "uniques": 4
+      },
       {
         "path": "/lufox-digital/dhl-module-carrier-update",
         "title": "Overview",
@@ -68,12 +74,6 @@
       {
         "path": "/lufox-digital/dhl-module-carrier-update/blob/main/LICENSE.md",
         "title": "/blob/main/LICENSE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-carrier-update/releases/tag/1.5.1",
-        "title": "/releases/tag/1.5.1",
         "count": 1,
         "uniques": 1
       }
@@ -99,9 +99,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-update",
-    "total": 3085,
-    "monthly": 172,
-    "daily": 5,
+    "total": 3087,
+    "monthly": 164,
+    "daily": 2,
     "url": "https://packagist.org/packages/dhl/module-carrier-update"
   },
   "ghcr": null,

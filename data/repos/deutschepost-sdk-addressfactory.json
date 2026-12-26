@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 5,
-    "packagist_downloads": 457542,
+    "packagist_downloads": 457639,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
@@ -48,22 +48,17 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 11131,
+    "packagist_downloads": 10701,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 85,
-    "clones_unique": 64,
+    "clones_total": 75,
+    "clones_unique": 63,
     "views_total": 11,
     "views_unique": 9,
     "top_referrers": [
       {
         "referrer": "Bing",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "Google",
         "count": 1,
         "uniques": 1
       }
@@ -72,8 +67,8 @@
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory/blob/main/README.md",
@@ -84,6 +79,12 @@
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory/blob/main/src/RequestBuilder/RequestBuilder.php",
         "title": "/blob/main/src/RequestBuilder/RequestBuilder.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-sdk-addressfactory/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       },
@@ -157,9 +158,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-addressfactory",
-    "total": 457542,
-    "monthly": 11131,
-    "daily": 116,
+    "total": 457639,
+    "monthly": 10701,
+    "daily": 95,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-addressfactory"
   },
   "ghcr": null,

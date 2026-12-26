@@ -45,10 +45,10 @@
     "ghcr_downloads": 15
   },
   "traffic_14d": {
-    "clones_total": 21,
-    "clones_unique": 17,
-    "views_total": 23,
-    "views_unique": 17,
+    "clones_total": 20,
+    "clones_unique": 16,
+    "views_total": 25,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -70,8 +70,8 @@
       {
         "path": "/lufox-digital/udp-proxy",
         "title": "Overview",
-        "count": 17,
-        "uniques": 15
+        "count": 19,
+        "uniques": 17
       },
       {
         "path": "/lufox-digital/udp-proxy/releases",

@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:25Z",
-  "pushed_at": "2026-12-24T19:56:11Z",
+  "pushed_at": "2026-12-26T00:25:04Z",
   "updated_at": "2026-12-22T07:37:52Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 7,
     "open_issues_plus_prs": 2,
-    "commits": 664,
+    "commits": 666,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 222,
+    "prs_merged": 223,
     "prs_closed_unmerged": 7,
     "issues_total": 6,
-    "releases": 51,
-    "release_downloads": 1037,
+    "releases": 52,
+    "release_downloads": 1044,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,39 +40,39 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 156,
+    "commits": 142,
     "issues_opened": 2,
-    "prs_opened": 48,
-    "prs_merged": 48,
+    "prs_opened": 45,
+    "prs_merged": 45,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 12424,
-    "clones_unique": 1330,
-    "views_total": 950,
-    "views_unique": 678,
+    "clones_total": 12965,
+    "clones_unique": 1376,
+    "views_total": 988,
+    "views_unique": 689,
     "top_referrers": [
       {
         "referrer": "t.co",
-        "count": 338,
-        "uniques": 296
+        "count": 357,
+        "uniques": 306
       },
       {
         "referrer": "Google",
-        "count": 138,
-        "uniques": 114
+        "count": 134,
+        "uniques": 110
       },
       {
         "referrer": "github.com",
-        "count": 16,
-        "uniques": 11
+        "count": 14,
+        "uniques": 9
       },
       {
         "referrer": "chatgpt.com",
         "count": 7,
-        "uniques": 6
+        "uniques": 7
       },
       {
         "referrer": "search.brave.com",
@@ -109,36 +109,42 @@
       {
         "path": "/lufox-digital/security-audit-skill",
         "title": "Overview",
-        "count": 677,
-        "uniques": 564
+        "count": 675,
+        "uniques": 557
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/SKILL.md",
         "title": "/blob/main/skills/security-audit/SKILL.md",
-        "count": 64,
-        "uniques": 59
+        "count": 69,
+        "uniques": 62
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit",
         "title": "/tree/main/skills/security-audit",
-        "count": 35,
-        "uniques": 23
+        "count": 40,
+        "uniques": 24
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main",
         "title": "/tree/main",
-        "count": 19,
+        "count": 18,
         "uniques": 15
-      },
-      {
-        "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/references",
-        "title": "/tree/main/skills/security-audit/references",
-        "count": 10,
-        "uniques": 5
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/scripts",
         "title": "/tree/main/skills/security-audit/scripts",
+        "count": 12,
+        "uniques": 11
+      },
+      {
+        "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/references",
+        "title": "/tree/main/skills/security-audit/references",
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/security-audit-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 9,
         "uniques": 9
       },
@@ -149,35 +155,29 @@
         "uniques": 7
       },
       {
-        "path": "/lufox-digital/security-audit-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 8,
-        "uniques": 8
+        "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/references/javascript-typescript-security-features.md",
+        "title": "/blob/main/skills/security-audit/references/javascript-typescript-security-features.md",
+        "count": 7,
+        "uniques": 6
       },
       {
-        "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/references/file-upload-security.md",
-        "title": "/blob/main/skills/security-audit/references/file-upload-security.md",
+        "path": "/lufox-digital/security-audit-skill/tree/main/skills",
+        "title": "/tree/main/skills",
         "count": 5,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/security-audit-skill/tree/main/docs",
-        "title": "/tree/main/docs",
-        "count": 4,
-        "uniques": 4
+        "uniques": 5
       }
     ]
   },
   "latest_release": {
-    "name": "v2.13.0",
-    "tag_name": "v2.13.0",
-    "published_at": "2026-12-23T22:12:26Z",
-    "url": "https://github.com/lufox-digital/security-audit-skill/releases/tag/v2.13.0"
+    "name": "v2.13.1",
+    "tag_name": "v2.13.1",
+    "published_at": "2026-12-26T00:26:07Z",
+    "url": "https://github.com/lufox-digital/security-audit-skill/releases/tag/v2.13.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 535,
+      "contributions": 537,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -213,7 +213,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/security-audit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 245,
-  "blast_radius": 245,
+  "estimated_downstream_reach": 246,
+  "blast_radius": 246,
   "archived": false
 }

@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T10:14:23Z",
-  "pushed_at": "2026-12-24T19:43:01Z",
+  "pushed_at": "2026-12-26T00:24:46Z",
   "updated_at": "2026-12-04T22:37:01Z",
   "composer_name": null,
   "lifetime": {
@@ -30,15 +30,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 683,
+    "commits": 687,
     "issues_open": 1,
     "issues_closed": 6,
     "prs_open": 0,
-    "prs_merged": 216,
+    "prs_merged": 218,
     "prs_closed_unmerged": 7,
     "issues_total": 7,
-    "releases": 70,
-    "release_downloads": 756,
+    "releases": 71,
+    "release_downloads": 762,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -47,24 +47,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 72,
+    "commits": 76,
     "issues_opened": 0,
-    "prs_opened": 29,
-    "prs_merged": 29,
-    "releases": 3,
+    "prs_opened": 31,
+    "prs_merged": 31,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8109,
-    "clones_unique": 415,
-    "views_total": 25,
-    "views_unique": 17,
+    "clones_total": 8114,
+    "clones_unique": 428,
+    "views_total": 24,
+    "views_unique": 16,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 5,
         "uniques": 3
+      },
+      {
+        "referrer": "github.com",
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "chatgpt.com",
@@ -76,8 +81,8 @@
       {
         "path": "/lufox-digital/typo3-conformance-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 6
+        "count": 10,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/typo3-conformance-skill/blob/main/commands/check.md",
@@ -110,20 +115,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-conformance-skill/blob/main/LICENSE-MIT",
         "title": "/blob/main/LICENSE-MIT",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/SKILL.md",
-        "title": "/blob/main/skills/typo3-conformance/SKILL.md",
         "count": 1,
         "uniques": 1
       },
@@ -132,19 +125,31 @@
         "title": "/blob/main/skills/typo3-conformance/references/v13-v14-dual-compatibility.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md",
+        "title": "/blob/main/skills/typo3-conformance/references/v14-deprecations.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-conformance-skill/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v2.22.0",
-    "tag_name": "v2.22.0",
-    "published_at": "2026-12-20T07:34:54Z",
-    "url": "https://github.com/lufox-digital/typo3-conformance-skill/releases/tag/v2.22.0"
+    "name": "v2.22.1",
+    "tag_name": "v2.22.1",
+    "published_at": "2026-12-26T00:25:46Z",
+    "url": "https://github.com/lufox-digital/typo3-conformance-skill/releases/tag/v2.22.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 562,
+      "contributions": 566,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -175,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-conformance-skill/network/dependents"
   },
-  "estimated_downstream_reach": 226,
-  "blast_radius": 226,
+  "estimated_downstream_reach": 228,
+  "blast_radius": 228,
   "archived": false
 }

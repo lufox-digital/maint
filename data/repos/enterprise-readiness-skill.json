@@ -48,29 +48,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 63,
+    "commits": 62,
     "issues_opened": 0,
-    "prs_opened": 27,
+    "prs_opened": 26,
     "prs_merged": 27,
     "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7912,
-    "clones_unique": 356,
-    "views_total": 21,
-    "views_unique": 20,
+    "clones_total": 8497,
+    "clones_unique": 375,
+    "views_total": 27,
+    "views_unique": 23,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
+        "count": 4,
         "uniques": 3
-      },
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
@@ -78,13 +73,19 @@
         "path": "/lufox-digital/enterprise-readiness-skill",
         "title": "Overview",
         "count": 7,
-        "uniques": 7
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/re",
         "title": "/blob/main/skills/enterprise-readiness/re",
         "count": 5,
         "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/enterprise-readiness-skill/issues",
+        "title": "/issues",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/HEAD/skills/enterprise-readiness/references/slsa-provenance.md",
@@ -123,14 +124,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/enterprise-readiness-skill/discussions",
-        "title": "/discussions",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/enterprise-readiness-skill/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/ci-docker-worktree.md",
+        "title": "/blob/main/skills/enterprise-readiness/references/ci-docker-worktree.md",
         "count": 1,
         "uniques": 1
       }

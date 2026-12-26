@@ -47,29 +47,39 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5063,
-    "clones_unique": 337,
-    "views_total": 40,
-    "views_unique": 13,
+    "clones_total": 5892,
+    "clones_unique": 361,
+    "views_total": 42,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
+      {
+        "path": "/lufox-digital/data-tools-skill",
+        "title": "Overview",
+        "count": 8,
+        "uniques": 5
+      },
       {
         "path": "/lufox-digital/data-tools-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 8,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill",
-        "title": "Overview",
-        "count": 7,
-        "uniques": 4
       },
       {
         "path": "/lufox-digital/data-tools-skill/tree/main/.github",
@@ -114,8 +124,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/data-tools-skill/blob/6c91b8fbe5286abf8133568a5a6d6b91a613eef2/skills/data-tools/references/yq-cookbook.md",
-        "title": "/blob/6c91b8fbe5286abf8133568a5a6d6b91a613eef2/skills/data-tools/references/yq-cookbook.md",
+        "path": "/lufox-digital/data-tools-skill/blob/36253edbafad7103717776fe155bbcde8614dd47/skills/data-tools/SKILL.md",
+        "title": "/blob/36253edbafad7103717776fe155bbcde8614dd47/skills/data-tools/SKILL.md",
         "count": 1,
         "uniques": 1
       }

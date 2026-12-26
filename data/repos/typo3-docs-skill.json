@@ -57,15 +57,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8510,
-    "clones_unique": 338,
-    "views_total": 19,
-    "views_unique": 17,
+    "clones_total": 8667,
+    "clones_unique": 353,
+    "views_total": 24,
+    "views_unique": 22,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 2,
-        "uniques": 1
+        "count": 3,
+        "uniques": 2
       },
       {
         "referrer": "github.com",
@@ -82,8 +82,14 @@
       {
         "path": "/lufox-digital/typo3-docs-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 7
+        "count": 11,
+        "uniques": 9
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/releases/tag/v2.20.15",
+        "title": "/releases/tag/v2.20.15",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/typo3-docs-skill/releases/tag/v2.20.14",
@@ -100,12 +106,6 @@
       {
         "path": "/lufox-digital/typo3-docs-skill/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
         "title": "/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-docs-skill/blob/main/LICENSE-CC-BY-SA-4.0",
-        "title": "/blob/main/LICENSE-CC-BY-SA-4.0",
         "count": 1,
         "uniques": 1
       },

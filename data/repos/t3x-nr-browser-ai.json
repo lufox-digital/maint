@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "default_branch": "main",
   "created_at": "2026-07-28T14:31:41Z",
-  "pushed_at": "2026-12-25T01:02:17Z",
+  "pushed_at": "2026-12-25T21:20:21Z",
   "updated_at": "2026-12-04T10:00:11Z",
   "composer_name": null,
   "lifetime": {
@@ -33,12 +33,12 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 445,
+    "open_issues_plus_prs": 3,
+    "commits": 449,
     "issues_open": 1,
     "issues_closed": 5,
-    "prs_open": 3,
-    "prs_merged": 157,
+    "prs_open": 2,
+    "prs_merged": 159,
     "prs_closed_unmerged": 5,
     "issues_total": 6,
     "releases": 10,
@@ -51,30 +51,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 81,
+    "commits": 85,
     "issues_opened": 0,
-    "prs_opened": 36,
-    "prs_merged": 35,
+    "prs_opened": 37,
+    "prs_merged": 37,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7292,
-    "clones_unique": 160,
+    "clones_total": 5364,
+    "clones_unique": 159,
     "views_total": 8,
     "views_unique": 8,
-    "top_referrers": [
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-nr-browser-ai",
-        "title": "Overview",
+        "path": "/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml",
+        "title": "/actions/workflows/ci.yml",
         "count": 1,
         "uniques": 1
       },
@@ -131,7 +125,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 322,
+      "contributions": 326,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -162,7 +156,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/network/dependents"
   },
-  "estimated_downstream_reach": 163,
-  "blast_radius": 163,
+  "estimated_downstream_reach": 165,
+  "blast_radius": 165,
   "archived": false
 }

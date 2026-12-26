@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7107,
-    "clones_unique": 288,
-    "views_total": 28,
-    "views_unique": 27,
+    "clones_total": 7253,
+    "clones_unique": 302,
+    "views_total": 49,
+    "views_unique": 43,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -77,60 +77,60 @@
       {
         "path": "/lufox-digital/typo3-ddev-skill",
         "title": "Overview",
-        "count": 5,
-        "uniques": 5
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/quickstart.md",
+        "title": "/blob/main/skills/typo3-ddev/references/quickstart.md",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/quickstart.",
+        "title": "/blob/main/skills/typo3-ddev/references/quickstart.",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/0003-php-ve",
+        "title": "/blob/main/skills/typo3-ddev/references/0003-php-ve",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/0003-php-vers",
+        "title": "/blob/main/skills/typo3-ddev/references/0003-php-vers",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/advanced-op",
+        "title": "/blob/main/skills/typo3-ddev/references/advanced-op",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/advanced-opti",
+        "title": "/blob/main/skills/typo3-ddev/references/advanced-opti",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/troubleshoo",
+        "title": "/blob/main/skills/typo3-ddev/references/troubleshoo",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/troubleshooti",
+        "title": "/blob/main/skills/typo3-ddev/references/troubleshooti",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-ddev-skill/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
         "title": "/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/3adbb0b0c7a0d5b19c3dd5d89b96c070899fa8bc/docs/ARCHITECTURE.md",
-        "title": "/blob/3adbb0b0c7a0d5b19c3dd5d89b96c070899fa8bc/docs/ARCHITECTURE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/advanced-options.md",
-        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/advanced-options.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/container-file-editing.md",
-        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/container-file-editing.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/quickstart.md",
-        "title": "/blob/70a8a9d0bee4ea55cb294894e8dd143df9ab7ca9/skills/typo3-ddev/references/quickstart.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/HEAD/LICENSE-MIT",
-        "title": "/blob/HEAD/LICENSE-MIT",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0001-valkey-default-with-redis-alternative.md",
-        "title": "/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0001-valkey-default-with-redis-alternative.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ddev-skill/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0002-mariadb-default-with-database-alternatives.md",
-        "title": "/blob/a83f4c46e8729e9047d3093b607d158c4eeb8716/skills/typo3-ddev/references/0002-mariadb-default-with-database-alternatives.md",
         "count": 1,
         "uniques": 1
       }

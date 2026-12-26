@@ -35,7 +35,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 3,
-    "packagist_downloads": 214886,
+    "packagist_downloads": 214983,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -46,27 +46,21 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5947,
+    "packagist_downloads": 5845,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 166,
-    "clones_unique": 62,
-    "views_total": 1,
-    "views_unique": 1,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 142,
+    "clones_unique": 59,
+    "views_total": 3,
+    "views_unique": 3,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/module-interactive-batch-processing",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/module-interactive-batch-processing/releases/tag/1.5.1",
+        "title": "/releases/tag/1.5.1",
+        "count": 3,
+        "uniques": 3
       }
     ]
   },
@@ -95,9 +89,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-interactive-batch-processing",
-    "total": 214886,
-    "monthly": 5947,
-    "daily": 131,
+    "total": 214983,
+    "monthly": 5845,
+    "daily": 93,
     "url": "https://packagist.org/packages/netresearch/module-interactive-batch-processing"
   },
   "ghcr": null,

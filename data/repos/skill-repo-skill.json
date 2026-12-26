@@ -14,7 +14,7 @@
   "homepage": "https://netresearch.github.io/skill-repo-skill/",
   "default_branch": "main",
   "created_at": "2025-12-16T10:15:03Z",
-  "pushed_at": "2026-12-24T19:58:55Z",
+  "pushed_at": "2026-12-26T01:29:31Z",
   "updated_at": "2026-11-23T15:24:50Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 4,
     "open_issues_plus_prs": 4,
-    "commits": 1419,
+    "commits": 1431,
     "issues_open": 2,
     "issues_closed": 51,
     "prs_open": 2,
-    "prs_merged": 497,
+    "prs_merged": 502,
     "prs_closed_unmerged": 9,
     "issues_total": 53,
-    "releases": 113,
-    "release_downloads": 1856,
+    "releases": 114,
+    "release_downloads": 1862,
     "contributors": 7,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,29 +40,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 232,
+    "commits": 239,
     "issues_opened": 10,
-    "prs_opened": 74,
-    "prs_merged": 72,
-    "releases": 15,
+    "prs_opened": 77,
+    "prs_merged": 75,
+    "releases": 16,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 24938,
-    "clones_unique": 552,
-    "views_total": 96,
-    "views_unique": 67,
+    "clones_total": 27223,
+    "clones_unique": 595,
+    "views_total": 118,
+    "views_unique": 86,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 25,
-        "uniques": 22
+        "count": 32,
+        "uniques": 29
       },
       {
         "referrer": "coccoc.com",
-        "count": 5,
-        "uniques": 4
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "search.brave.com",
@@ -79,8 +79,8 @@
       {
         "path": "/lufox-digital/skill-repo-skill",
         "title": "Overview",
-        "count": 40,
-        "uniques": 33
+        "count": 49,
+        "uniques": 42
       },
       {
         "path": "/lufox-digital/skill-repo-skill/tree/main/skills/skill-repo",
@@ -113,41 +113,41 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/skill-repo-skill/blob/main/skills/skill-repo/references/agent-plugins-compat.md",
-        "title": "/blob/main/skills/skill-repo/references/agent-plugins-compat.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/skill-repo-skill/issues/created_by/518)).",
+        "title": "/issues/created_by/518)).",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/skill-repo-skill/blob/main/skills/skill-repo/references/plugin-hooks.md",
-        "title": "/blob/main/skills/skill-repo/references/plugin-hooks.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/skill-repo-skill/issues/created_by/522)).",
+        "title": "/issues/created_by/522)).",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/skill-repo-skill/blob/main/skills/skill-repo/references/repository-quality-rules.md",
-        "title": "/blob/main/skills/skill-repo/references/repository-quality-rules.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/skill-repo-skill/pull/83",
+        "title": "/pull/83",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/skill-repo-skill/insights",
-        "title": "/insights",
+        "path": "/lufox-digital/skill-repo-skill/blob/72f4464a7406a0ed74314bdc81aedaac06e87a76/scri",
+        "title": "/blob/72f4464a7406a0ed74314bdc81aedaac06e87a76/scri",
         "count": 2,
         "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v5.1.0",
-    "tag_name": "v5.1.0",
-    "published_at": "2026-12-24T15:46:12Z",
-    "url": "https://github.com/lufox-digital/skill-repo-skill/releases/tag/v5.1.0"
+    "name": "v5.2.0",
+    "tag_name": "v5.2.0",
+    "published_at": "2026-12-26T00:19:41Z",
+    "url": "https://github.com/lufox-digital/skill-repo-skill/releases/tag/v5.2.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1103,
+      "contributions": 1115,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -188,7 +188,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/skill-repo-skill/network/dependents"
   },
-  "estimated_downstream_reach": 657,
-  "blast_radius": 657,
+  "estimated_downstream_reach": 662,
+  "blast_radius": 662,
   "archived": false
 }

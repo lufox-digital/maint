@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 4,
-    "packagist_downloads": 256814,
+    "packagist_downloads": 256891,
     "ghcr_downloads": 0,
     "dependents_repos": 4,
     "dependents_packages": 0
@@ -43,7 +43,7 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4566,
+    "packagist_downloads": 4488,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -96,9 +96,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-core",
-    "total": 256814,
-    "monthly": 4566,
-    "daily": 90,
+    "total": 256891,
+    "monthly": 4488,
+    "daily": 76,
     "url": "https://packagist.org/packages/deutschepost/module-core"
   },
   "ghcr": null,

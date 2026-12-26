@@ -47,15 +47,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6120,
-    "clones_unique": 443,
-    "views_total": 79,
-    "views_unique": 55,
+    "clones_total": 5973,
+    "clones_unique": 461,
+    "views_total": 82,
+    "views_unique": 57,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 18,
-        "uniques": 14
+        "uniques": 13
+      },
+      {
+        "referrer": "search.brave.com",
+        "count": 3,
+        "uniques": 3
       },
       {
         "referrer": "DuckDuckGo",
@@ -63,7 +68,7 @@
         "uniques": 1
       },
       {
-        "referrer": "search.brave.com",
+        "referrer": "chatgpt.com",
         "count": 2,
         "uniques": 2
       },
@@ -71,24 +76,14 @@
         "referrer": "chat.together.ai",
         "count": 2,
         "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "referrer": "chatgpt.com",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/file-search-skill",
         "title": "Overview",
-        "count": 33,
-        "uniques": 28
+        "count": 34,
+        "uniques": 29
       },
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/SKILL.md",
@@ -97,16 +92,16 @@
         "uniques": 8
       },
       {
+        "path": "/lufox-digital/file-search-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 6,
+        "uniques": 6
+      },
+      {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/fd-guide.md",
         "title": "/blob/main/skills/file-search/references/fd-guide.md",
         "count": 5,
         "uniques": 5
-      },
-      {
-        "path": "/lufox-digital/file-search-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 4,
-        "uniques": 4
       },
       {
         "path": "/lufox-digital/file-search-skill/tree/main/skills/file-search",

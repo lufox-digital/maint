@@ -10,7 +10,7 @@
   "homepage": "https://packagist.org/packages/netresearch/nr-wellknown",
   "default_branch": "main",
   "created_at": "2026-07-24T18:56:21Z",
-  "pushed_at": "2026-12-22T01:16:35Z",
+  "pushed_at": "2026-12-25T20:10:53Z",
   "updated_at": "2026-11-12T09:23:31Z",
   "composer_name": "netresearch/nr-wellknown",
   "lifetime": {
@@ -19,34 +19,34 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 123,
+    "commits": 125,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 40,
+    "prs_merged": 41,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
     "releases": 0,
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 0,
-    "packagist_downloads": 330,
+    "packagist_downloads": 331,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 13,
+    "commits": 15,
     "issues_opened": 0,
-    "prs_opened": 6,
-    "prs_merged": 6,
+    "prs_opened": 7,
+    "prs_merged": 7,
     "releases": 0,
-    "packagist_downloads": 100,
+    "packagist_downloads": 98,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1038,
-    "clones_unique": 74,
+    "clones_total": 864,
+    "clones_unique": 71,
     "views_total": 0,
     "views_unique": 0,
     "top_referrers": [],
@@ -56,7 +56,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 109,
+      "contributions": 111,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -72,8 +72,8 @@
   ],
   "packagist": {
     "name": "netresearch/nr-wellknown",
-    "total": 330,
-    "monthly": 100,
+    "total": 331,
+    "monthly": 98,
     "daily": 1,
     "url": "https://packagist.org/packages/netresearch/nr-wellknown"
   },
@@ -83,7 +83,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-wellknown/network/dependents"
   },
-  "estimated_downstream_reach": 41,
-  "blast_radius": 41,
+  "estimated_downstream_reach": 42,
+  "blast_radius": 42,
   "archived": false
 }

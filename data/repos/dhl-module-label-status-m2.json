@@ -47,21 +47,15 @@
   "traffic_14d": {
     "clones_total": 12,
     "clones_unique": 12,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "views_total": 1,
+    "views_unique": 1,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-module-label-status-m2",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ]
   },

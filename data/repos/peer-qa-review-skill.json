@@ -45,8 +45,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3823,
-    "clones_unique": 269,
+    "clones_total": 3990,
+    "clones_unique": 283,
     "views_total": 12,
     "views_unique": 8,
     "top_referrers": [
@@ -70,6 +70,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/peer-qa-review-skill/blob/017d8176af3db5a57da2fdfd25ef7e7323612a1b/skills/peer-qa-review/SKILL.md",
+        "title": "/blob/017d8176af3db5a57da2fdfd25ef7e7323612a1b/skills/peer-qa-review/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/peer-qa-review-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 1,
@@ -78,12 +84,6 @@
       {
         "path": "/lufox-digital/peer-qa-review-skill/blob/main/skills/peer-qa-review/SKILL.md",
         "title": "/blob/main/skills/peer-qa-review/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/peer-qa-review-skill/pull/119",
-        "title": "/pull/119",
         "count": 1,
         "uniques": 1
       },

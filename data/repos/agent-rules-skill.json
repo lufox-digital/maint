@@ -55,25 +55,25 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4004,
-    "clones_unique": 687,
-    "views_total": 229,
-    "views_unique": 111,
+    "clones_total": 4723,
+    "clones_unique": 746,
+    "views_total": 256,
+    "views_unique": 120,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 60,
-        "uniques": 50
+        "count": 58,
+        "uniques": 47
       },
       {
         "referrer": "github.com",
-        "count": 5,
-        "uniques": 4
+        "count": 7,
+        "uniques": 5
       },
       {
         "referrer": "search.brave.com",
-        "count": 5,
-        "uniques": 4
+        "count": 6,
+        "uniques": 5
       },
       {
         "referrer": "Bing",
@@ -86,8 +86,8 @@
         "uniques": 1
       },
       {
-        "referrer": "DuckDuckGo",
-        "count": 1,
+        "referrer": "xtalpi.feishu.cn",
+        "count": 2,
         "uniques": 1
       },
       {
@@ -100,36 +100,42 @@
       {
         "path": "/lufox-digital/agent-rules-skill",
         "title": "Overview",
-        "count": 119,
+        "count": 120,
         "uniques": 88
       },
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
         "title": "/tree/main/skills/agent-rules",
-        "count": 19,
-        "uniques": 16
+        "count": 25,
+        "uniques": 21
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
         "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 14,
-        "uniques": 12
+        "count": 23,
+        "uniques": 19
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/AGENTS.md",
         "title": "/blob/main/skills/agent-rules/AGENTS.md",
-        "count": 7,
-        "uniques": 6
+        "count": 8,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 5,
-        "uniques": 4
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
         "title": "/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/issues/94",
+        "title": "/issues/94",
         "count": 3,
         "uniques": 3
       },
@@ -150,12 +156,6 @@
         "title": "/tree/main/.github",
         "count": 3,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
-        "count": 2,
-        "uniques": 2
       }
     ]
   },

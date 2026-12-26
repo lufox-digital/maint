@@ -62,10 +62,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1269,
-    "clones_unique": 433,
-    "views_total": 34,
-    "views_unique": 23,
+    "clones_total": 1049,
+    "clones_unique": 404,
+    "views_total": 36,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -92,6 +92,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/Makefile",
+        "title": "/blob/main/Makefile",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 2,
@@ -112,12 +118,6 @@
       {
         "path": "/lufox-digital/jira-to-openproject/blob/main/.pre-commit-config.yaml",
         "title": "/blob/main/.pre-commit-config.yaml",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/Makefile",
-        "title": "/blob/main/Makefile",
         "count": 1,
         "uniques": 1
       },

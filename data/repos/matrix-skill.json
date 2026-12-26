@@ -53,24 +53,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 177,
+    "commits": 171,
     "issues_opened": 0,
-    "prs_opened": 49,
-    "prs_merged": 50,
+    "prs_opened": 48,
+    "prs_merged": 49,
     "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2993,
-    "clones_unique": 397,
-    "views_total": 79,
-    "views_unique": 54,
+    "clones_total": 2644,
+    "clones_unique": 390,
+    "views_total": 76,
+    "views_unique": 51,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 18,
-        "uniques": 16
+        "count": 15,
+        "uniques": 13
       },
       {
         "referrer": "github.com",
@@ -82,8 +82,8 @@
       {
         "path": "/lufox-digital/matrix-skill",
         "title": "Overview",
-        "count": 15,
-        "uniques": 13
+        "count": 13,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/e2ee-guide.md",
@@ -98,14 +98,20 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
         "path": "/lufox-digital/matrix-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
+        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
+        "title": "/blob/main/skills/matrix-communication/references/command-reference.md",
         "count": 3,
         "uniques": 3
       },
@@ -122,20 +128,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
-        "title": "/blob/main/skills/matrix-communication/references/command-reference.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/matrix-skill/tree/main/skills",
         "title": "/tree/main/skills",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/matrix-skill/tree/main/skills/matrix-communication/scripts",
-        "title": "/tree/main/skills/matrix-communication/scripts",
+        "path": "/lufox-digital/matrix-skill/tree/main/skills/matrix-announcement",
+        "title": "/tree/main/skills/matrix-announcement",
         "count": 2,
         "uniques": 2
       }

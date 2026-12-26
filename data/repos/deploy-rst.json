@@ -48,17 +48,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 33,
-    "clones_unique": 26,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 32,
+    "clones_unique": 25,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/deploy-rst",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/deploy-rst/blob/main/README.rst",

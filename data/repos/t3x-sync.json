@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2020-03-12T14:54:31Z",
-  "pushed_at": "2026-12-21T18:03:58Z",
+  "pushed_at": "2026-12-25T20:08:35Z",
   "updated_at": "2026-11-12T09:58:54Z",
   "composer_name": "netresearch/nr-sync",
   "lifetime": {
@@ -27,11 +27,11 @@
     "watchers": 5,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 331,
+    "commits": 333,
     "issues_open": 2,
     "issues_closed": 6,
     "prs_open": 0,
-    "prs_merged": 75,
+    "prs_merged": 76,
     "prs_closed_unmerged": 13,
     "issues_total": 8,
     "releases": 9,
@@ -44,19 +44,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 40,
+    "commits": 42,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 14,
+    "prs_opened": 15,
+    "prs_merged": 15,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 614,
-    "clones_unique": 91,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 497,
+    "clones_unique": 80,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -82,10 +82,10 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/t3x-sync",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/t3x-sync/blob/HEAD/Documentation/Images/logo.png",
+        "title": "/blob/HEAD/Documentation/Images/logo.png",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-sync/blob/HEAD/Documentation/Images/nr_sync_BE_module.png",
@@ -100,8 +100,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-sync/pull/94",
-        "title": "/pull/94",
+        "path": "/lufox-digital/t3x-sync/blob/refs/heads/master/CHANGELOG.md",
+        "title": "/blob/refs/heads/master/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       }
@@ -116,7 +116,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 195,
+      "contributions": 197,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -168,7 +168,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-sync/network/dependents"
   },
-  "estimated_downstream_reach": 89,
-  "blast_radius": 89,
+  "estimated_downstream_reach": 90,
+  "blast_radius": 90,
   "archived": false
 }

@@ -56,15 +56,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3848,
-    "clones_unique": 365,
-    "views_total": 101,
-    "views_unique": 52,
+    "clones_total": 3761,
+    "clones_unique": 350,
+    "views_total": 96,
+    "views_unique": 48,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 40,
-        "uniques": 32
+        "count": 37,
+        "uniques": 29
       },
       {
         "referrer": "perplexity.ai",
@@ -91,8 +91,8 @@
       {
         "path": "/lufox-digital/german-technical-writing-skill",
         "title": "Overview",
-        "count": 64,
-        "uniques": 46
+        "count": 59,
+        "uniques": 42
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing",

@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 272098,
+    "packagist_downloads": 272200,
     "ghcr_downloads": 0,
     "dependents_repos": 18,
     "dependents_packages": 3
@@ -47,12 +47,12 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6766,
+    "packagist_downloads": 6643,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 175,
-    "clones_unique": 74,
+    "clones_total": 165,
+    "clones_unique": 73,
     "views_total": 19,
     "views_unique": 9,
     "top_referrers": [
@@ -69,16 +69,16 @@
     ],
     "top_paths": [
       {
+        "path": "/lufox-digital/module-shipping-core",
+        "title": "Overview",
+        "count": 4,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/module-shipping-core/pull/18",
         "title": "/pull/18",
         "count": 4,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/module-shipping-core",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
       },
       {
         "path": "/lufox-digital/module-shipping-core/issues/17",
@@ -155,9 +155,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-core",
-    "total": 272098,
-    "monthly": 6766,
-    "daily": 140,
+    "total": 272200,
+    "monthly": 6643,
+    "daily": 98,
     "url": "https://packagist.org/packages/netresearch/module-shipping-core"
   },
   "ghcr": null,

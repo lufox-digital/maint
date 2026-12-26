@@ -52,10 +52,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 87,
-    "clones_unique": 51,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 148,
+    "clones_unique": 60,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -69,6 +69,12 @@
         "title": "Overview",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/formal-model-checking-skill/blob/2e86f55f6ba39e12baf1437f4a9bb6aa2aa53ab5/skills/formal-model-checking/references/model-checking-workflow.md",
+        "title": "/blob/2e86f55f6ba39e12baf1437f4a9bb6aa2aa53ab5/skills/formal-model-checking/references/model-checking-workflow.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },

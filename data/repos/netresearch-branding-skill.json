@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 516,
-    "clones_unique": 91,
-    "views_total": 15,
-    "views_unique": 14,
+    "clones_total": 167,
+    "clones_unique": 75,
+    "views_total": 18,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Baidu",
@@ -91,6 +91,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/netresearch-branding-skill/blob/212136ec3c3a41286e5fa7200c791c0a955a0ed3/skills/netresearch-branding/references/web-design.md",
+        "title": "/blob/212136ec3c3a41286e5fa7200c791c0a955a0ed3/skills/netresearch-branding/references/web-design.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/netresearch-branding-skill/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/colors.md",
         "title": "/blob/9718292085610f417fed25d3a684ea8eac3f0bb2/skills/netresearch-branding/references/colors.md",
         "count": 1,
@@ -105,6 +111,12 @@
       {
         "path": "/lufox-digital/netresearch-branding-skill/blob/c18fb9fbfb7803f13420abf99865213bba2c0fc3/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/c18fb9fbfb7803f13420abf99865213bba2c0fc3/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/netresearch-branding-skill/blob/f2ff1dbd06e65387575db390795af512a7499103/skills/netresearch-branding/references/logo.md",
+        "title": "/blob/f2ff1dbd06e65387575db390795af512a7499103/skills/netresearch-branding/references/logo.md",
         "count": 1,
         "uniques": 1
       },

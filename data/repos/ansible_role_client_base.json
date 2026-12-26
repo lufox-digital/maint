@@ -31,7 +31,7 @@
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 2617,
+    "ghcr_downloads": 2621,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -42,11 +42,11 @@
     "prs_merged": 3,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 58
+    "ghcr_downloads": 62
   },
   "traffic_14d": {
-    "clones_total": 33,
-    "clones_unique": 22,
+    "clones_total": 98,
+    "clones_unique": 40,
     "views_total": 2,
     "views_unique": 2,
     "top_referrers": [],
@@ -94,8 +94,8 @@
       {
         "package": "ansible_role_client_base",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ansible_role_client_base",
-        "total": 50,
-        "thirty_day": 50
+        "total": 54,
+        "thirty_day": 54
       },
       {
         "package": "ansible_role_client_base",
@@ -104,8 +104,8 @@
         "thirty_day": 8
       }
     ],
-    "total": 2617,
-    "thirty_day": 58
+    "total": 2621,
+    "thirty_day": 62
   },
   "dependents": {
     "repositories": 0,

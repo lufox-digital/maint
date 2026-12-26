@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:56:59Z",
-  "pushed_at": "2026-12-24T18:58:38Z",
+  "pushed_at": "2026-12-26T01:30:20Z",
   "updated_at": "2026-11-23T15:24:40Z",
   "composer_name": null,
   "lifetime": {
@@ -22,16 +22,16 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 2,
-    "commits": 469,
+    "open_issues_plus_prs": 1,
+    "commits": 479,
     "issues_open": 1,
     "issues_closed": 4,
-    "prs_open": 1,
-    "prs_merged": 172,
+    "prs_open": 0,
+    "prs_merged": 176,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
-    "releases": 48,
-    "release_downloads": 647,
+    "releases": 49,
+    "release_downloads": 653,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,23 +40,23 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 72,
+    "commits": 82,
     "issues_opened": 0,
-    "prs_opened": 32,
-    "prs_merged": 31,
-    "releases": 3,
+    "prs_opened": 35,
+    "prs_merged": 35,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4956,
-    "clones_unique": 323,
-    "views_total": 32,
-    "views_unique": 22,
+    "clones_total": 5461,
+    "clones_unique": 344,
+    "views_total": 25,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 7,
+        "count": 5,
         "uniques": 5
       },
       {
@@ -69,8 +69,8 @@
       {
         "path": "/lufox-digital/go-development-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 7
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/go-development-skill/blob/main/AGENTS.md",
@@ -85,20 +85,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/linting.md",
-        "title": "/blob/main/skills/go-development/references/linting.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/go-development-skill/tree/main",
-        "title": "/tree/main",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/go-development-skill/tree/main/skills/go-development",
-        "title": "/tree/main/skills/go-development",
+        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/mutation-testing.md",
+        "title": "/blob/main/skills/go-development/references/mutation-testing.md",
         "count": 2,
         "uniques": 2
       },
@@ -125,19 +113,31 @@
         "title": "/blob/3b7f8bcbc257fbe54f2c931eab1ce78a5a4ba942/skills/go-development/references/modernization.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-development-skill/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-development-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.17.2",
-    "tag_name": "v1.17.2",
-    "published_at": "2026-12-24T09:12:30Z",
-    "url": "https://github.com/lufox-digital/go-development-skill/releases/tag/v1.17.2"
+    "name": "v1.17.3",
+    "tag_name": "v1.17.3",
+    "published_at": "2026-12-26T00:17:31Z",
+    "url": "https://github.com/lufox-digital/go-development-skill/releases/tag/v1.17.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 363,
+      "contributions": 373,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -163,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/go-development-skill/network/dependents"
   },
-  "estimated_downstream_reach": 181,
-  "blast_radius": 181,
+  "estimated_downstream_reach": 185,
+  "blast_radius": 185,
   "archived": false
 }

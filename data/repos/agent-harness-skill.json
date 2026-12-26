@@ -53,28 +53,28 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7782,
-    "clones_unique": 507,
-    "views_total": 74,
-    "views_unique": 44,
+    "clones_total": 8607,
+    "clones_unique": 547,
+    "views_total": 117,
+    "views_unique": 75,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 15,
-        "uniques": 15
+        "count": 13,
+        "uniques": 13
       },
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
-        "referrer": "t.co",
+        "referrer": "Bing",
         "count": 1,
         "uniques": 1
       },
       {
-        "referrer": "teams.public.onecdn.static.microsoft",
+        "referrer": "t.co",
         "count": 1,
         "uniques": 1
       }
@@ -83,8 +83,26 @@
       {
         "path": "/lufox-digital/agent-harness-skill",
         "title": "Overview",
-        "count": 16,
-        "uniques": 16
+        "count": 14,
+        "uniques": 14
+      },
+      {
+        "path": "/lufox-digital/agent-harness-skill/actions/runs/51178136499",
+        "title": "/actions/runs/51178136499",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/agent-harness-skill/commit/bef0814",
+        "title": "/commit/bef0814",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/agent-harness-skill/pull/173",
+        "title": "/pull/173",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/agent-harness-skill/blob/main/skills/agent-harness/SKILL.md",
@@ -93,52 +111,34 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/agent-harness-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/lufox-digital/agent-harness-skill/actions/runs/51181931243",
+        "title": "/actions/runs/51181931243",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/agent-harness-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/agent-harness-skill/actions/runs/51183321490",
+        "title": "/actions/runs/51183321490",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/agent-harness-skill/issues/created_by/132));",
-        "title": "/issues/created_by/132));",
+        "path": "/lufox-digital/agent-harness-skill/actions/runs/51186676404",
+        "title": "/actions/runs/51186676404",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/agent-harness-skill/tree/main/skills/agent-harness",
-        "title": "/tree/main/skills/agent-harness",
+        "path": "/lufox-digital/agent-harness-skill/actions/runs/51188775030",
+        "title": "/actions/runs/51188775030",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/agent-harness-skill/blob/main/docs/plans/2026-05-11-retro-skill.md",
-        "title": "/blob/main/docs/plans/2026-05-11-retro-skill.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/agent-harness-skill/blob/main/docs/specs/retro-skill.md",
-        "title": "/blob/main/docs/specs/retro-skill.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/agent-harness-skill/tree/main/skills/agent-harness/templates",
-        "title": "/tree/main/skills/agent-harness/templates",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/agent-harness-skill/blob/main/skills/agent-harness/evals/eval_queries.json",
-        "title": "/blob/main/skills/agent-harness/evals/eval_queries.json",
-        "count": 2,
-        "uniques": 1
+        "path": "/lufox-digital/agent-harness-skill/commit/05bc21d",
+        "title": "/commit/05bc21d",
+        "count": 3,
+        "uniques": 3
       }
     ]
   },

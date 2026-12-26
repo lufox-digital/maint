@@ -55,15 +55,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 110,
-    "clones_unique": 58,
-    "views_total": 11,
-    "views_unique": 10,
+    "clones_total": 111,
+    "clones_unique": 62,
+    "views_total": 15,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       }
     ],
     "top_paths": [
@@ -80,20 +80,38 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/commands/retro.md",
+        "title": "/blob/main/commands/retro.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/claude-coach-plugin/blob/main/LICENSE-MIT",
         "title": "/blob/main/LICENSE-MIT",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/claude-coach-plugin/blob/main/commands/retro.md",
-        "title": "/blob/main/commands/retro.md",
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/assets/templates/antipattern.md",
+        "title": "/blob/main/assets/templates/antipattern.md",
         "count": 1,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/claude-coach-plugin/blob/main/skills/coach/SKILL.md",
         "title": "/blob/main/skills/coach/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/claude-coach-plugin/insights",
+        "title": "/insights",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/claude-coach-plugin/releases",
+        "title": "/releases",
         "count": 1,
         "uniques": 1
       }

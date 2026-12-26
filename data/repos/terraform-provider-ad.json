@@ -30,7 +30,7 @@
     "prs_closed_unmerged": 4,
     "issues_total": 4,
     "releases": 12,
-    "release_downloads": 1385,
+    "release_downloads": 1388,
     "contributors": 23,
     "external_contributors": 19,
     "packagist_downloads": 0,
@@ -48,10 +48,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 113,
-    "clones_unique": 39,
-    "views_total": 4,
-    "views_unique": 3,
+    "clones_total": 92,
+    "clones_unique": 32,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
@@ -59,12 +59,6 @@
         "title": "/blob/main/_about/CONTRIBUTING.md",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/terraform-provider-ad/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 1
       }
     ]
   },

@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 182188,
+    "packagist_downloads": 182274,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -48,25 +48,25 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5820,
+    "packagist_downloads": 5712,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 136,
+    "clones_total": 115,
     "clones_unique": 56,
-    "views_total": 2,
-    "views_unique": 2,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/module-admin-notification-feed",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/module-admin-notification-feed/releases/tag/1.4.0",
         "title": "/releases/tag/1.4.0",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/module-admin-notification-feed",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       }
@@ -92,9 +92,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-admin-notification-feed",
-    "total": 182188,
-    "monthly": 5820,
-    "daily": 129,
+    "total": 182274,
+    "monthly": 5712,
+    "daily": 84,
     "url": "https://packagist.org/packages/netresearch/module-admin-notification-feed"
   },
   "ghcr": null,

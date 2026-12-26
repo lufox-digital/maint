@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-09-03T11:26:07Z",
-  "pushed_at": "2026-12-24T13:40:55Z",
+  "pushed_at": "2026-12-25T21:22:44Z",
   "updated_at": "2026-11-12T11:55:35Z",
   "composer_name": "netresearch/nr-image-sitemap",
   "lifetime": {
@@ -27,34 +27,34 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 238,
+    "commits": 240,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 79,
+    "prs_merged": 80,
     "prs_closed_unmerged": 10,
     "issues_total": 4,
     "releases": 9,
     "release_downloads": 80,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6062,
+    "packagist_downloads": 6096,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 30,
+    "commits": 32,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 13,
+    "prs_opened": 14,
+    "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 504,
+    "packagist_downloads": 531,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 979,
-    "clones_unique": 100,
+    "clones_total": 915,
+    "clones_unique": 102,
     "views_total": 7,
     "views_unique": 7,
     "top_referrers": [],
@@ -66,26 +66,14 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/t3x-nr-image-sitemap/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-image-sitemap/blob/main/LICENSE.txt",
-        "title": "/blob/main/LICENSE.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-nr-image-sitemap/pulse",
         "title": "/pulse",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/t3x-nr-image-sitemap/releases/tag/14.0.4",
-        "title": "/releases/tag/14.0.4",
+        "path": "/lufox-digital/t3x-nr-image-sitemap/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       }
@@ -100,7 +88,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 180,
+      "contributions": 182,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -131,9 +119,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6062,
-    "monthly": 504,
-    "daily": 10,
+    "total": 6096,
+    "monthly": 531,
+    "daily": 31,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,
@@ -142,7 +130,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-image-sitemap/network/dependents"
   },
-  "estimated_downstream_reach": 86,
-  "blast_radius": 86,
+  "estimated_downstream_reach": 87,
+  "blast_radius": 87,
   "archived": false
 }

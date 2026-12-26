@@ -45,17 +45,29 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1462,
-    "clones_unique": 203,
-    "views_total": 7,
+    "clones_total": 1433,
+    "clones_unique": 217,
+    "views_total": 13,
     "views_unique": 7,
-    "top_referrers": [],
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/lufox-digital/orocommerce-skill",
         "title": "Overview",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/tree/main",
+        "title": "/tree/main",
+        "count": 2,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-ci/references/compose-fanout.md",
@@ -82,8 +94,26 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-api/SKILL.md",
+        "title": "/blob/main/skills/oro-api/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-k6-testing/SKILL.md",
         "title": "/blob/main/skills/oro-k6-testing/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/tree/main/skills/oro-api",
+        "title": "/tree/main/skills/oro-api",
         "count": 1,
         "uniques": 1
       }

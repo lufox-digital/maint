@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-09T16:08:11Z",
-  "pushed_at": "2026-12-25T01:08:01Z",
+  "pushed_at": "2026-12-26T01:47:57Z",
   "updated_at": "2026-11-12T10:12:38Z",
   "composer_name": "netresearch/nr-passkeys-be",
   "lifetime": {
@@ -27,35 +27,35 @@
     "forks": 2,
     "watchers": 1,
     "network": 2,
-    "open_issues_plus_prs": 8,
-    "commits": 1045,
-    "issues_open": 7,
-    "issues_closed": 9,
-    "prs_open": 1,
-    "prs_merged": 243,
+    "open_issues_plus_prs": 6,
+    "commits": 1054,
+    "issues_open": 6,
+    "issues_closed": 10,
+    "prs_open": 0,
+    "prs_merged": 247,
     "prs_closed_unmerged": 12,
     "issues_total": 16,
     "releases": 33,
     "release_downloads": 495,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 36377,
+    "packagist_downloads": 36563,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 254,
+    "commits": 259,
     "issues_opened": 7,
-    "prs_opened": 55,
-    "prs_merged": 56,
+    "prs_opened": 56,
+    "prs_merged": 57,
     "releases": 5,
-    "packagist_downloads": 10108,
+    "packagist_downloads": 10173,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15453,
-    "clones_unique": 461,
+    "clones_total": 15422,
+    "clones_unique": 494,
     "views_total": 27,
     "views_unique": 10,
     "top_referrers": [
@@ -147,7 +147,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 959,
+      "contributions": 968,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -183,9 +183,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-be",
-    "total": 36377,
-    "monthly": 10108,
-    "daily": 297,
+    "total": 36563,
+    "monthly": 10173,
+    "daily": 189,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
   },
   "ghcr": null,
@@ -194,7 +194,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-passkeys-be/network/dependents"
   },
-  "estimated_downstream_reach": 275,
-  "blast_radius": 275,
+  "estimated_downstream_reach": 279,
+  "blast_radius": 279,
   "archived": false
 }

@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T08:31:58Z",
-  "pushed_at": "2026-12-24T19:59:42Z",
+  "pushed_at": "2026-12-26T01:27:00Z",
   "updated_at": "2026-12-22T11:19:10Z",
   "composer_name": null,
   "lifetime": {
@@ -30,15 +30,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 909,
+    "commits": 915,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 1,
-    "prs_merged": 297,
+    "prs_merged": 300,
     "prs_closed_unmerged": 7,
     "issues_total": 4,
-    "releases": 78,
-    "release_downloads": 993,
+    "releases": 79,
+    "release_downloads": 999,
     "contributors": 6,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -49,27 +49,27 @@
   "recent_30d": {
     "commits": 111,
     "issues_opened": 0,
-    "prs_opened": 42,
-    "prs_merged": 41,
-    "releases": 3,
+    "prs_opened": 43,
+    "prs_merged": 43,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10654,
-    "clones_unique": 414,
-    "views_total": 25,
-    "views_unique": 22,
+    "clones_total": 10625,
+    "clones_unique": 412,
+    "views_total": 31,
+    "views_unique": 28,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 4,
-        "uniques": 4
+        "count": 6,
+        "uniques": 6
       },
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "app.clickup.com",
@@ -81,14 +81,20 @@
       {
         "path": "/lufox-digital/typo3-testing-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 7
+        "count": 12,
+        "uniques": 10
       },
       {
-        "path": "/lufox-digital/typo3-testing-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/typo3-testing-skill/pull/210",
+        "title": "/pull/210",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/typo3-testing-skill/pull/268",
+        "title": "/pull/268",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/typo3-testing-skill/pulls",
@@ -131,25 +137,19 @@
         "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-testing-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v5.24.9",
-    "tag_name": "v5.24.9",
-    "published_at": "2026-12-18T16:20:14Z",
-    "url": "https://github.com/lufox-digital/typo3-testing-skill/releases/tag/v5.24.9"
+    "name": "v5.24.10",
+    "tag_name": "v5.24.10",
+    "published_at": "2026-12-26T00:30:32Z",
+    "url": "https://github.com/lufox-digital/typo3-testing-skill/releases/tag/v5.24.10"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 756,
+      "contributions": 762,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -185,7 +185,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-testing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 307,
-  "blast_radius": 307,
+  "estimated_downstream_reach": 310,
+  "blast_radius": 310,
   "archived": false
 }

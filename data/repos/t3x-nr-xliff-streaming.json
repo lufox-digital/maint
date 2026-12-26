@@ -19,7 +19,7 @@
   "homepage": "https://docs.typo3.org/p/netresearch/nr-xliff-streaming/main/en-us/",
   "default_branch": "main",
   "created_at": "2025-11-12T23:39:36Z",
-  "pushed_at": "2026-12-24T13:57:54Z",
+  "pushed_at": "2026-12-25T21:01:07Z",
   "updated_at": "2026-11-12T09:58:06Z",
   "composer_name": "netresearch/nr-xliff-streaming",
   "lifetime": {
@@ -28,11 +28,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 194,
+    "commits": 196,
     "issues_open": 1,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 65,
+    "prs_merged": 66,
     "prs_closed_unmerged": 12,
     "issues_total": 5,
     "releases": 0,
@@ -45,25 +45,25 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 24,
+    "commits": 26,
     "issues_opened": 0,
-    "prs_opened": 12,
-    "prs_merged": 12,
+    "prs_opened": 13,
+    "prs_merged": 13,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 459,
-    "clones_unique": 46,
-    "views_total": 6,
+    "clones_total": 542,
+    "clones_unique": 58,
+    "views_total": 5,
     "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-xliff-streaming",
         "title": "Overview",
-        "count": 6,
+        "count": 5,
         "uniques": 1
       }
     ]
@@ -72,7 +72,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 175,
+      "contributions": 177,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -103,7 +103,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-xliff-streaming/network/dependents"
   },
-  "estimated_downstream_reach": 70,
-  "blast_radius": 70,
+  "estimated_downstream_reach": 71,
+  "blast_radius": 71,
   "archived": false
 }

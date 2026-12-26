@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-30T15:16:56Z",
-  "pushed_at": "2026-12-24T12:55:46Z",
+  "pushed_at": "2026-12-25T23:18:17Z",
   "updated_at": "2026-11-12T09:58:43Z",
   "composer_name": "netresearch/nr-temporal-cache",
   "lifetime": {
@@ -21,11 +21,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 412,
+    "commits": 414,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 125,
+    "prs_merged": 126,
     "prs_closed_unmerged": 14,
     "issues_total": 4,
     "releases": 8,
@@ -38,19 +38,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 38,
+    "commits": 40,
     "issues_opened": 0,
-    "prs_opened": 15,
-    "prs_merged": 15,
+    "prs_opened": 16,
+    "prs_merged": 16,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 777,
-    "clones_unique": 76,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 758,
+    "clones_unique": 74,
+    "views_total": 10,
+    "views_unique": 10,
     "top_referrers": [],
     "top_paths": [
       {
@@ -58,6 +58,12 @@
         "title": "/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-temporal-cache",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/HEAD/docs/SECURITY-ASSURANCE.md",
@@ -72,26 +78,32 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/Documentation/Administrator/ReportsModule.rst",
+        "title": "/blob/main/Documentation/Administrator/ReportsModule.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/Documentation/CLI-Commands.md",
         "title": "/blob/main/Documentation/CLI-Commands.md",
         "count": 1,
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "title": "/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/ext_conf_template.txt",
         "title": "/blob/main/ext_conf_template.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/pull/140",
-        "title": "/pull/140",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/releases/tag/v1.1.0",
-        "title": "/releases/tag/v1.1.0",
         "count": 1,
         "uniques": 1
       }
@@ -106,7 +118,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 359,
+      "contributions": 361,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -138,7 +150,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/network/dependents"
   },
-  "estimated_downstream_reach": 129,
-  "blast_radius": 129,
+  "estimated_downstream_reach": 130,
+  "blast_radius": 130,
   "archived": false
 }

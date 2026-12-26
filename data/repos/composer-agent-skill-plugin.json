@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 41359,
+    "packagist_downloads": 41501,
     "ghcr_downloads": 0,
     "dependents_repos": 50,
     "dependents_packages": 0
@@ -50,19 +50,19 @@
     "prs_opened": 4,
     "prs_merged": 4,
     "releases": 0,
-    "packagist_downloads": 9459,
+    "packagist_downloads": 9261,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 473,
+    "clones_total": 368,
     "clones_unique": 107,
-    "views_total": 22,
-    "views_unique": 16,
+    "views_total": 24,
+    "views_unique": 18,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 7,
-        "uniques": 7
+        "count": 5,
+        "uniques": 5
       },
       {
         "referrer": "Bing",
@@ -74,14 +74,20 @@
       {
         "path": "/lufox-digital/composer-agent-skill-plugin",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 11,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/composer-agent-skill-plugin/tree/main/src",
         "title": "/tree/main/src",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/composer-agent-skill-plugin/actions/workflows/ci.yml",
+        "title": "/actions/workflows/ci.yml",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/composer-agent-skill-plugin/blob/bd1de271965f08ca55ab397a322a31bb9888e093/examples/database-analyzer-skill/SKILL.md",
@@ -122,12 +128,6 @@
       {
         "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/tests/Fixtures/direct-skills/dup-b/SKILL.md",
         "title": "/blob/main/tests/Fixtures/direct-skills/dup-b/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/tests/Fixtures/library-with-skill/SKILL.md",
-        "title": "/blob/main/tests/Fixtures/library-with-skill/SKILL.md",
         "count": 1,
         "uniques": 1
       }
@@ -173,9 +173,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 41359,
-    "monthly": 9459,
-    "daily": 213,
+    "total": 41501,
+    "monthly": 9261,
+    "daily": 147,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,

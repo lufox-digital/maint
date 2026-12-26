@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4794,
-    "clones_unique": 306,
-    "views_total": 10,
-    "views_unique": 9,
+    "clones_total": 4387,
+    "clones_unique": 285,
+    "views_total": 8,
+    "views_unique": 7,
     "top_referrers": [
       {
         "referrer": "app.clickup.com",
@@ -93,18 +93,6 @@
       {
         "path": "/lufox-digital/typo3-ckeditor5-skill/blob/HEAD/LICENSE-MIT",
         "title": "/blob/HEAD/LICENSE-MIT",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ckeditor5-skill/pull/96",
-        "title": "/pull/96",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ckeditor5-skill/pull/97",
-        "title": "/pull/97",
         "count": 1,
         "uniques": 1
       }

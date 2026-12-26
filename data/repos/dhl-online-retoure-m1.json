@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 24,
-    "clones_unique": 20,
-    "views_total": 11,
-    "views_unique": 10,
+    "clones_total": 20,
+    "clones_unique": 17,
+    "views_total": 12,
+    "views_unique": 11,
     "top_referrers": [],
     "top_paths": [
       {
@@ -74,14 +74,14 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/dhl-online-retoure-m1/blob/master/CHANGELOG.md",
-        "title": "/blob/master/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/dhl-online-retoure-m1/issues",
         "title": "/issues",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-online-retoure-m1/blob/master/CHANGELOG.md",
+        "title": "/blob/master/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },

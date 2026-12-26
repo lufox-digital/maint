@@ -48,10 +48,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 104,
-    "clones_unique": 49,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 90,
+    "clones_unique": 40,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -63,8 +63,8 @@
       {
         "path": "/lufox-digital/magento2-patches",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ]
   },

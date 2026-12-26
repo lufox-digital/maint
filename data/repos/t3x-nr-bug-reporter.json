@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-06-02T13:28:58Z",
-  "pushed_at": "2026-12-21T23:54:49Z",
+  "pushed_at": "2026-12-25T22:14:50Z",
   "updated_at": "2026-11-12T11:39:40Z",
   "composer_name": "netresearch/nr-bug-reporter",
   "lifetime": {
@@ -19,11 +19,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 119,
+    "commits": 121,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 44,
+    "prs_merged": 45,
     "prs_closed_unmerged": 1,
     "issues_total": 2,
     "releases": 4,
@@ -36,17 +36,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 20,
+    "commits": 22,
     "issues_opened": 0,
-    "prs_opened": 10,
-    "prs_merged": 10,
+    "prs_opened": 11,
+    "prs_merged": 11,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 443,
-    "clones_unique": 70,
+    "clones_total": 327,
+    "clones_unique": 64,
     "views_total": 1,
     "views_unique": 1,
     "top_referrers": [],
@@ -68,7 +68,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 103,
+      "contributions": 105,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -95,7 +95,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-bug-reporter/network/dependents"
   },
-  "estimated_downstream_reach": 48,
-  "blast_radius": 48,
+  "estimated_downstream_reach": 49,
+  "blast_radius": 49,
   "archived": false
 }

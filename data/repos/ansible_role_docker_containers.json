@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 332,
-    "clones_unique": 44,
-    "views_total": 34,
-    "views_unique": 34,
+    "clones_total": 312,
+    "clones_unique": 48,
+    "views_total": 31,
+    "views_unique": 31,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -62,26 +62,26 @@
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/commits",
-        "title": "/pull/7/commits",
-        "count": 5,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/molecule.yml",
         "title": "/actions/workflows/molecule.yml",
         "count": 4,
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.yamllint",
-        "title": "/blob/main/.yamllint",
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/commits",
+        "title": "/pull/7/commits",
         "count": 4,
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
-        "title": "/blob/main/.gitignore",
+        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/release.yml",
+        "title": "/actions/workflows/release.yml",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.yamllint",
+        "title": "/blob/main/.yamllint",
         "count": 3,
         "uniques": 3
       },
@@ -92,20 +92,20 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/checks",
-        "title": "/pull/7/checks",
+        "path": "/lufox-digital/ansible_role_docker_containers/tree/main/molecule",
+        "title": "/tree/main/molecule",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers",
-        "title": "Overview",
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/release.yml",
-        "title": "/actions/workflows/release.yml",
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/checks",
+        "title": "/pull/7/checks",
         "count": 2,
         "uniques": 2
       },

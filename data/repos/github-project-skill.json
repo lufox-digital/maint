@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T13:14:49Z",
-  "pushed_at": "2026-12-24T23:57:55Z",
+  "pushed_at": "2026-12-26T01:28:56Z",
   "updated_at": "2026-12-03T20:24:55Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 3,
     "open_issues_plus_prs": 2,
-    "commits": 1036,
+    "commits": 1049,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 350,
+    "prs_merged": 355,
     "prs_closed_unmerged": 2,
     "issues_total": 6,
-    "releases": 78,
-    "release_downloads": 1813,
+    "releases": 79,
+    "release_downloads": 1819,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,54 +40,43 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 145,
+    "commits": 155,
     "issues_opened": 0,
-    "prs_opened": 51,
-    "prs_merged": 51,
-    "releases": 6,
+    "prs_opened": 55,
+    "prs_merged": 55,
+    "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9725,
-    "clones_unique": 525,
-    "views_total": 82,
-    "views_unique": 53,
+    "clones_total": 9102,
+    "clones_unique": 507,
+    "views_total": 73,
+    "views_unique": 44,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 14,
-        "uniques": 12
+        "count": 11,
+        "uniques": 9
       },
       {
         "referrer": "search.brave.com",
         "count": 4,
         "uniques": 3
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/github-project-skill",
         "title": "Overview",
-        "count": 24,
-        "uniques": 20
+        "count": 21,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/github-project-skill/issues",
-        "title": "/issues",
-        "count": 4,
-        "uniques": 4
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/actionlint-guide.md",
@@ -130,19 +119,25 @@
         "title": "/blob/main/skills/github-project/references/rep",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/repo-",
+        "title": "/blob/main/skills/github-project/references/repo-",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v2.23.1",
-    "tag_name": "v2.23.1",
-    "published_at": "2026-12-20T07:13:17Z",
-    "url": "https://github.com/lufox-digital/github-project-skill/releases/tag/v2.23.1"
+    "name": "v2.23.2",
+    "tag_name": "v2.23.2",
+    "published_at": "2026-12-26T00:23:34Z",
+    "url": "https://github.com/lufox-digital/github-project-skill/releases/tag/v2.23.2"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 911,
+      "contributions": 924,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -168,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/github-project-skill/network/dependents"
   },
-  "estimated_downstream_reach": 362,
-  "blast_radius": 362,
+  "estimated_downstream_reach": 367,
+  "blast_radius": 367,
   "archived": false
 }

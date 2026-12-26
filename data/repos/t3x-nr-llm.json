@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2026-12-24T23:29:02Z",
+  "pushed_at": "2026-12-26T00:26:32Z",
   "updated_at": "2026-12-04T10:00:06Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -34,41 +34,41 @@
     "watchers": 2,
     "network": 2,
     "open_issues_plus_prs": 7,
-    "commits": 5342,
+    "commits": 5344,
     "issues_open": 4,
     "issues_closed": 172,
     "prs_open": 3,
-    "prs_merged": 1324,
+    "prs_merged": 1325,
     "prs_closed_unmerged": 51,
     "issues_total": 176,
     "releases": 138,
     "release_downloads": 6716,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 112526,
+    "packagist_downloads": 113166,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 331,
+    "commits": 321,
     "issues_opened": 8,
-    "prs_opened": 101,
-    "prs_merged": 100,
-    "releases": 6,
-    "packagist_downloads": 25763,
+    "prs_opened": 99,
+    "prs_merged": 98,
+    "releases": 5,
+    "packagist_downloads": 25892,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10966,
-    "clones_unique": 572,
-    "views_total": 28,
-    "views_unique": 26,
+    "clones_total": 10978,
+    "clones_unique": 588,
+    "views_total": 46,
+    "views_unique": 37,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 3,
-        "uniques": 2
+        "count": 2,
+        "uniques": 1
       },
       {
         "referrer": "github.com",
@@ -88,22 +88,40 @@
     ],
     "top_paths": [
       {
+        "path": "/lufox-digital/t3x-nr-llm/issues/960",
+        "title": "/issues/960",
+        "count": 7,
+        "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-llm/pull/957",
+        "title": "/pull/957",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-llm/pull/958",
+        "title": "/pull/958",
+        "count": 6,
+        "uniques": 5
+      },
+      {
         "path": "/lufox-digital/t3x-nr-llm",
         "title": "Overview",
-        "count": 7,
-        "uniques": 6
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-llm/blob/main/Build/Scripts/ciFunctionalParallel.sh",
+        "title": "/blob/main/Build/Scripts/ciFunctionalParallel.sh",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/t3x-nr-llm/pull/1558",
         "title": "/pull/1558",
         "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-llm/blob/HEAD/Documentation/Adr/Adr090SingleExtensionUntil10.rst",
-        "title": "/blob/HEAD/Documentation/Adr/Adr090SingleExtensionUntil10.rst",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-nr-llm/blob/main/Classes/Service/Agent/PendingTurnDigest.php",
@@ -118,32 +136,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-nr-llm/pull/1155",
-        "title": "/pull/1155",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/t3x-nr-llm/blob/HEAD/Documentation/Adr/Adr090SingleExtensionUntil10.rst",
+        "title": "/blob/HEAD/Documentation/Adr/Adr090SingleExtensionUntil10.rst",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr-llm/blob/HEAD/Documentation/Adr/Adr128ProviderNativeStructuredOutput.rst",
         "title": "/blob/HEAD/Documentation/Adr/Adr128ProviderNativeStructuredOutput.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-llm/blob/main/Documentation/Architecture/Index.rst",
-        "title": "/blob/main/Documentation/Architecture/Index.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-llm/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-llm/blob/main/docs/ontology/concepts/skill-approval.md",
-        "title": "/blob/main/docs/ontology/concepts/skill-approval.md",
         "count": 1,
         "uniques": 1
       }
@@ -158,7 +158,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 5085,
+      "contributions": 5087,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -194,9 +194,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 112526,
-    "monthly": 25763,
-    "daily": 1054,
+    "total": 113166,
+    "monthly": 25892,
+    "daily": 606,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,
@@ -205,7 +205,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-llm/network/dependents"
   },
-  "estimated_downstream_reach": 1522,
-  "blast_radius": 1522,
+  "estimated_downstream_reach": 1523,
+  "blast_radius": 1523,
   "archived": false
 }

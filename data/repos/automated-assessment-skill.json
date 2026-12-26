@@ -54,10 +54,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7043,
-    "clones_unique": 449,
-    "views_total": 13,
-    "views_unique": 13,
+    "clones_total": 7577,
+    "clones_unique": 466,
+    "views_total": 19,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -67,10 +67,16 @@
     ],
     "top_paths": [
       {
+        "path": "/lufox-digital/automated-assessment-skill/issues/created_by/79).",
+        "title": "/issues/created_by/79).",
+        "count": 6,
+        "uniques": 6
+      },
+      {
         "path": "/lufox-digital/automated-assessment-skill",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/automated-assessment-skill/pull/172",
@@ -93,12 +99,6 @@
       {
         "path": "/lufox-digital/automated-assessment-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/automated-assessment-skill/issues/created_by/79).",
-        "title": "/issues/created_by/79).",
         "count": 1,
         "uniques": 1
       },

@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 23,
-    "clones_unique": 21,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 25,
+    "clones_unique": 22,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
       {
@@ -60,6 +60,12 @@
       {
         "path": "/lufox-digital/dhl-module-ui",
         "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-ui/blob/master/README.md",
+        "title": "/blob/master/README.md",
         "count": 1,
         "uniques": 1
       },

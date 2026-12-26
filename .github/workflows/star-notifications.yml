@@ -66,3 +66,17 @@ jobs:
           path: state/stars-state.json
           retention-days: 90
           overwrite: true
+
+      - name: Report a failed run
+        # A red run of a schedule notifies only the person who last changed the
+        # cron line. This line tells the room that reads the daily digest.
+        if: ${{ failure() }}
+        env:
+          MATRIX_WEBHOOK_URL: ${{ secrets.MATRIX_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          jq --null-input --arg url "$RUN_URL" '{
+            text: "⚠️ The daily star report failed: [run log](\($url))",
+            html: "⚠️ The daily star report failed: <a href=\"\($url)\">run log</a>"
+          }' | curl --fail --silent --show-error --max-time 30 \
+            --header 'Content-Type: application/json' --data-binary @- "$MATRIX_WEBHOOK_URL"

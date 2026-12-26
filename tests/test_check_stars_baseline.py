@@ -220,6 +220,7 @@ def test_the_workflow_uses_its_own_token():
     path = Path(__file__).resolve().parent.parent / ".github/workflows/star-notifications.yml"
     text = path.read_text(encoding="utf-8")
     steps = yaml.safe_load(text)["jobs"]["check-stars"]["steps"]
-    assert [step["env"]["GITHUB_TOKEN"] for step in steps if "env" in step] == ["${{ github.token }}"]
+    assert [step["env"]["GITHUB_TOKEN"] for step in steps if "GITHUB_TOKEN" in step.get("env", {})] == [
+        "${{ github.token }}"]
     assert "contents: write" not in text
     assert [step["if"] for step in steps if "upload-artifact@" in step.get("uses", "")] == ["${{ !cancelled() }}"]

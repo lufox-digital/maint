@@ -50,7 +50,7 @@ The digest's first line stays visible and counts the new stars, forks and depend
 
 - **⭐ Stars:** How many stars a repository gained
 - **🍴 Forks:** When someone forks a repository
-- **📦 Dependents:** When a new repository depends on one of our repositories (includes the dependent's star and fork count)
+- **📦 Dependents:** When another public repository starts to use one of ours, for example as a library or through one of our reusable workflows (includes the dependent's star and fork count). Repositories of lufox-digital count too. A repository that uses three of ours counts as three dependents.
 
 ## Organization-Wide Automation
 

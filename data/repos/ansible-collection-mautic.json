@@ -23,14 +23,14 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 1,
+    "open_issues_plus_prs": 2,
     "commits": 50,
-    "issues_open": 1,
+    "issues_open": 2,
     "issues_closed": 0,
     "prs_open": 0,
     "prs_merged": 8,
     "prs_closed_unmerged": 0,
-    "issues_total": 1,
+    "issues_total": 2,
     "releases": 8,
     "release_downloads": 0,
     "contributors": 2,
@@ -42,7 +42,7 @@
   },
   "recent_30d": {
     "commits": 6,
-    "issues_opened": 0,
+    "issues_opened": 1,
     "prs_opened": 3,
     "prs_merged": 3,
     "releases": 0,
@@ -82,7 +82,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/ansible-collection-mautic/network/dependents"
   },
-  "estimated_downstream_reach": 9,
-  "blast_radius": 9,
+  "estimated_downstream_reach": 10,
+  "blast_radius": 10,
   "archived": false
 }

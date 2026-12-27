@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 1,
-    "packagist_downloads": 134329,
+    "packagist_downloads": 134406,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -50,14 +50,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 8524,
+    "packagist_downloads": 8344,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 382,
-    "clones_unique": 189,
-    "views_total": 32,
-    "views_unique": 15,
+    "clones_total": 381,
+    "clones_unique": 191,
+    "views_total": 31,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -79,8 +79,8 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de",
         "title": "Overview",
-        "count": 11,
-        "uniques": 11
+        "count": 10,
+        "uniques": 10
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ShipmentOrderRequestBuilderInterface.php",
@@ -158,9 +158,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de",
-    "total": 134329,
-    "monthly": 8524,
-    "daily": 126,
+    "total": 134406,
+    "monthly": 8344,
+    "daily": 78,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de"
   },
   "ghcr": null,

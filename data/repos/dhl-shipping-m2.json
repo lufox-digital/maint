@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 192,
-    "clones_unique": 77,
+    "clones_total": 196,
+    "clones_unique": 83,
     "views_total": 93,
-    "views_unique": 56,
+    "views_unique": 58,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -87,8 +87,8 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2",
         "title": "Overview",
-        "count": 26,
-        "uniques": 13
+        "count": 24,
+        "uniques": 12
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/86",
@@ -105,14 +105,14 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
-        "count": 6,
-        "uniques": 5
+        "count": 5,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues",
         "title": "/issues",
-        "count": 6,
-        "uniques": 5
+        "count": 5,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/blob/main/README.md",
@@ -127,12 +127,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/dhl-shipping-m2/issues/23",
         "title": "/issues/23",
         "count": 2,
@@ -141,6 +135,12 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/75",
         "title": "/issues/75",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-shipping-m2/issues/85",
+        "title": "/issues/85",
         "count": 2,
         "uniques": 2
       }

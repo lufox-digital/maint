@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-30T15:16:56Z",
-  "pushed_at": "2026-12-25T23:18:17Z",
+  "pushed_at": "2026-12-26T16:56:31Z",
   "updated_at": "2026-11-12T09:58:43Z",
   "composer_name": "netresearch/nr-temporal-cache",
   "lifetime": {
@@ -21,11 +21,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 414,
+    "commits": 419,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 126,
+    "prs_merged": 128,
     "prs_closed_unmerged": 14,
     "issues_total": 4,
     "releases": 8,
@@ -38,17 +38,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 40,
+    "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 16,
-    "prs_merged": 16,
+    "prs_opened": 18,
+    "prs_merged": 18,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 758,
-    "clones_unique": 74,
+    "clones_total": 914,
+    "clones_unique": 84,
     "views_total": 10,
     "views_unique": 10,
     "top_referrers": [],
@@ -118,7 +118,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 361,
+      "contributions": 366,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -150,7 +150,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/network/dependents"
   },
-  "estimated_downstream_reach": 130,
-  "blast_radius": 130,
+  "estimated_downstream_reach": 132,
+  "blast_radius": 132,
   "archived": false
 }

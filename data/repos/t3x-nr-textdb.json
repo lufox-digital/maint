@@ -24,7 +24,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-09-29T09:01:16Z",
-  "pushed_at": "2026-12-25T22:45:34Z",
+  "pushed_at": "2026-12-26T19:51:05Z",
   "updated_at": "2026-11-12T09:53:02Z",
   "composer_name": "netresearch/nr-textdb",
   "lifetime": {
@@ -33,43 +33,43 @@
     "watchers": 4,
     "network": 0,
     "open_issues_plus_prs": 11,
-    "commits": 912,
+    "commits": 916,
     "issues_open": 11,
     "issues_closed": 45,
     "prs_open": 0,
-    "prs_merged": 187,
+    "prs_merged": 189,
     "prs_closed_unmerged": 28,
     "issues_total": 56,
     "releases": 30,
     "release_downloads": 278,
     "contributors": 8,
     "external_contributors": 2,
-    "packagist_downloads": 5822,
+    "packagist_downloads": 5870,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 36,
+    "commits": 40,
     "issues_opened": 10,
-    "prs_opened": 24,
-    "prs_merged": 25,
+    "prs_opened": 26,
+    "prs_merged": 27,
     "releases": 6,
-    "packagist_downloads": 849,
+    "packagist_downloads": 879,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 961,
-    "clones_unique": 125,
-    "views_total": 29,
+    "clones_total": 1040,
+    "clones_unique": 134,
+    "views_total": 27,
     "views_unique": 26,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-textdb",
         "title": "Overview",
-        "count": 11,
-        "uniques": 11
+        "count": 9,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/t3x-nr-textdb/pull/229",
@@ -80,6 +80,12 @@
       {
         "path": "/lufox-digital/t3x-nr-textdb/blob/08303482a54b6a824220e3fa7052e3c543e57313/Classes/Domain/Repository/TranslationRepository.php",
         "title": "/blob/08303482a54b6a824220e3fa7052e3c543e57313/Classes/Domain/Repository/TranslationRepository.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-textdb/blob/2f2f1ceef4199780615ed4af9f2302457aad129d/Classes/Domain/Model/Type.php",
+        "title": "/blob/2f2f1ceef4199780615ed4af9f2302457aad129d/Classes/Domain/Model/Type.php",
         "count": 1,
         "uniques": 1
       },
@@ -96,12 +102,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/blob/main/Configuration/TCA/tx_nrtextdb_domain_model_type.php",
-        "title": "/blob/main/Configuration/TCA/tx_nrtextdb_domain_model_type.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-nr-textdb/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 1,
@@ -114,14 +114,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/issues/32",
-        "title": "/issues/32",
+        "path": "/lufox-digital/t3x-nr-textdb/issues/20",
+        "title": "/issues/20",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/issues/40",
-        "title": "/issues/40",
+        "path": "/lufox-digital/t3x-nr-textdb/issues/32",
+        "title": "/issues/32",
         "count": 1,
         "uniques": 1
       }
@@ -136,7 +136,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 753,
+      "contributions": 757,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -177,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-textdb",
-    "total": 5822,
-    "monthly": 849,
-    "daily": 31,
+    "total": 5870,
+    "monthly": 879,
+    "daily": 43,
     "url": "https://packagist.org/packages/netresearch/nr-textdb"
   },
   "ghcr": null,
@@ -188,7 +188,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-textdb/network/dependents"
   },
-  "estimated_downstream_reach": 251,
-  "blast_radius": 251,
+  "estimated_downstream_reach": 253,
+  "blast_radius": 253,
   "archived": false
 }

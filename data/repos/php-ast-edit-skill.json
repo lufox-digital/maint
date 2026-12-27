@@ -17,7 +17,7 @@
   "homepage": "https://lufox-digital.github.io/claude-code-marketplace/en/skills/php-structured-edit/",
   "default_branch": "main",
   "created_at": "2026-08-18T21:04:19Z",
-  "pushed_at": "2026-12-23T02:50:41Z",
+  "pushed_at": "2026-12-26T10:58:58Z",
   "updated_at": "2026-12-17T07:50:07Z",
   "composer_name": null,
   "lifetime": {
@@ -26,11 +26,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 445,
+    "commits": 450,
     "issues_open": 1,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 131,
+    "prs_merged": 132,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
     "releases": 18,
@@ -43,17 +43,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 41,
+    "commits": 44,
     "issues_opened": 0,
     "prs_opened": 19,
-    "prs_merged": 19,
+    "prs_merged": 20,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 20635,
-    "clones_unique": 236,
+    "clones_total": 22559,
+    "clones_unique": 258,
     "views_total": 11,
     "views_unique": 7,
     "top_referrers": [
@@ -115,7 +115,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 411,
+      "contributions": 416,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -136,7 +136,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/php-ast-edit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 136,
-  "blast_radius": 136,
+  "estimated_downstream_reach": 137,
+  "blast_radius": 137,
   "archived": false
 }

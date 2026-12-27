@@ -50,31 +50,31 @@
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
     "dependents_repos": 83,
-    "dependents_packages": 110
+    "dependents_packages": 111
   },
   "recent_30d": {
-    "commits": 228,
+    "commits": 216,
     "issues_opened": 4,
-    "prs_opened": 35,
-    "prs_merged": 34,
+    "prs_opened": 33,
+    "prs_merged": 31,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15843,
-    "clones_unique": 460,
-    "views_total": 806,
-    "views_unique": 180,
+    "clones_total": 8193,
+    "clones_unique": 439,
+    "views_total": 814,
+    "views_unique": 182,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 27,
-        "uniques": 16
+        "count": 24,
+        "uniques": 13
       },
       {
         "referrer": "github.com",
-        "count": 18,
+        "count": 16,
         "uniques": 11
       },
       {
@@ -93,16 +93,6 @@
         "uniques": 1
       },
       {
-        "referrer": "awesome-go.com",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "pkg.go.dev",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "referrer": "search.brave.com",
         "count": 1,
         "uniques": 1
@@ -112,13 +102,13 @@
       {
         "path": "/lufox-digital/go-cron",
         "title": "Overview",
-        "count": 108,
-        "uniques": 48
+        "count": 100,
+        "uniques": 41
       },
       {
         "path": "/lufox-digital/go-cron/pulls",
         "title": "/pulls",
-        "count": 65,
+        "count": 61,
         "uniques": 3
       },
       {
@@ -130,20 +120,20 @@
       {
         "path": "/lufox-digital/go-cron/issues",
         "title": "/issues",
-        "count": 30,
+        "count": 31,
         "uniques": 5
       },
       {
         "path": "/lufox-digital/go-cron/pull/534",
         "title": "/pull/534",
-        "count": 27,
+        "count": 30,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/go-cron/releases",
         "title": "/releases",
-        "count": 19,
-        "uniques": 11
+        "count": 18,
+        "uniques": 10
       },
       {
         "path": "/lufox-digital/go-cron/pull/529",
@@ -158,16 +148,16 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/go-cron/pull/525",
-        "title": "/pull/525",
-        "count": 12,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/go-cron/pull/532",
         "title": "/pull/532",
         "count": 9,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/go-cron/blob/main/go.mod",
+        "title": "/blob/main/go.mod",
+        "count": 7,
+        "uniques": 4
       }
     ]
   },
@@ -233,7 +223,7 @@
   "ghcr": null,
   "dependents": {
     "repositories": 83,
-    "packages": 110,
+    "packages": 111,
     "url": "https://github.com/lufox-digital/go-cron/network/dependents"
   },
   "estimated_downstream_reach": 805,

@@ -48,10 +48,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 32,
-    "clones_unique": 25,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 33,
+    "clones_unique": 26,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
       {
@@ -75,6 +75,12 @@
       {
         "path": "/lufox-digital/deploy-rst/issues/5",
         "title": "/issues/5",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deploy-rst/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }

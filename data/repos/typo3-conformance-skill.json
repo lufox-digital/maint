@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T10:14:23Z",
-  "pushed_at": "2026-12-26T00:24:46Z",
+  "pushed_at": "2026-12-26T16:05:27Z",
   "updated_at": "2026-12-04T22:37:01Z",
   "composer_name": null,
   "lifetime": {
@@ -30,15 +30,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 687,
+    "commits": 699,
     "issues_open": 1,
     "issues_closed": 6,
     "prs_open": 0,
-    "prs_merged": 218,
+    "prs_merged": 222,
     "prs_closed_unmerged": 7,
     "issues_total": 7,
-    "releases": 71,
-    "release_downloads": 762,
+    "releases": 72,
+    "release_downloads": 768,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -47,19 +47,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 76,
+    "commits": 88,
     "issues_opened": 0,
-    "prs_opened": 31,
-    "prs_merged": 31,
-    "releases": 4,
+    "prs_opened": 35,
+    "prs_merged": 35,
+    "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8114,
-    "clones_unique": 428,
-    "views_total": 24,
-    "views_unique": 16,
+    "clones_total": 8571,
+    "clones_unique": 450,
+    "views_total": 23,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -141,15 +141,15 @@
     ]
   },
   "latest_release": {
-    "name": "v2.22.1",
-    "tag_name": "v2.22.1",
-    "published_at": "2026-12-26T00:25:46Z",
-    "url": "https://github.com/lufox-digital/typo3-conformance-skill/releases/tag/v2.22.1"
+    "name": "v2.23.0",
+    "tag_name": "v2.23.0",
+    "published_at": "2026-12-26T16:08:20Z",
+    "url": "https://github.com/lufox-digital/typo3-conformance-skill/releases/tag/v2.23.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 566,
+      "contributions": 578,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -180,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-conformance-skill/network/dependents"
   },
-  "estimated_downstream_reach": 228,
-  "blast_radius": 228,
+  "estimated_downstream_reach": 232,
+  "blast_radius": 232,
   "archived": false
 }

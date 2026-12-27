@@ -31,7 +31,7 @@
     "contributors": 3,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 1374,
+    "ghcr_downloads": 1375,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -42,18 +42,18 @@
     "prs_merged": 0,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 15
+    "ghcr_downloads": 16
   },
   "traffic_14d": {
-    "clones_total": 20,
-    "clones_unique": 16,
-    "views_total": 25,
-    "views_unique": 19,
+    "clones_total": 17,
+    "clones_unique": 13,
+    "views_total": 23,
+    "views_unique": 18,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 13,
-        "uniques": 11
+        "count": 11,
+        "uniques": 10
       },
       {
         "referrer": "github.com",
@@ -70,8 +70,8 @@
       {
         "path": "/lufox-digital/udp-proxy",
         "title": "Overview",
-        "count": 19,
-        "uniques": 17
+        "count": 17,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/udp-proxy/releases",
@@ -128,12 +128,12 @@
       {
         "package": "udp-proxy",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/udp-proxy",
-        "total": 1374,
-        "thirty_day": 15
+        "total": 1375,
+        "thirty_day": 16
       }
     ],
-    "total": 1374,
-    "thirty_day": 15
+    "total": 1375,
+    "thirty_day": 16
   },
   "dependents": {
     "repositories": 0,

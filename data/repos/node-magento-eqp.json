@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 291,
-    "clones_unique": 76,
-    "views_total": 44,
-    "views_unique": 42,
+    "clones_total": 304,
+    "clones_unique": 80,
+    "views_total": 46,
+    "views_unique": 44,
     "top_referrers": [],
     "top_paths": [
       {
@@ -62,12 +62,6 @@
         "title": "/blob/main/SECURITY.md",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
-        "title": "/blob/main/CONTRIBUTING.md",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/node-magento-eqp/blob/main/README.md",
@@ -94,14 +88,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/.editorconfig",
-        "title": "/blob/main/.editorconfig",
+        "path": "/lufox-digital/node-magento-eqp/blob/main/.npmignore",
+        "title": "/blob/main/.npmignore",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/.npmignore",
-        "title": "/blob/main/.npmignore",
+        "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
+        "title": "/blob/main/CONTRIBUTING.md",
         "count": 1,
         "uniques": 1
       },
@@ -114,6 +108,12 @@
       {
         "path": "/lufox-digital/node-magento-eqp/pull/175",
         "title": "/pull/175",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/pull/176",
+        "title": "/pull/176",
         "count": 1,
         "uniques": 1
       }

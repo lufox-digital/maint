@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-23T10:28:16Z",
-  "pushed_at": "2026-12-26T00:27:21Z",
+  "pushed_at": "2026-12-26T23:32:45Z",
   "updated_at": "2026-11-12T12:01:09Z",
   "composer_name": null,
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 396,
+    "commits": 398,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 149,
+    "prs_merged": 150,
     "prs_closed_unmerged": 2,
     "issues_total": 2,
     "releases": 35,
-    "release_downloads": 480,
+    "release_downloads": 481,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -38,24 +38,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 90,
+    "commits": 92,
     "issues_opened": 0,
-    "prs_opened": 35,
-    "prs_merged": 35,
+    "prs_opened": 36,
+    "prs_merged": 36,
     "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5013,
-    "clones_unique": 355,
-    "views_total": 45,
-    "views_unique": 11,
+    "clones_total": 5412,
+    "clones_unique": 379,
+    "views_total": 41,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 4
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "DuckDuckGo",
@@ -67,18 +67,18 @@
       {
         "path": "/lufox-digital/concourse-ci-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
-      },
-      {
-        "path": "/lufox-digital/concourse-ci-skill/tree/main/skills/concourse-ci",
-        "title": "/tree/main/skills/concourse-ci",
-        "count": 4,
-        "uniques": 4
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/concourse-ci-skill/pull/76",
         "title": "/pull/76",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/tree/main/skills/concourse-ci",
+        "title": "/tree/main/skills/concourse-ci",
         "count": 3,
         "uniques": 3
       },
@@ -135,7 +135,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 276,
+      "contributions": 278,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -166,7 +166,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/concourse-ci-skill/network/dependents"
   },
-  "estimated_downstream_reach": 156,
-  "blast_radius": 156,
+  "estimated_downstream_reach": 157,
+  "blast_radius": 157,
   "archived": false
 }

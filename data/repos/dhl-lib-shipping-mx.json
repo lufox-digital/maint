@@ -46,11 +46,18 @@
   },
   "traffic_14d": {
     "clones_total": 26,
-    "clones_unique": 22,
-    "views_total": 0,
-    "views_unique": 0,
+    "clones_unique": 23,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
-    "top_paths": []
+    "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-lib-shipping-mx/issues/2",
+        "title": "/issues/2",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   },
   "latest_release": {
     "name": "0.11.1",

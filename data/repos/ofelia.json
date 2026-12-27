@@ -21,50 +21,50 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2022-05-30T12:58:03Z",
-  "pushed_at": "2026-12-26T01:03:22Z",
+  "pushed_at": "2026-12-26T12:19:53Z",
   "updated_at": "2026-12-23T14:46:59Z",
   "composer_name": null,
   "lifetime": {
     "stars": 77,
-    "forks": 10,
+    "forks": 11,
     "watchers": 1,
-    "network": 214,
-    "open_issues_plus_prs": 26,
-    "commits": 2485,
-    "issues_open": 26,
+    "network": 215,
+    "open_issues_plus_prs": 28,
+    "commits": 2493,
+    "issues_open": 27,
     "issues_closed": 205,
-    "prs_open": 0,
-    "prs_merged": 764,
+    "prs_open": 1,
+    "prs_merged": 768,
     "prs_closed_unmerged": 81,
-    "issues_total": 231,
-    "releases": 63,
-    "release_downloads": 6128,
+    "issues_total": 232,
+    "releases": 64,
+    "release_downloads": 6307,
     "contributors": 49,
     "external_contributors": 42,
     "packagist_downloads": 0,
-    "ghcr_downloads": 908737,
+    "ghcr_downloads": 910392,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 278,
-    "issues_opened": 15,
-    "prs_opened": 78,
-    "prs_merged": 75,
-    "releases": 3,
+    "commits": 286,
+    "issues_opened": 16,
+    "prs_opened": 83,
+    "prs_merged": 79,
+    "releases": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 102460
+    "ghcr_downloads": 97012
   },
   "traffic_14d": {
-    "clones_total": 9224,
-    "clones_unique": 713,
-    "views_total": 327,
-    "views_unique": 165,
+    "clones_total": 8368,
+    "clones_unique": 668,
+    "views_total": 339,
+    "views_unique": 173,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 18,
-        "uniques": 15
+        "count": 20,
+        "uniques": 16
       },
       {
         "referrer": "ofelia02.web.veselka.club",
@@ -72,17 +72,17 @@
         "uniques": 1
       },
       {
-        "referrer": "awesome-go.com",
-        "count": 4,
-        "uniques": 3
-      },
-      {
         "referrer": "wx.mail.qq.com",
-        "count": 4,
+        "count": 3,
         "uniques": 1
       },
       {
         "referrer": "Google",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "referrer": "awesome-go.com",
         "count": 2,
         "uniques": 1
       },
@@ -106,13 +106,13 @@
       {
         "path": "/lufox-digital/ofelia",
         "title": "Overview",
-        "count": 76,
-        "uniques": 45
+        "count": 77,
+        "uniques": 44
       },
       {
         "path": "/lufox-digital/ofelia/issues",
         "title": "/issues",
-        "count": 12,
+        "count": 11,
         "uniques": 6
       },
       {
@@ -130,8 +130,8 @@
       {
         "path": "/lufox-digital/ofelia/blob/main/docs/jobs.md",
         "title": "/blob/main/docs/jobs.md",
-        "count": 5,
-        "uniques": 5
+        "count": 6,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/ofelia/pull/972",
@@ -146,10 +146,10 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ofelia/pull/995",
-        "title": "/pull/995",
-        "count": 5,
-        "uniques": 1
+        "path": "/lufox-digital/ofelia/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/ofelia/pulls",
@@ -166,20 +166,20 @@
     ]
   },
   "latest_release": {
-    "name": "v2.1.1",
-    "tag_name": "v2.1.1",
-    "published_at": "2026-12-26T00:21:34Z",
-    "url": "https://github.com/lufox-digital/ofelia/releases/tag/v2.1.1"
+    "name": "v2.1.2",
+    "tag_name": "v2.1.2",
+    "published_at": "2026-12-26T12:09:42Z",
+    "url": "https://github.com/lufox-digital/ofelia/releases/tag/v2.1.2"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1977,
+      "contributions": 1983,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 126,
+      "contributions": 127,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 52,
+      "contributions": 53,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -229,25 +229,25 @@
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-        "total": 1629,
-        "thirty_day": 1629
+        "total": 2043,
+        "thirty_day": 2043
       },
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-        "total": 907108,
-        "thirty_day": 100831
+        "total": 908349,
+        "thirty_day": 94969
       }
     ],
-    "total": 908737,
-    "thirty_day": 102460
+    "total": 910392,
+    "thirty_day": 97012
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ofelia/network/dependents"
   },
-  "estimated_downstream_reach": 1141,
-  "blast_radius": 1141,
+  "estimated_downstream_reach": 1148,
+  "blast_radius": 1148,
   "archived": false
 }

@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-23T21:54:50Z",
-  "pushed_at": "2026-12-24T20:44:20Z",
+  "pushed_at": "2026-12-26T23:15:12Z",
   "updated_at": "2026-12-07T12:02:02Z",
   "composer_name": null,
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 8,
     "open_issues_plus_prs": 1,
-    "commits": 293,
+    "commits": 295,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 115,
+    "prs_merged": 116,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
     "releases": 26,
-    "release_downloads": 715,
+    "release_downloads": 717,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -38,28 +38,28 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 58,
+    "commits": 60,
     "issues_opened": 0,
-    "prs_opened": 26,
-    "prs_merged": 26,
+    "prs_opened": 27,
+    "prs_merged": 27,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5305,
-    "clones_unique": 619,
-    "views_total": 297,
-    "views_unique": 223,
+    "clones_total": 5521,
+    "clones_unique": 651,
+    "views_total": 296,
+    "views_unique": 228,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 180,
-        "uniques": 148
+        "count": 184,
+        "uniques": 153
       },
       {
         "referrer": "search.brave.com",
-        "count": 24,
+        "count": 23,
         "uniques": 22
       },
       {
@@ -107,14 +107,14 @@
       {
         "path": "/lufox-digital/context7-skill",
         "title": "Overview",
-        "count": 244,
-        "uniques": 200
+        "count": 247,
+        "uniques": 204
       },
       {
         "path": "/lufox-digital/context7-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 10,
-        "uniques": 10
+        "count": 11,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/context7-skill/tree/main/skills/context7",
@@ -137,18 +137,12 @@
       {
         "path": "/lufox-digital/context7-skill/tree/main",
         "title": "/tree/main",
-        "count": 4,
+        "count": 3,
         "uniques": 3
       },
       {
         "path": "/lufox-digital/context7-skill/blob/main/skills/context7/scripts/context7.sh",
         "title": "/blob/main/skills/context7/scripts/context7.sh",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/context7-skill/pull/81",
-        "title": "/pull/81",
         "count": 2,
         "uniques": 2
       },
@@ -159,10 +153,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/context7-skill/tree/main/.claude-plugin",
-        "title": "/tree/main/.claude-plugin",
+        "path": "/lufox-digital/context7-skill/tree/main/skills",
+        "title": "/tree/main/skills",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/context7-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },
@@ -175,7 +175,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 178,
+      "contributions": 180,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -201,7 +201,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/context7-skill/network/dependents"
   },
-  "estimated_downstream_reach": 132,
-  "blast_radius": 132,
+  "estimated_downstream_reach": 133,
+  "blast_radius": 133,
   "archived": false
 }

@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5526,
-    "clones_unique": 249,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 5860,
+    "clones_unique": 273,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -68,6 +68,12 @@
         "title": "Overview",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/blob/main/skills/typo3-typoscript-ref/references/recipes/structured-data.md",
+        "title": "/blob/main/skills/typo3-typoscript-ref/references/recipes/structured-data.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },

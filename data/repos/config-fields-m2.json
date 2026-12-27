@@ -35,7 +35,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 4,
-    "packagist_downloads": 408978,
+    "packagist_downloads": 409034,
     "ghcr_downloads": 0,
     "dependents_repos": 20,
     "dependents_packages": 3
@@ -43,15 +43,15 @@
   "recent_30d": {
     "commits": 5,
     "issues_opened": 0,
-    "prs_opened": 6,
-    "prs_merged": 6,
+    "prs_opened": 5,
+    "prs_merged": 5,
     "releases": 0,
-    "packagist_downloads": 7913,
+    "packagist_downloads": 7699,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1415,
-    "clones_unique": 179,
+    "clones_total": 1356,
+    "clones_unique": 177,
     "views_total": 9,
     "views_unique": 6,
     "top_referrers": [
@@ -155,9 +155,9 @@
   ],
   "packagist": {
     "name": "netresearch/config-fields-m2",
-    "total": 408978,
-    "monthly": 7913,
-    "daily": 98,
+    "total": 409034,
+    "monthly": 7699,
+    "daily": 57,
     "url": "https://packagist.org/packages/netresearch/config-fields-m2"
   },
   "ghcr": null,

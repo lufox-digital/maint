@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 44,
-    "clones_unique": 20,
-    "views_total": 28,
-    "views_unique": 28,
+    "clones_total": 42,
+    "clones_unique": 18,
+    "views_total": 27,
+    "views_unique": 27,
     "top_referrers": [],
     "top_paths": [
       {
@@ -70,12 +70,6 @@
         "title": "/pull/717",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/timetracker-ui/blob/main/.gitignore",
-        "title": "/blob/main/.gitignore",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/timetracker-ui/blob/main/Dockerfile",
@@ -110,6 +104,12 @@
       {
         "path": "/lufox-digital/timetracker-ui/pull/365",
         "title": "/pull/365",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/366",
+        "title": "/pull/366",
         "count": 1,
         "uniques": 1
       }

@@ -49,12 +49,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 164,
+    "packagist_downloads": 155,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 64,
-    "clones_unique": 32,
+    "clones_total": 62,
+    "clones_unique": 33,
     "views_total": 6,
     "views_unique": 6,
     "top_referrers": [],
@@ -100,8 +100,8 @@
   "packagist": {
     "name": "dhl/module-carrier-update",
     "total": 3087,
-    "monthly": 164,
-    "daily": 2,
+    "monthly": 155,
+    "daily": 0,
     "url": "https://packagist.org/packages/dhl/module-carrier-update"
   },
   "ghcr": null,

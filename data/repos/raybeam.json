@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-13T13:42:10Z",
-  "pushed_at": "2026-12-25T06:35:46Z",
+  "pushed_at": "2026-12-27T03:09:53Z",
   "updated_at": "2026-11-08T18:26:57Z",
   "composer_name": null,
   "lifetime": {
@@ -24,35 +24,35 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 7,
-    "commits": 548,
+    "open_issues_plus_prs": 2,
+    "commits": 565,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 6,
-    "prs_merged": 287,
-    "prs_closed_unmerged": 19,
+    "prs_open": 1,
+    "prs_merged": 294,
+    "prs_closed_unmerged": 21,
     "issues_total": 2,
     "releases": 14,
     "release_downloads": 125,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 6082,
+    "ghcr_downloads": 6136,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 16,
+    "commits": 33,
     "issues_opened": 0,
-    "prs_opened": 14,
-    "prs_merged": 8,
+    "prs_opened": 18,
+    "prs_merged": 15,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 293
+    "ghcr_downloads": 347
   },
   "traffic_14d": {
-    "clones_total": 365,
-    "clones_unique": 64,
+    "clones_total": 367,
+    "clones_unique": 63,
     "views_total": 31,
     "views_unique": 30,
     "top_referrers": [
@@ -134,12 +134,12 @@
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 270,
+      "contributions": 275,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "CybotTM",
-      "contributions": 207,
+      "contributions": 216,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 8,
+      "contributions": 11,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -169,25 +169,25 @@
       {
         "package": "raybeam",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/raybeam",
-        "total": 119,
-        "thirty_day": 119
+        "total": 160,
+        "thirty_day": 160
       },
       {
         "package": "raybeam",
         "url": "https://github.com/orgs/netresearch/packages/container/package/raybeam",
-        "total": 5963,
-        "thirty_day": 174
+        "total": 5976,
+        "thirty_day": 187
       }
     ],
-    "total": 6082,
-    "thirty_day": 293
+    "total": 6136,
+    "thirty_day": 347
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/raybeam/network/dependents"
   },
-  "estimated_downstream_reach": 294,
-  "blast_radius": 294,
+  "estimated_downstream_reach": 301,
+  "blast_radius": 301,
   "archived": false
 }

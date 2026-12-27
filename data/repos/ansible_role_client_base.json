@@ -31,7 +31,7 @@
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 2621,
+    "ghcr_downloads": 2623,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -42,21 +42,15 @@
     "prs_merged": 3,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 62
+    "ghcr_downloads": 64
   },
   "traffic_14d": {
     "clones_total": 98,
-    "clones_unique": 40,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_unique": 41,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/ansible_role_client_base/actions/workflows/ghcr.yml",
-        "title": "/actions/workflows/ghcr.yml",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/ansible_role_client_base/blob/main/README.md",
         "title": "/blob/main/README.md",
@@ -94,18 +88,18 @@
       {
         "package": "ansible_role_client_base",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ansible_role_client_base",
-        "total": 54,
-        "thirty_day": 54
+        "total": 55,
+        "thirty_day": 55
       },
       {
         "package": "ansible_role_client_base",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ansible_role_client_base",
-        "total": 2567,
-        "thirty_day": 8
+        "total": 2568,
+        "thirty_day": 9
       }
     ],
-    "total": 2621,
-    "thirty_day": 62
+    "total": 2623,
+    "thirty_day": 64
   },
   "dependents": {
     "repositories": 0,

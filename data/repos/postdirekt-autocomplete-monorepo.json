@@ -42,17 +42,17 @@
     "dependents_packages": 4
   },
   "recent_30d": {
-    "commits": 28,
+    "commits": 27,
     "issues_opened": 0,
-    "prs_opened": 30,
-    "prs_merged": 28,
+    "prs_opened": 29,
+    "prs_merged": 27,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 945,
-    "clones_unique": 127,
+    "clones_total": 966,
+    "clones_unique": 130,
     "views_total": 10,
     "views_unique": 10,
     "top_referrers": [
@@ -64,22 +64,28 @@
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/postdirekt-autocomplete-monorepo",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/packages/autocomplete-sdk/README.md",
         "title": "/blob/master/packages/autocomplete-sdk/README.md",
         "count": 3,
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/postdirekt-autocomplete-monorepo",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/README.md",
         "title": "/blob/master/README.md",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/commits/master",
+        "title": "/commits/master",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/issues/10",

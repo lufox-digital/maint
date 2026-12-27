@@ -37,7 +37,7 @@
     "prs_closed_unmerged": 2,
     "issues_total": 1,
     "releases": 49,
-    "release_downloads": 555,
+    "release_downloads": 557,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6732,
-    "clones_unique": 363,
-    "views_total": 19,
-    "views_unique": 18,
+    "clones_total": 7036,
+    "clones_unique": 390,
+    "views_total": 20,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -76,6 +76,12 @@
       {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/LICENSE-CC-BY-SA-4.0",
         "title": "/blob/HEAD/LICENSE-CC-BY-SA-4.0",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/LICENSE-MIT",
+        "title": "/blob/HEAD/LICENSE-MIT",
         "count": 1,
         "uniques": 1
       },
@@ -118,12 +124,6 @@
       {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
         "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/modern-typo3-patterns.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/modern-typo3-patterns.md",
         "count": 1,
         "uniques": 1
       }

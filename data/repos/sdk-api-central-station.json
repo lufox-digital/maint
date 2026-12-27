@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 1513,
+    "packagist_downloads": 1515,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -47,18 +47,12 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 424,
-    "clones_unique": 90,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 397,
+    "clones_unique": 89,
+    "views_total": 7,
+    "views_unique": 7,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/CustomFields.md",
-        "title": "/blob/main/doc/People/CustomFields.md",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/Tags.md",
         "title": "/blob/main/doc/People/Tags.md",
@@ -66,14 +60,14 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
-        "title": "/blob/main/doc/Companies.md",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/CustomFields.md",
+        "title": "/blob/main/doc/People/CustomFields.md",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/People/Protocols.md",
-        "title": "/blob/main/doc/People/Protocols.md",
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
+        "title": "/blob/main/doc/Companies.md",
         "count": 1,
         "uniques": 1
       },
@@ -115,9 +109,9 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-central-station",
-    "total": 1513,
+    "total": 1515,
     "monthly": 413,
-    "daily": 3,
+    "daily": 4,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },
   "ghcr": null,

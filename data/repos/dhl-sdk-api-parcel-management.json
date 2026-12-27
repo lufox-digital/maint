@@ -40,7 +40,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 386896,
+    "packagist_downloads": 386952,
     "ghcr_downloads": 0,
     "dependents_repos": 9,
     "dependents_packages": 0
@@ -51,14 +51,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6432,
+    "packagist_downloads": 6291,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 119,
-    "clones_unique": 57,
-    "views_total": 8,
-    "views_unique": 7,
+    "clones_total": 117,
+    "clones_unique": 58,
+    "views_total": 7,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
@@ -66,12 +66,6 @@
         "title": "/releases/tag/3.5.0",
         "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-parcel-management/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-management/blob/main/LICENSE.md",
@@ -128,9 +122,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-management",
-    "total": 386896,
-    "monthly": 6432,
-    "daily": 98,
+    "total": 386952,
+    "monthly": 6291,
+    "daily": 56,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-management"
   },
   "ghcr": null,

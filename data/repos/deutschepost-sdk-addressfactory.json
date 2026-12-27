@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 5,
-    "packagist_downloads": 457639,
+    "packagist_downloads": 457686,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
@@ -48,14 +48,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 10701,
+    "packagist_downloads": 10336,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 75,
-    "clones_unique": 63,
-    "views_total": 11,
-    "views_unique": 9,
+    "clones_total": 73,
+    "clones_unique": 62,
+    "views_total": 10,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "Bing",
@@ -67,8 +67,8 @@
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory",
         "title": "Overview",
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory/blob/main/README.md",
@@ -158,9 +158,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-addressfactory",
-    "total": 457639,
-    "monthly": 10701,
-    "daily": 95,
+    "total": 457686,
+    "monthly": 10336,
+    "daily": 49,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-addressfactory"
   },
   "ghcr": null,

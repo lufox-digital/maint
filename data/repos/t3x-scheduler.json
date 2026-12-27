@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-01-10T12:01:19Z",
-  "pushed_at": "2026-12-25T21:03:58Z",
+  "pushed_at": "2026-12-26T10:52:02Z",
   "updated_at": "2026-11-12T10:07:23Z",
   "composer_name": "netresearch/nr-scheduler",
   "lifetime": {
@@ -21,34 +21,34 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 239,
+    "commits": 241,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 82,
+    "prs_merged": 83,
     "prs_closed_unmerged": 8,
     "issues_total": 2,
     "releases": 8,
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8794,
+    "packagist_downloads": 8853,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 34,
+    "commits": 33,
     "issues_opened": 0,
-    "prs_opened": 15,
-    "prs_merged": 15,
+    "prs_opened": 16,
+    "prs_merged": 16,
     "releases": 1,
-    "packagist_downloads": 1432,
+    "packagist_downloads": 1438,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 644,
-    "clones_unique": 76,
+    "clones_total": 760,
+    "clones_unique": 88,
     "views_total": 3,
     "views_unique": 3,
     "top_referrers": [],
@@ -76,7 +76,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 174,
+      "contributions": 176,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -102,9 +102,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8794,
-    "monthly": 1432,
-    "daily": 52,
+    "total": 8853,
+    "monthly": 1438,
+    "daily": 53,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,
@@ -113,7 +113,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-scheduler/network/dependents"
   },
-  "estimated_downstream_reach": 84,
-  "blast_radius": 84,
+  "estimated_downstream_reach": 85,
+  "blast_radius": 85,
   "archived": false
 }

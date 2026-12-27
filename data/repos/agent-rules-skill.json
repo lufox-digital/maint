@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T19:35:16Z",
-  "pushed_at": "2026-12-24T18:58:31Z",
+  "pushed_at": "2026-12-26T23:34:28Z",
   "updated_at": "2026-12-24T14:37:18Z",
   "composer_name": null,
   "lifetime": {
@@ -29,15 +29,15 @@
     "watchers": 1,
     "network": 12,
     "open_issues_plus_prs": 1,
-    "commits": 666,
+    "commits": 672,
     "issues_open": 1,
     "issues_closed": 18,
     "prs_open": 0,
-    "prs_merged": 196,
+    "prs_merged": 199,
     "prs_closed_unmerged": 4,
     "issues_total": 19,
-    "releases": 70,
-    "release_downloads": 1472,
+    "releases": 71,
+    "release_downloads": 1481,
     "contributors": 6,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,19 +46,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 100,
+    "commits": 104,
     "issues_opened": 2,
-    "prs_opened": 38,
-    "prs_merged": 38,
-    "releases": 4,
+    "prs_opened": 40,
+    "prs_merged": 40,
+    "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4723,
-    "clones_unique": 746,
-    "views_total": 256,
-    "views_unique": 120,
+    "clones_total": 4708,
+    "clones_unique": 762,
+    "views_total": 258,
+    "views_unique": 122,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -66,13 +66,13 @@
         "uniques": 47
       },
       {
-        "referrer": "github.com",
+        "referrer": "search.brave.com",
         "count": 7,
-        "uniques": 5
+        "uniques": 6
       },
       {
-        "referrer": "search.brave.com",
-        "count": 6,
+        "referrer": "github.com",
+        "count": 7,
         "uniques": 5
       },
       {
@@ -81,17 +81,22 @@
         "uniques": 2
       },
       {
+        "referrer": "xtalpi.feishu.cn",
+        "count": 3,
+        "uniques": 1
+      },
+      {
         "referrer": "chatgpt.com",
         "count": 2,
         "uniques": 1
       },
       {
-        "referrer": "xtalpi.feishu.cn",
-        "count": 2,
+        "referrer": "safe.menlosecurity.com",
+        "count": 1,
         "uniques": 1
       },
       {
-        "referrer": "safe.menlosecurity.com",
+        "referrer": "web.whatsapp.com",
         "count": 1,
         "uniques": 1
       }
@@ -101,31 +106,37 @@
         "path": "/lufox-digital/agent-rules-skill",
         "title": "Overview",
         "count": 120,
-        "uniques": 88
-      },
-      {
-        "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
-        "title": "/tree/main/skills/agent-rules",
-        "count": 25,
-        "uniques": 21
+        "uniques": 87
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
         "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 23,
-        "uniques": 19
+        "count": 24,
+        "uniques": 20
       },
       {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/AGENTS.md",
-        "title": "/blob/main/skills/agent-rules/AGENTS.md",
-        "count": 8,
-        "uniques": 7
+        "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
+        "title": "/tree/main/skills/agent-rules",
+        "count": 24,
+        "uniques": 20
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 7,
         "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/AGENTS.md",
+        "title": "/blob/main/skills/agent-rules/AGENTS.md",
+        "count": 7,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/tree/main",
+        "title": "/tree/main",
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
@@ -136,12 +147,6 @@
       {
         "path": "/lufox-digital/agent-rules-skill/issues/94",
         "title": "/issues/94",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/agent-rules-skill/tree/main",
-        "title": "/tree/main",
         "count": 3,
         "uniques": 3
       },
@@ -160,15 +165,15 @@
     ]
   },
   "latest_release": {
-    "name": "v4.1.0",
-    "tag_name": "v4.1.0",
-    "published_at": "2026-12-24T09:22:09Z",
-    "url": "https://github.com/lufox-digital/agent-rules-skill/releases/tag/v4.1.0"
+    "name": "v4.1.1",
+    "tag_name": "v4.1.1",
+    "published_at": "2026-12-26T15:13:54Z",
+    "url": "https://github.com/lufox-digital/agent-rules-skill/releases/tag/v4.1.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 545,
+      "contributions": 551,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -204,7 +209,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/agent-rules-skill/network/dependents"
   },
-  "estimated_downstream_reach": 239,
-  "blast_radius": 239,
+  "estimated_downstream_reach": 242,
+  "blast_radius": 242,
   "archived": false
 }

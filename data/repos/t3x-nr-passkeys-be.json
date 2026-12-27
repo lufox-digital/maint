@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-09T16:08:11Z",
-  "pushed_at": "2026-12-26T01:47:57Z",
+  "pushed_at": "2026-12-26T20:49:57Z",
   "updated_at": "2026-11-12T10:12:38Z",
   "composer_name": "netresearch/nr-passkeys-be",
   "lifetime": {
@@ -28,41 +28,41 @@
     "watchers": 1,
     "network": 2,
     "open_issues_plus_prs": 6,
-    "commits": 1054,
+    "commits": 1059,
     "issues_open": 6,
     "issues_closed": 10,
     "prs_open": 0,
-    "prs_merged": 247,
+    "prs_merged": 249,
     "prs_closed_unmerged": 12,
     "issues_total": 16,
     "releases": 33,
     "release_downloads": 495,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 36563,
+    "packagist_downloads": 36658,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 259,
-    "issues_opened": 7,
-    "prs_opened": 56,
-    "prs_merged": 57,
+    "commits": 258,
+    "issues_opened": 1,
+    "prs_opened": 57,
+    "prs_merged": 58,
     "releases": 5,
-    "packagist_downloads": 10173,
+    "packagist_downloads": 10201,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15422,
-    "clones_unique": 494,
-    "views_total": 27,
-    "views_unique": 10,
+    "clones_total": 14808,
+    "clones_unique": 497,
+    "views_total": 30,
+    "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "Google",
@@ -79,8 +79,8 @@
       {
         "path": "/lufox-digital/t3x-nr-passkeys-be",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/t3x-nr-passkeys-be/tree/main/Classes",
@@ -125,14 +125,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-passkeys-be/blob/main/Documentation/Configuration/Index.rst",
-        "title": "/blob/main/Documentation/Configuration/Index.rst",
+        "path": "/lufox-digital/t3x-nr-passkeys-be/blob/main/Documentation/Changelog/Index.rst",
+        "title": "/blob/main/Documentation/Changelog/Index.rst",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-passkeys-be/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
-        "title": "/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
+        "path": "/lufox-digital/t3x-nr-passkeys-be/blob/main/Documentation/Configuration/Index.rst",
+        "title": "/blob/main/Documentation/Configuration/Index.rst",
         "count": 1,
         "uniques": 1
       }
@@ -147,7 +147,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 968,
+      "contributions": 973,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -183,9 +183,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-be",
-    "total": 36563,
-    "monthly": 10173,
-    "daily": 189,
+    "total": 36658,
+    "monthly": 10201,
+    "daily": 124,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
   },
   "ghcr": null,
@@ -194,7 +194,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-passkeys-be/network/dependents"
   },
-  "estimated_downstream_reach": 279,
-  "blast_radius": 279,
+  "estimated_downstream_reach": 281,
+  "blast_radius": 281,
   "archived": false
 }

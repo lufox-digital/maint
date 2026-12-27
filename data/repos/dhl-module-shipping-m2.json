@@ -45,15 +45,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 41,
-    "clones_unique": 37,
-    "views_total": 33,
-    "views_unique": 30,
+    "clones_total": 82,
+    "clones_unique": 38,
+    "views_total": 35,
+    "views_unique": 31,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "dhl.com",
@@ -93,6 +93,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/dhl-module-shipping-m2/issues/11",
         "title": "/issues/11",
         "count": 1,
@@ -113,12 +119,6 @@
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/issues/29",
         "title": "/issues/29",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues/31",
-        "title": "/issues/31",
         "count": 1,
         "uniques": 1
       }

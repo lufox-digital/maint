@@ -31,7 +31,7 @@
     "prs_closed_unmerged": 4,
     "issues_total": 4,
     "releases": 58,
-    "release_downloads": 1082,
+    "release_downloads": 1083,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,24 +40,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 105,
+    "commits": 103,
     "issues_opened": 1,
-    "prs_opened": 40,
-    "prs_merged": 40,
+    "prs_opened": 39,
+    "prs_merged": 39,
     "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 20763,
-    "clones_unique": 630,
-    "views_total": 360,
-    "views_unique": 163,
+    "clones_total": 22094,
+    "clones_unique": 658,
+    "views_total": 359,
+    "views_unique": 160,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 120,
-        "uniques": 60
+        "count": 119,
+        "uniques": 59
+      },
+      {
+        "referrer": "search.brave.com",
+        "count": 8,
+        "uniques": 4
       },
       {
         "referrer": "github.com",
@@ -65,19 +70,14 @@
         "uniques": 5
       },
       {
-        "referrer": "search.brave.com",
-        "count": 6,
-        "uniques": 4
+        "referrer": "chatgpt.com",
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "packagist.org",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "referrer": "chatgpt.com",
-        "count": 3,
-        "uniques": 2
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
@@ -99,14 +99,14 @@
       {
         "path": "/lufox-digital/php-modernization-skill",
         "title": "Overview",
-        "count": 173,
-        "uniques": 99
+        "count": 174,
+        "uniques": 98
       },
       {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/SKILL.md",
         "title": "/blob/main/skills/php-modernization/SKILL.md",
-        "count": 25,
-        "uniques": 16
+        "count": 26,
+        "uniques": 17
       },
       {
         "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization",
@@ -127,12 +127,6 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/php-modernization-skill/tree/main",
-        "title": "/tree/main",
-        "count": 7,
-        "uniques": 6
-      },
-      {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/references/php8-features.md",
         "title": "/blob/main/skills/php-modernization/references/php8-features.md",
         "count": 7,
@@ -141,6 +135,12 @@
       {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/references/php-8.5.md",
         "title": "/blob/main/skills/php-modernization/references/php-8.5.md",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/php-modernization-skill/tree/main",
+        "title": "/tree/main",
         "count": 6,
         "uniques": 5
       },

@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2020-03-12T14:54:31Z",
-  "pushed_at": "2026-12-25T20:08:35Z",
+  "pushed_at": "2026-12-26T10:22:50Z",
   "updated_at": "2026-11-12T09:58:54Z",
   "composer_name": "netresearch/nr-sync",
   "lifetime": {
@@ -27,11 +27,11 @@
     "watchers": 5,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 333,
+    "commits": 335,
     "issues_open": 2,
     "issues_closed": 6,
     "prs_open": 0,
-    "prs_merged": 76,
+    "prs_merged": 77,
     "prs_closed_unmerged": 13,
     "issues_total": 8,
     "releases": 9,
@@ -44,25 +44,20 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 42,
+    "commits": 40,
     "issues_opened": 0,
-    "prs_opened": 15,
-    "prs_merged": 15,
+    "prs_opened": 16,
+    "prs_merged": 16,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 497,
-    "clones_unique": 80,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 529,
+    "clones_unique": 81,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 2,
-        "uniques": 2
-      },
       {
         "referrer": "Google",
         "count": 1,
@@ -78,8 +73,8 @@
       {
         "path": "/lufox-digital/t3x-sync/blob/master/README.md",
         "title": "/blob/master/README.md",
-        "count": 4,
-        "uniques": 4
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-sync/blob/HEAD/Documentation/Images/logo.png",
@@ -116,7 +111,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 197,
+      "contributions": 199,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -168,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-sync/network/dependents"
   },
-  "estimated_downstream_reach": 90,
-  "blast_radius": 90,
+  "estimated_downstream_reach": 91,
+  "blast_radius": 91,
   "archived": false
 }

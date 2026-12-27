@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "default_branch": "main",
   "created_at": "2026-07-28T14:31:41Z",
-  "pushed_at": "2026-12-25T21:20:21Z",
+  "pushed_at": "2026-12-26T21:31:15Z",
   "updated_at": "2026-12-04T10:00:11Z",
   "composer_name": null,
   "lifetime": {
@@ -34,11 +34,11 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 449,
+    "commits": 453,
     "issues_open": 1,
     "issues_closed": 5,
     "prs_open": 2,
-    "prs_merged": 159,
+    "prs_merged": 161,
     "prs_closed_unmerged": 5,
     "issues_total": 6,
     "releases": 10,
@@ -51,17 +51,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 85,
+    "commits": 87,
     "issues_opened": 0,
-    "prs_opened": 37,
-    "prs_merged": 37,
+    "prs_opened": 39,
+    "prs_merged": 39,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5364,
-    "clones_unique": 159,
+    "clones_total": 3449,
+    "clones_unique": 166,
     "views_total": 8,
     "views_unique": 8,
     "top_referrers": [],
@@ -125,17 +125,17 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 326,
+      "contributions": 328,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 76,
+      "contributions": 77,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 30,
+      "contributions": 31,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -156,7 +156,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/network/dependents"
   },
-  "estimated_downstream_reach": 165,
-  "blast_radius": 165,
+  "estimated_downstream_reach": 167,
+  "blast_radius": 167,
   "archived": false
 }

@@ -56,8 +56,8 @@
   "traffic_14d": {
     "clones_total": 28,
     "clones_unique": 25,
-    "views_total": 28,
-    "views_unique": 22,
+    "views_total": 27,
+    "views_unique": 21,
     "top_referrers": [
       {
         "referrer": "DuckDuckGo",
@@ -69,8 +69,8 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-location-finder",
         "title": "Overview",
-        "count": 18,
-        "uniques": 17
+        "count": 17,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src",

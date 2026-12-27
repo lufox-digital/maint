@@ -35,7 +35,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 3,
-    "packagist_downloads": 214983,
+    "packagist_downloads": 215040,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -46,12 +46,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5845,
+    "packagist_downloads": 5720,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 142,
-    "clones_unique": 59,
+    "clones_total": 141,
+    "clones_unique": 61,
     "views_total": 3,
     "views_unique": 3,
     "top_referrers": [],
@@ -89,9 +89,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-interactive-batch-processing",
-    "total": 214983,
-    "monthly": 5845,
-    "daily": 93,
+    "total": 215040,
+    "monthly": 5720,
+    "daily": 57,
     "url": "https://packagist.org/packages/netresearch/module-interactive-batch-processing"
   },
   "ghcr": null,

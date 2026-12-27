@@ -38,25 +38,25 @@
     "release_downloads": 80,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6096,
+    "packagist_downloads": 6131,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 32,
+    "commits": 29,
     "issues_opened": 0,
     "prs_opened": 14,
     "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 531,
+    "packagist_downloads": 550,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 915,
-    "clones_unique": 102,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 1012,
+    "clones_unique": 109,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
@@ -74,6 +74,12 @@
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap/blob/HEAD/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-sitemap/blob/main/LICENSE.txt",
+        "title": "/blob/main/LICENSE.txt",
         "count": 1,
         "uniques": 1
       }
@@ -119,8 +125,8 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6096,
-    "monthly": 531,
+    "total": 6131,
+    "monthly": 550,
     "daily": 31,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },

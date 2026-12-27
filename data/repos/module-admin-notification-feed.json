@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 182274,
+    "packagist_downloads": 182330,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -48,12 +48,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5712,
+    "packagist_downloads": 5586,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 115,
-    "clones_unique": 56,
+    "clones_total": 113,
+    "clones_unique": 57,
     "views_total": 5,
     "views_unique": 5,
     "top_referrers": [],
@@ -92,9 +92,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-admin-notification-feed",
-    "total": 182274,
-    "monthly": 5712,
-    "daily": 84,
+    "total": 182330,
+    "monthly": 5586,
+    "daily": 56,
     "url": "https://packagist.org/packages/netresearch/module-admin-notification-feed"
   },
   "ghcr": null,

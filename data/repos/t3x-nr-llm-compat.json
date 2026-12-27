@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-08-18T16:10:14Z",
-  "pushed_at": "2026-12-26T00:28:08Z",
+  "pushed_at": "2026-12-26T16:58:09Z",
   "updated_at": "2026-11-12T11:50:34Z",
   "composer_name": "netresearch/nr-llm-compat",
   "lifetime": {
@@ -19,34 +19,34 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 295,
+    "commits": 299,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 109,
+    "prs_merged": 111,
     "prs_closed_unmerged": 9,
     "issues_total": 4,
     "releases": 30,
     "release_downloads": 647,
     "contributors": 2,
     "external_contributors": 0,
-    "packagist_downloads": 3522,
+    "packagist_downloads": 3569,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 58,
+    "commits": 59,
     "issues_opened": 0,
-    "prs_opened": 20,
-    "prs_merged": 17,
+    "prs_opened": 21,
+    "prs_merged": 19,
     "releases": 3,
-    "packagist_downloads": 604,
+    "packagist_downloads": 619,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1068,
-    "clones_unique": 103,
+    "clones_total": 1037,
+    "clones_unique": 99,
     "views_total": 1,
     "views_unique": 1,
     "top_referrers": [
@@ -74,7 +74,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 283,
+      "contributions": 287,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -85,8 +85,8 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm-compat",
-    "total": 3522,
-    "monthly": 604,
+    "total": 3569,
+    "monthly": 619,
     "daily": 40,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
@@ -96,7 +96,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/network/dependents"
   },
-  "estimated_downstream_reach": 113,
-  "blast_radius": 113,
+  "estimated_downstream_reach": 115,
+  "blast_radius": 115,
   "archived": false
 }

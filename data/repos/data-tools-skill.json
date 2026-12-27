@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-25T11:46:20Z",
-  "pushed_at": "2026-12-24T19:43:26Z",
+  "pushed_at": "2026-12-26T23:36:12Z",
   "updated_at": "2026-11-23T15:30:48Z",
   "composer_name": null,
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 446,
+    "commits": 454,
     "issues_open": 1,
     "issues_closed": 8,
     "prs_open": 0,
-    "prs_merged": 164,
+    "prs_merged": 167,
     "prs_closed_unmerged": 2,
     "issues_total": 9,
-    "releases": 38,
-    "release_downloads": 558,
+    "releases": 39,
+    "release_downloads": 564,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -38,24 +38,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 111,
+    "commits": 119,
     "issues_opened": 4,
-    "prs_opened": 39,
-    "prs_merged": 39,
-    "releases": 6,
+    "prs_opened": 42,
+    "prs_merged": 42,
+    "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5892,
-    "clones_unique": 361,
-    "views_total": 42,
+    "clones_total": 5987,
+    "clones_unique": 373,
+    "views_total": 54,
     "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "chatgpt.com",
@@ -72,14 +72,20 @@
       {
         "path": "/lufox-digital/data-tools-skill",
         "title": "Overview",
-        "count": 8,
-        "uniques": 5
+        "count": 11,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/data-tools-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 8,
-        "uniques": 2
+        "count": 7,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools",
+        "title": "/tree/main/skills/data-tools",
+        "count": 4,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/data-tools-skill/tree/main/.github",
@@ -90,8 +96,8 @@
       {
         "path": "/lufox-digital/data-tools-skill/blob/main/skills/data-tools/SKILL.md",
         "title": "/blob/main/skills/data-tools/SKILL.md",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/data-tools-skill/tree/main",
@@ -100,8 +106,20 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools",
-        "title": "/tree/main/skills/data-tools",
+        "path": "/lufox-digital/data-tools-skill/tree/main/docs",
+        "title": "/tree/main/docs",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools/references",
+        "title": "/tree/main/skills/data-tools/references",
         "count": 2,
         "uniques": 2
       },
@@ -110,37 +128,19 @@
         "title": "/releases/tag/v1.9.17",
         "count": 2,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/actions/runs/25654416125",
-        "title": "/actions/runs/25654416125",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/blame/main/docs/ARCHITECTURE.md",
-        "title": "/blame/main/docs/ARCHITECTURE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/blob/36253edbafad7103717776fe155bbcde8614dd47/skills/data-tools/SKILL.md",
-        "title": "/blob/36253edbafad7103717776fe155bbcde8614dd47/skills/data-tools/SKILL.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.9.20",
-    "tag_name": "v1.9.20",
-    "published_at": "2026-12-24T09:54:07Z",
-    "url": "https://github.com/lufox-digital/data-tools-skill/releases/tag/v1.9.20"
+    "name": "v1.9.21",
+    "tag_name": "v1.9.21",
+    "published_at": "2026-12-26T16:34:51Z",
+    "url": "https://github.com/lufox-digital/data-tools-skill/releases/tag/v1.9.21"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 342,
+      "contributions": 350,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -166,7 +166,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/data-tools-skill/network/dependents"
   },
-  "estimated_downstream_reach": 173,
-  "blast_radius": 173,
+  "estimated_downstream_reach": 176,
+  "blast_radius": 176,
   "archived": false
 }

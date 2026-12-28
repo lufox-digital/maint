@@ -40,15 +40,15 @@
   "recent_30d": {
     "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 18,
-    "prs_merged": 18,
+    "prs_opened": 16,
+    "prs_merged": 16,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 914,
-    "clones_unique": 84,
+    "clones_total": 1272,
+    "clones_unique": 95,
     "views_total": 10,
     "views_unique": 10,
     "top_referrers": [],

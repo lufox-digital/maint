@@ -33,25 +33,25 @@
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 40503,
+    "packagist_downloads": 40617,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 52,
+    "commits": 50,
     "issues_opened": 0,
-    "prs_opened": 25,
-    "prs_merged": 25,
+    "prs_opened": 24,
+    "prs_merged": 24,
     "releases": 1,
-    "packagist_downloads": 5857,
+    "packagist_downloads": 5888,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1391,
-    "clones_unique": 138,
-    "views_total": 15,
-    "views_unique": 10,
+    "clones_total": 1506,
+    "clones_unique": 153,
+    "views_total": 18,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -92,6 +92,24 @@
       {
         "path": "/lufox-digital/t3x-contexts/blob/main/ChangeLog",
         "title": "/blob/main/ChangeLog",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/blob/main/rector.php",
+        "title": "/blob/main/rector.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/issues/12",
+        "title": "/issues/12",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/issues/19",
+        "title": "/issues/19",
         "count": 1,
         "uniques": 1
       },
@@ -163,9 +181,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 40503,
-    "monthly": 5857,
-    "daily": 612,
+    "total": 40617,
+    "monthly": 5888,
+    "daily": 107,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,

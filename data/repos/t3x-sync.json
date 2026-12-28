@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2020-03-12T14:54:31Z",
-  "pushed_at": "2026-12-26T10:22:50Z",
+  "pushed_at": "2026-12-27T07:53:05Z",
   "updated_at": "2026-11-12T09:58:54Z",
   "composer_name": "netresearch/nr-sync",
   "lifetime": {
@@ -27,11 +27,11 @@
     "watchers": 5,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 335,
+    "commits": 337,
     "issues_open": 2,
     "issues_closed": 6,
     "prs_open": 0,
-    "prs_merged": 77,
+    "prs_merged": 78,
     "prs_closed_unmerged": 13,
     "issues_total": 8,
     "releases": 9,
@@ -44,17 +44,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 40,
+    "commits": 42,
     "issues_opened": 0,
     "prs_opened": 16,
     "prs_merged": 16,
     "releases": 1,
-    "packagist_downloads": 2,
+    "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 529,
-    "clones_unique": 81,
+    "clones_total": 603,
+    "clones_unique": 87,
     "views_total": 6,
     "views_unique": 6,
     "top_referrers": [
@@ -111,7 +111,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 199,
+      "contributions": 201,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -153,7 +153,7 @@
   "packagist": {
     "name": "netresearch/nr-sync",
     "total": 33,
-    "monthly": 2,
+    "monthly": 1,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-sync"
   },
@@ -163,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-sync/network/dependents"
   },
-  "estimated_downstream_reach": 91,
-  "blast_radius": 91,
+  "estimated_downstream_reach": 92,
+  "blast_radius": 92,
   "archived": false
 }

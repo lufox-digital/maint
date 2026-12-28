@@ -24,14 +24,14 @@
     "forks": 1,
     "watchers": 7,
     "network": 1,
-    "open_issues_plus_prs": 4,
+    "open_issues_plus_prs": 5,
     "commits": 53,
-    "issues_open": 1,
+    "issues_open": 2,
     "issues_closed": 1,
     "prs_open": 3,
     "prs_merged": 4,
     "prs_closed_unmerged": 6,
-    "issues_total": 2,
+    "issues_total": 3,
     "releases": 15,
     "release_downloads": 0,
     "contributors": 7,
@@ -43,7 +43,7 @@
   },
   "recent_30d": {
     "commits": 0,
-    "issues_opened": 0,
+    "issues_opened": 1,
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
@@ -51,8 +51,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 68,
-    "clones_unique": 53,
+    "clones_total": 71,
+    "clones_unique": 56,
     "views_total": 7,
     "views_unique": 6,
     "top_referrers": [
@@ -157,7 +157,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/deutschepost-module-autocomplete-sw6/network/dependents"
   },
-  "estimated_downstream_reach": 23,
-  "blast_radius": 23,
+  "estimated_downstream_reach": 24,
+  "blast_radius": 24,
   "archived": false
 }

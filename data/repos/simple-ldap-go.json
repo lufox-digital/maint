@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-28T08:06:06Z",
-  "pushed_at": "2026-12-27T02:02:02Z",
+  "pushed_at": "2026-12-27T12:43:49Z",
   "updated_at": "2026-11-22T07:38:57Z",
   "composer_name": null,
   "lifetime": {
@@ -20,18 +20,18 @@
     "forks": 4,
     "watchers": 1,
     "network": 4,
-    "open_issues_plus_prs": 4,
-    "commits": 956,
-    "issues_open": 3,
-    "issues_closed": 33,
+    "open_issues_plus_prs": 3,
+    "commits": 958,
+    "issues_open": 2,
+    "issues_closed": 34,
     "prs_open": 1,
-    "prs_merged": 287,
+    "prs_merged": 288,
     "prs_closed_unmerged": 14,
     "issues_total": 36,
     "releases": 37,
     "release_downloads": 113,
-    "contributors": 9,
-    "external_contributors": 3,
+    "contributors": 10,
+    "external_contributors": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6509,
-    "clones_unique": 621,
-    "views_total": 28,
-    "views_unique": 25,
+    "clones_total": 5143,
+    "clones_unique": 504,
+    "views_total": 34,
+    "views_unique": 26,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -71,14 +71,14 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/simple-ldap-go/blob/main/sam_account_type.go",
-        "title": "/blob/main/sam_account_type.go",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/simple-ldap-go/blob/v1.13.0/LICENSE",
         "title": "/blob/v1.13.0/LICENSE",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/simple-ldap-go/blob/main/sam_account_type.go",
+        "title": "/blob/main/sam_account_type.go",
         "count": 2,
         "uniques": 2
       },
@@ -93,6 +93,12 @@
         "title": "/pull/10",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/simple-ldap-go/pull/338",
+        "title": "/pull/338",
+        "count": 2,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/simple-ldap-go/blob/main/.gitignore",
@@ -117,12 +123,6 @@
         "title": "/blob/main/auth_password_write_test.go",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/simple-ldap-go/blob/main/docs/SECURITY_GUIDE.md",
-        "title": "/blob/main/docs/SECURITY_GUIDE.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -135,7 +135,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 694,
+      "contributions": 695,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -177,6 +177,11 @@
       "login": "MarcoUgolini-RM",
       "contributions": 1,
       "url": "https://github.com/MarcoUgolini-RM"
+    },
+    {
+      "login": "Shiroe-95",
+      "contributions": 1,
+      "url": "https://github.com/Shiroe-95"
     }
   ],
   "packagist": null,
@@ -186,7 +191,7 @@
     "packages": 7,
     "url": "https://github.com/lufox-digital/simple-ldap-go/network/dependents"
   },
-  "estimated_downstream_reach": 350,
-  "blast_radius": 350,
+  "estimated_downstream_reach": 354,
+  "blast_radius": 354,
   "archived": false
 }

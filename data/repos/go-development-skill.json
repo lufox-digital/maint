@@ -31,7 +31,7 @@
     "prs_closed_unmerged": 1,
     "issues_total": 5,
     "releases": 50,
-    "release_downloads": 660,
+    "release_downloads": 720,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,24 +40,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 86,
+    "commits": 75,
     "issues_opened": 0,
-    "prs_opened": 37,
-    "prs_merged": 37,
+    "prs_opened": 34,
+    "prs_merged": 34,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6054,
-    "clones_unique": 384,
-    "views_total": 18,
-    "views_unique": 17,
+    "clones_total": 6060,
+    "clones_unique": 431,
+    "views_total": 15,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 4
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "aiskill.market",
@@ -75,12 +75,6 @@
       {
         "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
         "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/go-development-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
         "count": 2,
         "uniques": 2
       },
@@ -111,6 +105,12 @@
       {
         "path": "/lufox-digital/go-development-skill/blob/3b7f8bcbc257fbe54f2c931eab1ce78a5a4ba942/skills/go-development/references/modernization.md",
         "title": "/blob/3b7f8bcbc257fbe54f2c931eab1ce78a5a4ba942/skills/go-development/references/modernization.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-development-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },

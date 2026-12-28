@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T13:14:49Z",
-  "pushed_at": "2026-12-27T00:03:39Z",
+  "pushed_at": "2026-12-27T08:56:22Z",
   "updated_at": "2026-12-03T20:24:55Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 3,
     "open_issues_plus_prs": 2,
-    "commits": 1062,
+    "commits": 1070,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 361,
+    "prs_merged": 364,
     "prs_closed_unmerged": 2,
     "issues_total": 6,
     "releases": 81,
-    "release_downloads": 1851,
+    "release_downloads": 1911,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,37 +40,37 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 156,
+    "commits": 157,
     "issues_opened": 0,
-    "prs_opened": 56,
-    "prs_merged": 57,
+    "prs_opened": 59,
+    "prs_merged": 59,
     "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9567,
-    "clones_unique": 529,
-    "views_total": 73,
-    "views_unique": 44,
+    "clones_total": 9244,
+    "clones_unique": 579,
+    "views_total": 57,
+    "views_unique": 40,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 10,
-        "uniques": 8
+        "count": 7,
+        "uniques": 6
       },
       {
         "referrer": "search.brave.com",
-        "count": 4,
-        "uniques": 3
+        "count": 3,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/github-project-skill",
         "title": "Overview",
-        "count": 20,
-        "uniques": 15
+        "count": 15,
+        "uniques": 13
       },
       {
         "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",
@@ -85,26 +85,14 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/actionlint-guide.md",
-        "title": "/blob/main/skills/github-project/references/actionlint-guide.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/reu",
         "title": "/blob/main/skills/github-project/references/reu",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-project-skill/blob/HEAD/skills/github-project/references/repository-structure.md",
-        "title": "/blob/HEAD/skills/github-project/references/repository-structure.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/SKILL.md",
-        "title": "/blob/main/skills/github-project/SKILL.md",
+        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/actionlint-guide.md",
+        "title": "/blob/main/skills/github-project/references/actionlint-guide.md",
         "count": 2,
         "uniques": 2
       },
@@ -125,6 +113,18 @@
         "title": "/blob/main/skills/github-project/references/repo-",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/main/.pre-commit-config.yaml",
+        "title": "/blob/main/.pre-commit-config.yaml",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -137,7 +137,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 937,
+      "contributions": 945,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -163,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/github-project-skill/network/dependents"
   },
-  "estimated_downstream_reach": 373,
-  "blast_radius": 373,
+  "estimated_downstream_reach": 376,
+  "blast_radius": 376,
   "archived": false
 }

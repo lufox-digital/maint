@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-21T10:05:16Z",
-  "pushed_at": "2026-12-26T21:25:08Z",
+  "pushed_at": "2026-12-27T05:06:43Z",
   "updated_at": "2026-11-28T23:31:31Z",
   "composer_name": null,
   "lifetime": {
@@ -31,11 +31,11 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 432,
+    "commits": 435,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 135,
+    "prs_merged": 136,
     "prs_closed_unmerged": 4,
     "issues_total": 1,
     "releases": 43,
@@ -48,19 +48,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 60,
+    "commits": 63,
     "issues_opened": 0,
-    "prs_opened": 26,
-    "prs_merged": 26,
+    "prs_opened": 27,
+    "prs_merged": 27,
     "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7655,
-    "clones_unique": 315,
-    "views_total": 50,
-    "views_unique": 44,
+    "clones_total": 7344,
+    "clones_unique": 343,
+    "views_total": 49,
+    "views_unique": 43,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -145,7 +145,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 331,
+      "contributions": 334,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -171,7 +171,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-ddev-skill/network/dependents"
   },
-  "estimated_downstream_reach": 138,
-  "blast_radius": 138,
+  "estimated_downstream_reach": 139,
+  "blast_radius": 139,
   "archived": false
 }

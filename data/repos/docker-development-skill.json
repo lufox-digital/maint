@@ -54,15 +54,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5832,
-    "clones_unique": 439,
-    "views_total": 54,
-    "views_unique": 47,
+    "clones_total": 5993,
+    "clones_unique": 503,
+    "views_total": 55,
+    "views_unique": 49,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 5
+        "count": 7,
+        "uniques": 6
       },
       {
         "referrer": "aiskill.market",
@@ -84,8 +84,8 @@
       {
         "path": "/lufox-digital/docker-development-skill",
         "title": "Overview",
-        "count": 21,
-        "uniques": 20
+        "count": 24,
+        "uniques": 23
       },
       {
         "path": "/lufox-digital/docker-development-skill/issues",
@@ -104,12 +104,6 @@
         "title": "/blob/main/AGENTS.md",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/docker-development-skill/blob/0d121a0f459cd88277d0a79ea191ce93d21ef1b5/skills/docker-development/SKILL.md",
-        "title": "/blob/0d121a0f459cd88277d0a79ea191ce93d21ef1b5/skills/docker-development/SKILL.md",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/README.md",
@@ -138,6 +132,12 @@
       {
         "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bind-mount-ownership.md",
         "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bind-mount-ownership.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/build-secret-leaks.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/build-secret-leaks.md",
         "count": 1,
         "uniques": 1
       }

@@ -30,23 +30,23 @@
     "release_downloads": 1191,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 5146,
+    "packagist_downloads": 5152,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 101,
-    "issues_opened": 3,
-    "prs_opened": 36,
-    "prs_merged": 35,
+    "commits": 84,
+    "issues_opened": 0,
+    "prs_opened": 33,
+    "prs_merged": 33,
     "releases": 3,
-    "packagist_downloads": 931,
+    "packagist_downloads": 803,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1030,
-    "clones_unique": 108,
+    "clones_total": 1158,
+    "clones_unique": 120,
     "views_total": 3,
     "views_unique": 2,
     "top_referrers": [
@@ -95,9 +95,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-repurpose",
-    "total": 5146,
-    "monthly": 931,
-    "daily": 63,
+    "total": 5152,
+    "monthly": 803,
+    "daily": 7,
     "url": "https://packagist.org/packages/netresearch/nr-repurpose"
   },
   "ghcr": null,

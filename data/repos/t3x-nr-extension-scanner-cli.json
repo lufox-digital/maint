@@ -47,21 +47,33 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 736,
-    "clones_unique": 79,
-    "views_total": 3,
-    "views_unique": 3,
-    "top_referrers": [],
+    "clones_total": 753,
+    "clones_unique": 85,
+    "views_total": 5,
+    "views_unique": 4,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-extension-scanner-cli",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-nr-extension-scanner-cli/blob/main/CONTRIBUTING.md",
         "title": "/blob/main/CONTRIBUTING.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-extension-scanner-cli/blob/main/composer.json",
+        "title": "/blob/main/composer.json",
         "count": 1,
         "uniques": 1
       },

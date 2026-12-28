@@ -47,18 +47,13 @@
   "traffic_14d": {
     "clones_total": 17,
     "clones_unique": 13,
-    "views_total": 23,
-    "views_unique": 18,
+    "views_total": 15,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 11,
-        "uniques": 10
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
+        "count": 8,
+        "uniques": 7
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
@@ -70,30 +65,18 @@
       {
         "path": "/lufox-digital/udp-proxy",
         "title": "Overview",
-        "count": 17,
-        "uniques": 16
+        "count": 12,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/udp-proxy/releases",
         "title": "/releases",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/udp-proxy/blob/main/main.go",
-        "title": "/blob/main/main.go",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/udp-proxy/issues/3",
         "title": "/issues/3",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/udp-proxy/tree/main/internal/build",
-        "title": "/tree/main/internal/build",
         "count": 1,
         "uniques": 1
       }

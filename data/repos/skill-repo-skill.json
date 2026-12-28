@@ -31,7 +31,7 @@
     "prs_closed_unmerged": 9,
     "issues_total": 54,
     "releases": 116,
-    "release_downloads": 1909,
+    "release_downloads": 1921,
     "contributors": 7,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,55 +40,60 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 265,
+    "commits": 254,
     "issues_opened": 10,
-    "prs_opened": 87,
-    "prs_merged": 85,
-    "releases": 17,
+    "prs_opened": 84,
+    "prs_merged": 82,
+    "releases": 16,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 27259,
-    "clones_unique": 577,
-    "views_total": 121,
-    "views_unique": 88,
+    "clones_total": 26601,
+    "clones_unique": 616,
+    "views_total": 132,
+    "views_unique": 93,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 34,
-        "uniques": 31
+        "count": 37,
+        "uniques": 34
       },
       {
         "referrer": "coccoc.com",
         "count": 4,
         "uniques": 3
+      },
+      {
+        "referrer": "github.com",
+        "count": 2,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/skill-repo-skill",
         "title": "Overview",
-        "count": 51,
-        "uniques": 43
+        "count": 55,
+        "uniques": 46
       },
       {
         "path": "/lufox-digital/skill-repo-skill/tree/main/skills/skill-repo",
         "title": "/tree/main/skills/skill-repo",
-        "count": 8,
-        "uniques": 8
+        "count": 10,
+        "uniques": 10
       },
       {
         "path": "/lufox-digital/skill-repo-skill/blob/main/skills/skill-repo/SKILL.md",
         "title": "/blob/main/skills/skill-repo/SKILL.md",
-        "count": 6,
-        "uniques": 5
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/skill-repo-skill/releases",
         "title": "/releases",
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/skill-repo-skill/blob/main/AGENTS.md",

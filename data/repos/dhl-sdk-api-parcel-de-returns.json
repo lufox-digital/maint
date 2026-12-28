@@ -40,7 +40,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 103662,
+    "packagist_downloads": 103736,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
@@ -51,12 +51,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 7094,
+    "packagist_downloads": 7079,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 146,
-    "clones_unique": 95,
+    "clones_total": 140,
+    "clones_unique": 93,
     "views_total": 7,
     "views_unique": 6,
     "top_referrers": [],
@@ -101,9 +101,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de-returns",
-    "total": 103662,
-    "monthly": 7094,
-    "daily": 69,
+    "total": 103736,
+    "monthly": 7079,
+    "daily": 66,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de-returns"
   },
   "ghcr": null,

@@ -37,7 +37,7 @@
     "prs_closed_unmerged": 4,
     "issues_total": 19,
     "releases": 71,
-    "release_downloads": 1481,
+    "release_downloads": 1537,
     "contributors": 6,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,34 +46,34 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 104,
+    "commits": 92,
     "issues_opened": 2,
-    "prs_opened": 40,
-    "prs_merged": 40,
+    "prs_opened": 38,
+    "prs_merged": 38,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4708,
-    "clones_unique": 762,
-    "views_total": 258,
-    "views_unique": 122,
+    "clones_total": 4924,
+    "clones_unique": 693,
+    "views_total": 269,
+    "views_unique": 127,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 58,
-        "uniques": 47
+        "count": 62,
+        "uniques": 48
+      },
+      {
+        "referrer": "github.com",
+        "count": 8,
+        "uniques": 6
       },
       {
         "referrer": "search.brave.com",
         "count": 7,
         "uniques": 6
-      },
-      {
-        "referrer": "github.com",
-        "count": 7,
-        "uniques": 5
       },
       {
         "referrer": "Bing",
@@ -91,6 +91,11 @@
         "uniques": 1
       },
       {
+        "referrer": "StartPage",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "referrer": "safe.menlosecurity.com",
         "count": 1,
         "uniques": 1
@@ -105,19 +110,19 @@
       {
         "path": "/lufox-digital/agent-rules-skill",
         "title": "Overview",
-        "count": 120,
-        "uniques": 87
-      },
-      {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
-        "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 24,
-        "uniques": 20
+        "count": 125,
+        "uniques": 90
       },
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
         "title": "/tree/main/skills/agent-rules",
-        "count": 24,
+        "count": 25,
+        "uniques": 21
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
+        "title": "/blob/main/skills/agent-rules/SKILL.md",
+        "count": 25,
         "uniques": 20
       },
       {
@@ -135,14 +140,8 @@
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main",
         "title": "/tree/main",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
-        "title": "/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
-        "count": 3,
-        "uniques": 3
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/agent-rules-skill/issues/94",
@@ -151,16 +150,22 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/agent-rules-skill",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/agent-rules-skill/tree/main/.github",
         "title": "/tree/main/.github",
         "count": 3,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/blob/main/CLAUDE.md",
+        "title": "/blob/main/CLAUDE.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/blob/main/SECURITY-AUDIT.md",
+        "title": "/blob/main/SECURITY-AUDIT.md",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },

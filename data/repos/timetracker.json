@@ -49,7 +49,7 @@
     "contributors": 12,
     "external_contributors": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 68995,
+    "ghcr_downloads": 69037,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -60,13 +60,13 @@
     "prs_merged": 151,
     "releases": 12,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4353
+    "ghcr_downloads": 4335
   },
   "traffic_14d": {
-    "clones_total": 14272,
-    "clones_unique": 956,
-    "views_total": 105,
-    "views_unique": 91,
+    "clones_total": 10543,
+    "clones_unique": 792,
+    "views_total": 98,
+    "views_unique": 86,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -83,8 +83,8 @@
       {
         "path": "/lufox-digital/timetracker",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
+        "count": 8,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/timetracker/blob/main/README.md",
@@ -97,6 +97,12 @@
         "title": "/blob/main/.github/workflows/release.yml).",
         "count": 4,
         "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/timetracker/tree/main/bin",
+        "title": "/tree/main/bin",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/netresearch/timetracker",
@@ -117,18 +123,6 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/timetracker/blob/main/docs/PROJECT_INDEX.md",
-        "title": "/blob/main/docs/PROJECT_INDEX.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/timetracker/blob/main/docs/adr/ADR-005-caching-strategy.md",
-        "title": "/blob/main/docs/adr/ADR-005-caching-strategy.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/timetracker/blob/main/docs/apcu-setup.md",
         "title": "/blob/main/docs/apcu-setup.md",
         "count": 2,
@@ -137,6 +131,12 @@
       {
         "path": "/lufox-digital/timetracker/blob/main/docs/images/hero-split.png",
         "title": "/blob/main/docs/images/hero-split.png",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/timetracker/tree/main/docs",
+        "title": "/tree/main/docs",
         "count": 2,
         "uniques": 2
       }
@@ -206,18 +206,18 @@
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-        "total": 3365,
-        "thirty_day": 3365
+        "total": 3407,
+        "thirty_day": 3407
       },
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
         "total": 65630,
-        "thirty_day": 988
+        "thirty_day": 928
       }
     ],
-    "total": 68995,
-    "thirty_day": 4353
+    "total": 69037,
+    "thirty_day": 4335
   },
   "dependents": {
     "repositories": 0,

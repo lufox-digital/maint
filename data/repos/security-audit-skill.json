@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:25Z",
-  "pushed_at": "2026-12-26T23:44:00Z",
+  "pushed_at": "2026-12-27T08:59:54Z",
   "updated_at": "2026-12-22T07:37:52Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 7,
     "open_issues_plus_prs": 2,
-    "commits": 678,
+    "commits": 682,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 226,
+    "prs_merged": 228,
     "prs_closed_unmerged": 7,
     "issues_total": 6,
     "releases": 53,
-    "release_downloads": 1051,
+    "release_downloads": 1099,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,39 +40,39 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 131,
+    "commits": 133,
     "issues_opened": 2,
-    "prs_opened": 43,
-    "prs_merged": 44,
+    "prs_opened": 45,
+    "prs_merged": 45,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 13486,
-    "clones_unique": 1430,
-    "views_total": 974,
-    "views_unique": 682,
+    "clones_total": 13132,
+    "clones_unique": 1316,
+    "views_total": 834,
+    "views_unique": 539,
     "top_referrers": [
       {
         "referrer": "t.co",
-        "count": 361,
-        "uniques": 309
+        "count": 232,
+        "uniques": 191
       },
       {
         "referrer": "Google",
-        "count": 125,
-        "uniques": 103
+        "count": 131,
+        "uniques": 110
       },
       {
         "referrer": "github.com",
-        "count": 14,
-        "uniques": 9
+        "count": 13,
+        "uniques": 8
       },
       {
         "referrer": "chatgpt.com",
-        "count": 8,
-        "uniques": 7
+        "count": 9,
+        "uniques": 8
       },
       {
         "referrer": "search.brave.com",
@@ -109,26 +109,26 @@
       {
         "path": "/lufox-digital/security-audit-skill",
         "title": "Overview",
-        "count": 669,
-        "uniques": 553
+        "count": 515,
+        "uniques": 415
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/SKILL.md",
         "title": "/blob/main/skills/security-audit/SKILL.md",
-        "count": 70,
-        "uniques": 64
+        "count": 74,
+        "uniques": 67
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit",
         "title": "/tree/main/skills/security-audit",
-        "count": 39,
-        "uniques": 23
+        "count": 40,
+        "uniques": 24
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main",
         "title": "/tree/main",
-        "count": 14,
-        "uniques": 13
+        "count": 13,
+        "uniques": 12
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/references",
@@ -151,8 +151,8 @@
       {
         "path": "/lufox-digital/security-audit-skill/issues",
         "title": "/issues",
-        "count": 8,
-        "uniques": 6
+        "count": 9,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/references/javascript-typescript-security-features.md",
@@ -161,8 +161,8 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/scripts/scanners",
-        "title": "/tree/main/skills/security-audit/scripts/scanners",
+        "path": "/lufox-digital/security-audit-skill/tree/main/skills",
+        "title": "/tree/main/skills",
         "count": 5,
         "uniques": 5
       }
@@ -177,7 +177,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 549,
+      "contributions": 553,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -213,7 +213,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/security-audit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 249,
-  "blast_radius": 249,
+  "estimated_downstream_reach": 251,
+  "blast_radius": 251,
   "archived": false
 }

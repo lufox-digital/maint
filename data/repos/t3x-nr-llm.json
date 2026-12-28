@@ -42,26 +42,26 @@
     "prs_closed_unmerged": 52,
     "issues_total": 178,
     "releases": 138,
-    "release_downloads": 6771,
+    "release_downloads": 6797,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 114746,
+    "packagist_downloads": 114980,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 329,
-    "issues_opened": 10,
-    "prs_opened": 104,
-    "prs_merged": 101,
+    "commits": 301,
+    "issues_opened": 7,
+    "prs_opened": 97,
+    "prs_merged": 99,
     "releases": 5,
-    "packagist_downloads": 25527,
+    "packagist_downloads": 24773,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9854,
-    "clones_unique": 572,
+    "clones_total": 10562,
+    "clones_unique": 504,
     "views_total": 48,
     "views_unique": 38,
     "top_referrers": [
@@ -71,12 +71,12 @@
         "uniques": 2
       },
       {
-        "referrer": "lufox-digital.github.io",
+        "referrer": "github.com",
         "count": 1,
         "uniques": 1
       },
       {
-        "referrer": "t.co",
+        "referrer": "lufox-digital.github.io",
         "count": 1,
         "uniques": 1
       }
@@ -101,12 +101,6 @@
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/t3x-nr-llm",
-        "title": "Overview",
-        "count": 5,
-        "uniques": 4
-      },
-      {
         "path": "/lufox-digital/t3x-nr-llm/blob/main/Build/Scripts/ciFunctionalParallel.sh",
         "title": "/blob/main/Build/Scripts/ciFunctionalParallel.sh",
         "count": 4,
@@ -117,6 +111,12 @@
         "title": "/pull/1558",
         "count": 4,
         "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-llm",
+        "title": "Overview",
+        "count": 4,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/t3x-nr-llm/blob/main/Classes/Service/Agent/PendingTurnDigest.php",
@@ -189,9 +189,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 114746,
-    "monthly": 25527,
-    "daily": 1529,
+    "total": 114980,
+    "monthly": 24773,
+    "daily": 350,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,

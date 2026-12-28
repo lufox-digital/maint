@@ -40,19 +40,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 58,
+    "commits": 57,
     "issues_opened": 0,
     "prs_opened": 25,
-    "prs_merged": 26,
+    "prs_merged": 25,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6215,
-    "clones_unique": 352,
-    "views_total": 97,
-    "views_unique": 56,
+    "clones_total": 5966,
+    "clones_unique": 363,
+    "views_total": 94,
+    "views_unique": 53,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -90,8 +90,8 @@
       {
         "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/references/upgrade-v13-to-v14.md",
         "title": "/blob/main/skills/typo3-extension-upgrade/references/upgrade-v13-to-v14.md",
-        "count": 10,
-        "uniques": 9
+        "count": 9,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/SKILL.md",

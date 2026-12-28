@@ -34,7 +34,7 @@
     "release_downloads": 0,
     "contributors": 16,
     "external_contributors": 12,
-    "packagist_downloads": 287852,
+    "packagist_downloads": 287888,
     "ghcr_downloads": 0,
     "dependents_repos": 49,
     "dependents_packages": 8
@@ -45,14 +45,14 @@
     "prs_opened": 3,
     "prs_merged": 3,
     "releases": 0,
-    "packagist_downloads": 2767,
+    "packagist_downloads": 2801,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 152,
-    "clones_unique": 77,
-    "views_total": 85,
-    "views_unique": 76,
+    "clones_total": 160,
+    "clones_unique": 84,
+    "views_total": 84,
+    "views_unique": 75,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -67,15 +67,15 @@
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/composer-patches-plugin/blob/master/README.md",
-        "title": "/blob/master/README.md",
-        "count": 5,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/composer-patches-plugin",
         "title": "Overview",
         "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/composer-patches-plugin/blob/master/README.md",
+        "title": "/blob/master/README.md",
+        "count": 4,
         "uniques": 4
       },
       {
@@ -93,6 +93,12 @@
       {
         "path": "/lufox-digital/composer-patches-plugin/issues/24",
         "title": "/issues/24",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/composer-patches-plugin/issues/4",
+        "title": "/issues/4",
         "count": 3,
         "uniques": 3
       },
@@ -117,12 +123,6 @@
       {
         "path": "/lufox-digital/composer-patches-plugin/issues/11",
         "title": "/issues/11",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/composer-patches-plugin/issues/12",
-        "title": "/issues/12",
         "count": 2,
         "uniques": 2
       }
@@ -188,9 +188,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-patches-plugin",
-    "total": 287852,
-    "monthly": 2767,
-    "daily": 30,
+    "total": 287888,
+    "monthly": 2801,
+    "daily": 34,
     "url": "https://packagist.org/packages/netresearch/composer-patches-plugin"
   },
   "ghcr": null,

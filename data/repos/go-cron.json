@@ -34,7 +34,7 @@
     "stars": 70,
     "forks": 9,
     "watchers": 3,
-    "network": 1707,
+    "network": 1709,
     "open_issues_plus_prs": 8,
     "commits": 1219,
     "issues_open": 7,
@@ -44,7 +44,7 @@
     "prs_closed_unmerged": 13,
     "issues_total": 221,
     "releases": 24,
-    "release_downloads": 389,
+    "release_downloads": 390,
     "contributors": 37,
     "external_contributors": 34,
     "packagist_downloads": 0,
@@ -53,24 +53,24 @@
     "dependents_packages": 111
   },
   "recent_30d": {
-    "commits": 216,
+    "commits": 212,
     "issues_opened": 4,
-    "prs_opened": 33,
-    "prs_merged": 31,
+    "prs_opened": 32,
+    "prs_merged": 30,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8193,
-    "clones_unique": 439,
-    "views_total": 814,
-    "views_unique": 182,
+    "clones_total": 8700,
+    "clones_unique": 444,
+    "views_total": 763,
+    "views_unique": 178,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 24,
-        "uniques": 13
+        "count": 23,
+        "uniques": 12
       },
       {
         "referrer": "github.com",
@@ -86,54 +86,38 @@
         "referrer": "DuckDuckGo",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "referrer": "accessibleweb.com",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "search.brave.com",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/go-cron",
         "title": "Overview",
-        "count": 100,
-        "uniques": 41
+        "count": 82,
+        "uniques": 38
       },
       {
         "path": "/lufox-digital/go-cron/pulls",
         "title": "/pulls",
-        "count": 61,
+        "count": 65,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/go-cron/commits/main",
-        "title": "/commits/main",
-        "count": 32,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/go-cron/issues",
-        "title": "/issues",
-        "count": 31,
-        "uniques": 5
       },
       {
         "path": "/lufox-digital/go-cron/pull/534",
         "title": "/pull/534",
-        "count": 30,
+        "count": 31,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-cron/issues",
+        "title": "/issues",
+        "count": 30,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/go-cron/releases",
         "title": "/releases",
-        "count": 18,
-        "uniques": 10
+        "count": 16,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/go-cron/pull/529",
@@ -154,10 +138,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/go-cron/blob/main/go.mod",
-        "title": "/blob/main/go.mod",
-        "count": 7,
-        "uniques": 4
+        "path": "/lufox-digital/go-cron/pull/525",
+        "title": "/pull/525",
+        "count": 6,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-cron/discussions",
+        "title": "/discussions",
+        "count": 5,
+        "uniques": 5
       }
     ]
   },

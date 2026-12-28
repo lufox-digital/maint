@@ -44,17 +44,17 @@
   "recent_30d": {
     "commits": 40,
     "issues_opened": 0,
-    "prs_opened": 18,
-    "prs_merged": 18,
+    "prs_opened": 17,
+    "prs_merged": 17,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 883,
-    "clones_unique": 93,
-    "views_total": 16,
-    "views_unique": 16,
+    "clones_total": 896,
+    "clones_unique": 96,
+    "views_total": 18,
+    "views_unique": 18,
     "top_referrers": [],
     "top_paths": [
       {
@@ -94,6 +94,18 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-universal-messenger/issues/3",
+        "title": "/issues/3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/issues/8",
+        "title": "/issues/8",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-universal-messenger/pulse",
         "title": "/pulse",
         "count": 1,
@@ -102,18 +114,6 @@
       {
         "path": "/lufox-digital/t3x-universal-messenger/releases/tag/1.0.0",
         "title": "/releases/tag/1.0.0",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/2.0.3",
-        "title": "/releases/tag/2.0.3",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/v3.1.1",
-        "title": "/releases/tag/v3.1.1",
         "count": 1,
         "uniques": 1
       }

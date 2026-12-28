@@ -27,7 +27,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-04-03T08:29:24Z",
-  "pushed_at": "2026-12-21T07:36:28Z",
+  "pushed_at": "2026-12-28T02:59:04Z",
   "updated_at": "2026-11-23T23:36:06Z",
   "composer_name": null,
   "lifetime": {
@@ -36,11 +36,11 @@
     "watchers": 1,
     "network": 4,
     "open_issues_plus_prs": 5,
-    "commits": 2142,
+    "commits": 2144,
     "issues_open": 4,
     "issues_closed": 18,
     "prs_open": 1,
-    "prs_merged": 493,
+    "prs_merged": 494,
     "prs_closed_unmerged": 46,
     "issues_total": 22,
     "releases": 0,
@@ -55,15 +55,15 @@
   "recent_30d": {
     "commits": 62,
     "issues_opened": 2,
-    "prs_opened": 24,
-    "prs_merged": 26,
+    "prs_opened": 25,
+    "prs_merged": 27,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1292,
-    "clones_unique": 396,
+    "clones_total": 1291,
+    "clones_unique": 395,
     "views_total": 34,
     "views_unique": 24,
     "top_referrers": [
@@ -104,6 +104,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ENTITY_MAPPING.md",
+        "title": "/blob/main/docs/ENTITY_MAPPING.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/jira-to-openproject/tree/main",
         "title": "/tree/main",
         "count": 2,
@@ -116,26 +122,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ENTITY_MAPPING.md",
-        "title": "/blob/main/docs/ENTITY_MAPPING.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/MIGRATION_COMPONENTS.md",
         "title": "/blob/main/docs/MIGRATION_COMPONENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/WORKFLOW_STATUS_GUIDE.md",
-        "title": "/blob/main/docs/WORKFLOW_STATUS_GUIDE.md",
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
+        "title": "/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
-        "title": "/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
+        "title": "/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
         "count": 1,
         "uniques": 1
       }
@@ -150,7 +150,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 114,
+      "contributions": 115,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 4,
+      "contributions": 5,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
@@ -176,7 +176,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/jira-to-openproject/network/dependents"
   },
-  "estimated_downstream_reach": 523,
-  "blast_radius": 523,
+  "estimated_downstream_reach": 524,
+  "blast_radius": 524,
   "archived": false
 }

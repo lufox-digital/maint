@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 296,
-    "clones_unique": 45,
-    "views_total": 25,
-    "views_unique": 25,
+    "clones_total": 365,
+    "clones_unique": 56,
+    "views_total": 23,
+    "views_unique": 23,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,20 +74,14 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/commits",
-        "title": "/pull/7/commits",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/ansible_role_docker_containers/tree/main/molecule",
         "title": "/tree/main/molecule",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
-        "title": "/blob/main/.gitignore",
+        "path": "/lufox-digital/ansible_role_docker_containers",
+        "title": "Overview",
         "count": 2,
         "uniques": 2
       },
@@ -110,14 +104,20 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers",
-        "title": "Overview",
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
         "count": 1,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.yamllint",
         "title": "/blob/main/.yamllint",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
         "count": 1,
         "uniques": 1
       }

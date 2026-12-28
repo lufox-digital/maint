@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 272259,
+    "packagist_downloads": 272337,
     "ghcr_downloads": 0,
     "dependents_repos": 18,
     "dependents_packages": 3
@@ -47,24 +47,19 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6465,
+    "packagist_downloads": 6455,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 164,
-    "clones_unique": 75,
-    "views_total": 20,
+    "clones_total": 138,
+    "clones_unique": 65,
+    "views_total": 17,
     "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "t.co",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
@@ -77,14 +72,8 @@
       {
         "path": "/lufox-digital/module-shipping-core/pull/18",
         "title": "/pull/18",
-        "count": 4,
+        "count": 3,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/module-shipping-core/issues/17",
-        "title": "/issues/17",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/module-shipping-core/blob/5.2.0/CHANGELOG.md",
@@ -101,6 +90,12 @@
       {
         "path": "/lufox-digital/module-shipping-core/blob/5.2.0/Controller/Rma/View.php",
         "title": "/blob/5.2.0/Controller/Rma/View.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
         "count": 1,
         "uniques": 1
       },
@@ -155,9 +150,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-core",
-    "total": 272259,
-    "monthly": 6465,
-    "daily": 59,
+    "total": 272337,
+    "monthly": 6455,
+    "daily": 73,
     "url": "https://packagist.org/packages/netresearch/module-shipping-core"
   },
   "ghcr": null,

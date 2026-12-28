@@ -53,24 +53,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 179,
+    "commits": 133,
     "issues_opened": 0,
-    "prs_opened": 51,
-    "prs_merged": 52,
-    "releases": 11,
+    "prs_opened": 49,
+    "prs_merged": 50,
+    "releases": 10,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2500,
-    "clones_unique": 378,
+    "clones_total": 2792,
+    "clones_unique": 354,
     "views_total": 73,
     "views_unique": 49,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 12,
-        "uniques": 11
+        "count": 13,
+        "uniques": 12
       },
       {
         "referrer": "github.com",
@@ -82,8 +82,8 @@
       {
         "path": "/lufox-digital/matrix-skill",
         "title": "Overview",
-        "count": 12,
-        "uniques": 10
+        "count": 13,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/e2ee-guide.md",
@@ -96,12 +96,6 @@
         "title": "/blob/main/skills/matrix-communication/references/hookshot-integration.md",
         "count": 6,
         "uniques": 6
-      },
-      {
-        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
-        "count": 3,
-        "uniques": 3
       },
       {
         "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
@@ -124,6 +118,12 @@
       {
         "path": "/lufox-digital/matrix-skill/blob/main/SECURITY-AUDIT.md",
         "title": "/blob/main/SECURITY-AUDIT.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
+        "title": "/blob/main/skills/matrix-administration/references/synapse-admin-api.md",
         "count": 2,
         "uniques": 2
       },

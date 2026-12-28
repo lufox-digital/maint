@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 168,
+    "commits": 139,
     "issues_opened": 1,
-    "prs_opened": 56,
-    "prs_merged": 56,
-    "releases": 7,
+    "prs_opened": 54,
+    "prs_merged": 55,
+    "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8968,
-    "clones_unique": 403,
-    "views_total": 48,
-    "views_unique": 41,
+    "clones_total": 9244,
+    "clones_unique": 483,
+    "views_total": 60,
+    "views_unique": 51,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -57,8 +57,8 @@
       },
       {
         "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
@@ -99,28 +99,28 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-release-skill/pull/19",
-        "title": "/pull/19",
+        "path": "/lufox-digital/github-release-skill/compare/v1.7.4...v1.7.5",
+        "title": "/compare/v1.7.4...v1.7.5",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-release-skill/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/release-process.md",
-        "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/release-process.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/github-release-skill/compare/v1.7.5...v1.8.0",
+        "title": "/compare/v1.7.5...v1.8.0",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-release-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/github-release-skill/compare/v1.8.0...HEAD",
+        "title": "/compare/v1.8.0...HEAD",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/github-release-skill/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/github-release-skill/pull/19",
+        "title": "/pull/19",
+        "count": 3,
+        "uniques": 3
       }
     ]
   },

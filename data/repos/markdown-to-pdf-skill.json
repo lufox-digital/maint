@@ -45,15 +45,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3851,
-    "clones_unique": 279,
+    "clones_total": 3577,
+    "clones_unique": 283,
     "views_total": 52,
-    "views_unique": 41,
+    "views_unique": 39,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 28,
-        "uniques": 24
+        "count": 25,
+        "uniques": 22
       },
       {
         "referrer": "github.com",
@@ -65,8 +65,8 @@
       {
         "path": "/lufox-digital/markdown-to-pdf-skill",
         "title": "Overview",
-        "count": 22,
-        "uniques": 18
+        "count": 20,
+        "uniques": 17
       },
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/SKILL.md",
@@ -105,8 +105,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/markdown-to-pdf-skill/pull/94",
-        "title": "/pull/94",
+        "path": "/lufox-digital/markdown-to-pdf-skill/releases/tag/v2.0.3",
+        "title": "/releases/tag/v2.0.3",
         "count": 1,
         "uniques": 1
       },
@@ -117,8 +117,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills/markdown-to-pdf/scripts",
-        "title": "/tree/main/skills/markdown-to-pdf/scripts",
+        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills",
+        "title": "/tree/main/skills",
         "count": 1,
         "uniques": 1
       }

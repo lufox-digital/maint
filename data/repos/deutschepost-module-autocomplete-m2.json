@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 4,
-    "packagist_downloads": 254773,
+    "packagist_downloads": 254829,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,22 +43,16 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4359,
+    "packagist_downloads": 4335,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 77,
-    "clones_unique": 66,
-    "views_total": 9,
-    "views_unique": 8,
+    "clones_total": 78,
+    "clones_unique": 67,
+    "views_total": 6,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-m2/wiki/Documentation-English",
-        "title": "/wiki/Documentation-English",
-        "count": 4,
-        "uniques": 4
-      },
       {
         "path": "/lufox-digital/deutschepost-module-autocomplete-m2/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
@@ -68,6 +62,12 @@
       {
         "path": "/lufox-digital/deutschepost-module-autocomplete-m2/blob/main/LICENSE.md",
         "title": "/blob/main/LICENSE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-autocomplete-m2/blob/main/Model/AuthService.php",
+        "title": "/blob/main/Model/AuthService.php",
         "count": 1,
         "uniques": 1
       },
@@ -120,9 +120,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-autocomplete-m2",
-    "total": 254773,
-    "monthly": 4359,
-    "daily": 46,
+    "total": 254829,
+    "monthly": 4335,
+    "daily": 51,
     "url": "https://packagist.org/packages/deutschepost/module-autocomplete-m2"
   },
   "ghcr": null,

@@ -39,14 +39,14 @@
     "commits": 40,
     "issues_opened": 0,
     "prs_opened": 21,
-    "prs_merged": 21,
+    "prs_merged": 20,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3338,
-    "clones_unique": 260,
+    "clones_total": 3168,
+    "clones_unique": 261,
     "views_total": 4,
     "views_unique": 4,
     "top_referrers": [],

@@ -42,22 +42,22 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 374234,
+    "packagist_downloads": 374315,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 9,
+    "commits": 7,
     "issues_opened": 0,
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6553,
+    "packagist_downloads": 6547,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 129,
+    "clones_total": 174,
     "clones_unique": 74,
     "views_total": 13,
     "views_unique": 12,
@@ -134,9 +134,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-tracking",
-    "total": 374234,
-    "monthly": 6553,
-    "daily": 69,
+    "total": 374315,
+    "monthly": 6547,
+    "daily": 73,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-tracking"
   },
   "ghcr": null,

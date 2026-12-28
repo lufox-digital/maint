@@ -49,16 +49,10 @@
   "traffic_14d": {
     "clones_total": 20,
     "clones_unique": 18,
-    "views_total": 2,
-    "views_unique": 2,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/deutschepost-module-addressfactory-m1",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/deutschepost-module-addressfactory-m1/issues/3",
         "title": "/issues/3",

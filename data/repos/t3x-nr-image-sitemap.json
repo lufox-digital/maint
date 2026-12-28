@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-09-03T11:26:07Z",
-  "pushed_at": "2026-12-25T21:22:44Z",
+  "pushed_at": "2026-12-27T07:50:15Z",
   "updated_at": "2026-11-12T11:55:35Z",
   "composer_name": "netresearch/nr-image-sitemap",
   "lifetime": {
@@ -27,49 +27,49 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 240,
+    "commits": 242,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 80,
+    "prs_merged": 81,
     "prs_closed_unmerged": 10,
     "issues_total": 4,
     "releases": 9,
     "release_downloads": 80,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6131,
+    "packagist_downloads": 6135,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 29,
+    "commits": 31,
     "issues_opened": 0,
     "prs_opened": 14,
     "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 550,
+    "packagist_downloads": 539,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1012,
-    "clones_unique": 109,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 1017,
+    "clones_unique": 112,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-nr-image-sitemap",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/t3x-nr-image-sitemap/pulse",
         "title": "/pulse",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-sitemap",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap/blob/HEAD/docs/SECURITY-ASSURANCE.md",
@@ -80,6 +80,12 @@
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap/blob/main/LICENSE.txt",
         "title": "/blob/main/LICENSE.txt",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-sitemap/issues/2",
+        "title": "/issues/2",
         "count": 1,
         "uniques": 1
       }
@@ -94,7 +100,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 182,
+      "contributions": 184,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -125,9 +131,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6131,
-    "monthly": 550,
-    "daily": 31,
+    "total": 6135,
+    "monthly": 539,
+    "daily": 4,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,
@@ -136,7 +142,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-image-sitemap/network/dependents"
   },
-  "estimated_downstream_reach": 87,
-  "blast_radius": 87,
+  "estimated_downstream_reach": 88,
+  "blast_radius": 88,
   "archived": false
 }

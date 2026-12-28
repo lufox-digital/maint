@@ -56,8 +56,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8571,
-    "clones_unique": 450,
+    "clones_total": 8533,
+    "clones_unique": 498,
     "views_total": 23,
     "views_unique": 15,
     "top_referrers": [
@@ -127,14 +127,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md",
-        "title": "/blob/main/skills/typo3-conformance/references/v14-deprecations.md",
+        "path": "/lufox-digital/typo3-conformance-skill/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-conformance-skill/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/typo3-conformance-skill/pull/236",
+        "title": "/pull/236",
         "count": 1,
         "uniques": 1
       }

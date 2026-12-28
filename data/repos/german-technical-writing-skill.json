@@ -38,7 +38,7 @@
     "prs_closed_unmerged": 2,
     "issues_total": 3,
     "releases": 18,
-    "release_downloads": 288,
+    "release_downloads": 290,
     "contributors": 6,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -56,15 +56,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4002,
-    "clones_unique": 383,
-    "views_total": 95,
-    "views_unique": 47,
+    "clones_total": 3998,
+    "clones_unique": 415,
+    "views_total": 91,
+    "views_unique": 48,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 37,
-        "uniques": 29
+        "count": 35,
+        "uniques": 28
+      },
+      {
+        "referrer": "github.com",
+        "count": 3,
+        "uniques": 3
       },
       {
         "referrer": "perplexity.ai",
@@ -77,11 +82,6 @@
         "uniques": 1
       },
       {
-        "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "referrer": "teams.public.onecdn.static.microsoft",
         "count": 2,
         "uniques": 2
@@ -91,7 +91,7 @@
       {
         "path": "/lufox-digital/german-technical-writing-skill",
         "title": "Overview",
-        "count": 58,
+        "count": 56,
         "uniques": 41
       },
       {
@@ -111,12 +111,6 @@
         "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
@@ -147,6 +141,12 @@
         "title": "/tree/main",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },

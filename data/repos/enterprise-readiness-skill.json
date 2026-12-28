@@ -39,7 +39,7 @@
     "prs_closed_unmerged": 3,
     "issues_total": 4,
     "releases": 59,
-    "release_downloads": 616,
+    "release_downloads": 676,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9128,
-    "clones_unique": 396,
-    "views_total": 27,
-    "views_unique": 23,
+    "clones_total": 8373,
+    "clones_unique": 408,
+    "views_total": 29,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -72,8 +72,8 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill",
         "title": "Overview",
-        "count": 7,
-        "uniques": 6
+        "count": 8,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/re",
@@ -84,6 +84,12 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill/issues",
         "title": "/issues",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/enterprise-readiness-skill/releases/tag/v4.20.4",
+        "title": "/releases/tag/v4.20.4",
         "count": 2,
         "uniques": 2
       },
@@ -120,12 +126,6 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/ci-docker-worktree.md",
-        "title": "/blob/main/skills/enterprise-readiness/references/ci-docker-worktree.md",
         "count": 1,
         "uniques": 1
       }

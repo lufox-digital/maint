@@ -45,12 +45,19 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11,
-    "clones_unique": 11,
-    "views_total": 0,
-    "views_unique": 0,
+    "clones_total": 12,
+    "clones_unique": 12,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
-    "top_paths": []
+    "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-module-label-status-m2",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      }
+    ]
   },
   "latest_release": {
     "name": "1.1.0",

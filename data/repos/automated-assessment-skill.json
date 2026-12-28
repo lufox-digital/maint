@@ -54,10 +54,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8027,
-    "clones_unique": 485,
-    "views_total": 20,
-    "views_unique": 19,
+    "clones_total": 8610,
+    "clones_unique": 516,
+    "views_total": 16,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -79,21 +79,15 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/automated-assessment-skill/pull/172",
-        "title": "/pull/172",
-        "count": 3,
-        "uniques": 3
+        "path": "/netresearch/automated-assessment-skill",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/automated-assessment-skill/actions/workflows/ci.yml",
         "title": "/actions/workflows/ci.yml",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/automated-assessment-skill",
-        "title": "Overview",
-        "count": 2,
+        "count": 1,
         "uniques": 1
       },
       {

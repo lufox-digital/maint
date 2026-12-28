@@ -44,25 +44,25 @@
     "release_downloads": 278,
     "contributors": 8,
     "external_contributors": 2,
-    "packagist_downloads": 5870,
+    "packagist_downloads": 5874,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 40,
+    "commits": 37,
     "issues_opened": 10,
-    "prs_opened": 26,
-    "prs_merged": 27,
+    "prs_opened": 25,
+    "prs_merged": 25,
     "releases": 6,
-    "packagist_downloads": 879,
+    "packagist_downloads": 857,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1040,
-    "clones_unique": 134,
-    "views_total": 27,
-    "views_unique": 26,
+    "clones_total": 1203,
+    "clones_unique": 150,
+    "views_total": 29,
+    "views_unique": 28,
     "top_referrers": [],
     "top_paths": [
       {
@@ -114,14 +114,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/issues/20",
-        "title": "/issues/20",
+        "path": "/lufox-digital/t3x-nr-textdb/issues/16",
+        "title": "/issues/16",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/issues/32",
-        "title": "/issues/32",
+        "path": "/lufox-digital/t3x-nr-textdb/issues/18",
+        "title": "/issues/18",
         "count": 1,
         "uniques": 1
       }
@@ -177,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-textdb",
-    "total": 5870,
-    "monthly": 879,
-    "daily": 43,
+    "total": 5874,
+    "monthly": 857,
+    "daily": 4,
     "url": "https://packagist.org/packages/netresearch/nr-textdb"
   },
   "ghcr": null,

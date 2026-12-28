@@ -49,21 +49,15 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 70,
+    "packagist_downloads": 68,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 90,
-    "clones_unique": 48,
-    "views_total": 15,
-    "views_unique": 6,
-    "top_referrers": [
-      {
-        "referrer": "t.co",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 76,
+    "clones_unique": 43,
+    "views_total": 14,
+    "views_unique": 5,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/module-shipping-inventory",
@@ -72,15 +66,15 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/module-shipping-inventory/issues/8",
-        "title": "/issues/8",
-        "count": 4,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/module-shipping-inventory/pull/9",
         "title": "/pull/9",
         "count": 4,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-inventory/issues/8",
+        "title": "/issues/8",
+        "count": 3,
         "uniques": 1
       },
       {
@@ -128,7 +122,7 @@
   "packagist": {
     "name": "netresearch/module-shipping-inventory",
     "total": 823,
-    "monthly": 70,
+    "monthly": 68,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/module-shipping-inventory"
   },

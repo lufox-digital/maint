@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1394,
+    "clones_total": 1371,
     "clones_unique": 235,
-    "views_total": 13,
-    "views_unique": 7,
+    "views_total": 9,
+    "views_unique": 3,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -70,24 +70,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-ci/references/compose-fanout.md",
-        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-ci/references/compose-fanout.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-debugging/references/performance-tmpfs.md",
-        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-behat-debugging/references/performance-tmpfs.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-e2e-testing/references/remote-db.md",
-        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-e2e-testing/references/remote-db.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
         "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
         "count": 1,
@@ -100,12 +82,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-k6-testing/SKILL.md",
-        "title": "/blob/main/skills/oro-k6-testing/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/orocommerce-skill/tree/main/skills",
         "title": "/tree/main/skills",
         "count": 1,
@@ -114,6 +90,12 @@
       {
         "path": "/lufox-digital/orocommerce-skill/tree/main/skills/oro-api",
         "title": "/tree/main/skills/oro-api",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/tree/main/tests",
+        "title": "/tree/main/tests",
         "count": 1,
         "uniques": 1
       }

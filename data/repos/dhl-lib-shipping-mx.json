@@ -45,12 +45,18 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 26,
-    "clones_unique": 23,
-    "views_total": 1,
-    "views_unique": 1,
+    "clones_total": 32,
+    "clones_unique": 29,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-lib-shipping-mx",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/dhl-lib-shipping-mx/issues/2",
         "title": "/issues/2",

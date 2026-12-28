@@ -46,25 +46,20 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 19,
+    "commits": 17,
     "issues_opened": 0,
-    "prs_opened": 10,
-    "prs_merged": 10,
+    "prs_opened": 9,
+    "prs_merged": 9,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 156,
-    "clones_unique": 71,
-    "views_total": 18,
-    "views_unique": 17,
+    "clones_total": 139,
+    "clones_unique": 61,
+    "views_total": 15,
+    "views_unique": 14,
     "top_referrers": [
-      {
-        "referrer": "Baidu",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "referrer": "Google",
         "count": 3,
@@ -75,20 +70,14 @@
       {
         "path": "/lufox-digital/netresearch-branding-skill",
         "title": "Overview",
-        "count": 5,
-        "uniques": 5
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/netresearch-branding-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/netresearch-branding-skill/issues",
-        "title": "/issues",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/netresearch-branding-skill/blob/212136ec3c3a41286e5fa7200c791c0a955a0ed3/skills/netresearch-branding/references/web-design.md",
@@ -129,6 +118,12 @@
       {
         "path": "/lufox-digital/netresearch-branding-skill/blob/main/skills/netresearch-branding/references/logo.md",
         "title": "/blob/main/skills/netresearch-branding/references/logo.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/netresearch-branding-skill/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       }

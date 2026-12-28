@@ -53,10 +53,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 49,
-    "clones_unique": 29,
-    "views_total": 30,
-    "views_unique": 16,
+    "clones_total": 51,
+    "clones_unique": 31,
+    "views_total": 28,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -84,18 +84,6 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/doc/src/EndUserDoc.rst",
-        "title": "/blob/main/doc/src/EndUserDoc.rst",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/readme.md",
         "title": "/blob/main/readme.md",
         "count": 2,
@@ -116,6 +104,18 @@
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/activity",
         "title": "/activity",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/doc/src/EndUserDoc.rst",
+        "title": "/blob/main/doc/src/EndUserDoc.rst",
         "count": 1,
         "uniques": 1
       },

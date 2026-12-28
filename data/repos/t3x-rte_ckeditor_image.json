@@ -38,7 +38,7 @@
     "release_downloads": 598,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1227380,
+    "packagist_downloads": 1227777,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
@@ -46,17 +46,17 @@
   "recent_30d": {
     "commits": 107,
     "issues_opened": 6,
-    "prs_opened": 47,
-    "prs_merged": 46,
+    "prs_opened": 46,
+    "prs_merged": 45,
     "releases": 3,
-    "packagist_downloads": 32760,
+    "packagist_downloads": 32893,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5437,
-    "clones_unique": 466,
-    "views_total": 205,
-    "views_unique": 175,
+    "clones_total": 4446,
+    "clones_unique": 429,
+    "views_total": 214,
+    "views_unique": 184,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -64,14 +64,14 @@
         "uniques": 2
       },
       {
-        "referrer": "github.com",
-        "count": 8,
-        "uniques": 3
-      },
-      {
         "referrer": "Google",
         "count": 7,
         "uniques": 6
+      },
+      {
+        "referrer": "github.com",
+        "count": 7,
+        "uniques": 3
       },
       {
         "referrer": "packagist.org",
@@ -134,14 +134,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Configuration/RTE/Plugin.yaml",
-        "title": "/blob/main/Configuration/RTE/Plugin.yaml",
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
+        "title": "/blob/main/Documentation/AGENTS.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
-        "title": "/blob/main/Documentation/AGENTS.md",
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 2,
         "uniques": 2
       }
@@ -207,9 +207,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1227380,
-    "monthly": 32760,
-    "daily": 765,
+    "total": 1227777,
+    "monthly": 32893,
+    "daily": 378,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,

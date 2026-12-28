@@ -6719,6 +6719,36 @@
         "packagist_downloads_30d": 264769,
         "ghcr_downloads_30d": 105192
       }
+    },
+    {
+      "date": "2026-12-28",
+      "totals": {
+        "repos": 160,
+        "stars": 1700,
+        "forks": 458,
+        "watchers": 579,
+        "commits": 70322,
+        "issues_open": 268,
+        "issues_closed": 2150,
+        "issues": 2418,
+        "prs_open": 101,
+        "prs_merged": 20869,
+        "releases": 3351,
+        "release_downloads": 101951,
+        "contributors": 966,
+        "external_contributors": 433,
+        "packagist_downloads": 8474411,
+        "ghcr_downloads": 1065753,
+        "dependents_repos": 396,
+        "dependents_packages": 152,
+        "commits_30d": 9306,
+        "issues_opened_30d": 264,
+        "prs_opened_30d": 2886,
+        "prs_merged_30d": 2806,
+        "releases_30d": 293,
+        "packagist_downloads_30d": 261526,
+        "ghcr_downloads_30d": 99622
+      }
     }
   ]
 }

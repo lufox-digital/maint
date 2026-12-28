@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 1515,
+    "packagist_downloads": 1517,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,14 +43,14 @@
     "prs_opened": 9,
     "prs_merged": 6,
     "releases": 0,
-    "packagist_downloads": 413,
+    "packagist_downloads": 405,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 397,
-    "clones_unique": 89,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 373,
+    "clones_unique": 83,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
@@ -66,14 +66,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
-        "title": "/blob/main/doc/Companies.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/sdk-api-central-station/releases/tag/2.0.1",
         "title": "/releases/tag/2.0.1",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
+        "title": "/blob/main/doc/Companies.md",
         "count": 1,
         "uniques": 1
       }
@@ -109,8 +109,8 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-central-station",
-    "total": 1515,
-    "monthly": 413,
+    "total": 1517,
+    "monthly": 405,
     "daily": 4,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },

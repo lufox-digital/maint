@@ -47,20 +47,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6046,
-    "clones_unique": 478,
-    "views_total": 85,
+    "clones_total": 5651,
+    "clones_unique": 480,
+    "views_total": 92,
     "views_unique": 60,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 18,
-        "uniques": 13
+        "count": 22,
+        "uniques": 16
       },
       {
         "referrer": "search.brave.com",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "referrer": "DuckDuckGo",
@@ -82,8 +82,8 @@
       {
         "path": "/lufox-digital/file-search-skill",
         "title": "Overview",
-        "count": 35,
-        "uniques": 30
+        "count": 38,
+        "uniques": 31
       },
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/SKILL.md",
@@ -110,8 +110,8 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/rga-guide.md",
-        "title": "/blob/main/skills/file-search/references/rga-guide.md",
+        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/ast-grep-patterns.md",
+        "title": "/blob/main/skills/file-search/references/ast-grep-patterns.md",
         "count": 3,
         "uniques": 3
       },
@@ -128,8 +128,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/ast-grep-patterns.md",
-        "title": "/blob/main/skills/file-search/references/ast-grep-patterns.md",
+        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/rga-guide.md",
+        "title": "/blob/main/skills/file-search/references/rga-guide.md",
         "count": 2,
         "uniques": 2
       },

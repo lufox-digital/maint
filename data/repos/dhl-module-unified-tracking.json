@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 325045,
+    "packagist_downloads": 325123,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,12 +43,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5865,
+    "packagist_downloads": 5856,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 119,
-    "clones_unique": 57,
+    "clones_total": 115,
+    "clones_unique": 58,
     "views_total": 6,
     "views_unique": 6,
     "top_referrers": [
@@ -120,9 +120,9 @@
   ],
   "packagist": {
     "name": "dhl/module-unified-tracking",
-    "total": 325045,
-    "monthly": 5865,
-    "daily": 57,
+    "total": 325123,
+    "monthly": 5856,
+    "daily": 70,
     "url": "https://packagist.org/packages/dhl/module-unified-tracking"
   },
   "ghcr": null,

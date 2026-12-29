@@ -37,7 +37,7 @@
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 6136,
+    "ghcr_downloads": 6160,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -48,30 +48,30 @@
     "prs_merged": 15,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 347
+    "ghcr_downloads": 331
   },
   "traffic_14d": {
-    "clones_total": 519,
-    "clones_unique": 76,
-    "views_total": 29,
-    "views_unique": 28,
-    "top_referrers": [
-      {
-        "referrer": "search.brave.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 1086,
+    "clones_unique": 132,
+    "views_total": 23,
+    "views_unique": 23,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/raybeam",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/raybeam/blob/main/docs/README.md",
         "title": "/blob/main/docs/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/blob/main/docs/api.md",
+        "title": "/blob/main/docs/api.md",
         "count": 1,
         "uniques": 1
       },
@@ -88,38 +88,32 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/raybeam/pull/21",
-        "title": "/pull/21",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/31",
-        "title": "/pull/31",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/33",
-        "title": "/pull/33",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/35",
-        "title": "/pull/35",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/41",
-        "title": "/pull/41",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/raybeam/pull/43",
         "title": "/pull/43",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/44",
+        "title": "/pull/44",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/45",
+        "title": "/pull/45",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/47",
+        "title": "/pull/47",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/48",
+        "title": "/pull/48",
         "count": 1,
         "uniques": 1
       }
@@ -169,18 +163,18 @@
       {
         "package": "raybeam",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/raybeam",
-        "total": 160,
-        "thirty_day": 160
+        "total": 172,
+        "thirty_day": 172
       },
       {
         "package": "raybeam",
         "url": "https://github.com/orgs/netresearch/packages/container/package/raybeam",
-        "total": 5976,
-        "thirty_day": 187
+        "total": 5988,
+        "thirty_day": 159
       }
     ],
-    "total": 6136,
-    "thirty_day": 347
+    "total": 6160,
+    "thirty_day": 331
   },
   "dependents": {
     "repositories": 0,

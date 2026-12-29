@@ -44,7 +44,7 @@
     "release_downloads": 278,
     "contributors": 8,
     "external_contributors": 2,
-    "packagist_downloads": 5874,
+    "packagist_downloads": 5902,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
@@ -55,21 +55,21 @@
     "prs_opened": 25,
     "prs_merged": 25,
     "releases": 6,
-    "packagist_downloads": 857,
+    "packagist_downloads": 837,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1203,
-    "clones_unique": 150,
-    "views_total": 29,
-    "views_unique": 28,
+    "clones_total": 1193,
+    "clones_unique": 156,
+    "views_total": 24,
+    "views_unique": 23,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-textdb",
         "title": "Overview",
-        "count": 9,
-        "uniques": 9
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/t3x-nr-textdb/pull/229",
@@ -102,12 +102,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-textdb/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-nr-textdb/blob/main/ext_localconf.php",
         "title": "/blob/main/ext_localconf.php",
         "count": 1,
@@ -122,6 +116,12 @@
       {
         "path": "/lufox-digital/t3x-nr-textdb/issues/18",
         "title": "/issues/18",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-textdb/issues/20",
+        "title": "/issues/20",
         "count": 1,
         "uniques": 1
       }
@@ -177,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-textdb",
-    "total": 5874,
-    "monthly": 857,
-    "daily": 4,
+    "total": 5902,
+    "monthly": 837,
+    "daily": 26,
     "url": "https://packagist.org/packages/netresearch/nr-textdb"
   },
   "ghcr": null,

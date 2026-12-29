@@ -32,7 +32,7 @@
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8877,
+    "packagist_downloads": 8901,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,12 +43,12 @@
     "prs_opened": 16,
     "prs_merged": 16,
     "releases": 1,
-    "packagist_downloads": 1440,
+    "packagist_downloads": 1424,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 860,
-    "clones_unique": 93,
+    "clones_total": 967,
+    "clones_unique": 104,
     "views_total": 3,
     "views_unique": 3,
     "top_referrers": [],
@@ -102,9 +102,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8877,
-    "monthly": 1440,
-    "daily": 24,
+    "total": 8901,
+    "monthly": 1424,
+    "daily": 22,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,

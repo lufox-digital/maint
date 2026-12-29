@@ -33,7 +33,7 @@
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 40617,
+    "packagist_downloads": 40715,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
@@ -41,40 +41,29 @@
   "recent_30d": {
     "commits": 50,
     "issues_opened": 0,
-    "prs_opened": 24,
-    "prs_merged": 24,
+    "prs_opened": 23,
+    "prs_merged": 23,
     "releases": 1,
-    "packagist_downloads": 5888,
+    "packagist_downloads": 5875,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1506,
-    "clones_unique": 153,
-    "views_total": 18,
-    "views_unique": 13,
+    "clones_total": 1531,
+    "clones_unique": 160,
+    "views_total": 15,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-contexts",
         "title": "Overview",
-        "count": 6,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts/releases",
-        "title": "/releases",
-        "count": 3,
+        "count": 2,
         "uniques": 2
       },
       {
@@ -108,14 +97,26 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-contexts/issues/18",
+        "title": "/issues/18",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-contexts/issues/19",
         "title": "/issues/19",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts/releases/tag/v0.4.3",
-        "title": "/releases/tag/v0.4.3",
+        "path": "/lufox-digital/t3x-contexts/issues/27",
+        "title": "/issues/27",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/releases",
+        "title": "/releases",
         "count": 1,
         "uniques": 1
       }
@@ -181,9 +182,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 40617,
-    "monthly": 5888,
-    "daily": 107,
+    "total": 40715,
+    "monthly": 5875,
+    "daily": 139,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,

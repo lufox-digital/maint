@@ -45,18 +45,12 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15,
-    "clones_unique": 8,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 20,
+    "clones_unique": 11,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/typo3-frontend-patterns-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/typo3-frontend-patterns-skill/blob/main/skills/typo3-frontend-patterns/SKILL.md",
         "title": "/blob/main/skills/typo3-frontend-patterns/SKILL.md",

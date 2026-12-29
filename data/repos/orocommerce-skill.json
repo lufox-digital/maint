@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-07T11:28:33Z",
-  "pushed_at": "2026-12-24T23:43:36Z",
+  "pushed_at": "2026-12-28T22:07:09Z",
   "updated_at": "2026-12-01T15:14:04Z",
   "composer_name": null,
   "lifetime": {
@@ -18,12 +18,12 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 1,
-    "commits": 225,
+    "open_issues_plus_prs": 2,
+    "commits": 227,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 0,
-    "prs_merged": 91,
+    "prs_open": 1,
+    "prs_merged": 92,
     "prs_closed_unmerged": 3,
     "issues_total": 3,
     "releases": 13,
@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 49,
+    "commits": 51,
     "issues_opened": 0,
-    "prs_opened": 24,
-    "prs_merged": 24,
+    "prs_opened": 26,
+    "prs_merged": 25,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1371,
-    "clones_unique": 235,
-    "views_total": 9,
-    "views_unique": 3,
+    "clones_total": 1263,
+    "clones_unique": 229,
+    "views_total": 8,
+    "views_unique": 2,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -67,12 +67,6 @@
         "path": "/lufox-digital/orocommerce-skill/tree/main",
         "title": "/tree/main",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
-        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-entity/references/ownership-types.md",
-        "count": 1,
         "uniques": 1
       },
       {
@@ -110,7 +104,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 101,
+      "contributions": 103,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -156,7 +150,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/orocommerce-skill/network/dependents"
   },
-  "estimated_downstream_reach": 102,
-  "blast_radius": 102,
+  "estimated_downstream_reach": 103,
+  "blast_radius": 103,
   "archived": false
 }

@@ -30,23 +30,23 @@
     "release_downloads": 448,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 9373,
+    "packagist_downloads": 9439,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 81,
+    "commits": 79,
     "issues_opened": 1,
-    "prs_opened": 34,
-    "prs_merged": 34,
+    "prs_opened": 33,
+    "prs_merged": 33,
     "releases": 2,
-    "packagist_downloads": 1846,
+    "packagist_downloads": 1891,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2798,
-    "clones_unique": 173,
+    "clones_total": 2639,
+    "clones_unique": 161,
     "views_total": 9,
     "views_unique": 9,
     "top_referrers": [
@@ -119,9 +119,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 9373,
-    "monthly": 1846,
-    "daily": 29,
+    "total": 9439,
+    "monthly": 1891,
+    "daily": 56,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,

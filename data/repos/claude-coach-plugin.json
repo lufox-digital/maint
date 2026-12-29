@@ -55,8 +55,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 126,
-    "clones_unique": 79,
+    "clones_total": 125,
+    "clones_unique": 81,
     "views_total": 16,
     "views_unique": 15,
     "top_referrers": [
@@ -76,8 +76,14 @@
       {
         "path": "/lufox-digital/claude-coach-plugin/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/claude-coach-plugin/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/claude-coach-plugin/blob/main/commands/retro.md",
@@ -88,12 +94,6 @@
       {
         "path": "/lufox-digital/claude-coach-plugin/blob/main/.envrc",
         "title": "/blob/main/.envrc",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/claude-coach-plugin/blob/main/LICENSE-MIT",
-        "title": "/blob/main/LICENSE-MIT",
         "count": 1,
         "uniques": 1
       },

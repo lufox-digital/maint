@@ -47,15 +47,21 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 857,
-    "clones_unique": 95,
-    "views_total": 6,
-    "views_unique": 6,
+    "clones_total": 901,
+    "clones_unique": 104,
+    "views_total": 7,
+    "views_unique": 7,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/Documentation/AGENTS.md",
+        "title": "/blob/main/Documentation/AGENTS.md",
         "count": 1,
         "uniques": 1
       },

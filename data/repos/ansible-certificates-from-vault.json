@@ -52,8 +52,8 @@
   "traffic_14d": {
     "clones_total": 16,
     "clones_unique": 15,
-    "views_total": 9,
-    "views_unique": 6,
+    "views_total": 10,
+    "views_unique": 7,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -66,6 +66,12 @@
         "path": "/lufox-digital/ansible-certificates-from-vault",
         "title": "Overview",
         "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ansible-certificates-from-vault/discussions",
+        "title": "/discussions",
+        "count": 2,
         "uniques": 2
       },
       {
@@ -83,12 +89,6 @@
       {
         "path": "/lufox-digital/ansible-certificates-from-vault/blob/master/tasks/main.yml",
         "title": "/blob/master/tasks/main.yml",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/ansible-certificates-from-vault/discussions",
-        "title": "/discussions",
         "count": 1,
         "uniques": 1
       },

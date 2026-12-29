@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 1,
     "external_contributors": 1,
-    "packagist_downloads": 26052,
+    "packagist_downloads": 26207,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,12 +43,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 4120,
+    "packagist_downloads": 4182,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 145,
-    "clones_unique": 93,
+    "clones_total": 146,
+    "clones_unique": 92,
     "views_total": 1,
     "views_unique": 1,
     "top_referrers": [],
@@ -76,9 +76,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-internetmarke",
-    "total": 26052,
-    "monthly": 4120,
-    "daily": 29,
+    "total": 26207,
+    "monthly": 4182,
+    "daily": 137,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-internetmarke"
   },
   "ghcr": null,

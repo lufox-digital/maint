@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 896,
-    "clones_unique": 96,
-    "views_total": 18,
-    "views_unique": 18,
+    "clones_total": 890,
+    "clones_unique": 98,
+    "views_total": 19,
+    "views_unique": 19,
     "top_referrers": [],
     "top_paths": [
       {
@@ -94,6 +94,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-universal-messenger/issues/144",
+        "title": "/issues/144",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-universal-messenger/issues/3",
         "title": "/issues/3",
         "count": 1,
@@ -108,12 +114,6 @@
       {
         "path": "/lufox-digital/t3x-universal-messenger/pulse",
         "title": "/pulse",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/1.0.0",
-        "title": "/releases/tag/1.0.0",
         "count": 1,
         "uniques": 1
       }

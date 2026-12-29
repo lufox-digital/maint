@@ -21,7 +21,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-lf-http-guard/",
   "default_branch": "main",
   "created_at": "2026-10-09T07:25:03Z",
-  "pushed_at": "2026-12-27T19:20:57Z",
+  "pushed_at": "2026-12-29T03:29:09Z",
   "updated_at": "2026-12-26T20:29:15Z",
   "composer_name": "lufox/lf-http-guard",
   "lifetime": {
@@ -30,37 +30,42 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 6,
-    "commits": 1025,
+    "commits": 1036,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 5,
-    "prs_merged": 75,
+    "prs_merged": 77,
     "prs_closed_unmerged": 12,
     "issues_total": 4,
-    "releases": 8,
-    "release_downloads": 583,
+    "releases": 10,
+    "release_downloads": 648,
     "contributors": 4,
     "external_contributors": 1,
-    "packagist_downloads": 41,
+    "packagist_downloads": 55,
     "ghcr_downloads": 0,
-    "dependents_repos": 2,
+    "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 905,
+    "commits": 916,
     "issues_opened": 3,
-    "prs_opened": 53,
-    "prs_merged": 44,
-    "releases": 4,
-    "packagist_downloads": 41,
+    "prs_opened": 54,
+    "prs_merged": 45,
+    "releases": 6,
+    "packagist_downloads": 55,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8381,
-    "clones_unique": 278,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 10870,
+    "clones_unique": 347,
+    "views_total": 6,
+    "views_unique": 4,
     "top_referrers": [
+      {
+        "referrer": "extensions.typo3.org",
+        "count": 3,
+        "uniques": 2
+      },
       {
         "referrer": "ecosia.org",
         "count": 1,
@@ -73,6 +78,18 @@
       }
     ],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-lf-http-guard",
+        "title": "Overview",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-lf-http-guard/blob/main/.betterleaksignore",
+        "title": "/blob/main/.betterleaksignore",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/t3x-lf-http-guard/issues/88",
         "title": "/issues/88",
@@ -88,20 +105,20 @@
     ]
   },
   "latest_release": {
-    "name": "v0.3.0",
-    "tag_name": "v0.3.0",
-    "published_at": "2026-12-27T03:43:49Z",
-    "url": "https://github.com/lufox-digital/t3x-lf-http-guard/releases/tag/v0.3.0"
+    "name": "v0.4.0",
+    "tag_name": "v0.4.0",
+    "published_at": "2026-12-29T01:05:50Z",
+    "url": "https://github.com/lufox-digital/t3x-lf-http-guard/releases/tag/v0.4.0"
   },
   "top_contributors": [
     {
       "login": "claude",
-      "contributions": 677,
+      "contributions": 683,
       "url": "https://github.com/claude"
     },
     {
       "login": "CybotTM",
-      "contributions": 326,
+      "contributions": 331,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -117,18 +134,18 @@
   ],
   "packagist": {
     "name": "lufox/lf-http-guard",
-    "total": 41,
-    "monthly": 41,
-    "daily": 30,
+    "total": 55,
+    "monthly": 55,
+    "daily": 13,
     "url": "https://packagist.org/packages/lufox/lf-http-guard"
   },
   "ghcr": null,
   "dependents": {
-    "repositories": 2,
+    "repositories": 3,
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-lf-http-guard/network/dependents"
   },
-  "estimated_downstream_reach": 86,
-  "blast_radius": 86,
+  "estimated_downstream_reach": 90,
+  "blast_radius": 90,
   "archived": false
 }

@@ -50,17 +50,10 @@
   "traffic_14d": {
     "clones_total": 35,
     "clones_unique": 21,
-    "views_total": 2,
-    "views_unique": 2,
+    "views_total": 0,
+    "views_unique": 0,
     "top_referrers": [],
-    "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-nr_dam_falmigration",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 2
-      }
-    ]
+    "top_paths": []
   },
   "latest_release": null,
   "top_contributors": [

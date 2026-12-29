@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-07T10:15:13Z",
-  "pushed_at": "2026-12-26T23:50:03Z",
+  "pushed_at": "2026-12-29T02:00:02Z",
   "updated_at": "2026-12-21T02:54:13Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 26,
     "watchers": 1,
     "network": 26,
-    "open_issues_plus_prs": 1,
-    "commits": 1252,
+    "open_issues_plus_prs": 2,
+    "commits": 1264,
     "issues_open": 1,
     "issues_closed": 38,
-    "prs_open": 0,
-    "prs_merged": 363,
+    "prs_open": 1,
+    "prs_merged": 368,
     "prs_closed_unmerged": 9,
     "issues_total": 39,
-    "releases": 97,
-    "release_downloads": 2279,
+    "releases": 98,
+    "release_downloads": 2287,
     "contributors": 21,
     "external_contributors": 14,
     "packagist_downloads": 0,
@@ -46,24 +46,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 166,
+    "commits": 178,
     "issues_opened": 4,
-    "prs_opened": 62,
-    "prs_merged": 62,
-    "releases": 11,
+    "prs_opened": 68,
+    "prs_merged": 67,
+    "releases": 12,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8548,
-    "clones_unique": 1121,
-    "views_total": 431,
-    "views_unique": 199,
+    "clones_total": 8170,
+    "clones_unique": 1117,
+    "views_total": 436,
+    "views_unique": 204,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 51,
-        "uniques": 41
+        "count": 53,
+        "uniques": 43
       },
       {
         "referrer": "github.com",
@@ -115,14 +115,14 @@
       {
         "path": "/lufox-digital/jira-skill",
         "title": "Overview",
-        "count": 111,
-        "uniques": 92
+        "count": 113,
+        "uniques": 94
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main",
         "title": "/tree/main",
-        "count": 34,
-        "uniques": 10
+        "count": 33,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/skills",
@@ -175,15 +175,15 @@
     ]
   },
   "latest_release": {
-    "name": "v5.5.1",
-    "tag_name": "v5.5.1",
-    "published_at": "2026-12-26T15:11:43Z",
-    "url": "https://github.com/lufox-digital/jira-skill/releases/tag/v5.5.1"
+    "name": "v5.6.0",
+    "tag_name": "v5.6.0",
+    "published_at": "2026-12-28T21:24:47Z",
+    "url": "https://github.com/lufox-digital/jira-skill/releases/tag/v5.6.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 865,
+      "contributions": 877,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -239,7 +239,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/jira-skill/network/dependents"
   },
-  "estimated_downstream_reach": 496,
-  "blast_radius": 496,
+  "estimated_downstream_reach": 501,
+  "blast_radius": 501,
   "archived": false
 }

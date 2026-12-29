@@ -36,26 +36,26 @@
     "prs_closed_unmerged": 12,
     "issues_total": 16,
     "releases": 33,
-    "release_downloads": 495,
+    "release_downloads": 496,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 36700,
+    "packagist_downloads": 36860,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 260,
+    "commits": 258,
     "issues_opened": 1,
-    "prs_opened": 57,
-    "prs_merged": 58,
+    "prs_opened": 56,
+    "prs_merged": 57,
     "releases": 5,
-    "packagist_downloads": 10132,
+    "packagist_downloads": 10260,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15429,
-    "clones_unique": 518,
+    "clones_total": 15286,
+    "clones_unique": 520,
     "views_total": 30,
     "views_unique": 12,
     "top_referrers": [
@@ -183,9 +183,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-be",
-    "total": 36700,
-    "monthly": 10132,
-    "daily": 41,
+    "total": 36860,
+    "monthly": 10260,
+    "daily": 138,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
   },
   "ghcr": null,

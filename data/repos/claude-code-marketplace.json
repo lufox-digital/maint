@@ -59,9 +59,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2075,
-    "clones_unique": 730,
-    "views_total": 166,
+    "clones_total": 2129,
+    "clones_unique": 736,
+    "views_total": 174,
     "views_unique": 103,
     "top_referrers": [
       {
@@ -71,8 +71,8 @@
       },
       {
         "referrer": "Google",
-        "count": 10,
-        "uniques": 9
+        "count": 11,
+        "uniques": 10
       },
       {
         "referrer": "Bing",
@@ -81,7 +81,7 @@
       },
       {
         "referrer": "t.co",
-        "count": 1,
+        "count": 2,
         "uniques": 1
       },
       {
@@ -94,8 +94,14 @@
       {
         "path": "/lufox-digital/claude-code-marketplace",
         "title": "Overview",
-        "count": 97,
-        "uniques": 77
+        "count": 102,
+        "uniques": 80
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/discussions",
+        "title": "/discussions",
+        "count": 10,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/issues",
@@ -104,16 +110,22 @@
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/claude-code-marketplace/discussions",
-        "title": "/discussions",
-        "count": 8,
-        "uniques": 4
-      },
-      {
         "path": "/lufox-digital/claude-code-marketplace/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 5,
-        "uniques": 5
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/blob/main/GEMINI.md",
+        "title": "/blob/main/GEMINI.md",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/tree/main/.claude-plugin",
+        "title": "/tree/main/.claude-plugin",
+        "count": 4,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/pulls",
@@ -128,12 +140,6 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/claude-code-marketplace/tree/main/.claude-plugin",
-        "title": "/tree/main/.claude-plugin",
-        "count": 3,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/claude-code-marketplace/blob/main/.claude-plugin/marketplace.json",
         "title": "/blob/main/.claude-plugin/marketplace.json",
         "count": 3,
@@ -142,12 +148,6 @@
       {
         "path": "/lufox-digital/claude-code-marketplace/graphs/contributors",
         "title": "/graphs/contributors",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/tree/main/skills/php-modernization",
-        "title": "/tree/main/skills/php-modernization",
         "count": 3,
         "uniques": 1
       }

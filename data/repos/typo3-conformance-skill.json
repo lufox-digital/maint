@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T10:14:23Z",
-  "pushed_at": "2026-12-26T16:05:27Z",
+  "pushed_at": "2026-12-29T03:53:11Z",
   "updated_at": "2026-12-04T22:37:01Z",
   "composer_name": null,
   "lifetime": {
@@ -29,12 +29,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 1,
-    "commits": 699,
+    "open_issues_plus_prs": 2,
+    "commits": 701,
     "issues_open": 1,
     "issues_closed": 6,
-    "prs_open": 0,
-    "prs_merged": 222,
+    "prs_open": 1,
+    "prs_merged": 223,
     "prs_closed_unmerged": 7,
     "issues_total": 7,
     "releases": 72,
@@ -47,19 +47,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 88,
+    "commits": 90,
     "issues_opened": 0,
-    "prs_opened": 35,
-    "prs_merged": 35,
+    "prs_opened": 37,
+    "prs_merged": 36,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8533,
-    "clones_unique": 498,
-    "views_total": 23,
-    "views_unique": 15,
+    "clones_total": 8069,
+    "clones_unique": 474,
+    "views_total": 22,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -115,12 +115,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/main/LICENSE-MIT",
-        "title": "/blob/main/LICENSE-MIT",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v13-v14-dual-compatibility.md",
         "title": "/blob/main/skills/typo3-conformance/references/v13-v14-dual-compatibility.md",
         "count": 1,
@@ -135,6 +129,12 @@
       {
         "path": "/lufox-digital/typo3-conformance-skill/pull/236",
         "title": "/pull/236",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-conformance-skill/tree/main/commands",
+        "title": "/tree/main/commands",
         "count": 1,
         "uniques": 1
       }
@@ -159,7 +159,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 33,
+      "contributions": 35,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -180,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-conformance-skill/network/dependents"
   },
-  "estimated_downstream_reach": 232,
-  "blast_radius": 232,
+  "estimated_downstream_reach": 233,
+  "blast_radius": 233,
   "archived": false
 }

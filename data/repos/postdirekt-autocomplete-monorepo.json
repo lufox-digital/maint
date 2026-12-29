@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2020-04-03T12:23:14Z",
-  "pushed_at": "2026-12-28T01:52:22Z",
+  "pushed_at": "2026-12-29T03:29:15Z",
   "updated_at": "2026-12-04T09:23:36Z",
   "composer_name": null,
   "lifetime": {
@@ -24,12 +24,12 @@
     "forks": 1,
     "watchers": 5,
     "network": 1,
-    "open_issues_plus_prs": 12,
-    "commits": 222,
+    "open_issues_plus_prs": 11,
+    "commits": 223,
     "issues_open": 1,
     "issues_closed": 1,
-    "prs_open": 11,
-    "prs_merged": 178,
+    "prs_open": 10,
+    "prs_merged": 179,
     "prs_closed_unmerged": 67,
     "issues_total": 2,
     "releases": 2,
@@ -44,17 +44,17 @@
   "recent_30d": {
     "commits": 27,
     "issues_opened": 0,
-    "prs_opened": 30,
+    "prs_opened": 29,
     "prs_merged": 27,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 967,
-    "clones_unique": 132,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 895,
+    "clones_unique": 134,
+    "views_total": 13,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -66,8 +66,14 @@
       {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/packages/autocomplete-sdk/README.md",
+        "title": "/blob/master/packages/autocomplete-sdk/README.md",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/README.md",
@@ -76,10 +82,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/packages/autocomplete-sdk/README.md",
-        "title": "/blob/master/packages/autocomplete-sdk/README.md",
+        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/pulls",
+        "title": "/pulls",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/blob/master/packages/autocomplete-library/README.md",
+        "title": "/blob/master/packages/autocomplete-library/README.md",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/commits/master",
@@ -90,12 +102,6 @@
       {
         "path": "/lufox-digital/postdirekt-autocomplete-monorepo/issues/10",
         "title": "/issues/10",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/postdirekt-autocomplete-monorepo/pulls",
-        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -110,7 +116,7 @@
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 149,
+      "contributions": 150,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -156,7 +162,7 @@
     "packages": 4,
     "url": "https://github.com/lufox-digital/postdirekt-autocomplete-monorepo/network/dependents"
   },
-  "estimated_downstream_reach": 198,
-  "blast_radius": 198,
+  "estimated_downstream_reach": 199,
+  "blast_radius": 199,
   "archived": false
 }

@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:25Z",
-  "pushed_at": "2026-12-27T08:59:54Z",
+  "pushed_at": "2026-12-29T03:07:41Z",
   "updated_at": "2026-12-22T07:37:52Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 7,
     "open_issues_plus_prs": 2,
-    "commits": 682,
+    "commits": 692,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 228,
+    "prs_merged": 233,
     "prs_closed_unmerged": 7,
     "issues_total": 6,
-    "releases": 53,
-    "release_downloads": 1099,
+    "releases": 54,
+    "release_downloads": 1105,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,43 +40,43 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 133,
+    "commits": 143,
     "issues_opened": 2,
-    "prs_opened": 45,
-    "prs_merged": 45,
-    "releases": 7,
+    "prs_opened": 50,
+    "prs_merged": 50,
+    "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 13132,
-    "clones_unique": 1316,
-    "views_total": 834,
-    "views_unique": 539,
+    "clones_total": 12698,
+    "clones_unique": 1262,
+    "views_total": 761,
+    "views_unique": 446,
     "top_referrers": [
       {
         "referrer": "t.co",
-        "count": 232,
-        "uniques": 191
+        "count": 164,
+        "uniques": 128
       },
       {
         "referrer": "Google",
-        "count": 131,
-        "uniques": 110
+        "count": 138,
+        "uniques": 111
       },
       {
         "referrer": "github.com",
-        "count": 13,
-        "uniques": 8
+        "count": 15,
+        "uniques": 10
       },
       {
         "referrer": "chatgpt.com",
-        "count": 9,
-        "uniques": 8
+        "count": 8,
+        "uniques": 7
       },
       {
         "referrer": "search.brave.com",
-        "count": 5,
+        "count": 4,
         "uniques": 4
       },
       {
@@ -85,12 +85,12 @@
         "uniques": 1
       },
       {
-        "referrer": "Bing",
-        "count": 1,
-        "uniques": 1
+        "referrer": "l.facebook.com",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "referrer": "l.facebook.com",
+        "referrer": "Bing",
         "count": 1,
         "uniques": 1
       },
@@ -109,32 +109,32 @@
       {
         "path": "/lufox-digital/security-audit-skill",
         "title": "Overview",
-        "count": 515,
-        "uniques": 415
+        "count": 429,
+        "uniques": 335
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/SKILL.md",
         "title": "/blob/main/skills/security-audit/SKILL.md",
-        "count": 74,
-        "uniques": 67
+        "count": 77,
+        "uniques": 69
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit",
         "title": "/tree/main/skills/security-audit",
-        "count": 40,
+        "count": 39,
         "uniques": 24
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main",
         "title": "/tree/main",
-        "count": 13,
-        "uniques": 12
+        "count": 14,
+        "uniques": 13
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/references",
         "title": "/tree/main/skills/security-audit/references",
-        "count": 12,
-        "uniques": 7
+        "count": 13,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/scripts",
@@ -143,15 +143,15 @@
         "uniques": 10
       },
       {
-        "path": "/lufox-digital/security-audit-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 9,
-        "uniques": 9
-      },
-      {
         "path": "/lufox-digital/security-audit-skill/issues",
         "title": "/issues",
         "count": 9,
+        "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/security-audit-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 7,
         "uniques": 7
       },
       {
@@ -163,21 +163,21 @@
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills",
         "title": "/tree/main/skills",
-        "count": 5,
-        "uniques": 5
+        "count": 6,
+        "uniques": 6
       }
     ]
   },
   "latest_release": {
-    "name": "v2.13.2",
-    "tag_name": "v2.13.2",
-    "published_at": "2026-12-26T21:55:59Z",
-    "url": "https://github.com/lufox-digital/security-audit-skill/releases/tag/v2.13.2"
+    "name": "v2.13.3",
+    "tag_name": "v2.13.3",
+    "published_at": "2026-12-28T17:12:11Z",
+    "url": "https://github.com/lufox-digital/security-audit-skill/releases/tag/v2.13.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 553,
+      "contributions": 561,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -187,7 +187,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 32,
+      "contributions": 34,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -213,7 +213,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/security-audit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 251,
-  "blast_radius": 251,
+  "estimated_downstream_reach": 256,
+  "blast_radius": 256,
   "archived": false
 }

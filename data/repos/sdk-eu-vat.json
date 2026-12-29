@@ -54,10 +54,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 184,
-    "clones_unique": 58,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 160,
+    "clones_unique": 55,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
       {
@@ -81,18 +81,6 @@
       {
         "path": "/lufox-digital/sdk-eu-vat/issues",
         "title": "/issues",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/sdk-eu-vat/pulls",
-        "title": "/pulls",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/sdk-eu-vat/releases",
-        "title": "/releases",
         "count": 1,
         "uniques": 1
       }

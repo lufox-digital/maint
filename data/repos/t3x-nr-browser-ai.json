@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "default_branch": "main",
   "created_at": "2026-07-28T14:31:41Z",
-  "pushed_at": "2026-12-28T00:41:41Z",
+  "pushed_at": "2026-12-28T22:05:48Z",
   "updated_at": "2026-12-04T10:00:11Z",
   "composer_name": null,
   "lifetime": {
@@ -33,11 +33,11 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 3,
+    "open_issues_plus_prs": 4,
     "commits": 455,
     "issues_open": 1,
     "issues_closed": 5,
-    "prs_open": 2,
+    "prs_open": 3,
     "prs_merged": 162,
     "prs_closed_unmerged": 5,
     "issues_total": 6,
@@ -51,21 +51,27 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 85,
+    "commits": 79,
     "issues_opened": 0,
-    "prs_opened": 38,
-    "prs_merged": 39,
+    "prs_opened": 36,
+    "prs_merged": 35,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3422,
-    "clones_unique": 161,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 2887,
+    "clones_unique": 153,
+    "views_total": 10,
+    "views_unique": 10,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-nr-browser-ai/blob/HEAD/Documentation/User/FormAssistant.rst",
+        "title": "/blob/HEAD/Documentation/User/FormAssistant.rst",
+        "count": 2,
+        "uniques": 2
+      },
       {
         "path": "/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml",
         "title": "/actions/workflows/ci.yml",
@@ -81,12 +87,6 @@
       {
         "path": "/lufox-digital/t3x-nr-browser-ai/blob/HEAD/Documentation/Security/Privacy.rst",
         "title": "/blob/HEAD/Documentation/Security/Privacy.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-browser-ai/blob/HEAD/Documentation/User/FormAssistant.rst",
-        "title": "/blob/HEAD/Documentation/User/FormAssistant.rst",
         "count": 1,
         "uniques": 1
       },

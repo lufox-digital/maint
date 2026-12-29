@@ -42,25 +42,25 @@
     "release_downloads": 1438,
     "contributors": 13,
     "external_contributors": 8,
-    "packagist_downloads": 17938,
+    "packagist_downloads": 17994,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 106,
+    "commits": 104,
     "issues_opened": 10,
-    "prs_opened": 39,
-    "prs_merged": 39,
+    "prs_opened": 38,
+    "prs_merged": 38,
     "releases": 3,
-    "packagist_downloads": 1307,
+    "packagist_downloads": 1348,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3745,
-    "clones_unique": 313,
-    "views_total": 24,
-    "views_unique": 24,
+    "clones_total": 3821,
+    "clones_unique": 343,
+    "views_total": 25,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -94,6 +94,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/t3x-cowriter/issues/336",
+        "title": "/issues/336",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/t3x-cowriter/actions/workflows/harness-verify.yml",
         "title": "/actions/workflows/harness-verify.yml",
         "count": 1,
@@ -120,12 +126,6 @@
       {
         "path": "/lufox-digital/t3x-cowriter/issues/335",
         "title": "/issues/335",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-cowriter/issues/336",
-        "title": "/issues/336",
         "count": 1,
         "uniques": 1
       }
@@ -191,9 +191,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 17938,
-    "monthly": 1307,
-    "daily": 11,
+    "total": 17994,
+    "monthly": 1348,
+    "daily": 48,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,

@@ -45,11 +45,11 @@
     "prs_closed_unmerged": 167,
     "issues_total": 157,
     "releases": 53,
-    "release_downloads": 636,
+    "release_downloads": 637,
     "contributors": 12,
     "external_contributors": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 69037,
+    "ghcr_downloads": 69079,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -60,13 +60,13 @@
     "prs_merged": 151,
     "releases": 12,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4335
+    "ghcr_downloads": 4339
   },
   "traffic_14d": {
-    "clones_total": 10543,
-    "clones_unique": 792,
-    "views_total": 98,
-    "views_unique": 86,
+    "clones_total": 8512,
+    "clones_unique": 692,
+    "views_total": 102,
+    "views_unique": 90,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -83,8 +83,8 @@
       {
         "path": "/lufox-digital/timetracker",
         "title": "Overview",
-        "count": 8,
-        "uniques": 7
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/timetracker/blob/main/README.md",
@@ -97,12 +97,6 @@
         "title": "/blob/main/.github/workflows/release.yml).",
         "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/timetracker/tree/main/bin",
-        "title": "/tree/main/bin",
-        "count": 3,
-        "uniques": 3
       },
       {
         "path": "/netresearch/timetracker",
@@ -135,8 +129,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/timetracker/tree/main/docs",
-        "title": "/tree/main/docs",
+        "path": "/lufox-digital/timetracker/issues/197",
+        "title": "/issues/197",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/timetracker/releases/tag/v6.3.1",
+        "title": "/releases/tag/v6.3.1",
         "count": 2,
         "uniques": 2
       }
@@ -206,18 +206,18 @@
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-        "total": 3407,
-        "thirty_day": 3407
+        "total": 3449,
+        "thirty_day": 3449
       },
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
         "total": 65630,
-        "thirty_day": 928
+        "thirty_day": 890
       }
     ],
-    "total": 69037,
-    "thirty_day": 4335
+    "total": 69079,
+    "thirty_day": 4339
   },
   "dependents": {
     "repositories": 0,

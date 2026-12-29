@@ -51,21 +51,33 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 320,
-    "clones_unique": 83,
-    "views_total": 49,
-    "views_unique": 47,
+    "clones_total": 326,
+    "clones_unique": 88,
+    "views_total": 47,
+    "views_unique": 45,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/node-magento-eqp/blob/main/SECURITY.md",
         "title": "/blob/main/SECURITY.md",
-        "count": 4,
-        "uniques": 4
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
+        "title": "/blob/main/CONTRIBUTING.md",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/node-magento-eqp/blob/main/README.md",
         "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/packages",
+        "title": "/packages",
         "count": 2,
         "uniques": 2
       },
@@ -88,32 +100,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/.npmignore",
-        "title": "/blob/main/.npmignore",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
-        "title": "/blob/main/CONTRIBUTING.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/node-magento-eqp/commits/main/README.md",
         "title": "/commits/main/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/packages",
-        "title": "/packages",
+        "path": "/lufox-digital/node-magento-eqp/pull/175",
+        "title": "/pull/175",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/pull/175",
-        "title": "/pull/175",
+        "path": "/lufox-digital/node-magento-eqp/pull/177",
+        "title": "/pull/177",
         "count": 1,
         "uniques": 1
       }

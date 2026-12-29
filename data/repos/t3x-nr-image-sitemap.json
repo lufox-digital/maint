@@ -38,7 +38,7 @@
     "release_downloads": 80,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6135,
+    "packagist_downloads": 6146,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,14 +49,14 @@
     "prs_opened": 14,
     "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 539,
+    "packagist_downloads": 535,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1017,
-    "clones_unique": 112,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 1114,
+    "clones_unique": 118,
+    "views_total": 10,
+    "views_unique": 10,
     "top_referrers": [],
     "top_paths": [
       {
@@ -80,6 +80,12 @@
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap/blob/main/LICENSE.txt",
         "title": "/blob/main/LICENSE.txt",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-sitemap/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 1,
         "uniques": 1
       },
@@ -131,9 +137,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6135,
-    "monthly": 539,
-    "daily": 4,
+    "total": 6146,
+    "monthly": 535,
+    "daily": 10,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,

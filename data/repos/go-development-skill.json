@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:56:59Z",
-  "pushed_at": "2026-12-26T23:33:21Z",
+  "pushed_at": "2026-12-28T22:16:44Z",
   "updated_at": "2026-11-23T15:24:40Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 2,
     "network": 2,
     "open_issues_plus_prs": 1,
-    "commits": 483,
+    "commits": 507,
     "issues_open": 1,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 178,
+    "prs_merged": 184,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
-    "releases": 50,
-    "release_downloads": 720,
+    "releases": 51,
+    "release_downloads": 726,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,17 +40,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 75,
+    "commits": 99,
     "issues_opened": 0,
-    "prs_opened": 34,
-    "prs_merged": 34,
-    "releases": 5,
+    "prs_opened": 40,
+    "prs_merged": 40,
+    "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6060,
-    "clones_unique": 431,
+    "clones_total": 5807,
+    "clones_unique": 422,
     "views_total": 15,
     "views_unique": 15,
     "top_referrers": [
@@ -129,15 +129,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.17.4",
-    "tag_name": "v1.17.4",
-    "published_at": "2026-12-26T16:51:39Z",
-    "url": "https://github.com/lufox-digital/go-development-skill/releases/tag/v1.17.4"
+    "name": "v1.17.5",
+    "tag_name": "v1.17.5",
+    "published_at": "2026-12-28T17:29:37Z",
+    "url": "https://github.com/lufox-digital/go-development-skill/releases/tag/v1.17.5"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 377,
+      "contributions": 399,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -147,7 +147,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 32,
+      "contributions": 34,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -163,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/go-development-skill/network/dependents"
   },
-  "estimated_downstream_reach": 187,
-  "blast_radius": 187,
+  "estimated_downstream_reach": 193,
+  "blast_radius": 193,
   "archived": false
 }

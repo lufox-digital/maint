@@ -37,23 +37,23 @@
     "release_downloads": 171,
     "contributors": 9,
     "external_contributors": 3,
-    "packagist_downloads": 4119,
+    "packagist_downloads": 4142,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 50,
+    "commits": 44,
     "issues_opened": 2,
-    "prs_opened": 22,
-    "prs_merged": 21,
+    "prs_opened": 20,
+    "prs_merged": 18,
     "releases": 1,
-    "packagist_downloads": 616,
+    "packagist_downloads": 632,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1981,
-    "clones_unique": 143,
+    "clones_total": 1799,
+    "clones_unique": 151,
     "views_total": 7,
     "views_unique": 7,
     "top_referrers": [
@@ -67,12 +67,6 @@
       {
         "path": "/lufox-digital/t3x-nr-image-optimize",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-image-optimize/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
@@ -91,6 +85,12 @@
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/issues/6",
         "title": "/issues/6",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-optimize/pull/272",
+        "title": "/pull/272",
         "count": 1,
         "uniques": 1
       },
@@ -163,9 +163,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-optimize",
-    "total": 4119,
-    "monthly": 616,
-    "daily": 16,
+    "total": 4142,
+    "monthly": 632,
+    "daily": 23,
     "url": "https://packagist.org/packages/netresearch/nr-image-optimize"
   },
   "ghcr": null,

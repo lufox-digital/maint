@@ -53,28 +53,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 603,
-    "clones_unique": 87,
-    "views_total": 6,
-    "views_unique": 6,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 647,
+    "clones_unique": 89,
+    "views_total": 5,
+    "views_unique": 5,
+    "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-sync/blob/master/README.md",
-        "title": "/blob/master/README.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/t3x-sync",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-sync/blob/HEAD/Documentation/Images/logo.png",

@@ -55,17 +55,17 @@
   "recent_30d": {
     "commits": 62,
     "issues_opened": 2,
-    "prs_opened": 25,
-    "prs_merged": 27,
+    "prs_opened": 24,
+    "prs_merged": 26,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1291,
-    "clones_unique": 395,
-    "views_total": 34,
-    "views_unique": 24,
+    "clones_total": 1150,
+    "clones_unique": 316,
+    "views_total": 31,
+    "views_unique": 22,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,16 +74,16 @@
       },
       {
         "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/jira-to-openproject",
         "title": "Overview",
-        "count": 8,
-        "uniques": 8
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/jira-to-openproject/blob/main/README.md",
@@ -122,12 +122,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/MIGRATION_COMPONENTS.md",
-        "title": "/blob/main/docs/MIGRATION_COMPONENTS.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
         "title": "/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
         "count": 1,
@@ -136,6 +130,12 @@
       {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
         "title": "/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-010-level-versions-as-sub-project-copies.md",
+        "title": "/blob/main/docs/adr/ADR-010-level-versions-as-sub-project-copies.md",
         "count": 1,
         "uniques": 1
       }

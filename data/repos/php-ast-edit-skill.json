@@ -17,7 +17,7 @@
   "homepage": "https://lufox-digital.github.io/claude-code-marketplace/en/skills/php-structured-edit/",
   "default_branch": "main",
   "created_at": "2026-08-18T21:04:19Z",
-  "pushed_at": "2026-12-26T10:58:58Z",
+  "pushed_at": "2026-12-28T22:04:37Z",
   "updated_at": "2026-12-17T07:50:07Z",
   "composer_name": null,
   "lifetime": {
@@ -25,12 +25,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 1,
-    "commits": 450,
+    "open_issues_plus_prs": 3,
+    "commits": 452,
     "issues_open": 1,
     "issues_closed": 4,
-    "prs_open": 0,
-    "prs_merged": 132,
+    "prs_open": 2,
+    "prs_merged": 133,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
     "releases": 18,
@@ -43,24 +43,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 42,
+    "commits": 44,
     "issues_opened": 0,
-    "prs_opened": 19,
+    "prs_opened": 21,
     "prs_merged": 19,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 20785,
-    "clones_unique": 260,
-    "views_total": 11,
-    "views_unique": 7,
+    "clones_total": 19673,
+    "clones_unique": 262,
+    "views_total": 12,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 5,
-        "uniques": 2
+        "count": 6,
+        "uniques": 3
       },
       {
         "referrer": "Google",
@@ -77,8 +77,8 @@
       {
         "path": "/lufox-digital/php-ast-edit-skill",
         "title": "Overview",
-        "count": 6,
-        "uniques": 5
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
@@ -115,7 +115,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 416,
+      "contributions": 418,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -136,7 +136,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/php-ast-edit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 137,
-  "blast_radius": 137,
+  "estimated_downstream_reach": 138,
+  "blast_radius": 138,
   "archived": false
 }

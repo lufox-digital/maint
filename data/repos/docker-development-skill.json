@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-29T17:18:27Z",
-  "pushed_at": "2026-12-26T20:56:53Z",
+  "pushed_at": "2026-12-29T02:17:56Z",
   "updated_at": "2026-12-05T11:50:20Z",
   "composer_name": null,
   "lifetime": {
@@ -28,11 +28,11 @@
     "watchers": 1,
     "network": 3,
     "open_issues_plus_prs": 1,
-    "commits": 486,
+    "commits": 490,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 180,
+    "prs_merged": 182,
     "prs_closed_unmerged": 4,
     "issues_total": 2,
     "releases": 47,
@@ -45,24 +45,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 80,
+    "commits": 84,
     "issues_opened": 0,
-    "prs_opened": 34,
-    "prs_merged": 34,
+    "prs_opened": 36,
+    "prs_merged": 36,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5993,
-    "clones_unique": 503,
-    "views_total": 55,
-    "views_unique": 49,
+    "clones_total": 5702,
+    "clones_unique": 483,
+    "views_total": 47,
+    "views_unique": 41,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 7,
-        "uniques": 6
+        "count": 8,
+        "uniques": 7
       },
       {
         "referrer": "aiskill.market",
@@ -106,6 +106,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/docker-development-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/README.md",
         "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/README.md",
         "count": 1,
@@ -118,26 +124,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/SKILL.md",
-        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bake-ci-cache.md",
-        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bake-ci-cache.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bind-mount-ownership.md",
-        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/bind-mount-ownership.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/build-secret-leaks.md",
         "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/build-secret-leaks.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/compose-runtime-lifecycle.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/compose-runtime-lifecycle.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/docker-development-skill/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/database-container-readiness.md",
+        "title": "/blob/35dc9fbd1f962fbee21a0c2217e2b38737c89d13/skills/docker-development/references/database-container-readiness.md",
         "count": 1,
         "uniques": 1
       }
@@ -152,7 +152,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 370,
+      "contributions": 372,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 30,
+      "contributions": 32,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -183,7 +183,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/docker-development-skill/network/dependents"
   },
-  "estimated_downstream_reach": 191,
-  "blast_radius": 191,
+  "estimated_downstream_reach": 193,
+  "blast_radius": 193,
   "archived": false
 }

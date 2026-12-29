@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:34Z",
-  "pushed_at": "2026-12-27T10:07:03Z",
+  "pushed_at": "2026-12-29T03:12:19Z",
   "updated_at": "2026-12-03T01:22:27Z",
   "composer_name": null,
   "lifetime": {
@@ -22,16 +22,16 @@
     "forks": 15,
     "watchers": 1,
     "network": 15,
-    "open_issues_plus_prs": 3,
-    "commits": 1726,
+    "open_issues_plus_prs": 4,
+    "commits": 1754,
     "issues_open": 1,
     "issues_closed": 36,
-    "prs_open": 2,
-    "prs_merged": 556,
+    "prs_open": 3,
+    "prs_merged": 566,
     "prs_closed_unmerged": 3,
     "issues_total": 37,
-    "releases": 89,
-    "release_downloads": 1446,
+    "releases": 91,
+    "release_downloads": 1458,
     "contributors": 7,
     "external_contributors": 3,
     "packagist_downloads": 0,
@@ -40,34 +40,34 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 301,
+    "commits": 326,
     "issues_opened": 3,
-    "prs_opened": 98,
-    "prs_merged": 96,
-    "releases": 12,
+    "prs_opened": 107,
+    "prs_merged": 104,
+    "releases": 14,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 17950,
-    "clones_unique": 1014,
-    "views_total": 233,
-    "views_unique": 139,
+    "clones_total": 17872,
+    "clones_unique": 1038,
+    "views_total": 239,
+    "views_unique": 140,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 58,
+        "count": 59,
         "uniques": 51
       },
       {
         "referrer": "search.brave.com",
-        "count": 31,
-        "uniques": 5
+        "count": 33,
+        "uniques": 4
       },
       {
         "referrer": "github.com",
-        "count": 6,
-        "uniques": 6
+        "count": 7,
+        "uniques": 7
       },
       {
         "referrer": "chatgpt.com",
@@ -99,14 +99,14 @@
       {
         "path": "/lufox-digital/git-workflow-skill",
         "title": "Overview",
-        "count": 133,
-        "uniques": 84
+        "count": 134,
+        "uniques": 82
       },
       {
         "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/SKILL.md",
         "title": "/blob/main/skills/git-workflow/SKILL.md",
-        "count": 18,
-        "uniques": 15
+        "count": 19,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/git-workflow-skill/blob/main/docs/ARCHITECTURE.md",
@@ -117,6 +117,12 @@
       {
         "path": "/lufox-digital/git-workflow-skill/tree/main",
         "title": "/tree/main",
+        "count": 7,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow",
+        "title": "/tree/main/skills/git-workflow",
         "count": 7,
         "uniques": 6
       },
@@ -133,12 +139,6 @@
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow",
-        "title": "/tree/main/skills/git-workflow",
-        "count": 6,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/git-workflow-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 3,
@@ -151,23 +151,23 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/references/git-hooks-setup.md",
-        "title": "/blob/main/skills/git-workflow/references/git-hooks-setup.md",
+        "path": "/lufox-digital/git-workflow-skill/issues",
+        "title": "/issues",
         "count": 3,
         "uniques": 3
       }
     ]
   },
   "latest_release": {
-    "name": "v1.51.2",
-    "tag_name": "v1.51.2",
-    "published_at": "2026-12-26T20:31:34Z",
-    "url": "https://github.com/lufox-digital/git-workflow-skill/releases/tag/v1.51.2"
+    "name": "v1.52.1",
+    "tag_name": "v1.52.1",
+    "published_at": "2026-12-28T17:56:29Z",
+    "url": "https://github.com/lufox-digital/git-workflow-skill/releases/tag/v1.52.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1547,
+      "contributions": 1573,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 40,
+      "contributions": 42,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -208,7 +208,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/git-workflow-skill/network/dependents"
   },
-  "estimated_downstream_reach": 632,
-  "blast_radius": 632,
+  "estimated_downstream_reach": 642,
+  "blast_radius": 642,
   "archived": false
 }

@@ -53,10 +53,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 51,
-    "clones_unique": 31,
-    "views_total": 28,
-    "views_unique": 14,
+    "clones_total": 49,
+    "clones_unique": 29,
+    "views_total": 26,
+    "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -80,12 +80,6 @@
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/readme.md",
-        "title": "/blob/main/readme.md",
         "count": 2,
         "uniques": 2
       },
@@ -122,6 +116,12 @@
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/phpunit.xml",
         "title": "/blob/main/phpunit.xml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/issues/11",
+        "title": "/issues/11",
         "count": 1,
         "uniques": 1
       }

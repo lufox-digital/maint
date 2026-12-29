@@ -30,7 +30,7 @@
     "prs_closed_unmerged": 6,
     "issues_total": 4,
     "releases": 12,
-    "release_downloads": 1502,
+    "release_downloads": 1512,
     "contributors": 23,
     "external_contributors": 19,
     "packagist_downloads": 0,
@@ -48,8 +48,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 92,
-    "clones_unique": 29,
+    "clones_total": 148,
+    "clones_unique": 42,
     "views_total": 2,
     "views_unique": 2,
     "top_referrers": [],

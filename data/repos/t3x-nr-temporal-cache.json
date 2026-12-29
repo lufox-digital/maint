@@ -47,12 +47,18 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1272,
-    "clones_unique": 95,
-    "views_total": 10,
-    "views_unique": 10,
+    "clones_total": 1291,
+    "clones_unique": 102,
+    "views_total": 11,
+    "views_unique": 11,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "title": "/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "count": 2,
+        "uniques": 2
+      },
       {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
         "title": "/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
@@ -92,12 +98,6 @@
       {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TEST_PYRAMID_SUMMARY.md",
-        "title": "/blob/main/TEST_PYRAMID_SUMMARY.md",
         "count": 1,
         "uniques": 1
       },

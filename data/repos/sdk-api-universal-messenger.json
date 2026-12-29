@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 8884,
+    "packagist_downloads": 8912,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -48,31 +48,25 @@
     "prs_opened": 6,
     "prs_merged": 5,
     "releases": 0,
-    "packagist_downloads": 1736,
+    "packagist_downloads": 1761,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 181,
-    "clones_unique": 61,
-    "views_total": 5,
-    "views_unique": 4,
+    "clones_total": 178,
+    "clones_unique": 58,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/sdk-api-universal-messenger/blob/main/doc/Endpoints.md",
         "title": "/blob/main/doc/Endpoints.md",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/sdk-api-universal-messenger",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/sdk-api-universal-messenger/commits/main/doc/Endpoints.md",
-        "title": "/commits/main/doc/Endpoints.md",
         "count": 1,
         "uniques": 1
       }
@@ -108,9 +102,9 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-universal-messenger",
-    "total": 8884,
-    "monthly": 1736,
-    "daily": 0,
+    "total": 8912,
+    "monthly": 1761,
+    "daily": 24,
     "url": "https://packagist.org/packages/netresearch/sdk-api-universal-messenger"
   },
   "ghcr": null,

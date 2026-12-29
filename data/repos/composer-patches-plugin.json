@@ -34,7 +34,7 @@
     "release_downloads": 0,
     "contributors": 16,
     "external_contributors": 12,
-    "packagist_downloads": 287888,
+    "packagist_downloads": 287951,
     "ghcr_downloads": 0,
     "dependents_repos": 49,
     "dependents_packages": 8
@@ -45,14 +45,14 @@
     "prs_opened": 3,
     "prs_merged": 3,
     "releases": 0,
-    "packagist_downloads": 2801,
+    "packagist_downloads": 2853,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 160,
-    "clones_unique": 84,
-    "views_total": 84,
-    "views_unique": 75,
+    "clones_total": 165,
+    "clones_unique": 88,
+    "views_total": 80,
+    "views_unique": 71,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -75,14 +75,8 @@
       {
         "path": "/lufox-digital/composer-patches-plugin/blob/master/README.md",
         "title": "/blob/master/README.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/composer-patches-plugin/issues",
-        "title": "/issues",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/composer-patches-plugin/issues/15",
@@ -123,6 +117,12 @@
       {
         "path": "/lufox-digital/composer-patches-plugin/issues/11",
         "title": "/issues/11",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/composer-patches-plugin/issues/12",
+        "title": "/issues/12",
         "count": 2,
         "uniques": 2
       }
@@ -188,9 +188,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-patches-plugin",
-    "total": 287888,
-    "monthly": 2801,
-    "daily": 34,
+    "total": 287951,
+    "monthly": 2853,
+    "daily": 64,
     "url": "https://packagist.org/packages/netresearch/composer-patches-plugin"
   },
   "ghcr": null,

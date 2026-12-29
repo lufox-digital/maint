@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 289311,
+    "packagist_downloads": 289528,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,11 +49,11 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4791,
+    "packagist_downloads": 4902,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 38,
+    "clones_total": 37,
     "clones_unique": 33,
     "views_total": 8,
     "views_unique": 3,
@@ -144,9 +144,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-autocomplete-authentication",
-    "total": 289311,
-    "monthly": 4791,
-    "daily": 52,
+    "total": 289528,
+    "monthly": 4902,
+    "daily": 198,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-autocomplete-authentication"
   },
   "ghcr": null,

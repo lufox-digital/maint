@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-24T16:10:31Z",
-  "pushed_at": "2026-12-26T23:33:26Z",
+  "pushed_at": "2026-12-29T02:29:58Z",
   "updated_at": "2026-12-15T12:56:54Z",
   "composer_name": null,
   "lifetime": {
@@ -30,11 +30,11 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 254,
+    "commits": 258,
     "issues_open": 1,
     "issues_closed": 2,
     "prs_open": 0,
-    "prs_merged": 110,
+    "prs_merged": 112,
     "prs_closed_unmerged": 2,
     "issues_total": 3,
     "releases": 18,
@@ -47,24 +47,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 46,
+    "commits": 50,
     "issues_opened": 0,
-    "prs_opened": 22,
-    "prs_merged": 22,
+    "prs_opened": 24,
+    "prs_merged": 24,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3998,
-    "clones_unique": 415,
+    "clones_total": 3927,
+    "clones_unique": 418,
     "views_total": 91,
-    "views_unique": 48,
+    "views_unique": 49,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 35,
-        "uniques": 28
+        "count": 36,
+        "uniques": 29
       },
       {
         "referrer": "github.com",
@@ -91,32 +91,32 @@
       {
         "path": "/lufox-digital/german-technical-writing-skill",
         "title": "Overview",
-        "count": 56,
-        "uniques": 41
+        "count": 54,
+        "uniques": 42
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing",
         "title": "/tree/main/skills/german-technical-writing",
-        "count": 8,
+        "count": 7,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing/references",
-        "title": "/tree/main/skills/german-technical-writing/references",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/references/anti-patterns.md",
-        "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
-        "count": 3,
-        "uniques": 3
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 2,
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing/references",
+        "title": "/tree/main/skills/german-technical-writing/references",
+        "count": 3,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/security",
+        "title": "/security",
+        "count": 3,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/composer.json",
@@ -131,14 +131,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/issues/92",
-        "title": "/issues/92",
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/references/anti-patterns.md",
+        "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/tree/main",
-        "title": "/tree/main",
+        "path": "/lufox-digital/german-technical-writing-skill/issues/92",
+        "title": "/issues/92",
         "count": 2,
         "uniques": 2
       },
@@ -159,7 +159,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 128,
+      "contributions": 130,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 31,
+      "contributions": 33,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -195,7 +195,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/german-technical-writing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 121,
-  "blast_radius": 121,
+  "estimated_downstream_reach": 123,
+  "blast_radius": 123,
   "archived": false
 }

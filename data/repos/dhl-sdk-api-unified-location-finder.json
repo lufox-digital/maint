@@ -41,7 +41,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 355658,
+    "packagist_downloads": 355966,
     "ghcr_downloads": 0,
     "dependents_repos": 4,
     "dependents_packages": 0
@@ -52,12 +52,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6430,
+    "packagist_downloads": 6626,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 122,
-    "clones_unique": 67,
+    "clones_total": 115,
+    "clones_unique": 63,
     "views_total": 8,
     "views_unique": 8,
     "top_referrers": [],
@@ -113,9 +113,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-location-finder",
-    "total": 355658,
-    "monthly": 6430,
-    "daily": 73,
+    "total": 355966,
+    "monthly": 6626,
+    "daily": 278,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-location-finder"
   },
   "ghcr": null,

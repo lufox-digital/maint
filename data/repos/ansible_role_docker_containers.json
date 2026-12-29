@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-21T13:01:02Z",
-  "pushed_at": "2026-12-26T22:43:16Z",
+  "pushed_at": "2026-12-28T22:14:18Z",
   "updated_at": "2026-10-26T10:40:11Z",
   "composer_name": null,
   "lifetime": {
@@ -22,12 +22,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 87,
+    "open_issues_plus_prs": 1,
+    "commits": 93,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 36,
+    "prs_open": 0,
+    "prs_merged": 39,
     "prs_closed_unmerged": 2,
     "issues_total": 3,
     "releases": 18,
@@ -40,19 +40,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 6,
+    "commits": 12,
     "issues_opened": 0,
-    "prs_opened": 4,
-    "prs_merged": 3,
+    "prs_opened": 6,
+    "prs_merged": 6,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 365,
-    "clones_unique": 56,
-    "views_total": 23,
-    "views_unique": 23,
+    "clones_total": 348,
+    "clones_unique": 54,
+    "views_total": 17,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -86,38 +86,26 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/checks",
-        "title": "/pull/7/checks",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/files",
-        "title": "/pull/7/files",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/ansible_role_docker_containers/releases/tag/v1.6.0",
         "title": "/releases/tag/v1.6.0",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.gitignore",
-        "title": "/blob/main/.gitignore",
+        "path": "/lufox-digital/ansible_role_docker_containers/discussions",
+        "title": "/discussions",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/.yamllint",
-        "title": "/blob/main/.yamllint",
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/checks",
+        "title": "/pull/7/checks",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/blob/main/LICENSE",
-        "title": "/blob/main/LICENSE",
+        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/files",
+        "title": "/pull/7/files",
         "count": 1,
         "uniques": 1
       }
@@ -132,7 +120,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 44,
+      "contributions": 48,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -147,7 +135,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 8,
+      "contributions": 10,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -163,7 +151,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/ansible_role_docker_containers/network/dependents"
   },
-  "estimated_downstream_reach": 45,
-  "blast_radius": 45,
+  "estimated_downstream_reach": 48,
+  "blast_radius": 48,
   "archived": false
 }

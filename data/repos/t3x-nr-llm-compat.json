@@ -30,7 +30,7 @@
     "release_downloads": 648,
     "contributors": 2,
     "external_contributors": 0,
-    "packagist_downloads": 3570,
+    "packagist_downloads": 3579,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -38,14 +38,14 @@
   "recent_30d": {
     "commits": 37,
     "issues_opened": 0,
-    "prs_opened": 19,
-    "prs_merged": 18,
+    "prs_opened": 18,
+    "prs_merged": 16,
     "releases": 2,
-    "packagist_downloads": 570,
+    "packagist_downloads": 565,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1248,
+    "clones_total": 1237,
     "clones_unique": 111,
     "views_total": 1,
     "views_unique": 1,
@@ -85,9 +85,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm-compat",
-    "total": 3570,
-    "monthly": 570,
-    "daily": 3,
+    "total": 3579,
+    "monthly": 565,
+    "daily": 8,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
   "ghcr": null,

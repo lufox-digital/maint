@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-21T10:05:16Z",
-  "pushed_at": "2026-12-27T05:06:43Z",
+  "pushed_at": "2026-12-28T17:18:32Z",
   "updated_at": "2026-11-28T23:31:31Z",
   "composer_name": null,
   "lifetime": {
@@ -31,15 +31,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 435,
+    "commits": 439,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 136,
+    "prs_merged": 138,
     "prs_closed_unmerged": 4,
     "issues_total": 1,
-    "releases": 43,
-    "release_downloads": 295,
+    "releases": 44,
+    "release_downloads": 301,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -48,37 +48,42 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 63,
+    "commits": 67,
     "issues_opened": 0,
-    "prs_opened": 27,
-    "prs_merged": 27,
-    "releases": 3,
+    "prs_opened": 29,
+    "prs_merged": 29,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7344,
-    "clones_unique": 343,
-    "views_total": 49,
-    "views_unique": 43,
+    "clones_total": 7002,
+    "clones_unique": 327,
+    "views_total": 52,
+    "views_unique": 45,
     "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 3,
+        "uniques": 3
+      },
       {
         "referrer": "Google",
         "count": 2,
         "uniques": 2
       },
       {
-        "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "referrer": "ecosia.org",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-ddev-skill",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 8,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/typo3-ddev-skill/blob/main/skills/typo3-ddev/references/quickstart.md",
@@ -137,15 +142,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.22.9",
-    "tag_name": "v1.22.9",
-    "published_at": "2026-12-26T21:31:40Z",
-    "url": "https://github.com/lufox-digital/typo3-ddev-skill/releases/tag/v1.22.9"
+    "name": "v1.22.10",
+    "tag_name": "v1.22.10",
+    "published_at": "2026-12-28T17:19:26Z",
+    "url": "https://github.com/lufox-digital/typo3-ddev-skill/releases/tag/v1.22.10"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 334,
+      "contributions": 336,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -155,7 +160,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 29,
+      "contributions": 31,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -171,7 +176,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-ddev-skill/network/dependents"
   },
-  "estimated_downstream_reach": 139,
-  "blast_radius": 139,
+  "estimated_downstream_reach": 141,
+  "blast_radius": 141,
   "archived": false
 }

@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 3,
-    "packagist_downloads": 249690,
+    "packagist_downloads": 249707,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,11 +49,11 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 574,
+    "packagist_downloads": 588,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 30,
+    "clones_total": 29,
     "clones_unique": 26,
     "views_total": 10,
     "views_unique": 9,
@@ -143,9 +143,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-bcs-returns",
-    "total": 249690,
-    "monthly": 574,
-    "daily": 5,
+    "total": 249707,
+    "monthly": 588,
+    "daily": 15,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs-returns"
   },
   "ghcr": null,

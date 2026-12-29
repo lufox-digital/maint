@@ -44,7 +44,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 32,
+    "commits": 31,
     "issues_opened": 0,
     "prs_opened": 14,
     "prs_merged": 14,
@@ -53,30 +53,12 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 882,
-    "clones_unique": 96,
-    "views_total": 20,
+    "clones_total": 880,
+    "clones_unique": 98,
+    "views_total": 7,
     "views_unique": 7,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-contexts_geolocation/tree/main/Documentation",
-        "title": "/tree/main/Documentation",
-        "count": 5,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_geolocation",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_geolocation/tree/main/Documentation/Introduction",
-        "title": "/tree/main/Documentation/Introduction",
-        "count": 2,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/t3x-contexts_geolocation/blob/HEAD/doc/cfg-distance.png",
         "title": "/blob/HEAD/doc/cfg-distance.png",
@@ -90,20 +72,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/.editorconfig",
-        "title": "/blob/main/Documentation/.editorconfig",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/AGENTS.md",
-        "title": "/blob/main/Documentation/AGENTS.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/Documentation/Introduction/Index.rst",
-        "title": "/blob/main/Documentation/Introduction/Index.rst",
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
@@ -116,6 +86,18 @@
       {
         "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/ext_conf_template.txt",
+        "title": "/blob/main/ext_conf_template.txt",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/issues/8",
+        "title": "/issues/8",
         "count": 1,
         "uniques": 1
       }

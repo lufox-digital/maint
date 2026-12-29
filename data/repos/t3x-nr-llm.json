@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2026-12-27T02:33:40Z",
+  "pushed_at": "2026-12-29T03:47:24Z",
   "updated_at": "2026-12-04T10:00:06Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -33,37 +33,37 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 7,
+    "open_issues_plus_prs": 8,
     "commits": 5356,
     "issues_open": 4,
     "issues_closed": 174,
-    "prs_open": 3,
+    "prs_open": 4,
     "prs_merged": 1329,
     "prs_closed_unmerged": 52,
     "issues_total": 178,
     "releases": 138,
-    "release_downloads": 6797,
+    "release_downloads": 7644,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 114980,
+    "packagist_downloads": 115406,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 301,
-    "issues_opened": 7,
-    "prs_opened": 97,
-    "prs_merged": 99,
+    "commits": 269,
+    "issues_opened": 6,
+    "prs_opened": 94,
+    "prs_merged": 91,
     "releases": 5,
-    "packagist_downloads": 24773,
+    "packagist_downloads": 24284,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10562,
-    "clones_unique": 504,
-    "views_total": 48,
-    "views_unique": 38,
+    "clones_total": 10750,
+    "clones_unique": 522,
+    "views_total": 50,
+    "views_unique": 40,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -119,6 +119,12 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/t3x-nr-llm/blob/main/SECURITY_AUDIT.md",
+        "title": "/blob/main/SECURITY_AUDIT.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
         "path": "/lufox-digital/t3x-nr-llm/blob/main/Classes/Service/Agent/PendingTurnDigest.php",
         "title": "/blob/main/Classes/Service/Agent/PendingTurnDigest.php",
         "count": 2,
@@ -127,12 +133,6 @@
       {
         "path": "/lufox-digital/t3x-nr-llm/blob/main/Classes/Service/Tool/Builtin/MoveContentElemen",
         "title": "/blob/main/Classes/Service/Tool/Builtin/MoveContentElemen",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-llm/blob/main/SECURITY_AUDIT.md",
-        "title": "/blob/main/SECURITY_AUDIT.md",
         "count": 2,
         "uniques": 2
       },
@@ -189,9 +189,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 114980,
-    "monthly": 24773,
-    "daily": 350,
+    "total": 115406,
+    "monthly": 24284,
+    "daily": 491,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,

@@ -37,25 +37,25 @@
     "release_downloads": 171,
     "contributors": 9,
     "external_contributors": 3,
-    "packagist_downloads": 4142,
+    "packagist_downloads": 4161,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 44,
+    "commits": 43,
     "issues_opened": 2,
     "prs_opened": 20,
     "prs_merged": 18,
     "releases": 1,
-    "packagist_downloads": 632,
+    "packagist_downloads": 628,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1799,
-    "clones_unique": 151,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 1619,
+    "clones_unique": 156,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -65,8 +65,20 @@
     ],
     "top_paths": [
       {
+        "path": "/lufox-digital/t3x-nr-image-optimize/releases/tag/v1.1.2",
+        "title": "/releases/tag/v1.1.2",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/t3x-nr-image-optimize",
         "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-image-optimize/blob/HEAD/LICENSE",
+        "title": "/blob/HEAD/LICENSE",
         "count": 1,
         "uniques": 1
       },
@@ -91,12 +103,6 @@
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/pull/272",
         "title": "/pull/272",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-image-optimize/releases/tag/v1.1.2",
-        "title": "/releases/tag/v1.1.2",
         "count": 1,
         "uniques": 1
       },
@@ -163,9 +169,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-optimize",
-    "total": 4142,
-    "monthly": 632,
-    "daily": 23,
+    "total": 4161,
+    "monthly": 628,
+    "daily": 17,
     "url": "https://packagist.org/packages/netresearch/nr-image-optimize"
   },
   "ghcr": null,

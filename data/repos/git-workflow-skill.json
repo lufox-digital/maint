@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:34Z",
-  "pushed_at": "2026-12-29T03:12:19Z",
+  "pushed_at": "2026-12-29T08:40:21Z",
   "updated_at": "2026-12-03T01:22:27Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 15,
     "open_issues_plus_prs": 4,
-    "commits": 1754,
-    "issues_open": 1,
+    "commits": 1764,
+    "issues_open": 2,
     "issues_closed": 36,
-    "prs_open": 3,
-    "prs_merged": 566,
+    "prs_open": 2,
+    "prs_merged": 569,
     "prs_closed_unmerged": 3,
-    "issues_total": 37,
-    "releases": 91,
-    "release_downloads": 1458,
+    "issues_total": 38,
+    "releases": 92,
+    "release_downloads": 1464,
     "contributors": 7,
     "external_contributors": 3,
     "packagist_downloads": 0,
@@ -40,39 +40,39 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 326,
-    "issues_opened": 3,
-    "prs_opened": 107,
-    "prs_merged": 104,
-    "releases": 14,
+    "commits": 328,
+    "issues_opened": 4,
+    "prs_opened": 108,
+    "prs_merged": 105,
+    "releases": 15,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 17872,
-    "clones_unique": 1038,
-    "views_total": 239,
-    "views_unique": 140,
+    "clones_total": 18125,
+    "clones_unique": 1053,
+    "views_total": 244,
+    "views_unique": 139,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 59,
-        "uniques": 51
+        "count": 61,
+        "uniques": 53
       },
       {
         "referrer": "search.brave.com",
-        "count": 33,
+        "count": 37,
         "uniques": 4
       },
       {
         "referrer": "github.com",
-        "count": 7,
-        "uniques": 7
+        "count": 8,
+        "uniques": 8
       },
       {
         "referrer": "chatgpt.com",
-        "count": 6,
-        "uniques": 4
+        "count": 5,
+        "uniques": 3
       },
       {
         "referrer": "Bing",
@@ -99,32 +99,14 @@
       {
         "path": "/lufox-digital/git-workflow-skill",
         "title": "Overview",
-        "count": 134,
-        "uniques": 82
+        "count": 137,
+        "uniques": 80
       },
       {
         "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/SKILL.md",
         "title": "/blob/main/skills/git-workflow/SKILL.md",
         "count": 19,
         "uniques": 16
-      },
-      {
-        "path": "/lufox-digital/git-workflow-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 7,
-        "uniques": 7
-      },
-      {
-        "path": "/lufox-digital/git-workflow-skill/tree/main",
-        "title": "/tree/main",
-        "count": 7,
-        "uniques": 6
-      },
-      {
-        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow",
-        "title": "/tree/main/skills/git-workflow",
-        "count": 7,
-        "uniques": 6
       },
       {
         "path": "/lufox-digital/git-workflow-skill/pull/451",
@@ -139,35 +121,53 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/git-workflow-skill/tree/main",
+        "title": "/tree/main",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/tree/main/skills/git-workflow",
+        "title": "/tree/main/skills/git-workflow",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/git-workflow-skill/issues",
+        "title": "/issues",
+        "count": 5,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/git-workflow-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/git-workflow-skill/blob/main/skills/git-workflow/references/advanced-git.md",
         "title": "/blob/main/skills/git-workflow/references/advanced-git.md",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/git-workflow-skill/issues",
-        "title": "/issues",
-        "count": 3,
-        "uniques": 3
       }
     ]
   },
   "latest_release": {
-    "name": "v1.52.1",
-    "tag_name": "v1.52.1",
-    "published_at": "2026-12-28T17:56:29Z",
-    "url": "https://github.com/lufox-digital/git-workflow-skill/releases/tag/v1.52.1"
+    "name": "v1.53.0",
+    "tag_name": "v1.53.0",
+    "published_at": "2026-12-29T08:43:34Z",
+    "url": "https://github.com/lufox-digital/git-workflow-skill/releases/tag/v1.53.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1573,
+      "contributions": 1583,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -208,7 +208,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/git-workflow-skill/network/dependents"
   },
-  "estimated_downstream_reach": 642,
-  "blast_radius": 642,
+  "estimated_downstream_reach": 646,
+  "blast_radius": 646,
   "archived": false
 }

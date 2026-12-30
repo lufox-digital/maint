@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 4,
-    "packagist_downloads": 257205,
+    "packagist_downloads": 257442,
     "ghcr_downloads": 0,
     "dependents_repos": 4,
     "dependents_packages": 0
@@ -43,22 +43,16 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4459,
+    "packagist_downloads": 4485,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 34,
-    "clones_unique": 29,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 37,
+    "clones_unique": 32,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/deutschepost-module-core",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/deutschepost-module-core/issues/3",
         "title": "/issues/3",
@@ -102,9 +96,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-core",
-    "total": 257205,
-    "monthly": 4459,
-    "daily": 196,
+    "total": 257442,
+    "monthly": 4485,
+    "daily": 217,
     "url": "https://packagist.org/packages/deutschepost/module-core"
   },
   "ghcr": null,

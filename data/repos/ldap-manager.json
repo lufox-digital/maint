@@ -15,7 +15,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-10-02T10:38:21Z",
-  "pushed_at": "2026-12-29T01:52:21Z",
+  "pushed_at": "2026-12-29T05:35:05Z",
   "updated_at": "2026-11-23T15:42:41Z",
   "composer_name": null,
   "lifetime": {
@@ -23,42 +23,42 @@
     "forks": 5,
     "watchers": 1,
     "network": 5,
-    "open_issues_plus_prs": 8,
-    "commits": 2029,
-    "issues_open": 7,
-    "issues_closed": 39,
+    "open_issues_plus_prs": 7,
+    "commits": 2036,
+    "issues_open": 6,
+    "issues_closed": 40,
     "prs_open": 1,
-    "prs_merged": 770,
+    "prs_merged": 771,
     "prs_closed_unmerged": 56,
     "issues_total": 46,
-    "releases": 32,
-    "release_downloads": 1547,
+    "releases": 33,
+    "release_downloads": 1600,
     "contributors": 10,
     "external_contributors": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 41339,
+    "ghcr_downloads": 41442,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 403,
+    "commits": 410,
     "issues_opened": 31,
-    "prs_opened": 93,
-    "prs_merged": 89,
-    "releases": 5,
+    "prs_opened": 94,
+    "prs_merged": 90,
+    "releases": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 1631
+    "ghcr_downloads": 1721
   },
   "traffic_14d": {
-    "clones_total": 8889,
-    "clones_unique": 683,
-    "views_total": 271,
-    "views_unique": 92,
+    "clones_total": 9177,
+    "clones_unique": 690,
+    "views_total": 305,
+    "views_unique": 97,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 27,
-        "uniques": 19
+        "count": 26,
+        "uniques": 18
       },
       {
         "referrer": "github.com",
@@ -80,31 +80,37 @@
       {
         "path": "/lufox-digital/ldap-manager",
         "title": "Overview",
-        "count": 62,
-        "uniques": 28
+        "count": 66,
+        "uniques": 26
       },
       {
         "path": "/lufox-digital/ldap-manager/issues",
         "title": "/issues",
-        "count": 29,
-        "uniques": 3
+        "count": 33,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/ldap-manager/pulls",
         "title": "/pulls",
-        "count": 17,
+        "count": 20,
         "uniques": 2
       },
       {
         "path": "/lufox-digital/ldap-manager/commits/main",
         "title": "/commits/main",
-        "count": 12,
+        "count": 10,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/ldap-manager/blob/main/docs/assets/ldap_manager_users.png",
         "title": "/blob/main/docs/assets/ldap_manager_users.png",
-        "count": 5,
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/blob/main/docs/user-guide/installation.md",
+        "title": "/blob/main/docs/user-guide/installation.md",
+        "count": 4,
         "uniques": 4
       },
       {
@@ -114,41 +120,35 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/ldap-manager/issues/871",
+        "title": "/issues/871",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/releases",
+        "title": "/releases",
+        "count": 4,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/ldap-manager/issues/829",
         "title": "/issues/829",
         "count": 4,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/issues/831",
-        "title": "/issues/831",
-        "count": 4,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/issues/832",
-        "title": "/issues/832",
-        "count": 4,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 3
       }
     ]
   },
   "latest_release": {
-    "name": "v1.11.2",
-    "tag_name": "v1.11.2",
-    "published_at": "2026-12-29T01:58:03Z",
-    "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.11.2"
+    "name": "v1.11.3",
+    "tag_name": "v1.11.3",
+    "published_at": "2026-12-29T05:47:42Z",
+    "url": "https://github.com/lufox-digital/ldap-manager/releases/tag/v1.11.3"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1197,
+      "contributions": 1204,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -203,25 +203,25 @@
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ldap-manager",
-        "total": 1295,
-        "thirty_day": 1295
+        "total": 1393,
+        "thirty_day": 1393
       },
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-manager",
-        "total": 40044,
-        "thirty_day": 336
+        "total": 40049,
+        "thirty_day": 328
       }
     ],
-    "total": 41339,
-    "thirty_day": 1631
+    "total": 41442,
+    "thirty_day": 1721
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ldap-manager/network/dependents"
   },
-  "estimated_downstream_reach": 838,
-  "blast_radius": 838,
+  "estimated_downstream_reach": 839,
+  "blast_radius": 839,
   "archived": false
 }

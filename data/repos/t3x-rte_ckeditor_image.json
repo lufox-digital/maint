@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2017-05-12T13:29:43Z",
-  "pushed_at": "2026-12-29T03:48:13Z",
+  "pushed_at": "2026-12-29T04:16:08Z",
   "updated_at": "2026-11-24T12:10:38Z",
   "composer_name": "netresearch/rte-ckeditor-image",
   "lifetime": {
@@ -26,57 +26,57 @@
     "forks": 69,
     "watchers": 6,
     "network": 69,
-    "open_issues_plus_prs": 5,
-    "commits": 2258,
+    "open_issues_plus_prs": 4,
+    "commits": 2265,
     "issues_open": 2,
     "issues_closed": 299,
-    "prs_open": 3,
-    "prs_merged": 652,
+    "prs_open": 2,
+    "prs_merged": 653,
     "prs_closed_unmerged": 71,
     "issues_total": 301,
     "releases": 74,
     "release_downloads": 598,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1228508,
+    "packagist_downloads": 1229261,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 105,
+    "commits": 110,
     "issues_opened": 6,
     "prs_opened": 46,
-    "prs_merged": 44,
+    "prs_merged": 45,
     "releases": 3,
-    "packagist_downloads": 33420,
+    "packagist_downloads": 32378,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3306,
-    "clones_unique": 357,
-    "views_total": 220,
-    "views_unique": 190,
+    "clones_total": 2774,
+    "clones_unique": 326,
+    "views_total": 207,
+    "views_unique": 185,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 12,
-        "uniques": 2
+        "count": 8,
+        "uniques": 1
       },
       {
         "referrer": "github.com",
-        "count": 6,
+        "count": 5,
         "uniques": 2
       },
       {
         "referrer": "Google",
-        "count": 5,
-        "uniques": 4
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "packagist.org",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "referrer": "rdslinux111-intranet.robotron.de",
@@ -88,26 +88,26 @@
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image",
         "title": "Overview",
-        "count": 25,
-        "uniques": 13
+        "count": 19,
+        "uniques": 10
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/issues",
         "title": "/issues",
-        "count": 10,
-        "uniques": 6
+        "count": 8,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/releases",
         "title": "/releases",
-        "count": 8,
-        "uniques": 7
+        "count": 7,
+        "uniques": 6
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/claudedocs/INDEX.md",
-        "title": "/blob/main/claudedocs/INDEX.md",
-        "count": 4,
-        "uniques": 4
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
+        "title": "/blob/main/Documentation/AGENTS.md",
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/issues/270",
@@ -128,20 +128,20 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
-        "title": "/blob/main/Documentation/AGENTS.md",
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Configuration/RTE/Plugin.yaml",
+        "title": "/blob/main/Configuration/RTE/Plugin.yaml",
         "count": 2,
         "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/README.md",
         "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/SECURITY.md",
+        "title": "/blob/main/SECURITY.md",
         "count": 2,
         "uniques": 2
       }
@@ -156,7 +156,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1624,
+      "contributions": 1631,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -207,9 +207,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1228508,
-    "monthly": 33420,
-    "daily": 761,
+    "total": 1229261,
+    "monthly": 32378,
+    "daily": 704,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,
@@ -218,7 +218,7 @@
     "packages": 3,
     "url": "https://github.com/lufox-digital/t3x-rte_ckeditor_image/network/dependents"
   },
-  "estimated_downstream_reach": 1317,
-  "blast_radius": 1317,
+  "estimated_downstream_reach": 1318,
+  "blast_radius": 1318,
   "archived": false
 }

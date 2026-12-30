@@ -59,20 +59,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2129,
-    "clones_unique": 736,
-    "views_total": 174,
-    "views_unique": 103,
+    "clones_total": 2241,
+    "clones_unique": 738,
+    "views_total": 172,
+    "views_unique": 97,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 36,
-        "uniques": 27
+        "count": 38,
+        "uniques": 28
       },
       {
         "referrer": "Google",
-        "count": 11,
-        "uniques": 10
+        "count": 10,
+        "uniques": 9
       },
       {
         "referrer": "Bing",
@@ -94,20 +94,20 @@
       {
         "path": "/lufox-digital/claude-code-marketplace",
         "title": "Overview",
-        "count": 102,
-        "uniques": 80
+        "count": 104,
+        "uniques": 78
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/discussions",
         "title": "/discussions",
-        "count": 10,
+        "count": 11,
         "uniques": 4
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/issues",
         "title": "/issues",
-        "count": 8,
-        "uniques": 5
+        "count": 7,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/blob/main/AGENTS.md",
@@ -116,21 +116,9 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/claude-code-marketplace/blob/main/GEMINI.md",
-        "title": "/blob/main/GEMINI.md",
-        "count": 4,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/claude-code-marketplace/tree/main/.claude-plugin",
         "title": "/tree/main/.claude-plugin",
         "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/pulls",
-        "title": "/pulls",
-        "count": 3,
         "uniques": 3
       },
       {
@@ -138,6 +126,18 @@
         "title": "/tree/main/.agents/plugins",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/blob/main/GEMINI.md",
+        "title": "/blob/main/GEMINI.md",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/pulls",
+        "title": "/pulls",
+        "count": 3,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/blob/main/.claude-plugin/marketplace.json",

@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 87,
-    "clones_unique": 43,
+    "clones_total": 83,
+    "clones_unique": 40,
     "views_total": 43,
-    "views_unique": 39,
+    "views_unique": 40,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -60,8 +60,8 @@
       {
         "path": "/lufox-digital/dhl-module-shipping-m2",
         "title": "Overview",
-        "count": 8,
-        "uniques": 6
+        "count": 6,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/README.md",
@@ -70,8 +70,20 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/50",
+        "title": "/issues/50",
+        "count": 3,
+        "uniques": 3
+      },
+      {
         "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
         "title": "/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/CONTRIBUTING.md",
+        "title": "/blob/master/CONTRIBUTING.md",
         "count": 1,
         "uniques": 1
       },
@@ -102,18 +114,6 @@
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/issues/1",
         "title": "/issues/1",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues/11",
-        "title": "/issues/11",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/issues/15",
-        "title": "/issues/15",
         "count": 1,
         "uniques": 1
       }

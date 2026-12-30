@@ -38,24 +38,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 121,
-    "issues_opened": 4,
-    "prs_opened": 44,
-    "prs_merged": 43,
+    "commits": 111,
+    "issues_opened": 3,
+    "prs_opened": 43,
+    "prs_merged": 42,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5603,
-    "clones_unique": 381,
-    "views_total": 35,
-    "views_unique": 13,
+    "clones_total": 5786,
+    "clones_unique": 371,
+    "views_total": 24,
+    "views_unique": 11,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "referrer": "chatgpt.com",
@@ -72,36 +72,12 @@
       {
         "path": "/lufox-digital/data-tools-skill",
         "title": "Overview",
-        "count": 10,
-        "uniques": 5
+        "count": 6,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools",
         "title": "/tree/main/skills/data-tools",
-        "count": 3,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/blob/main/skills/data-tools/SKILL.md",
-        "title": "/blob/main/skills/data-tools/SKILL.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools/references",
-        "title": "/tree/main/skills/data-tools/references",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/releases/tag/v1.9.17",
-        "title": "/releases/tag/v1.9.17",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/tree/main/.github",
-        "title": "/tree/main/.github",
         "count": 2,
         "uniques": 1
       },
@@ -126,6 +102,30 @@
       {
         "path": "/lufox-digital/data-tools-skill/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/dasel-cookbook.md",
         "title": "/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/dasel-cookbook.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/jq-cookbook.md",
+        "title": "/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/jq-cookbook.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/c50870e53b5bb07387a67d397aea222b2dc317e8/skills/data-tools/SKILL.md",
+        "title": "/blob/c50870e53b5bb07387a67d397aea222b2dc317e8/skills/data-tools/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/main/hooks/hooks.json",
+        "title": "/blob/main/hooks/hooks.json",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/main/scripts/pre_bash_structured_warn.py",
+        "title": "/blob/main/scripts/pre_bash_structured_warn.py",
         "count": 1,
         "uniques": 1
       }

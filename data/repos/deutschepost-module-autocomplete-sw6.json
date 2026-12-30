@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 71,
-    "clones_unique": 58,
-    "views_total": 8,
-    "views_unique": 7,
+    "clones_total": 72,
+    "clones_unique": 60,
+    "views_total": 5,
+    "views_unique": 4,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -70,14 +70,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/README.md",
-        "title": "/blob/master/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/src/Resources/config/config.xml",
-        "title": "/blob/master/src/Resources/config/config.xml",
+        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/.shopware-extension.yml",
+        "title": "/blob/master/.shopware-extension.yml",
         "count": 1,
         "uniques": 1
       },
@@ -90,18 +84,6 @@
       {
         "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/pulls",
         "title": "/pulls",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/tree/master",
-        "title": "/tree/master",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/wiki/Documentation-English",
-        "title": "/wiki/Documentation-English",
         "count": 1,
         "uniques": 1
       }

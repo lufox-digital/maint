@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 7,
-    "packagist_downloads": 254411,
+    "packagist_downloads": 254647,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,14 +43,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4425,
+    "packagist_downloads": 4455,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 64,
-    "clones_unique": 52,
-    "views_total": 7,
-    "views_unique": 7,
+    "clones_total": 61,
+    "clones_unique": 51,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
@@ -86,6 +86,12 @@
       {
         "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki",
         "title": "/wiki",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
+        "title": "/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
         "count": 1,
         "uniques": 1
       },
@@ -147,9 +153,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-addressfactory-m2",
-    "total": 254411,
-    "monthly": 4425,
-    "daily": 196,
+    "total": 254647,
+    "monthly": 4455,
+    "daily": 216,
     "url": "https://packagist.org/packages/deutschepost/module-addressfactory-m2"
   },
   "ghcr": null,

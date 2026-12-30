@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 5,
-    "packagist_downloads": 458201,
+    "packagist_downloads": 458553,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
@@ -48,14 +48,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 10451,
+    "packagist_downloads": 10288,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 71,
+    "clones_total": 69,
     "clones_unique": 61,
-    "views_total": 11,
-    "views_unique": 9,
+    "views_total": 7,
+    "views_unique": 7,
     "top_referrers": [
       {
         "referrer": "Bing",
@@ -67,18 +67,12 @@
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-addressfactory/blob/main/src/RequestBuilder/RequestBuilder.php",
-        "title": "/blob/main/src/RequestBuilder/RequestBuilder.php",
         "count": 1,
         "uniques": 1
       },
@@ -97,18 +91,6 @@
       {
         "path": "/lufox-digital/deutschepost-sdk-addressfactory/pulse",
         "title": "/pulse",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-addressfactory/tree/main/src",
-        "title": "/tree/main/src",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-addressfactory/tree/main/src/RequestBuilder",
-        "title": "/tree/main/src/RequestBuilder",
         "count": 1,
         "uniques": 1
       }
@@ -164,9 +146,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-addressfactory",
-    "total": 458201,
-    "monthly": 10451,
-    "daily": 406,
+    "total": 458553,
+    "monthly": 10288,
+    "daily": 317,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-addressfactory"
   },
   "ghcr": null,

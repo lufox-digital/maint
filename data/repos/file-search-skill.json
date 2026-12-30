@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-25T11:46:13Z",
-  "pushed_at": "2026-12-28T07:46:39Z",
+  "pushed_at": "2026-12-29T09:41:09Z",
   "updated_at": "2026-12-01T18:24:16Z",
   "composer_name": null,
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 6,
     "open_issues_plus_prs": 1,
-    "commits": 413,
+    "commits": 418,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 159,
+    "prs_merged": 161,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 24,
-    "release_downloads": 589,
+    "releases": 25,
+    "release_downloads": 595,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -38,23 +38,23 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 85,
+    "commits": 89,
     "issues_opened": 0,
-    "prs_opened": 35,
-    "prs_merged": 35,
-    "releases": 4,
+    "prs_opened": 37,
+    "prs_merged": 37,
+    "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5292,
-    "clones_unique": 450,
-    "views_total": 87,
+    "clones_total": 5216,
+    "clones_unique": 443,
+    "views_total": 84,
     "views_unique": 58,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 21,
+        "count": 22,
         "uniques": 15
       },
       {
@@ -63,14 +63,14 @@
         "uniques": 3
       },
       {
-        "referrer": "DuckDuckGo",
-        "count": 3,
-        "uniques": 1
-      },
-      {
         "referrer": "chatgpt.com",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 2,
+        "uniques": 1
       },
       {
         "referrer": "chat.together.ai",
@@ -82,7 +82,7 @@
       {
         "path": "/lufox-digital/file-search-skill",
         "title": "Overview",
-        "count": 38,
+        "count": 39,
         "uniques": 31
       },
       {
@@ -104,12 +104,6 @@
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/file-search-skill/tree/main/skills/file-search",
-        "title": "/tree/main/skills/file-search",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/file-search-skill/releases",
         "title": "/releases",
         "count": 3,
@@ -122,8 +116,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/ast-grep-patterns.md",
-        "title": "/blob/main/skills/file-search/references/ast-grep-patterns.md",
+        "path": "/lufox-digital/file-search-skill/tree/main/skills/file-search",
+        "title": "/tree/main/skills/file-search",
         "count": 2,
         "uniques": 2
       },
@@ -138,19 +132,25 @@
         "title": "/blob/1d9faabc55c95392956c4df4fcf351e0faffa21d/skills/file-search/references/semgrep-patterns.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/file-search-skill/blob/31fb10f602722d48a88be7d4b5f4478f13d0bde6/skills/file-search/references/search-strategies.md",
+        "title": "/blob/31fb10f602722d48a88be7d4b5f4478f13d0bde6/skills/file-search/references/search-strategies.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.8.9",
-    "tag_name": "v1.8.9",
-    "published_at": "2026-12-18T15:52:19Z",
-    "url": "https://github.com/lufox-digital/file-search-skill/releases/tag/v1.8.9"
+    "name": "v1.8.10",
+    "tag_name": "v1.8.10",
+    "published_at": "2026-12-29T09:42:24Z",
+    "url": "https://github.com/lufox-digital/file-search-skill/releases/tag/v1.8.10"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 237,
+      "contributions": 242,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -176,7 +176,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/file-search-skill/network/dependents"
   },
-  "estimated_downstream_reach": 172,
-  "blast_radius": 172,
+  "estimated_downstream_reach": 174,
+  "blast_radius": 174,
   "archived": false
 }

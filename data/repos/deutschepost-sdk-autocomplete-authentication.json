@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 289528,
+    "packagist_downloads": 289766,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -53,57 +53,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 37,
-    "clones_unique": 33,
-    "views_total": 8,
-    "views_unique": 3,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 39,
+    "clones_unique": 35,
+    "views_total": 1,
+    "views_unique": 1,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Api/AuthenticationServiceInterface.php",
-        "title": "/blob/main/src/Api/AuthenticationServiceInterface.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Http/HttpServiceFactory.php",
-        "title": "/blob/main/src/Http/HttpServiceFactory.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/blob/main/src/Service/AuthenticationService.php",
-        "title": "/blob/main/src/Service/AuthenticationService.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/tree/main/src",
-        "title": "/tree/main/src",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-sdk-autocomplete-authentication/tree/main/src/Service",
-        "title": "/tree/main/src/Service",
         "count": 1,
         "uniques": 1
       }
@@ -144,9 +102,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-autocomplete-authentication",
-    "total": 289528,
+    "total": 289766,
     "monthly": 4902,
-    "daily": 198,
+    "daily": 218,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-autocomplete-authentication"
   },
   "ghcr": null,

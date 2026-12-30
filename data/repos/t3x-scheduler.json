@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-01-10T12:01:19Z",
-  "pushed_at": "2026-12-27T07:51:19Z",
+  "pushed_at": "2026-12-29T08:04:33Z",
   "updated_at": "2026-11-12T10:07:23Z",
   "composer_name": "netresearch/nr-scheduler",
   "lifetime": {
@@ -21,43 +21,43 @@
     "watchers": 2,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 243,
+    "commits": 245,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 84,
+    "prs_merged": 85,
     "prs_closed_unmerged": 8,
     "issues_total": 2,
     "releases": 8,
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8901,
+    "packagist_downloads": 8946,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 35,
+    "commits": 36,
     "issues_opened": 0,
-    "prs_opened": 16,
-    "prs_merged": 16,
+    "prs_opened": 17,
+    "prs_merged": 17,
     "releases": 1,
-    "packagist_downloads": 1424,
+    "packagist_downloads": 1427,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 967,
-    "clones_unique": 104,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 971,
+    "clones_unique": 105,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-scheduler",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/t3x-scheduler/blob/main/docs/SECURITY-ASSURANCE.md",
@@ -76,7 +76,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 178,
+      "contributions": 180,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -102,9 +102,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8901,
-    "monthly": 1424,
-    "daily": 22,
+    "total": 8946,
+    "monthly": 1427,
+    "daily": 41,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,
@@ -113,7 +113,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-scheduler/network/dependents"
   },
-  "estimated_downstream_reach": 86,
-  "blast_radius": 86,
+  "estimated_downstream_reach": 87,
+  "blast_radius": 87,
   "archived": false
 }

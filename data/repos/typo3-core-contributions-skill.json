@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-27T12:47:18Z",
-  "pushed_at": "2026-12-29T02:35:26Z",
+  "pushed_at": "2026-12-29T09:30:02Z",
   "updated_at": "2026-11-11T22:55:00Z",
   "composer_name": null,
   "lifetime": {
@@ -29,15 +29,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 513,
+    "commits": 517,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 166,
+    "prs_merged": 168,
     "prs_closed_unmerged": 2,
     "issues_total": 1,
-    "releases": 49,
-    "release_downloads": 557,
+    "releases": 50,
+    "release_downloads": 563,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,19 +46,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 104,
+    "commits": 106,
     "issues_opened": 0,
-    "prs_opened": 37,
-    "prs_merged": 37,
-    "releases": 5,
+    "prs_opened": 38,
+    "prs_merged": 38,
+    "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6135,
-    "clones_unique": 361,
-    "views_total": 20,
-    "views_unique": 19,
+    "clones_total": 6112,
+    "clones_unique": 347,
+    "views_total": 16,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -86,20 +86,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/skills/typo3-core-contributions/references/troubleshooting.md",
-        "title": "/blob/HEAD/skills/typo3-core-contributions/references/troubleshooting.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
         "title": "/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/README.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/README.md",
         "count": 1,
         "uniques": 1
       },
@@ -122,23 +110,35 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/gerrit-workflow.md",
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/main/SKILL.md",
+        "title": "/blob/main/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/commit/1e06ecfe180a3b24775b7a57dec5ca7d67a679a4",
+        "title": "/commit/1e06ecfe180a3b24775b7a57dec5ca7d67a679a4",
         "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.21.0",
-    "tag_name": "v1.21.0",
-    "published_at": "2026-12-24T16:15:28Z",
-    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.21.0"
+    "name": "v1.21.1",
+    "tag_name": "v1.21.1",
+    "published_at": "2026-12-29T09:32:01Z",
+    "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/releases/tag/v1.21.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 409,
+      "contributions": 413,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -164,7 +164,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-core-contributions-skill/network/dependents"
   },
-  "estimated_downstream_reach": 167,
-  "blast_radius": 167,
+  "estimated_downstream_reach": 169,
+  "blast_radius": 169,
   "archived": false
 }

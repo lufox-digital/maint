@@ -48,32 +48,27 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 80,
+    "commits": 78,
     "issues_opened": 1,
-    "prs_opened": 35,
+    "prs_opened": 34,
     "prs_merged": 35,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7984,
-    "clones_unique": 356,
+    "clones_total": 8031,
+    "clones_unique": 365,
     "views_total": 30,
-    "views_unique": 28,
+    "views_unique": 27,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "DuckDuckGo",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
         "count": 1,
         "uniques": 1
       },
@@ -87,8 +82,8 @@
       {
         "path": "/lufox-digital/typo3-docs-skill",
         "title": "Overview",
-        "count": 14,
-        "uniques": 12
+        "count": 13,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/typo3-docs-skill/releases/tag/v2.20.15",
@@ -121,14 +116,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-docs-skill/blob/main/LICENSE-MIT",
-        "title": "/blob/main/LICENSE-MIT",
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/intercept-deployment.md",
+        "title": "/blob/main/skills/typo3-docs/references/intercept-deployment.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/intercept-deployment.md",
-        "title": "/blob/main/skills/typo3-docs/references/intercept-deployment.md",
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/screenshots.md",
+        "title": "/blob/main/skills/typo3-docs/references/screenshots.md",
         "count": 1,
         "uniques": 1
       },

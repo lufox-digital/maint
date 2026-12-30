@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-06T00:27:24Z",
-  "pushed_at": "2026-12-29T02:08:19Z",
+  "pushed_at": "2026-12-29T09:35:34Z",
   "updated_at": "2026-12-17T15:10:26Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 458,
+    "commits": 460,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 166,
+    "prs_merged": 167,
     "prs_closed_unmerged": 3,
     "issues_total": 1,
-    "releases": 46,
-    "release_downloads": 543,
+    "releases": 47,
+    "release_downloads": 549,
     "contributors": 5,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,19 +40,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 61,
+    "commits": 62,
     "issues_opened": 0,
-    "prs_opened": 27,
-    "prs_merged": 27,
-    "releases": 2,
+    "prs_opened": 28,
+    "prs_merged": 28,
+    "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5509,
-    "clones_unique": 335,
-    "views_total": 95,
-    "views_unique": 54,
+    "clones_total": 5342,
+    "clones_unique": 312,
+    "views_total": 82,
+    "views_unique": 49,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -60,14 +60,14 @@
         "uniques": 11
       },
       {
-        "referrer": "support.wiro-consultants.com",
-        "count": 3,
-        "uniques": 2
-      },
-      {
         "referrer": "search.brave.com",
         "count": 3,
         "uniques": 1
+      },
+      {
+        "referrer": "support.wiro-consultants.com",
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
@@ -84,20 +84,14 @@
       {
         "path": "/lufox-digital/typo3-extension-upgrade-skill",
         "title": "Overview",
-        "count": 29,
+        "count": 28,
         "uniques": 16
       },
       {
         "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/references/upgrade-v13-to-v14.md",
         "title": "/blob/main/skills/typo3-extension-upgrade/references/upgrade-v13-to-v14.md",
-        "count": 9,
-        "uniques": 8
-      },
-      {
-        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/SKILL.md",
-        "title": "/blob/main/skills/typo3-extension-upgrade/SKILL.md",
-        "count": 5,
-        "uniques": 4
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/typo3-extension-upgrade-skill/actions",
@@ -106,9 +100,9 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/agents/upgrade-planner.md",
-        "title": "/blob/main/agents/upgrade-planner.md",
-        "count": 3,
+        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/SKILL.md",
+        "title": "/blob/main/skills/typo3-extension-upgrade/SKILL.md",
+        "count": 4,
         "uniques": 3
       },
       {
@@ -118,14 +112,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/commands/assess.md",
-        "title": "/blob/main/commands/assess.md",
+        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/agents/upgrade-planner.md",
+        "title": "/blob/main/agents/upgrade-planner.md",
         "count": 2,
         "uniques": 2
       },
@@ -140,19 +128,31 @@
         "title": "/blob/main/skills/typo3-extension-upgrad",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-extension-upgrade-skill/blob/main/skills/typo3-extension-upgrade/references/troubleshooting.md",
+        "title": "/blob/main/skills/typo3-extension-upgrade/references/troubleshooting.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-extension-upgrade-skill/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v3.13.5",
-    "tag_name": "v3.13.5",
-    "published_at": "2026-12-18T16:17:52Z",
-    "url": "https://github.com/lufox-digital/typo3-extension-upgrade-skill/releases/tag/v3.13.5"
+    "name": "v3.13.6",
+    "tag_name": "v3.13.6",
+    "published_at": "2026-12-29T09:36:06Z",
+    "url": "https://github.com/lufox-digital/typo3-extension-upgrade-skill/releases/tag/v3.13.6"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 339,
+      "contributions": 341,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -183,7 +183,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-extension-upgrade-skill/network/dependents"
   },
-  "estimated_downstream_reach": 169,
-  "blast_radius": 169,
+  "estimated_downstream_reach": 170,
+  "blast_radius": 170,
   "archived": false
 }

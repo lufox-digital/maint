@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T08:31:58Z",
-  "pushed_at": "2026-12-29T03:03:45Z",
+  "pushed_at": "2026-12-29T12:00:58Z",
   "updated_at": "2026-12-22T11:19:10Z",
   "composer_name": null,
   "lifetime": {
@@ -30,15 +30,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 945,
+    "commits": 963,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 311,
+    "prs_merged": 317,
     "prs_closed_unmerged": 8,
     "issues_total": 4,
-    "releases": 82,
-    "release_downloads": 1077,
+    "releases": 84,
+    "release_downloads": 1089,
     "contributors": 6,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -47,34 +47,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 123,
+    "commits": 140,
     "issues_opened": 0,
-    "prs_opened": 51,
-    "prs_merged": 50,
-    "releases": 7,
+    "prs_opened": 57,
+    "prs_merged": 56,
+    "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10304,
+    "clones_total": 10221,
     "clones_unique": 476,
-    "views_total": 32,
-    "views_unique": 29,
+    "views_total": 25,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 7,
-        "uniques": 7
-      },
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "app.clickup.com",
-        "count": 1,
-        "uniques": 1
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "l.facebook.com",
@@ -86,8 +76,8 @@
       {
         "path": "/lufox-digital/typo3-testing-skill",
         "title": "Overview",
-        "count": 13,
-        "uniques": 11
+        "count": 8,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/typo3-testing-skill/pull/210",
@@ -100,12 +90,6 @@
         "title": "/pull/268",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/typo3-testing-skill/pulls",
-        "title": "/pulls",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-testing-skill/blob/0f1c86519202eda3c5a0d2c245a9ef3d32230dfb/skills/typo3-testing/references/ci-workflows-meta-package.md",
@@ -142,19 +126,25 @@
         "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-testing-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v5.24.13",
-    "tag_name": "v5.24.13",
-    "published_at": "2026-12-28T17:05:43Z",
-    "url": "https://github.com/lufox-digital/typo3-testing-skill/releases/tag/v5.24.13"
+    "name": "v5.25.0",
+    "tag_name": "v5.25.0",
+    "published_at": "2026-12-29T11:10:08Z",
+    "url": "https://github.com/lufox-digital/typo3-testing-skill/releases/tag/v5.25.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 790,
+      "contributions": 808,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -190,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-testing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 321,
-  "blast_radius": 321,
+  "estimated_downstream_reach": 327,
+  "blast_radius": 327,
   "archived": false
 }

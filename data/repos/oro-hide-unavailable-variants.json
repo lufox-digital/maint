@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 26,
-    "clones_unique": 19,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 23,
+    "clones_unique": 17,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
@@ -70,12 +70,6 @@
       {
         "path": "/lufox-digital/oro-hide-unavailable-variants/issues",
         "title": "/issues",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/oro-hide-unavailable-variants/pulse",
-        "title": "/pulse",
         "count": 1,
         "uniques": 1
       }

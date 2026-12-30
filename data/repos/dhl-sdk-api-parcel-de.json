@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 1,
-    "packagist_downloads": 135019,
+    "packagist_downloads": 135367,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -50,20 +50,15 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 8723,
+    "packagist_downloads": 8750,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 383,
-    "clones_unique": 197,
-    "views_total": 32,
-    "views_unique": 15,
+    "clones_total": 374,
+    "clones_unique": 194,
+    "views_total": 37,
+    "views_unique": 14,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
-      },
       {
         "referrer": "Bing",
         "count": 1,
@@ -73,20 +68,37 @@
         "referrer": "DuckDuckGo",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 9,
+        "uniques": 9
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/issues",
+        "title": "/issues",
+        "count": 4,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Api/ShipmentOrderRequestBuilderInterface.php",
         "title": "/blob/main/src/Api/ShipmentOrderRequestBuilderInterface.php",
         "count": 3,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-parcel-de/issues/10",
+        "title": "/issues/10",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/rector.php",
@@ -123,18 +135,6 @@
         "title": "/blob/main/src/Model/ResponseType/Item.php",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-parcel-de/blob/main/src/Model/ResponseType/Status.php",
-        "title": "/blob/main/src/Model/ResponseType/Status.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-parcel-de/issues/10",
-        "title": "/issues/10",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -158,9 +158,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de",
-    "total": 135019,
-    "monthly": 8723,
-    "daily": 389,
+    "total": 135367,
+    "monthly": 8750,
+    "daily": 316,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de"
   },
   "ghcr": null,

@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-06-06T14:32:09Z",
-  "pushed_at": "2026-12-29T03:30:10Z",
+  "pushed_at": "2026-12-29T09:25:25Z",
   "updated_at": "2026-11-09T17:06:21Z",
   "composer_name": null,
   "lifetime": {
@@ -29,15 +29,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 132,
+    "commits": 134,
     "issues_open": 1,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 47,
+    "prs_merged": 48,
     "prs_closed_unmerged": 0,
     "issues_total": 1,
-    "releases": 11,
-    "release_downloads": 135,
+    "releases": 12,
+    "release_downloads": 141,
     "contributors": 3,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,26 +46,26 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 33,
+    "commits": 35,
     "issues_opened": 0,
-    "prs_opened": 16,
-    "prs_merged": 16,
-    "releases": 3,
+    "prs_opened": 17,
+    "prs_merged": 17,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3069,
-    "clones_unique": 252,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 3054,
+    "clones_unique": 245,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-site-conformance-skill",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-site-conformance-skill/blob/a0c369827ceb2171bf40bbbfb6fae629d37a8275/skills/typo3-site-conformance/references/database-seeds.md",
@@ -86,12 +86,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-site-conformance-skill/blob/main/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-site-conformance-skill/blob/main/skills/typo3-site-conformance/checker/rules.json",
         "title": "/blob/main/skills/typo3-site-conformance/checker/rules.json",
         "count": 1,
@@ -100,15 +94,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.0.5",
-    "tag_name": "v1.0.5",
-    "published_at": "2026-12-24T09:54:37Z",
-    "url": "https://github.com/lufox-digital/typo3-site-conformance-skill/releases/tag/v1.0.5"
+    "name": "v1.1.0",
+    "tag_name": "v1.1.0",
+    "published_at": "2026-12-29T09:25:55Z",
+    "url": "https://github.com/lufox-digital/typo3-site-conformance-skill/releases/tag/v1.1.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 116,
+      "contributions": 118,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -129,7 +123,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-site-conformance-skill/network/dependents"
   },
-  "estimated_downstream_reach": 48,
-  "blast_radius": 48,
+  "estimated_downstream_reach": 49,
+  "blast_radius": 49,
   "archived": false
 }

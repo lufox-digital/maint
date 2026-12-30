@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 292,
-    "clones_unique": 74,
-    "views_total": 32,
-    "views_unique": 32,
+    "clones_total": 308,
+    "clones_unique": 77,
+    "views_total": 31,
+    "views_unique": 31,
     "top_referrers": [],
     "top_paths": [
       {
@@ -94,12 +94,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/117",
-        "title": "/pull/117",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/118",
         "title": "/pull/118",
         "count": 1,
@@ -114,6 +108,12 @@
       {
         "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/122",
         "title": "/pull/122",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/124",
+        "title": "/pull/124",
         "count": 1,
         "uniques": 1
       }

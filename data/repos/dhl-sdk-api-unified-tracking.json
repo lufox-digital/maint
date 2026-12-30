@@ -42,7 +42,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 374627,
+    "packagist_downloads": 374920,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
@@ -53,37 +53,38 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6747,
+    "packagist_downloads": 6770,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 169,
-    "clones_unique": 71,
-    "views_total": 13,
-    "views_unique": 12,
+    "clones_total": 162,
+    "clones_unique": 72,
+    "views_total": 11,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "referrer": "ecosia.org",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-sdk-api-unified-tracking",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-unified-tracking/blob/db5ae2de37431366ec2ac4e3d4b47d2d80ee65c6/src/Model/Tracking/Types/ProofOfDelivery.php",
         "title": "/blob/db5ae2de37431366ec2ac4e3d4b47d2d80ee65c6/src/Model/Tracking/Types/ProofOfDelivery.php",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-unified-tracking/issues",
+        "title": "/issues",
+        "count": 1,
         "uniques": 1
       },
       {
@@ -134,9 +135,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-tracking",
-    "total": 374627,
-    "monthly": 6747,
-    "daily": 282,
+    "total": 374920,
+    "monthly": 6770,
+    "daily": 267,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-tracking"
   },
   "ghcr": null,

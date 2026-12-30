@@ -40,7 +40,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 69,
+    "commits": 68,
     "issues_opened": 0,
     "prs_opened": 28,
     "prs_merged": 28,
@@ -49,40 +49,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3913,
-    "clones_unique": 288,
-    "views_total": 8,
-    "views_unique": 7,
-    "top_referrers": [
-      {
-        "referrer": "app.clickup.com",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 3766,
+    "clones_unique": 255,
+    "views_total": 4,
+    "views_unique": 4,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-ckeditor5-skill",
         "title": "Overview",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/SKILL.md",
-        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/SKILL.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/ckeditor5-architecture.md",
-        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/ckeditor5-architecture.md",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/migration-guide.md",

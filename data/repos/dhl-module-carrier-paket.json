@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 284279,
+    "packagist_downloads": 284541,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 2
@@ -47,18 +47,18 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6002,
+    "packagist_downloads": 6003,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 211,
-    "clones_unique": 75,
-    "views_total": 18,
+    "clones_total": 206,
+    "clones_unique": 79,
+    "views_total": 17,
     "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 2,
+        "count": 1,
         "uniques": 1
       }
     ],
@@ -66,7 +66,7 @@
       {
         "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 5,
+        "count": 4,
         "uniques": 4
       },
       {
@@ -165,9 +165,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket",
-    "total": 284279,
-    "monthly": 6002,
-    "daily": 264,
+    "total": 284541,
+    "monthly": 6003,
+    "daily": 240,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket"
   },
   "ghcr": null,

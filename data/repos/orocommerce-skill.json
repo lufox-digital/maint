@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-07T11:28:33Z",
-  "pushed_at": "2026-12-28T22:07:09Z",
+  "pushed_at": "2026-12-29T22:36:04Z",
   "updated_at": "2026-12-01T15:14:04Z",
   "composer_name": null,
   "lifetime": {
@@ -18,16 +18,16 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 2,
-    "commits": 227,
+    "open_issues_plus_prs": 1,
+    "commits": 230,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 1,
-    "prs_merged": 92,
+    "prs_open": 0,
+    "prs_merged": 93,
     "prs_closed_unmerged": 3,
     "issues_total": 3,
     "releases": 13,
-    "release_downloads": 426,
+    "release_downloads": 427,
     "contributors": 8,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 51,
+    "commits": 53,
     "issues_opened": 0,
     "prs_opened": 26,
-    "prs_merged": 25,
+    "prs_merged": 26,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1263,
-    "clones_unique": 229,
-    "views_total": 8,
-    "views_unique": 2,
+    "clones_total": 1226,
+    "clones_unique": 220,
+    "views_total": 10,
+    "views_unique": 4,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -60,13 +60,19 @@
       {
         "path": "/lufox-digital/orocommerce-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/orocommerce-skill/tree/main",
         "title": "/tree/main",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-k6-testing/references/docker-invocation.md",
+        "title": "/blob/b1298a7513ba68e4b4d7f74cfb27f6bcf46a5759/skills/oro-k6-testing/references/docker-invocation.md",
+        "count": 1,
         "uniques": 1
       },
       {
@@ -104,7 +110,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 103,
+      "contributions": 105,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -114,7 +120,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 24,
+      "contributions": 25,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -150,7 +156,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/orocommerce-skill/network/dependents"
   },
-  "estimated_downstream_reach": 103,
-  "blast_radius": 103,
+  "estimated_downstream_reach": 104,
+  "blast_radius": 104,
   "archived": false
 }

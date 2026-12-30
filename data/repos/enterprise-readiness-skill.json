@@ -22,7 +22,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-29T17:57:15Z",
-  "pushed_at": "2026-12-29T01:57:05Z",
+  "pushed_at": "2026-12-29T10:04:17Z",
   "updated_at": "2026-11-23T15:30:07Z",
   "composer_name": null,
   "lifetime": {
@@ -31,15 +31,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 2,
-    "commits": 614,
+    "commits": 618,
     "issues_open": 2,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 209,
+    "prs_merged": 211,
     "prs_closed_unmerged": 3,
     "issues_total": 5,
-    "releases": 59,
-    "release_downloads": 676,
+    "releases": 60,
+    "release_downloads": 682,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -48,19 +48,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 68,
+    "commits": 70,
     "issues_opened": 1,
-    "prs_opened": 30,
-    "prs_merged": 30,
-    "releases": 3,
+    "prs_opened": 31,
+    "prs_merged": 31,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7934,
-    "clones_unique": 378,
-    "views_total": 30,
-    "views_unique": 26,
+    "clones_total": 7756,
+    "clones_unique": 368,
+    "views_total": 31,
+    "views_unique": 27,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -72,8 +72,8 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill",
         "title": "Overview",
-        "count": 8,
-        "uniques": 7
+        "count": 9,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/re",
@@ -112,6 +112,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/enterprise-readiness-skill/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/quick-start-guide.md",
+        "title": "/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/quick-start-guide.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/signed-releases.md",
         "title": "/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/signed-releases.md",
         "count": 1,
@@ -122,25 +128,19 @@
         "title": "/blob/main/.markdownlint-cli2.jsonc",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/enterprise-readiness-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v4.20.4",
-    "tag_name": "v4.20.4",
-    "published_at": "2026-12-18T15:50:34Z",
-    "url": "https://github.com/lufox-digital/enterprise-readiness-skill/releases/tag/v4.20.4"
+    "name": "v4.21.0",
+    "tag_name": "v4.21.0",
+    "published_at": "2026-12-29T10:07:11Z",
+    "url": "https://github.com/lufox-digital/enterprise-readiness-skill/releases/tag/v4.21.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 497,
+      "contributions": 501,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -171,7 +171,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/enterprise-readiness-skill/network/dependents"
   },
-  "estimated_downstream_reach": 219,
-  "blast_radius": 219,
+  "estimated_downstream_reach": 221,
+  "blast_radius": 221,
   "archived": false
 }

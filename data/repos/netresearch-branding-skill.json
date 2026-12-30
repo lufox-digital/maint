@@ -46,19 +46,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 17,
+    "commits": 15,
     "issues_opened": 0,
-    "prs_opened": 8,
-    "prs_merged": 8,
+    "prs_opened": 7,
+    "prs_merged": 7,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 148,
+    "clones_total": 141,
     "clones_unique": 67,
-    "views_total": 17,
-    "views_unique": 17,
+    "views_total": 19,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -70,8 +70,8 @@
       {
         "path": "/lufox-digital/netresearch-branding-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/netresearch-branding-skill",

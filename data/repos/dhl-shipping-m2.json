@@ -57,15 +57,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 194,
-    "clones_unique": 80,
+    "clones_total": 198,
+    "clones_unique": 82,
     "views_total": 93,
-    "views_unique": 57,
+    "views_unique": 58,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 12,
-        "uniques": 9
+        "count": 11,
+        "uniques": 8
       },
       {
         "referrer": "packagist.org",
@@ -74,8 +74,8 @@
       },
       {
         "referrer": "Google",
-        "count": 2,
-        "uniques": 1
+        "count": 4,
+        "uniques": 2
       },
       {
         "referrer": "jira.lufox.de",
@@ -87,8 +87,8 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2",
         "title": "Overview",
-        "count": 23,
-        "uniques": 11
+        "count": 24,
+        "uniques": 12
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/86",
@@ -97,16 +97,22 @@
         "uniques": 7
       },
       {
+        "path": "/lufox-digital/dhl-shipping-m2/issues",
+        "title": "/issues",
+        "count": 7,
+        "uniques": 6
+      },
+      {
         "path": "/lufox-digital/dhl-shipping-m2/blob/main/composer.json",
         "title": "/blob/main/composer.json",
         "count": 7,
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/issues",
-        "title": "/issues",
-        "count": 6,
-        "uniques": 5
+        "path": "/lufox-digital/dhl-shipping-m2/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "count": 5,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/blob/main/README.md",
@@ -115,32 +121,26 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/dhl-shipping-m2/wiki/Documentation-German",
-        "title": "/wiki/Documentation-German",
-        "count": 4,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/dhl-shipping-m2/issues/23",
         "title": "/issues/23",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/issues/75",
-        "title": "/issues/75",
+        "path": "/lufox-digital/dhl-shipping-m2/issues/85",
+        "title": "/issues/85",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/issues/85",
-        "title": "/issues/85",
+        "path": "/lufox-digital/dhl-shipping-m2/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-shipping-m2/releases/tag/2.17.0",
+        "title": "/releases/tag/2.17.0",
         "count": 2,
         "uniques": 2
       }

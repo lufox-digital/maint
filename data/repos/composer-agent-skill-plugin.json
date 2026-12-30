@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 42761,
+    "packagist_downloads": 43553,
     "ghcr_downloads": 0,
     "dependents_repos": 50,
     "dependents_packages": 0
@@ -50,14 +50,14 @@
     "prs_opened": 4,
     "prs_merged": 4,
     "releases": 0,
-    "packagist_downloads": 9976,
+    "packagist_downloads": 10571,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 373,
+    "clones_total": 371,
     "clones_unique": 107,
-    "views_total": 25,
-    "views_unique": 19,
+    "views_total": 27,
+    "views_unique": 20,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,8 +74,8 @@
       {
         "path": "/lufox-digital/composer-agent-skill-plugin",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 12,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/composer-agent-skill-plugin/tree/main/src",
@@ -173,9 +173,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 42761,
-    "monthly": 9976,
-    "daily": 627,
+    "total": 43553,
+    "monthly": 10571,
+    "daily": 791,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,

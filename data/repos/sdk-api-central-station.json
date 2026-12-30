@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 1523,
+    "packagist_downloads": 1543,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,12 +43,12 @@
     "prs_opened": 9,
     "prs_merged": 6,
     "releases": 0,
-    "packagist_downloads": 403,
+    "packagist_downloads": 407,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 335,
-    "clones_unique": 80,
+    "clones_total": 323,
+    "clones_unique": 77,
     "views_total": 8,
     "views_unique": 8,
     "top_referrers": [],
@@ -109,9 +109,9 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-central-station",
-    "total": 1523,
-    "monthly": 403,
-    "daily": 7,
+    "total": 1543,
+    "monthly": 407,
+    "daily": 17,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },
   "ghcr": null,

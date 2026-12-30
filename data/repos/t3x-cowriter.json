@@ -22,7 +22,7 @@
   "homepage": "https://docs.typo3.org/p/netresearch/t3-cowriter/main/en-us/",
   "default_branch": "main",
   "created_at": "2023-01-14T19:41:07Z",
-  "pushed_at": "2026-12-28T02:52:47Z",
+  "pushed_at": "2026-12-29T20:20:24Z",
   "updated_at": "2026-12-26T08:59:54Z",
   "composer_name": "netresearch/t3-cowriter",
   "lifetime": {
@@ -31,36 +31,36 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 7,
-    "commits": 1043,
+    "commits": 1047,
     "issues_open": 5,
     "issues_closed": 26,
     "prs_open": 2,
-    "prs_merged": 301,
+    "prs_merged": 303,
     "prs_closed_unmerged": 20,
     "issues_total": 31,
     "releases": 77,
     "release_downloads": 1438,
     "contributors": 13,
     "external_contributors": 8,
-    "packagist_downloads": 17994,
+    "packagist_downloads": 18069,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 104,
+    "commits": 107,
     "issues_opened": 10,
-    "prs_opened": 38,
-    "prs_merged": 38,
+    "prs_opened": 40,
+    "prs_merged": 40,
     "releases": 3,
-    "packagist_downloads": 1348,
+    "packagist_downloads": 1400,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3821,
-    "clones_unique": 343,
-    "views_total": 25,
-    "views_unique": 25,
+    "clones_total": 3765,
+    "clones_unique": 337,
+    "views_total": 27,
+    "views_unique": 27,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -76,16 +76,16 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/t3x-cowriter",
+        "title": "Overview",
+        "count": 4,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/t3x-cowriter/pull/339",
         "title": "/pull/339",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-cowriter",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-cowriter/blob/main/ext_conf_template.txt",
@@ -140,7 +140,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 835,
+      "contributions": 839,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -191,9 +191,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 17994,
-    "monthly": 1348,
-    "daily": 48,
+    "total": 18069,
+    "monthly": 1400,
+    "daily": 66,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,
@@ -202,7 +202,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-cowriter/network/dependents"
   },
-  "estimated_downstream_reach": 358,
-  "blast_radius": 358,
+  "estimated_downstream_reach": 360,
+  "blast_radius": 360,
   "archived": false
 }

@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-24T16:10:31Z",
-  "pushed_at": "2026-12-29T02:29:58Z",
+  "pushed_at": "2026-12-29T09:52:08Z",
   "updated_at": "2026-12-15T12:56:54Z",
   "composer_name": null,
   "lifetime": {
@@ -30,15 +30,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 258,
+    "commits": 260,
     "issues_open": 1,
     "issues_closed": 2,
     "prs_open": 0,
-    "prs_merged": 112,
+    "prs_merged": 113,
     "prs_closed_unmerged": 2,
     "issues_total": 3,
-    "releases": 18,
-    "release_downloads": 290,
+    "releases": 19,
+    "release_downloads": 296,
     "contributors": 6,
     "external_contributors": 2,
     "packagist_downloads": 0,
@@ -47,34 +47,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 50,
+    "commits": 48,
     "issues_opened": 0,
     "prs_opened": 24,
     "prs_merged": 24,
-    "releases": 1,
+    "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3927,
-    "clones_unique": 418,
-    "views_total": 91,
-    "views_unique": 49,
+    "clones_total": 3843,
+    "clones_unique": 414,
+    "views_total": 75,
+    "views_unique": 45,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 36,
-        "uniques": 29
+        "count": 33,
+        "uniques": 26
       },
       {
         "referrer": "github.com",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "referrer": "perplexity.ai",
-        "count": 3,
-        "uniques": 1
       },
       {
         "referrer": "search.brave.com",
@@ -85,32 +80,19 @@
         "referrer": "teams.public.onecdn.static.microsoft",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "referrer": "perplexity.ai",
+        "count": 2,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/german-technical-writing-skill",
         "title": "Overview",
-        "count": 54,
-        "uniques": 42
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing",
-        "title": "/tree/main/skills/german-technical-writing",
-        "count": 7,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing/references",
-        "title": "/tree/main/skills/german-technical-writing/references",
-        "count": 3,
-        "uniques": 2
+        "count": 47,
+        "uniques": 37
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/security",
@@ -119,8 +101,20 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/composer.json",
         "title": "/blob/main/composer.json",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/renovate.json",
+        "title": "/blob/main/renovate.json",
         "count": 2,
         "uniques": 2
       },
@@ -131,14 +125,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/references/anti-patterns.md",
-        "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
+        "path": "/lufox-digital/german-technical-writing-skill/issues/92",
+        "title": "/issues/92",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/issues/92",
-        "title": "/issues/92",
+        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing",
+        "title": "/tree/main/skills/german-technical-writing",
         "count": 2,
         "uniques": 2
       },
@@ -147,19 +141,25 @@
         "title": "/commits/main",
         "count": 2,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/discussions",
+        "title": "/discussions",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.6.3",
-    "tag_name": "v1.6.3",
-    "published_at": "2026-12-06T14:38:28Z",
-    "url": "https://github.com/lufox-digital/german-technical-writing-skill/releases/tag/v1.6.3"
+    "name": "v1.6.4",
+    "tag_name": "v1.6.4",
+    "published_at": "2026-12-29T09:55:09Z",
+    "url": "https://github.com/lufox-digital/german-technical-writing-skill/releases/tag/v1.6.4"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 130,
+      "contributions": 132,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -195,7 +195,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/german-technical-writing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 123,
-  "blast_radius": 123,
+  "estimated_downstream_reach": 124,
+  "blast_radius": 124,
   "archived": false
 }

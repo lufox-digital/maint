@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-06-08T21:31:58Z",
-  "pushed_at": "2026-12-26T10:50:46Z",
+  "pushed_at": "2026-12-29T13:13:11Z",
   "updated_at": "2026-11-12T11:28:11Z",
   "composer_name": "netresearch/nr-repurpose",
   "lifetime": {
@@ -19,53 +19,53 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 1046,
+    "commits": 1052,
     "issues_open": 1,
     "issues_closed": 15,
     "prs_open": 2,
-    "prs_merged": 256,
+    "prs_merged": 258,
     "prs_closed_unmerged": 8,
     "issues_total": 16,
     "releases": 58,
     "release_downloads": 1191,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 5165,
+    "packagist_downloads": 5236,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 79,
+    "commits": 75,
     "issues_opened": 0,
-    "prs_opened": 32,
-    "prs_merged": 31,
+    "prs_opened": 29,
+    "prs_merged": 29,
     "releases": 2,
-    "packagist_downloads": 802,
+    "packagist_downloads": 865,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1155,
-    "clones_unique": 120,
-    "views_total": 4,
-    "views_unique": 3,
+    "clones_total": 1078,
+    "clones_unique": 121,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-nr-repurpose/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/t3x-nr-repurpose/issues/104",
         "title": "/issues/104",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-repurpose/releases",
+        "title": "/releases",
         "count": 1,
         "uniques": 1
       }
@@ -80,7 +80,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 980,
+      "contributions": 986,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -101,9 +101,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-repurpose",
-    "total": 5165,
-    "monthly": 802,
-    "daily": 11,
+    "total": 5236,
+    "monthly": 865,
+    "daily": 62,
     "url": "https://packagist.org/packages/netresearch/nr-repurpose"
   },
   "ghcr": null,
@@ -112,7 +112,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-repurpose/network/dependents"
   },
-  "estimated_downstream_reach": 272,
-  "blast_radius": 272,
+  "estimated_downstream_reach": 274,
+  "blast_radius": 274,
   "archived": false
 }

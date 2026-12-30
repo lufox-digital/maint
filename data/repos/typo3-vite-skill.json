@@ -45,27 +45,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3102,
-    "clones_unique": 255,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 3044,
+    "clones_unique": 245,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-vite-skill",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-vite-skill/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/scss-architecture.md",
-        "title": "/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/scss-architecture.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-vite-skill/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/vite-configuration.md",
-        "title": "/blob/e6ebbba6e47adbbc9e480f0f08c28cfe9e751ef5/skills/typo3-vite/references/vite-configuration.md",
         "count": 1,
         "uniques": 1
       },

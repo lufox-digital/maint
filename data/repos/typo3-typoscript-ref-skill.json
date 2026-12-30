@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-03-02T10:00:54Z",
-  "pushed_at": "2026-12-28T22:18:29Z",
+  "pushed_at": "2026-12-29T13:00:36Z",
   "updated_at": "2026-11-12T03:31:18Z",
   "composer_name": null,
   "lifetime": {
@@ -25,15 +25,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 284,
+    "commits": 293,
     "issues_open": 2,
     "issues_closed": 0,
     "prs_open": 0,
-    "prs_merged": 99,
+    "prs_merged": 103,
     "prs_closed_unmerged": 3,
     "issues_total": 2,
-    "releases": 18,
-    "release_downloads": 234,
+    "releases": 20,
+    "release_downloads": 246,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -42,19 +42,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 55,
+    "commits": 64,
     "issues_opened": 1,
-    "prs_opened": 24,
-    "prs_merged": 24,
-    "releases": 2,
+    "prs_opened": 28,
+    "prs_merged": 28,
+    "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5320,
-    "clones_unique": 273,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 5277,
+    "clones_unique": 269,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -74,19 +74,37 @@
         "title": "/blob/main/skills/typo3-typoscript-ref/references/recipes/structured-data.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/issues/33",
+        "title": "/issues/33",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/pull/20",
+        "title": "/pull/20",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/pull/23",
+        "title": "/pull/23",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.6.7",
-    "tag_name": "v1.6.7",
-    "published_at": "2026-12-24T09:30:00Z",
-    "url": "https://github.com/lufox-digital/typo3-typoscript-ref-skill/releases/tag/v1.6.7"
+    "name": "v1.6.9",
+    "tag_name": "v1.6.9",
+    "published_at": "2026-12-29T10:33:45Z",
+    "url": "https://github.com/lufox-digital/typo3-typoscript-ref-skill/releases/tag/v1.6.9"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 142,
+      "contributions": 151,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -117,7 +135,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-typoscript-ref-skill/network/dependents"
   },
-  "estimated_downstream_reach": 104,
-  "blast_radius": 104,
+  "estimated_downstream_reach": 108,
+  "blast_radius": 108,
   "archived": false
 }

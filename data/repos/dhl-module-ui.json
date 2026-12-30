@@ -47,15 +47,15 @@
   "traffic_14d": {
     "clones_total": 39,
     "clones_unique": 20,
-    "views_total": 9,
-    "views_unique": 9,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-module-ui/issues/4",
         "title": "/issues/4",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/dhl-module-ui/blob/master/README.md",

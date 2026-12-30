@@ -10,7 +10,7 @@
   "homepage": "https://www.lufox.de/",
   "default_branch": "main",
   "created_at": "2026-03-15T19:35:10Z",
-  "pushed_at": "2026-12-26T20:14:15Z",
+  "pushed_at": "2026-12-29T09:08:35Z",
   "updated_at": "2026-12-15T20:24:27Z",
   "composer_name": "netresearch/nr-passkeys-fe",
   "lifetime": {
@@ -19,33 +19,33 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 8,
-    "commits": 659,
+    "commits": 663,
     "issues_open": 8,
     "issues_closed": 9,
     "prs_open": 0,
-    "prs_merged": 146,
+    "prs_merged": 148,
     "prs_closed_unmerged": 8,
     "issues_total": 17,
     "releases": 20,
     "release_downloads": 448,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 9439,
+    "packagist_downloads": 9492,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 79,
+    "commits": 82,
     "issues_opened": 1,
-    "prs_opened": 33,
-    "prs_merged": 33,
+    "prs_opened": 35,
+    "prs_merged": 35,
     "releases": 2,
-    "packagist_downloads": 1891,
+    "packagist_downloads": 1856,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2639,
+    "clones_total": 2335,
     "clones_unique": 161,
     "views_total": 9,
     "views_unique": 9,
@@ -98,7 +98,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 584,
+      "contributions": 588,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -119,9 +119,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 9439,
-    "monthly": 1891,
-    "daily": 56,
+    "total": 9492,
+    "monthly": 1856,
+    "daily": 46,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,
@@ -130,7 +130,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-passkeys-fe/network/dependents"
   },
-  "estimated_downstream_reach": 163,
-  "blast_radius": 163,
+  "estimated_downstream_reach": 165,
+  "blast_radius": 165,
   "archived": false
 }

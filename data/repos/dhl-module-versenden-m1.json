@@ -53,27 +53,21 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 49,
-    "clones_unique": 29,
-    "views_total": 26,
+    "clones_total": 47,
+    "clones_unique": 28,
+    "views_total": 23,
     "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-module-versenden-m1",
         "title": "Overview",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/issues",
-        "title": "/issues",
         "count": 3,
         "uniques": 2
       },
@@ -116,6 +110,12 @@
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/phpunit.xml",
         "title": "/blob/main/phpunit.xml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },

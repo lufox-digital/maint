@@ -38,7 +38,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 22,
+    "commits": 21,
     "issues_opened": 0,
     "prs_opened": 11,
     "prs_merged": 11,
@@ -47,7 +47,7 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 752,
+    "clones_total": 750,
     "clones_unique": 84,
     "views_total": 5,
     "views_unique": 4,

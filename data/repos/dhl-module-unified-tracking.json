@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 325413,
+    "packagist_downloads": 325674,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,25 +43,25 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6032,
+    "packagist_downloads": 6033,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 112,
-    "clones_unique": 56,
+    "clones_total": 102,
+    "clones_unique": 55,
     "views_total": 6,
     "views_unique": 6,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/dhl-module-unified-tracking",
-        "title": "Overview",
+        "path": "/lufox-digital/dhl-module-unified-tracking/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 2,
         "uniques": 2
       },
@@ -72,8 +72,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-module-unified-tracking/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/dhl-module-unified-tracking",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       },
@@ -120,9 +120,9 @@
   ],
   "packagist": {
     "name": "dhl/module-unified-tracking",
-    "total": 325413,
-    "monthly": 6032,
-    "daily": 263,
+    "total": 325674,
+    "monthly": 6033,
+    "daily": 239,
     "url": "https://packagist.org/packages/dhl/module-unified-tracking"
   },
   "ghcr": null,

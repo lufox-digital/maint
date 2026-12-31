@@ -34,12 +34,12 @@
     "stars": 70,
     "forks": 10,
     "watchers": 3,
-    "network": 1711,
-    "open_issues_plus_prs": 8,
+    "network": 1712,
+    "open_issues_plus_prs": 9,
     "commits": 1271,
     "issues_open": 8,
     "issues_closed": 214,
-    "prs_open": 0,
+    "prs_open": 1,
     "prs_merged": 300,
     "prs_closed_unmerged": 13,
     "issues_total": 222,
@@ -53,19 +53,19 @@
     "dependents_packages": 112
   },
   "recent_30d": {
-    "commits": 264,
-    "issues_opened": 5,
+    "commits": 262,
+    "issues_opened": 4,
     "prs_opened": 33,
-    "prs_merged": 32,
+    "prs_merged": 31,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9839,
-    "clones_unique": 411,
-    "views_total": 749,
-    "views_unique": 183,
+    "clones_total": 8493,
+    "clones_unique": 402,
+    "views_total": 755,
+    "views_unique": 203,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,17 +74,12 @@
       },
       {
         "referrer": "github.com",
-        "count": 11,
-        "uniques": 7
+        "count": 15,
+        "uniques": 8
       },
       {
         "referrer": "chatgpt.com",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "referrer": "DuckDuckGo",
-        "count": 1,
         "uniques": 1
       }
     ],
@@ -92,62 +87,62 @@
       {
         "path": "/lufox-digital/go-cron",
         "title": "Overview",
-        "count": 77,
-        "uniques": 38
+        "count": 72,
+        "uniques": 36
       },
       {
         "path": "/lufox-digital/go-cron/pulls",
         "title": "/pulls",
-        "count": 55,
-        "uniques": 3
+        "count": 54,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/go-cron/pull/534",
         "title": "/pull/534",
-        "count": 32,
+        "count": 34,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/go-cron/issues",
         "title": "/issues",
-        "count": 26,
-        "uniques": 3
+        "count": 28,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/go-cron/pull/533",
         "title": "/pull/533",
         "count": 15,
-        "uniques": 2
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/go-cron/releases",
         "title": "/releases",
-        "count": 14,
-        "uniques": 9
-      },
-      {
-        "path": "/lufox-digital/go-cron/pull/529",
-        "title": "/pull/529",
-        "count": 7,
-        "uniques": 2
+        "count": 12,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/go-cron/pull/532",
         "title": "/pull/532",
-        "count": 6,
+        "count": 7,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/go-cron/releases/tag/v0.20.0",
+        "title": "/releases/tag/v0.20.0",
+        "count": 7,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/go-cron/blob/main/docs/PERSISTENCE_GUIDE.md",
-        "title": "/blob/main/docs/PERSISTENCE_GUIDE.md",
-        "count": 5,
-        "uniques": 5
+        "path": "/lufox-digital/go-cron/blob/main/go.mod",
+        "title": "/blob/main/go.mod",
+        "count": 6,
+        "uniques": 4
       },
       {
-        "path": "/lufox-digital/go-cron/discussions",
-        "title": "/discussions",
-        "count": 5,
-        "uniques": 5
+        "path": "/lufox-digital/go-cron/pull/525",
+        "title": "/pull/525",
+        "count": 6,
+        "uniques": 3
       }
     ]
   },

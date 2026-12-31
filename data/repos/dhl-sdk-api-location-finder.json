@@ -54,35 +54,23 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 27,
-    "clones_unique": 25,
-    "views_total": 23,
-    "views_unique": 18,
+    "clones_total": 28,
+    "clones_unique": 26,
+    "views_total": 17,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "DuckDuckGo",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-sdk-api-location-finder",
         "title": "Overview",
-        "count": 12,
-        "uniques": 12
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src",
-        "title": "/tree/master/src",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src/Service",
-        "title": "/tree/master/src/Service",
-        "count": 2,
-        "uniques": 2
+        "count": 9,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-location-finder/blob/master/README.md",
@@ -105,6 +93,18 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-location-finder/pulls",
         "title": "/pulls",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src",
+        "title": "/tree/master/src",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-location-finder/tree/master/src/Service",
+        "title": "/tree/master/src/Service",
         "count": 1,
         "uniques": 1
       },

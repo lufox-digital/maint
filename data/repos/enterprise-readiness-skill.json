@@ -57,8 +57,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7756,
-    "clones_unique": 368,
+    "clones_total": 7674,
+    "clones_unique": 372,
     "views_total": 31,
     "views_unique": 27,
     "top_referrers": [
@@ -72,8 +72,8 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
+        "count": 8,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/re",
@@ -94,6 +94,18 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/enterprise-readiness-skill/blob/77d75f6f6512298a09e576488d651e03facd1b75/skills/enterprise-readiness/references/openssf-badge-silver.md",
+        "title": "/blob/77d75f6f6512298a09e576488d651e03facd1b75/skills/enterprise-readiness/references/openssf-badge-silver.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/enterprise-readiness-skill/blob/HEAD/skills/enterprise-readiness/SKILL.md",
+        "title": "/blob/HEAD/skills/enterprise-readiness/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/HEAD/skills/enterprise-readiness/references/slsa-provenance.md",
         "title": "/blob/HEAD/skills/enterprise-readiness/references/slsa-provenance.md",
         "count": 1,
@@ -106,12 +118,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/enterprise-readiness-skill/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/npm-pnpm-supply-chain.md",
-        "title": "/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/npm-pnpm-supply-chain.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/quick-start-guide.md",
         "title": "/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/quick-start-guide.md",
         "count": 1,
@@ -120,12 +126,6 @@
       {
         "path": "/lufox-digital/enterprise-readiness-skill/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/signed-releases.md",
         "title": "/blob/a5636867d8ae5574663ccd716e819e0cbe112434/skills/enterprise-readiness/references/signed-releases.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/enterprise-readiness-skill/blob/main/.markdownlint-cli2.jsonc",
-        "title": "/blob/main/.markdownlint-cli2.jsonc",
         "count": 1,
         "uniques": 1
       }

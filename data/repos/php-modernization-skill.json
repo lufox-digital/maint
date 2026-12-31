@@ -31,7 +31,7 @@
     "prs_closed_unmerged": 4,
     "issues_total": 4,
     "releases": 60,
-    "release_downloads": 1097,
+    "release_downloads": 1098,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,24 +40,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 102,
+    "commits": 100,
     "issues_opened": 1,
-    "prs_opened": 44,
-    "prs_merged": 44,
+    "prs_opened": 42,
+    "prs_merged": 42,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 18889,
-    "clones_unique": 612,
-    "views_total": 310,
+    "clones_total": 18510,
+    "clones_unique": 611,
+    "views_total": 307,
     "views_unique": 164,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 109,
-        "uniques": 60
+        "count": 107,
+        "uniques": 61
       },
       {
         "referrer": "search.brave.com",
@@ -66,8 +66,8 @@
       },
       {
         "referrer": "github.com",
-        "count": 6,
-        "uniques": 4
+        "count": 5,
+        "uniques": 3
       },
       {
         "referrer": "chatgpt.com",
@@ -93,25 +93,30 @@
         "referrer": "coccoc.com",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "mcpmarket.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/php-modernization-skill",
         "title": "Overview",
-        "count": 155,
-        "uniques": 91
+        "count": 152,
+        "uniques": 92
       },
       {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/SKILL.md",
         "title": "/blob/main/skills/php-modernization/SKILL.md",
-        "count": 19,
-        "uniques": 16
+        "count": 20,
+        "uniques": 17
       },
       {
         "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization",
         "title": "/tree/main/skills/php-modernization",
-        "count": 17,
+        "count": 16,
         "uniques": 14
       },
       {
@@ -139,20 +144,20 @@
         "uniques": 4
       },
       {
+        "path": "/lufox-digital/php-modernization-skill/pulls",
+        "title": "/pulls",
+        "count": 5,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/references/php8-features.md",
         "title": "/blob/main/skills/php-modernization/references/php8-features.md",
         "count": 4,
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/php-modernization-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/references/immutability-boundaries.md",
-        "title": "/blob/main/skills/php-modernization/references/immutability-boundaries.md",
+        "path": "/lufox-digital/php-modernization-skill/blob/HEAD/skills/php-modernization/references/immutability-boundaries.md",
+        "title": "/blob/HEAD/skills/php-modernization/references/immutability-boundaries.md",
         "count": 3,
         "uniques": 3
       }

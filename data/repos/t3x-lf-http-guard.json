@@ -21,7 +21,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-lf-http-guard/",
   "default_branch": "main",
   "created_at": "2026-10-09T07:25:03Z",
-  "pushed_at": "2026-12-29T09:05:32Z",
+  "pushed_at": "2026-12-31T00:54:15Z",
   "updated_at": "2026-12-26T20:29:15Z",
   "composer_name": "lufox/lf-http-guard",
   "lifetime": {
@@ -56,8 +56,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 12269,
-    "clones_unique": 393,
+    "clones_total": 12716,
+    "clones_unique": 413,
     "views_total": 10,
     "views_unique": 7,
     "top_referrers": [
@@ -148,7 +148,7 @@
     "name": "lufox/lf-http-guard",
     "total": 55,
     "monthly": 55,
-    "daily": 6,
+    "daily": 0,
     "url": "https://packagist.org/packages/lufox/lf-http-guard"
   },
   "ghcr": null,

@@ -38,19 +38,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 89,
+    "commits": 88,
     "issues_opened": 0,
-    "prs_opened": 37,
-    "prs_merged": 37,
+    "prs_opened": 36,
+    "prs_merged": 36,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5216,
-    "clones_unique": 443,
-    "views_total": 84,
-    "views_unique": 58,
+    "clones_total": 5248,
+    "clones_unique": 439,
+    "views_total": 81,
+    "views_unique": 56,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -63,11 +63,6 @@
         "uniques": 3
       },
       {
-        "referrer": "chatgpt.com",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "referrer": "DuckDuckGo",
         "count": 2,
         "uniques": 1
@@ -75,6 +70,11 @@
       {
         "referrer": "chat.together.ai",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
         "uniques": 1
       }
     ],
@@ -88,14 +88,8 @@
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/SKILL.md",
         "title": "/blob/main/skills/file-search/SKILL.md",
-        "count": 9,
-        "uniques": 8
-      },
-      {
-        "path": "/lufox-digital/file-search-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 5,
-        "uniques": 5
+        "count": 8,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/fd-guide.md",
@@ -104,14 +98,20 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/file-search-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/file-search-skill/releases",
         "title": "/releases",
         "count": 3,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/file-search-skill/blob/HEAD/skills/file-search/SKILL.md",
-        "title": "/blob/HEAD/skills/file-search/SKILL.md",
+        "path": "/lufox-digital/file-search-skill/blob/5c0107e3293e2a223551149cacef97d3ee9d214d/skills/file-search/references/rga-guide.md",
+        "title": "/blob/5c0107e3293e2a223551149cacef97d3ee9d214d/skills/file-search/references/rga-guide.md",
         "count": 2,
         "uniques": 2
       },

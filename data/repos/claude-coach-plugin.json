@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 125,
-    "clones_unique": 79,
-    "views_total": 20,
-    "views_unique": 18,
+    "clones_total": 122,
+    "clones_unique": 77,
+    "views_total": 21,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -127,8 +127,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/claude-coach-plugin/releases",
-        "title": "/releases",
+        "path": "/lufox-digital/claude-coach-plugin/pull/30",
+        "title": "/pull/30",
         "count": 1,
         "uniques": 1
       }

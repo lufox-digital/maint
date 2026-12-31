@@ -17,7 +17,7 @@
   "homepage": "https://lufox-digital.github.io/claude-code-marketplace/en/skills/php-structured-edit/",
   "default_branch": "main",
   "created_at": "2026-08-18T21:04:19Z",
-  "pushed_at": "2026-12-29T22:38:56Z",
+  "pushed_at": "2026-12-31T03:23:53Z",
   "updated_at": "2026-12-17T07:50:07Z",
   "composer_name": null,
   "lifetime": {
@@ -25,12 +25,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 457,
+    "open_issues_plus_prs": 1,
+    "commits": 459,
     "issues_open": 1,
     "issues_closed": 4,
-    "prs_open": 1,
-    "prs_merged": 135,
+    "prs_open": 0,
+    "prs_merged": 136,
     "prs_closed_unmerged": 1,
     "issues_total": 5,
     "releases": 18,
@@ -43,17 +43,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 49,
+    "commits": 51,
     "issues_opened": 0,
     "prs_opened": 22,
-    "prs_merged": 21,
+    "prs_merged": 22,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 19050,
-    "clones_unique": 259,
+    "clones_total": 19143,
+    "clones_unique": 257,
     "views_total": 12,
     "views_unique": 8,
     "top_referrers": [
@@ -120,12 +120,12 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 23,
+      "contributions": 24,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 12,
+      "contributions": 13,
       "url": "https://github.com/apps/netresearch-project-bot"
     }
   ],
@@ -136,7 +136,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/php-ast-edit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 140,
-  "blast_radius": 140,
+  "estimated_downstream_reach": 141,
+  "blast_radius": 141,
   "archived": false
 }

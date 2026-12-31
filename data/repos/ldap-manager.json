@@ -15,7 +15,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-10-02T10:38:21Z",
-  "pushed_at": "2026-12-29T05:35:05Z",
+  "pushed_at": "2026-12-31T03:14:29Z",
   "updated_at": "2026-11-23T15:42:41Z",
   "composer_name": null,
   "lifetime": {
@@ -23,11 +23,11 @@
     "forks": 5,
     "watchers": 1,
     "network": 5,
-    "open_issues_plus_prs": 7,
+    "open_issues_plus_prs": 8,
     "commits": 2036,
     "issues_open": 6,
     "issues_closed": 40,
-    "prs_open": 1,
+    "prs_open": 2,
     "prs_merged": 771,
     "prs_closed_unmerged": 56,
     "issues_total": 46,
@@ -36,29 +36,29 @@
     "contributors": 10,
     "external_contributors": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 41442,
+    "ghcr_downloads": 41471,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
     "commits": 410,
-    "issues_opened": 31,
-    "prs_opened": 94,
+    "issues_opened": 23,
+    "prs_opened": 95,
     "prs_merged": 90,
     "releases": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 1721
+    "ghcr_downloads": 1736
   },
   "traffic_14d": {
-    "clones_total": 9177,
-    "clones_unique": 690,
-    "views_total": 305,
-    "views_unique": 97,
+    "clones_total": 9525,
+    "clones_unique": 700,
+    "views_total": 295,
+    "views_unique": 100,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 26,
-        "uniques": 18
+        "count": 25,
+        "uniques": 17
       },
       {
         "referrer": "github.com",
@@ -67,8 +67,8 @@
       },
       {
         "referrer": "chatgpt.com",
-        "count": 4,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "t.co",
@@ -80,25 +80,25 @@
       {
         "path": "/lufox-digital/ldap-manager",
         "title": "Overview",
-        "count": 66,
-        "uniques": 26
+        "count": 58,
+        "uniques": 23
       },
       {
         "path": "/lufox-digital/ldap-manager/issues",
         "title": "/issues",
-        "count": 33,
-        "uniques": 4
+        "count": 30,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/ldap-manager/pulls",
         "title": "/pulls",
-        "count": 20,
+        "count": 18,
         "uniques": 2
       },
       {
         "path": "/lufox-digital/ldap-manager/commits/main",
         "title": "/commits/main",
-        "count": 10,
+        "count": 7,
         "uniques": 1
       },
       {
@@ -108,8 +108,20 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/ldap-manager/issues/871",
+        "title": "/issues/871",
+        "count": 6,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/ldap-manager/blob/main/docs/user-guide/installation.md",
         "title": "/blob/main/docs/user-guide/installation.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/pull/872",
+        "title": "/pull/872",
         "count": 4,
         "uniques": 4
       },
@@ -120,22 +132,10 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/ldap-manager/issues/871",
-        "title": "/issues/871",
-        "count": 4,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/ldap-manager/releases",
         "title": "/releases",
         "count": 4,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/issues/829",
-        "title": "/issues/829",
-        "count": 4,
-        "uniques": 1
       }
     ]
   },
@@ -203,18 +203,18 @@
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ldap-manager",
-        "total": 1393,
-        "thirty_day": 1393
+        "total": 1406,
+        "thirty_day": 1406
       },
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-manager",
-        "total": 40049,
-        "thirty_day": 328
+        "total": 40065,
+        "thirty_day": 330
       }
     ],
-    "total": 41442,
-    "thirty_day": 1721
+    "total": 41471,
+    "thirty_day": 1736
   },
   "dependents": {
     "repositories": 0,

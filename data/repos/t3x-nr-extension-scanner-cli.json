@@ -38,16 +38,16 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 21,
+    "commits": 20,
     "issues_opened": 0,
-    "prs_opened": 11,
+    "prs_opened": 10,
     "prs_merged": 11,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 750,
+    "clones_total": 751,
     "clones_unique": 84,
     "views_total": 5,
     "views_unique": 4,

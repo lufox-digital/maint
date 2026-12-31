@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 272915,
+    "packagist_downloads": 273136,
     "ghcr_downloads": 0,
     "dependents_repos": 18,
     "dependents_packages": 3
@@ -47,33 +47,27 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 6645,
+    "packagist_downloads": 6612,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 125,
-    "clones_unique": 62,
-    "views_total": 18,
-    "views_unique": 11,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
-      }
-    ],
+    "clones_total": 87,
+    "clones_unique": 46,
+    "views_total": 14,
+    "views_unique": 8,
+    "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/module-shipping-core",
-        "title": "Overview",
-        "count": 4,
-        "uniques": 4
-      },
       {
         "path": "/lufox-digital/module-shipping-core/pull/18",
         "title": "/pull/18",
         "count": 3,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/module-shipping-core/blob/5.2.0/CHANGELOG.md",
@@ -106,20 +100,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/module-shipping-core/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/module-shipping-core/blob/main/rector.php",
-        "title": "/blob/main/rector.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/module-shipping-core/issues",
         "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/issues/6",
+        "title": "/issues/6",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/module-shipping-core/issues/9",
+        "title": "/issues/9",
         "count": 1,
         "uniques": 1
       }
@@ -150,9 +144,9 @@
   ],
   "packagist": {
     "name": "netresearch/module-shipping-core",
-    "total": 272915,
-    "monthly": 6645,
-    "daily": 251,
+    "total": 273136,
+    "monthly": 6612,
+    "daily": 218,
     "url": "https://packagist.org/packages/netresearch/module-shipping-core"
   },
   "ghcr": null,

@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2017-05-12T13:29:43Z",
-  "pushed_at": "2026-12-29T04:16:08Z",
+  "pushed_at": "2026-12-31T03:37:32Z",
   "updated_at": "2026-11-24T12:10:38Z",
   "composer_name": "netresearch/rte-ckeditor-image",
   "lifetime": {
@@ -26,11 +26,11 @@
     "forks": 69,
     "watchers": 6,
     "network": 69,
-    "open_issues_plus_prs": 4,
+    "open_issues_plus_prs": 6,
     "commits": 2265,
     "issues_open": 2,
     "issues_closed": 299,
-    "prs_open": 2,
+    "prs_open": 4,
     "prs_merged": 653,
     "prs_closed_unmerged": 71,
     "issues_total": 301,
@@ -38,25 +38,25 @@
     "release_downloads": 598,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1229261,
+    "packagist_downloads": 1229960,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 110,
-    "issues_opened": 6,
-    "prs_opened": 46,
-    "prs_merged": 45,
+    "commits": 108,
+    "issues_opened": 5,
+    "prs_opened": 45,
+    "prs_merged": 44,
     "releases": 3,
-    "packagist_downloads": 32378,
+    "packagist_downloads": 31461,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2774,
+    "clones_total": 2724,
     "clones_unique": 326,
-    "views_total": 207,
-    "views_unique": 185,
+    "views_total": 201,
+    "views_unique": 181,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -88,7 +88,7 @@
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image",
         "title": "Overview",
-        "count": 19,
+        "count": 18,
         "uniques": 10
       },
       {
@@ -98,16 +98,22 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
+        "title": "/blob/main/Documentation/AGENTS.md",
+        "count": 7,
+        "uniques": 7
+      },
+      {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/releases",
         "title": "/releases",
         "count": 7,
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
-        "title": "/blob/main/Documentation/AGENTS.md",
-        "count": 5,
-        "uniques": 5
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/issues/270",
@@ -130,12 +136,6 @@
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Configuration/RTE/Plugin.yaml",
         "title": "/blob/main/Configuration/RTE/Plugin.yaml",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/README.md",
-        "title": "/blob/main/README.md",
         "count": 2,
         "uniques": 2
       },
@@ -207,9 +207,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1229261,
-    "monthly": 32378,
-    "daily": 704,
+    "total": 1229960,
+    "monthly": 31461,
+    "daily": 728,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,

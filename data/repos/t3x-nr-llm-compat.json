@@ -30,40 +30,27 @@
     "release_downloads": 658,
     "contributors": 2,
     "external_contributors": 0,
-    "packagist_downloads": 3616,
+    "packagist_downloads": 3633,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 42,
+    "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 21,
-    "prs_merged": 19,
+    "prs_opened": 20,
+    "prs_merged": 18,
     "releases": 3,
-    "packagist_downloads": 598,
+    "packagist_downloads": 615,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1236,
-    "clones_unique": 112,
-    "views_total": 1,
-    "views_unique": 1,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
-    "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-nr-llm-compat",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      }
-    ]
+    "clones_total": 1589,
+    "clones_unique": 132,
+    "views_total": 0,
+    "views_unique": 0,
+    "top_referrers": [],
+    "top_paths": []
   },
   "latest_release": {
     "name": "v0.5.15",
@@ -85,9 +72,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm-compat",
-    "total": 3616,
-    "monthly": 598,
-    "daily": 33,
+    "total": 3633,
+    "monthly": 615,
+    "daily": 22,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
   "ghcr": null,

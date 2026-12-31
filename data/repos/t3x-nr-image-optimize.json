@@ -17,7 +17,7 @@
   "homepage": "https://extensions.typo3.org/extension/nr_image_optimize",
   "default_branch": "main",
   "created_at": "2025-09-12T06:59:28Z",
-  "pushed_at": "2026-12-27T00:38:27Z",
+  "pushed_at": "2026-12-31T02:47:13Z",
   "updated_at": "2026-11-12T09:43:16Z",
   "composer_name": "netresearch/nr-image-optimize",
   "lifetime": {
@@ -25,10 +25,10 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 6,
+    "open_issues_plus_prs": 5,
     "commits": 716,
-    "issues_open": 4,
-    "issues_closed": 14,
+    "issues_open": 3,
+    "issues_closed": 15,
     "prs_open": 2,
     "prs_merged": 236,
     "prs_closed_unmerged": 16,
@@ -37,44 +37,32 @@
     "release_downloads": 171,
     "contributors": 9,
     "external_contributors": 3,
-    "packagist_downloads": 4161,
+    "packagist_downloads": 4187,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 43,
+    "commits": 42,
     "issues_opened": 2,
-    "prs_opened": 20,
-    "prs_merged": 18,
+    "prs_opened": 19,
+    "prs_merged": 17,
     "releases": 1,
-    "packagist_downloads": 628,
+    "packagist_downloads": 632,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1619,
-    "clones_unique": 156,
-    "views_total": 9,
-    "views_unique": 9,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 1563,
+    "clones_unique": 131,
+    "views_total": 8,
+    "views_unique": 8,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/releases/tag/v1.1.2",
         "title": "/releases/tag/v1.1.2",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-image-optimize",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/blob/HEAD/LICENSE",
@@ -169,9 +157,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-optimize",
-    "total": 4161,
-    "monthly": 628,
-    "daily": 17,
+    "total": 4187,
+    "monthly": 632,
+    "daily": 22,
     "url": "https://packagist.org/packages/netresearch/nr-image-optimize"
   },
   "ghcr": null,

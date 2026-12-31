@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-04-24T13:18:29Z",
-  "pushed_at": "2026-12-29T08:24:14Z",
+  "pushed_at": "2026-12-31T02:53:44Z",
   "updated_at": "2026-11-12T11:58:41Z",
   "composer_name": "netresearch/universal-messenger",
   "lifetime": {
@@ -24,11 +24,11 @@
     "forks": 0,
     "watchers": 3,
     "network": 0,
-    "open_issues_plus_prs": 10,
+    "open_issues_plus_prs": 11,
     "commits": 479,
-    "issues_open": 10,
-    "issues_closed": 60,
-    "prs_open": 0,
+    "issues_open": 7,
+    "issues_closed": 63,
+    "prs_open": 4,
     "prs_merged": 150,
     "prs_closed_unmerged": 16,
     "issues_total": 70,
@@ -44,17 +44,17 @@
   "recent_30d": {
     "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 18,
+    "prs_opened": 22,
     "prs_merged": 18,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 806,
-    "clones_unique": 102,
-    "views_total": 16,
-    "views_unique": 16,
+    "clones_total": 880,
+    "clones_unique": 98,
+    "views_total": 17,
+    "views_unique": 17,
     "top_referrers": [],
     "top_paths": [
       {
@@ -76,10 +76,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-universal-messenger/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
-        "title": "/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
+        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/1.0.0",
+        "title": "/releases/tag/1.0.0",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-universal-messenger/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
+        "title": "/commit/8f290a67ac4f0c6ec22e70898fdc2001694d4ef0",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-universal-messenger/commit/a0158c8c96d1b08371e2fa47df0ad010a6bbfc1a",
@@ -108,12 +114,6 @@
       {
         "path": "/lufox-digital/t3x-universal-messenger/issues/8",
         "title": "/issues/8",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-universal-messenger/releases/tag/1.0.0",
-        "title": "/releases/tag/1.0.0",
         "count": 1,
         "uniques": 1
       }

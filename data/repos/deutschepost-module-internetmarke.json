@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 256806,
+    "packagist_downloads": 256929,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,12 +43,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 5828,
+    "packagist_downloads": 5732,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 279,
-    "clones_unique": 64,
+    "clones_total": 239,
+    "clones_unique": 55,
     "views_total": 14,
     "views_unique": 10,
     "top_referrers": [
@@ -80,8 +80,14 @@
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/1",
+        "title": "/issues/1",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/releases",
@@ -111,9 +117,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 256806,
-    "monthly": 5828,
-    "daily": 238,
+    "total": 256929,
+    "monthly": 5732,
+    "daily": 138,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,

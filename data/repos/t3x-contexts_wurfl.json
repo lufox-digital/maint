@@ -39,19 +39,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 31,
+    "commits": 29,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 13,
+    "prs_opened": 12,
+    "prs_merged": 11,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 683,
+    "clones_total": 688,
     "clones_unique": 97,
-    "views_total": 5,
-    "views_unique": 5,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
@@ -69,12 +69,6 @@
       {
         "path": "/lufox-digital/t3x-contexts_wurfl/commits/master",
         "title": "/commits/master",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/issues/30",
-        "title": "/issues/30",
         "count": 1,
         "uniques": 1
       },

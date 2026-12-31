@@ -38,11 +38,11 @@
     "prs_closed_unmerged": 81,
     "issues_total": 237,
     "releases": 66,
-    "release_downloads": 6774,
+    "release_downloads": 6776,
     "contributors": 49,
     "external_contributors": 42,
     "packagist_downloads": 0,
-    "ghcr_downloads": 915689,
+    "ghcr_downloads": 917952,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -53,18 +53,18 @@
     "prs_merged": 94,
     "releases": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 81008
+    "ghcr_downloads": 75947
   },
   "traffic_14d": {
-    "clones_total": 9955,
-    "clones_unique": 564,
-    "views_total": 371,
-    "views_unique": 192,
+    "clones_total": 10563,
+    "clones_unique": 604,
+    "views_total": 368,
+    "views_unique": 190,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 19,
-        "uniques": 15
+        "count": 21,
+        "uniques": 14
       },
       {
         "referrer": "ofelia02.web.veselka.club",
@@ -106,8 +106,8 @@
       {
         "path": "/lufox-digital/ofelia",
         "title": "Overview",
-        "count": 72,
-        "uniques": 40
+        "count": 68,
+        "uniques": 36
       },
       {
         "path": "/lufox-digital/ofelia/pull/1086",
@@ -124,32 +124,32 @@
       {
         "path": "/lufox-digital/ofelia/blob/main/docs/CONFIGURATION.md",
         "title": "/blob/main/docs/CONFIGURATION.md",
-        "count": 10,
+        "count": 9,
         "uniques": 6
-      },
-      {
-        "path": "/lufox-digital/ofelia/commits/main",
-        "title": "/commits/main",
-        "count": 7,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/ofelia/pulls",
-        "title": "/pulls",
-        "count": 7,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/ofelia/blob/main/docs/jobs.md",
         "title": "/blob/main/docs/jobs.md",
-        "count": 6,
-        "uniques": 5
+        "count": 9,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/ofelia/pulls",
+        "title": "/pulls",
+        "count": 8,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/ofelia/releases",
         "title": "/releases",
         "count": 6,
         "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/ofelia/issues",
+        "title": "/issues",
+        "count": 6,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/ofelia/pull/1092",
@@ -229,18 +229,18 @@
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-        "total": 3227,
-        "thirty_day": 3227
+        "total": 3460,
+        "thirty_day": 3460
       },
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-        "total": 912462,
-        "thirty_day": 77781
+        "total": 914492,
+        "thirty_day": 72487
       }
     ],
-    "total": 915689,
-    "thirty_day": 81008
+    "total": 917952,
+    "thirty_day": 75947
   },
   "dependents": {
     "repositories": 0,

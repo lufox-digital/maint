@@ -45,7 +45,7 @@
   },
   "recent_30d": {
     "commits": 141,
-    "issues_opened": 7,
+    "issues_opened": 5,
     "prs_opened": 51,
     "prs_merged": 50,
     "releases": 10,
@@ -53,10 +53,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8605,
-    "clones_unique": 556,
-    "views_total": 112,
-    "views_unique": 67,
+    "clones_total": 8460,
+    "clones_unique": 538,
+    "views_total": 107,
+    "views_unique": 63,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -64,12 +64,12 @@
         "uniques": 9
       },
       {
-        "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "referrer": "Bing",
+        "count": 1,
+        "uniques": 1
       },
       {
-        "referrer": "Bing",
+        "referrer": "github.com",
         "count": 1,
         "uniques": 1
       }

@@ -40,7 +40,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 104430,
+    "packagist_downloads": 104691,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
@@ -51,31 +51,25 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 7356,
+    "packagist_downloads": 7316,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 140,
-    "clones_unique": 101,
-    "views_total": 8,
-    "views_unique": 7,
+    "clones_total": 111,
+    "clones_unique": 87,
+    "views_total": 5,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de-returns",
         "title": "Overview",
-        "count": 4,
-        "uniques": 3
+        "count": 3,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-parcel-de-returns/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-parcel-de-returns/releases/tag/1.3.0",
-        "title": "/releases/tag/1.3.0",
         "count": 2,
         "uniques": 2
       }
@@ -101,9 +95,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de-returns",
-    "total": 104430,
-    "monthly": 7356,
-    "daily": 341,
+    "total": 104691,
+    "monthly": 7316,
+    "daily": 259,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de-returns"
   },
   "ghcr": null,

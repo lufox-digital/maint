@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T08:31:58Z",
-  "pushed_at": "2026-12-29T12:00:58Z",
+  "pushed_at": "2026-12-30T12:08:30Z",
   "updated_at": "2026-12-22T11:19:10Z",
   "composer_name": null,
   "lifetime": {
@@ -30,11 +30,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 963,
+    "commits": 966,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 317,
+    "prs_merged": 318,
     "prs_closed_unmerged": 8,
     "issues_total": 4,
     "releases": 84,
@@ -47,7 +47,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 140,
+    "commits": 139,
     "issues_opened": 0,
     "prs_opened": 57,
     "prs_merged": 56,
@@ -56,8 +56,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10221,
-    "clones_unique": 476,
+    "clones_total": 10679,
+    "clones_unique": 507,
     "views_total": 25,
     "views_unique": 25,
     "top_referrers": [
@@ -116,20 +116,20 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-testing-skill/blob/7117bd0b6ad001a5d8c65488663606ce002ee84b/README.md",
-        "title": "/blob/7117bd0b6ad001a5d8c65488663606ce002ee84b/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-testing-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-testing-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/typo3-testing-skill/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-testing-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 1,
         "uniques": 1
       }
@@ -144,7 +144,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 808,
+      "contributions": 811,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -180,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-testing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 327,
-  "blast_radius": 327,
+  "estimated_downstream_reach": 328,
+  "blast_radius": 328,
   "archived": false
 }

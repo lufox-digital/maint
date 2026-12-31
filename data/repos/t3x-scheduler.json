@@ -32,7 +32,7 @@
     "release_downloads": 66,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 8946,
+    "packagist_downloads": 8970,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,14 +43,14 @@
     "prs_opened": 17,
     "prs_merged": 17,
     "releases": 1,
-    "packagist_downloads": 1427,
+    "packagist_downloads": 1385,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 971,
-    "clones_unique": 105,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 1068,
+    "clones_unique": 108,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [],
     "top_paths": [
       {
@@ -62,6 +62,12 @@
       {
         "path": "/lufox-digital/t3x-scheduler/blob/main/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-scheduler/pulls",
+        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -102,9 +108,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-scheduler",
-    "total": 8946,
-    "monthly": 1427,
-    "daily": 41,
+    "total": 8970,
+    "monthly": 1385,
+    "daily": 29,
     "url": "https://packagist.org/packages/netresearch/nr-scheduler"
   },
   "ghcr": null,

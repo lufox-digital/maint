@@ -62,15 +62,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 978,
-    "clones_unique": 224,
-    "views_total": 32,
-    "views_unique": 23,
+    "clones_total": 814,
+    "clones_unique": 136,
+    "views_total": 28,
+    "views_unique": 22,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 11,
-        "uniques": 7
+        "count": 8,
+        "uniques": 5
       },
       {
         "referrer": "github.com",
@@ -82,8 +82,8 @@
       {
         "path": "/lufox-digital/jira-to-openproject",
         "title": "Overview",
-        "count": 8,
-        "uniques": 8
+        "count": 6,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/jira-to-openproject/blob/main/README.md",
@@ -98,26 +98,26 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ENTITY_MAPPING.md",
         "title": "/blob/main/docs/ENTITY_MAPPING.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/tree/main",
-        "title": "/tree/main",
-        "count": 2,
+        "path": "/lufox-digital/jira-to-openproject/blob/main/.pre-commit-config.yaml",
+        "title": "/blob/main/.pre-commit-config.yaml",
+        "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/.pre-commit-config.yaml",
-        "title": "/blob/main/.pre-commit-config.yaml",
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/WORKFLOW_STATUS_GUIDE.md",
+        "title": "/blob/main/docs/WORKFLOW_STATUS_GUIDE.md",
         "count": 1,
         "uniques": 1
       },

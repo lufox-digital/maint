@@ -56,25 +56,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3843,
-    "clones_unique": 414,
-    "views_total": 75,
-    "views_unique": 45,
+    "clones_total": 3867,
+    "clones_unique": 415,
+    "views_total": 59,
+    "views_unique": 42,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 33,
-        "uniques": 26
+        "count": 30,
+        "uniques": 24
       },
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "referrer": "search.brave.com",
-        "count": 3,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
@@ -91,20 +86,14 @@
       {
         "path": "/lufox-digital/german-technical-writing-skill",
         "title": "Overview",
-        "count": 47,
-        "uniques": 37
+        "count": 41,
+        "uniques": 34
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/security",
         "title": "/security",
         "count": 3,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/composer.json",
@@ -119,33 +108,39 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/SKILL.md",
-        "title": "/blob/main/skills/german-technical-writing/SKILL.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/issues/92",
-        "title": "/issues/92",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/tree/main/skills/german-technical-writing",
-        "title": "/tree/main/skills/german-technical-writing",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/commits/main",
-        "title": "/commits/main",
+        "path": "/lufox-digital/german-technical-writing-skill/discussions",
+        "title": "/discussions",
         "count": 2,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/german-technical-writing-skill/discussions",
-        "title": "/discussions",
-        "count": 2,
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/SKILL.md",
+        "title": "/blob/main/skills/german-technical-writing/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/references/anti-patterns.md",
+        "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/german-technical-writing-skill/issues/2",
+        "title": "/issues/2",
+        "count": 1,
         "uniques": 1
       }
     ]

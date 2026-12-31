@@ -51,9 +51,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 359,
-    "clones_unique": 88,
-    "views_total": 38,
+    "clones_total": 369,
+    "clones_unique": 91,
+    "views_total": 37,
     "views_unique": 36,
     "top_referrers": [],
     "top_paths": [
@@ -66,14 +66,8 @@
       {
         "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
         "title": "/blob/main/CONTRIBUTING.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/node-magento-eqp/packages",
@@ -94,26 +88,32 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/node-magento-eqp/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/node-magento-eqp/commits/main/README.md",
         "title": "/commits/main/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/pull/185",
-        "title": "/pull/185",
+        "path": "/lufox-digital/node-magento-eqp/discussions/categories/polls",
+        "title": "/discussions/categories/polls",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/pull/190",
-        "title": "/pull/190",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-magento-eqp/pull/192",
-        "title": "/pull/192",
+        "path": "/lufox-digital/node-magento-eqp/pull/199",
+        "title": "/pull/199",
         "count": 1,
         "uniques": 1
       }

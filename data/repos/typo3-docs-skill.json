@@ -51,16 +51,16 @@
     "commits": 78,
     "issues_opened": 1,
     "prs_opened": 34,
-    "prs_merged": 35,
+    "prs_merged": 34,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8031,
-    "clones_unique": 365,
-    "views_total": 30,
-    "views_unique": 27,
+    "clones_total": 7677,
+    "clones_unique": 356,
+    "views_total": 33,
+    "views_unique": 30,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -104,6 +104,24 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/typo3-docs-skill/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/content-directives.md",
+        "title": "/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/content-directives.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/guides-xml.md",
+        "title": "/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/guides-xml.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/scripts-guide.md",
+        "title": "/blob/4c1ee5eb0d0524e5b9fcb1eae63f8ed1faadab83/skills/typo3-docs/references/scripts-guide.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/typo3-docs-skill/blob/HEAD/AGENTS.md",
         "title": "/blob/HEAD/AGENTS.md",
         "count": 1,
@@ -118,24 +136,6 @@
       {
         "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/intercept-deployment.md",
         "title": "/blob/main/skills/typo3-docs/references/intercept-deployment.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/screenshots.md",
-        "title": "/blob/main/skills/typo3-docs/references/screenshots.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-docs-skill/discussions/categories/ideas",
-        "title": "/discussions/categories/ideas",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-docs-skill/issues",
-        "title": "/issues",
         "count": 1,
         "uniques": 1
       }

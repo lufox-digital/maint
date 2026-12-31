@@ -35,28 +35,28 @@
     "prs_closed_unmerged": 10,
     "issues_total": 4,
     "releases": 9,
-    "release_downloads": 81,
+    "release_downloads": 82,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6176,
+    "packagist_downloads": 6195,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 30,
+    "commits": 29,
     "issues_opened": 0,
-    "prs_opened": 14,
+    "prs_opened": 13,
     "prs_merged": 14,
     "releases": 1,
-    "packagist_downloads": 561,
+    "packagist_downloads": 576,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1125,
-    "clones_unique": 122,
-    "views_total": 10,
-    "views_unique": 10,
+    "clones_total": 1120,
+    "clones_unique": 121,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
@@ -68,8 +68,8 @@
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr-image-sitemap/blob/HEAD/docs/SECURITY-ASSURANCE.md",
@@ -137,9 +137,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6176,
-    "monthly": 561,
-    "daily": 28,
+    "total": 6195,
+    "monthly": 576,
+    "daily": 27,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,

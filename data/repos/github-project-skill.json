@@ -40,17 +40,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 178,
+    "commits": 176,
     "issues_opened": 0,
-    "prs_opened": 67,
-    "prs_merged": 67,
+    "prs_opened": 65,
+    "prs_merged": 65,
     "releases": 11,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9018,
-    "clones_unique": 560,
+    "clones_total": 9121,
+    "clones_unique": 546,
     "views_total": 60,
     "views_unique": 41,
     "top_referrers": [
@@ -69,8 +69,8 @@
       {
         "path": "/lufox-digital/github-project-skill",
         "title": "Overview",
-        "count": 17,
-        "uniques": 14
+        "count": 19,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",

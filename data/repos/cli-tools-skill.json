@@ -55,15 +55,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 115,
-    "clones_unique": 49,
+    "clones_total": 112,
+    "clones_unique": 47,
     "views_total": 17,
     "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 5,
-        "uniques": 3
+        "count": 6,
+        "uniques": 4
       },
       {
         "referrer": "Bing",
@@ -75,8 +75,8 @@
       {
         "path": "/lufox-digital/cli-tools-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
+        "count": 10,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/cli-tools-skill/blob/HEAD/LICENSE-CC-BY-SA-4.0",
@@ -99,12 +99,6 @@
       {
         "path": "/lufox-digital/cli-tools-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/cli-tools-skill/blob/main/skills/cli-tools/SKILL.md",
-        "title": "/blob/main/skills/cli-tools/SKILL.md",
         "count": 1,
         "uniques": 1
       },

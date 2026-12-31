@@ -30,7 +30,7 @@
     "release_downloads": 1191,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 5236,
+    "packagist_downloads": 5253,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -39,16 +39,16 @@
     "commits": 75,
     "issues_opened": 0,
     "prs_opened": 29,
-    "prs_merged": 29,
+    "prs_merged": 28,
     "releases": 2,
-    "packagist_downloads": 865,
+    "packagist_downloads": 881,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1078,
-    "clones_unique": 121,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 1475,
+    "clones_unique": 136,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -57,6 +57,12 @@
       }
     ],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-nr-repurpose/forks",
+        "title": "/forks",
+        "count": 2,
+        "uniques": 2
+      },
       {
         "path": "/lufox-digital/t3x-nr-repurpose/issues/104",
         "title": "/issues/104",
@@ -101,9 +107,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-repurpose",
-    "total": 5236,
-    "monthly": 865,
-    "daily": 62,
+    "total": 5253,
+    "monthly": 881,
+    "daily": 22,
     "url": "https://packagist.org/packages/netresearch/nr-repurpose"
   },
   "ghcr": null,

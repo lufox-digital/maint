@@ -40,17 +40,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 68,
+    "commits": 67,
     "issues_opened": 0,
-    "prs_opened": 28,
-    "prs_merged": 28,
+    "prs_opened": 27,
+    "prs_merged": 27,
     "releases": 3,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3766,
-    "clones_unique": 255,
+    "clones_total": 3582,
+    "clones_unique": 242,
     "views_total": 4,
     "views_unique": 4,
     "top_referrers": [],
@@ -58,14 +58,8 @@
       {
         "path": "/lufox-digital/typo3-ckeditor5-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/typo3-ckeditor5-skill/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/migration-guide.md",
-        "title": "/blob/6990cd826668d213cdbc1050c45ccdff24acc518/skills/typo3-ckeditor5/references/migration-guide.md",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/typo3-ckeditor5-skill/blob/HEAD/LICENSE-MIT",

@@ -42,7 +42,7 @@
     "release_downloads": 0,
     "contributors": 7,
     "external_contributors": 4,
-    "packagist_downloads": 331401,
+    "packagist_downloads": 331403,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -53,14 +53,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 263,
+    "packagist_downloads": 251,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 146,
-    "clones_unique": 45,
-    "views_total": 14,
-    "views_unique": 13,
+    "clones_total": 145,
+    "clones_unique": 44,
+    "views_total": 15,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -84,8 +84,8 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs/blob/f4d2cff199612b817d9b341c7c88d8d2469d5141/src/Model/Common/StatusInformation.php",
         "title": "/blob/f4d2cff199612b817d9b341c7c88d8d2469d5141/src/Model/Common/StatusInformation.php",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs/blob/master/README.md",
@@ -176,9 +176,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-bcs",
-    "total": 331401,
-    "monthly": 263,
-    "daily": 10,
+    "total": 331403,
+    "monthly": 251,
+    "daily": 3,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs"
   },
   "ghcr": null,

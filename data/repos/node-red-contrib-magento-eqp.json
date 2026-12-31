@@ -51,29 +51,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 308,
-    "clones_unique": 77,
-    "views_total": 31,
-    "views_unique": 31,
+    "clones_total": 311,
+    "clones_unique": 79,
+    "views_total": 26,
+    "views_unique": 26,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/netresearch/node-red-contrib-magento-eqp/labels",
         "title": "abels",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 1,
-        "uniques": 1
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/CONTRIBUTING.md",
@@ -82,26 +70,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/node-red-contrib-magento-eqp/packages",
         "title": "/packages",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/118",
-        "title": "/pull/118",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/119",
-        "title": "/pull/119",
         "count": 1,
         "uniques": 1
       },
@@ -114,6 +84,36 @@
       {
         "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/124",
         "title": "/pull/124",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/128",
+        "title": "/pull/128",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/132",
+        "title": "/pull/132",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/136",
+        "title": "/pull/136",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/139",
+        "title": "/pull/139",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-red-contrib-magento-eqp/pull/142",
+        "title": "/pull/142",
         "count": 1,
         "uniques": 1
       }

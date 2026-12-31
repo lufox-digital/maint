@@ -38,21 +38,33 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 39,
+    "commits": 38,
     "issues_opened": 0,
-    "prs_opened": 18,
-    "prs_merged": 17,
+    "prs_opened": 17,
+    "prs_merged": 16,
     "releases": 1,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 929,
-    "clones_unique": 111,
-    "views_total": 7,
-    "views_unique": 7,
-    "top_referrers": [],
+    "clones_total": 933,
+    "clones_unique": 113,
+    "views_total": 10,
+    "views_unique": 10,
+    "top_referrers": [
+      {
+        "referrer": "jira.lufox.de",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/.gitattributes",
+        "title": "/blob/main/.gitattributes",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
@@ -68,6 +80,12 @@
       {
         "path": "/lufox-digital/t3x-nr-saml-auth/blob/main/LICENSE",
         "title": "/blob/main/LICENSE",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/forks",
+        "title": "/forks",
         "count": 1,
         "uniques": 1
       },
@@ -92,6 +110,12 @@
       {
         "path": "/lufox-digital/t3x-nr-saml-auth/releases/tag/10.0.10",
         "title": "/releases/tag/10.0.10",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-saml-auth/releases/tag/13.1.1",
+        "title": "/releases/tag/13.1.1",
         "count": 1,
         "uniques": 1
       }

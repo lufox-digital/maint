@@ -28,7 +28,7 @@
   "homepage": "https://github.com/lufox-digital/retro-skill",
   "default_branch": "main",
   "created_at": "2026-05-12T13:08:08Z",
-  "pushed_at": "2026-12-29T20:56:48Z",
+  "pushed_at": "2026-12-30T12:05:17Z",
   "updated_at": "2026-12-29T18:28:10Z",
   "composer_name": null,
   "lifetime": {
@@ -36,12 +36,12 @@
     "forks": 14,
     "watchers": 1,
     "network": 14,
-    "open_issues_plus_prs": 5,
-    "commits": 1306,
+    "open_issues_plus_prs": 4,
+    "commits": 1312,
     "issues_open": 4,
     "issues_closed": 24,
-    "prs_open": 1,
-    "prs_merged": 367,
+    "prs_open": 0,
+    "prs_merged": 369,
     "prs_closed_unmerged": 12,
     "issues_total": 28,
     "releases": 63,
@@ -54,24 +54,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 376,
+    "commits": 380,
     "issues_opened": 5,
-    "prs_opened": 105,
+    "prs_opened": 104,
     "prs_merged": 103,
     "releases": 16,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 39903,
-    "clones_unique": 1601,
-    "views_total": 323,
+    "clones_total": 40149,
+    "clones_unique": 1666,
+    "views_total": 333,
     "views_unique": 202,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 105,
-        "uniques": 70
+        "count": 99,
+        "uniques": 66
+      },
+      {
+        "referrer": "search.brave.com",
+        "count": 7,
+        "uniques": 5
       },
       {
         "referrer": "chatgpt.com",
@@ -79,46 +84,46 @@
         "uniques": 5
       },
       {
-        "referrer": "search.brave.com",
-        "count": 6,
-        "uniques": 5
+        "referrer": "github.com",
+        "count": 4,
+        "uniques": 3
       },
       {
-        "referrer": "github.com",
-        "count": 6,
-        "uniques": 3
+        "referrer": "perplexity.ai",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/retro-skill",
         "title": "Overview",
-        "count": 172,
-        "uniques": 130
+        "count": 171,
+        "uniques": 131
       },
       {
         "path": "/lufox-digital/retro-skill/blob/main/docs/specs/retro-skill.md",
         "title": "/blob/main/docs/specs/retro-skill.md",
-        "count": 28,
-        "uniques": 12
+        "count": 33,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/retro-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 14,
-        "uniques": 14
+        "count": 9,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/retro-skill/tree/main",
         "title": "/tree/main",
-        "count": 8,
-        "uniques": 5
+        "count": 9,
+        "uniques": 6
       },
       {
-        "path": "/lufox-digital/retro-skill/blob/main/skills/retro/SKILL.md",
-        "title": "/blob/main/skills/retro/SKILL.md",
-        "count": 7,
-        "uniques": 6
+        "path": "/lufox-digital/retro-skill/tree/main/skills/retro",
+        "title": "/tree/main/skills/retro",
+        "count": 9,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/retro-skill/pulls",
@@ -127,9 +132,9 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/retro-skill/tree/main/skills/retro",
-        "title": "/tree/main/skills/retro",
-        "count": 7,
+        "path": "/lufox-digital/retro-skill/blob/main/skills/retro/SKILL.md",
+        "title": "/blob/main/skills/retro/SKILL.md",
+        "count": 6,
         "uniques": 5
       },
       {
@@ -161,7 +166,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1198,
+      "contributions": 1203,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -217,7 +222,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/retro-skill/network/dependents"
   },
-  "estimated_downstream_reach": 441,
-  "blast_radius": 441,
+  "estimated_downstream_reach": 443,
+  "blast_radius": 443,
   "archived": false
 }

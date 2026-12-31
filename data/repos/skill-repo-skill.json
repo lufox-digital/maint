@@ -15,7 +15,7 @@
   "default_branch": "main",
   "created_at": "2025-12-16T10:15:03Z",
   "pushed_at": "2026-12-29T17:13:13Z",
-  "updated_at": "2026-12-29T18:27:54Z",
+  "updated_at": "2026-12-30T15:18:05Z",
   "composer_name": null,
   "lifetime": {
     "stars": 25,
@@ -31,7 +31,7 @@
     "prs_closed_unmerged": 10,
     "issues_total": 55,
     "releases": 118,
-    "release_downloads": 1934,
+    "release_downloads": 1935,
     "contributors": 7,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -49,15 +49,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 24589,
-    "clones_unique": 628,
+    "clones_total": 25860,
+    "clones_unique": 693,
     "views_total": 147,
-    "views_unique": 110,
+    "views_unique": 111,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 46,
-        "uniques": 43
+        "count": 48,
+        "uniques": 45
       },
       {
         "referrer": "github.com",
@@ -68,14 +68,19 @@
         "referrer": "coccoc.com",
         "count": 3,
         "uniques": 2
+      },
+      {
+        "referrer": "skill.miyucaicai.cn",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/skill-repo-skill",
         "title": "Overview",
-        "count": 66,
-        "uniques": 57
+        "count": 69,
+        "uniques": 60
       },
       {
         "path": "/lufox-digital/skill-repo-skill/tree/main/skills/skill-repo",
@@ -114,12 +119,6 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/skill-repo-skill/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/lufox-digital/skill-repo-skill/blob/72f4464a7406a0ed74314bdc81aedaac06e87a76/scri",
         "title": "/blob/72f4464a7406a0ed74314bdc81aedaac06e87a76/scri",
         "count": 2,
@@ -128,6 +127,12 @@
       {
         "path": "/lufox-digital/skill-repo-skill/blob/HEAD/LICENSE-CC-BY-SA-4.0",
         "title": "/blob/HEAD/LICENSE-CC-BY-SA-4.0",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/skill-repo-skill/blob/HEAD/skills/skill-repo/SKILL.md",
+        "title": "/blob/HEAD/skills/skill-repo/SKILL.md",
         "count": 2,
         "uniques": 2
       }

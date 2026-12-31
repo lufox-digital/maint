@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6112,
-    "clones_unique": 347,
-    "views_total": 16,
-    "views_unique": 15,
+    "clones_total": 6147,
+    "clones_unique": 363,
+    "views_total": 13,
+    "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -92,24 +92,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/commit-message-format.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/commit-message-format.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/forge-api.md",
-        "title": "/blob/bf89a1423a4f7a24477f6899085e8ab0dcd74aea/skills/typo3-core-contributions/references/forge-api.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 1,
@@ -124,6 +106,24 @@
       {
         "path": "/lufox-digital/typo3-core-contributions-skill/commit/1e06ecfe180a3b24775b7a57dec5ca7d67a679a4",
         "title": "/commit/1e06ecfe180a3b24775b7a57dec5ca7d67a679a4",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/discussions",
+        "title": "/discussions",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/pull/48",
+        "title": "/pull/48",
         "count": 1,
         "uniques": 1
       }

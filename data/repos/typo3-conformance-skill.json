@@ -47,19 +47,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 97,
+    "commits": 96,
     "issues_opened": 0,
-    "prs_opened": 39,
-    "prs_merged": 39,
+    "prs_opened": 38,
+    "prs_merged": 38,
     "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7887,
-    "clones_unique": 449,
-    "views_total": 13,
-    "views_unique": 11,
+    "clones_total": 7730,
+    "clones_unique": 443,
+    "views_total": 12,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -84,12 +84,6 @@
         "title": "/blob/main/skills/typo3-conformance/checkpoints.yaml",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/10a1df7aa0abc59679a391c9cc371b52bccaa8e0/README.md",
-        "title": "/blob/10a1df7aa0abc59679a391c9cc371b52bccaa8e0/README.md",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/typo3-conformance-skill/blob/829fa23aa4a0b16e8fb342c45d354d83c391ee6b/skills/typo3-conformance/references/extension-architecture.md",

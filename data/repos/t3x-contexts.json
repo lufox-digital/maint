@@ -33,25 +33,25 @@
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 40833,
+    "packagist_downloads": 41071,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 51,
+    "commits": 50,
     "issues_opened": 0,
-    "prs_opened": 24,
-    "prs_merged": 24,
+    "prs_opened": 23,
+    "prs_merged": 23,
     "releases": 1,
-    "packagist_downloads": 5564,
+    "packagist_downloads": 5548,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1447,
-    "clones_unique": 164,
-    "views_total": 17,
-    "views_unique": 16,
+    "clones_total": 1554,
+    "clones_unique": 170,
+    "views_total": 15,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,18 +74,18 @@
       {
         "path": "/lufox-digital/t3x-contexts/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-contexts/blob/main/ChangeLog",
         "title": "/blob/main/ChangeLog",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
@@ -187,9 +187,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 40833,
-    "monthly": 5564,
-    "daily": 106,
+    "total": 41071,
+    "monthly": 5548,
+    "daily": 229,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,

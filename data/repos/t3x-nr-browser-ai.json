@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "default_branch": "main",
   "created_at": "2026-07-28T14:31:41Z",
-  "pushed_at": "2026-12-28T22:05:48Z",
+  "pushed_at": "2026-12-30T10:14:16Z",
   "updated_at": "2026-12-04T10:00:11Z",
   "composer_name": null,
   "lifetime": {
@@ -51,19 +51,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 78,
+    "commits": 77,
     "issues_opened": 0,
-    "prs_opened": 35,
+    "prs_opened": 34,
     "prs_merged": 34,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2758,
-    "clones_unique": 147,
-    "views_total": 10,
-    "views_unique": 10,
+    "clones_total": 2703,
+    "clones_unique": 149,
+    "views_total": 11,
+    "views_unique": 11,
     "top_referrers": [],
     "top_paths": [
       {
@@ -73,14 +73,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml",
-        "title": "/actions/workflows/ci.yml",
-        "count": 1,
-        "uniques": 1
+        "path": "/lufox-digital/t3x-nr-browser-ai/issues",
+        "title": "/issues",
+        "count": 2,
+        "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-nr-browser-ai/blob/HEAD/Documentation/Index.rst",
-        "title": "/blob/HEAD/Documentation/Index.rst",
+        "path": "/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml",
+        "title": "/actions/workflows/ci.yml",
         "count": 1,
         "uniques": 1
       },
@@ -115,8 +115,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-browser-ai/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/t3x-nr-browser-ai/forks",
+        "title": "/forks",
         "count": 1,
         "uniques": 1
       }

@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3339,
-    "clones_unique": 273,
-    "views_total": 10,
-    "views_unique": 10,
+    "clones_total": 3162,
+    "clones_unique": 247,
+    "views_total": 5,
+    "views_unique": 5,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -70,38 +70,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/assessment-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
         "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/flux-to-content-blocks-migration.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/risk-multipliers.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/risk-multipliers.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/upgrade-patterns.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/version-compatibility.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/version-compatibility.md",
         "count": 1,
         "uniques": 1
       }

@@ -54,17 +54,17 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 780,
-    "clones_unique": 81,
-    "views_total": 7,
-    "views_unique": 2,
+    "clones_total": 783,
+    "clones_unique": 82,
+    "views_total": 6,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr-xliff-streaming",
         "title": "Overview",
-        "count": 7,
-        "uniques": 2
+        "count": 6,
+        "uniques": 3
       }
     ]
   },

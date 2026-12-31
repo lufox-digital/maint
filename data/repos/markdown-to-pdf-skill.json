@@ -45,15 +45,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3348,
-    "clones_unique": 270,
-    "views_total": 49,
-    "views_unique": 36,
+    "clones_total": 3285,
+    "clones_unique": 263,
+    "views_total": 50,
+    "views_unique": 35,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 23,
-        "uniques": 19
+        "count": 24,
+        "uniques": 20
       },
       {
         "referrer": "github.com",
@@ -63,16 +63,22 @@
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/SKILL.md",
-        "title": "/blob/main/skills/markdown-to-pdf/SKILL.md",
-        "count": 18,
-        "uniques": 16
-      },
-      {
         "path": "/lufox-digital/markdown-to-pdf-skill",
         "title": "Overview",
         "count": 18,
         "uniques": 15
+      },
+      {
+        "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/SKILL.md",
+        "title": "/blob/main/skills/markdown-to-pdf/SKILL.md",
+        "count": 17,
+        "uniques": 15
+      },
+      {
+        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main",
+        "title": "/tree/main",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/scripts/convert.py",
@@ -81,8 +87,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main",
-        "title": "/tree/main",
+        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills/markdown-to-pdf",
+        "title": "/tree/main/skills/markdown-to-pdf",
         "count": 2,
         "uniques": 2
       },
@@ -113,12 +119,6 @@
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/.claude-plugin",
         "title": "/tree/main/.claude-plugin",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills",
-        "title": "/tree/main/skills",
         "count": 1,
         "uniques": 1
       }

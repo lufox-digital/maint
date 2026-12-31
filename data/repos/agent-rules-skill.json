@@ -25,17 +25,17 @@
   "composer_name": null,
   "lifetime": {
     "stars": 96,
-    "forks": 11,
+    "forks": 12,
     "watchers": 1,
-    "network": 11,
+    "network": 12,
     "open_issues_plus_prs": 1,
     "commits": 686,
     "issues_open": 1,
-    "issues_closed": 17,
+    "issues_closed": 18,
     "prs_open": 0,
     "prs_merged": 205,
     "prs_closed_unmerged": 4,
-    "issues_total": 18,
+    "issues_total": 19,
     "releases": 72,
     "release_downloads": 1544,
     "contributors": 6,
@@ -55,34 +55,29 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4813,
-    "clones_unique": 695,
-    "views_total": 238,
-    "views_unique": 121,
+    "clones_total": 5358,
+    "clones_unique": 717,
+    "views_total": 254,
+    "views_unique": 128,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 52,
-        "uniques": 38
+        "count": 57,
+        "uniques": 41
       },
       {
         "referrer": "github.com",
-        "count": 8,
+        "count": 10,
         "uniques": 7
       },
       {
         "referrer": "search.brave.com",
-        "count": 7,
-        "uniques": 6
+        "count": 6,
+        "uniques": 5
       },
       {
         "referrer": "xtalpi.feishu.cn",
         "count": 3,
-        "uniques": 1
-      },
-      {
-        "referrer": "chatgpt.com",
-        "count": 2,
         "uniques": 1
       },
       {
@@ -100,20 +95,20 @@
       {
         "path": "/lufox-digital/agent-rules-skill",
         "title": "Overview",
-        "count": 109,
-        "uniques": 82
+        "count": 117,
+        "uniques": 89
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
         "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 25,
-        "uniques": 19
+        "count": 29,
+        "uniques": 21
       },
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
         "title": "/tree/main/skills/agent-rules",
-        "count": 23,
-        "uniques": 19
+        "count": 26,
+        "uniques": 22
       },
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main",
@@ -204,7 +199,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/agent-rules-skill/network/dependents"
   },
-  "estimated_downstream_reach": 245,
-  "blast_radius": 245,
+  "estimated_downstream_reach": 248,
+  "blast_radius": 248,
   "archived": false
 }

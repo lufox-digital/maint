@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 253,
-    "clones_unique": 74,
-    "views_total": 14,
-    "views_unique": 13,
+    "clones_total": 212,
+    "clones_unique": 60,
+    "views_total": 12,
+    "views_unique": 11,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -71,8 +71,8 @@
       {
         "path": "/lufox-digital/module-shipping-ui",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/module-shipping-ui/issues/7",
@@ -95,12 +95,6 @@
       {
         "path": "/lufox-digital/module-shipping-ui/issues",
         "title": "/issues",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/module-shipping-ui/issues/3",
-        "title": "/issues/3",
         "count": 1,
         "uniques": 1
       },

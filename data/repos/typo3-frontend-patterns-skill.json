@@ -47,10 +47,16 @@
   "traffic_14d": {
     "clones_total": 20,
     "clones_unique": 11,
-    "views_total": 1,
-    "views_unique": 1,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/typo3-frontend-patterns-skill",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/typo3-frontend-patterns-skill/blob/main/skills/typo3-frontend-patterns/SKILL.md",
         "title": "/blob/main/skills/typo3-frontend-patterns/SKILL.md",

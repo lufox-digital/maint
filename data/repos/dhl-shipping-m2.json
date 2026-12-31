@@ -49,7 +49,7 @@
   },
   "recent_30d": {
     "commits": 2,
-    "issues_opened": 2,
+    "issues_opened": 1,
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 198,
+    "clones_total": 189,
     "clones_unique": 82,
-    "views_total": 93,
-    "views_unique": 58,
+    "views_total": 89,
+    "views_unique": 56,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -87,7 +87,7 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2",
         "title": "Overview",
-        "count": 24,
+        "count": 23,
         "uniques": 12
       },
       {
@@ -121,10 +121,10 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/issues/23",
-        "title": "/issues/23",
-        "count": 2,
-        "uniques": 2
+        "path": "/lufox-digital/dhl-shipping-m2/commits/2.18.0",
+        "title": "/commits/2.18.0",
+        "count": 3,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/85",

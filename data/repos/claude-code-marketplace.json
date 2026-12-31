@@ -59,15 +59,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2241,
-    "clones_unique": 738,
-    "views_total": 172,
-    "views_unique": 97,
+    "clones_total": 2190,
+    "clones_unique": 753,
+    "views_total": 178,
+    "views_unique": 95,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 38,
-        "uniques": 28
+        "count": 34,
+        "uniques": 26
       },
       {
         "referrer": "Google",
@@ -94,8 +94,8 @@
       {
         "path": "/lufox-digital/claude-code-marketplace",
         "title": "Overview",
-        "count": 104,
-        "uniques": 78
+        "count": 102,
+        "uniques": 77
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/discussions",
@@ -116,9 +116,27 @@
         "uniques": 6
       },
       {
+        "path": "/lufox-digital/claude-code-marketplace/tree/main/skills/php-modernization",
+        "title": "/tree/main/skills/php-modernization",
+        "count": 6,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/claude-code-marketplace/tree/main/.claude-plugin",
         "title": "/tree/main/.claude-plugin",
-        "count": 4,
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/pulls",
+        "title": "/pulls",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/tree/main",
+        "title": "/tree/main",
+        "count": 3,
         "uniques": 3
       },
       {
@@ -132,24 +150,6 @@
         "title": "/blob/main/GEMINI.md",
         "count": 3,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/pulls",
-        "title": "/pulls",
-        "count": 3,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/blob/main/.claude-plugin/marketplace.json",
-        "title": "/blob/main/.claude-plugin/marketplace.json",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/graphs/contributors",
-        "title": "/graphs/contributors",
-        "count": 3,
-        "uniques": 1
       }
     ]
   },

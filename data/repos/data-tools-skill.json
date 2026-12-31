@@ -38,19 +38,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 111,
+    "commits": 110,
     "issues_opened": 3,
-    "prs_opened": 43,
-    "prs_merged": 42,
+    "prs_opened": 42,
+    "prs_merged": 41,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5786,
-    "clones_unique": 371,
-    "views_total": 24,
-    "views_unique": 11,
+    "clones_total": 5662,
+    "clones_unique": 359,
+    "views_total": 23,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -94,12 +94,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/data-tools-skill/blob/6c91b8fbe5286abf8133568a5a6d6b91a613eef2/skills/data-tools/references/yq-cookbook.md",
-        "title": "/blob/6c91b8fbe5286abf8133568a5a6d6b91a613eef2/skills/data-tools/references/yq-cookbook.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/data-tools-skill/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/dasel-cookbook.md",
         "title": "/blob/b76992baf8dfd6743aa94c8757f16e5553ab36ad/skills/data-tools/references/dasel-cookbook.md",
         "count": 1,
@@ -126,6 +120,12 @@
       {
         "path": "/lufox-digital/data-tools-skill/blob/main/scripts/pre_bash_structured_warn.py",
         "title": "/blob/main/scripts/pre_bash_structured_warn.py",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/main/scripts/test_pre_bash_structured_warn.py",
+        "title": "/blob/main/scripts/test_pre_bash_structured_warn.py",
         "count": 1,
         "uniques": 1
       }

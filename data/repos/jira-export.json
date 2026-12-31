@@ -19,9 +19,9 @@
   "composer_name": "netresearch/jira-export",
   "lifetime": {
     "stars": 11,
-    "forks": 8,
+    "forks": 7,
     "watchers": 9,
-    "network": 8,
+    "network": 7,
     "open_issues_plus_prs": 1,
     "commits": 56,
     "issues_open": 1,
@@ -49,16 +49,11 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 47,
-    "clones_unique": 38,
-    "views_total": 10,
-    "views_unique": 8,
+    "clones_total": 45,
+    "clones_unique": 36,
+    "views_total": 8,
+    "views_unique": 6,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 2,
-        "uniques": 2
-      },
       {
         "referrer": "github.com",
         "count": 2,
@@ -79,19 +74,13 @@
       {
         "path": "/lufox-digital/jira-export",
         "title": "Overview",
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/jira-export/pull/20",
         "title": "/pull/20",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/jira-export/blob/master/bin/export-html.php",
-        "title": "/blob/master/bin/export-html.php",
-        "count": 1,
         "uniques": 1
       },
       {
@@ -148,7 +137,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/jira-export/network/dependents"
   },
-  "estimated_downstream_reach": 47,
-  "blast_radius": 47,
+  "estimated_downstream_reach": 45,
+  "blast_radius": 45,
   "archived": false
 }

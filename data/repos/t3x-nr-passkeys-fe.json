@@ -10,7 +10,7 @@
   "homepage": "https://www.lufox.de/",
   "default_branch": "main",
   "created_at": "2026-03-15T19:35:10Z",
-  "pushed_at": "2026-12-29T09:08:35Z",
+  "pushed_at": "2026-12-31T03:29:24Z",
   "updated_at": "2026-12-15T20:24:27Z",
   "composer_name": "netresearch/nr-passkeys-fe",
   "lifetime": {
@@ -18,37 +18,37 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 8,
-    "commits": 663,
-    "issues_open": 8,
-    "issues_closed": 9,
-    "prs_open": 0,
-    "prs_merged": 148,
+    "open_issues_plus_prs": 10,
+    "commits": 665,
+    "issues_open": 7,
+    "issues_closed": 10,
+    "prs_open": 3,
+    "prs_merged": 149,
     "prs_closed_unmerged": 8,
     "issues_total": 17,
     "releases": 20,
     "release_downloads": 448,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 9492,
+    "packagist_downloads": 9552,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 82,
+    "commits": 83,
     "issues_opened": 1,
-    "prs_opened": 35,
+    "prs_opened": 38,
     "prs_merged": 35,
     "releases": 2,
-    "packagist_downloads": 1856,
+    "packagist_downloads": 1846,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2335,
-    "clones_unique": 161,
-    "views_total": 9,
-    "views_unique": 9,
+    "clones_total": 2373,
+    "clones_unique": 169,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "search.brave.com",
@@ -57,12 +57,6 @@
       }
     ],
     "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-nr-passkeys-fe",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "path": "/lufox-digital/t3x-nr-passkeys-fe/blob/HEAD/Documentation/Security/Index.rst",
         "title": "/blob/HEAD/Documentation/Security/Index.rst",
@@ -78,6 +72,12 @@
       {
         "path": "/lufox-digital/t3x-nr-passkeys-fe/blob/main/Documentation/Security/Index.rst",
         "title": "/blob/main/Documentation/Security/Index.rst",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-passkeys-fe",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       },
@@ -98,7 +98,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 588,
+      "contributions": 590,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -119,9 +119,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 9492,
-    "monthly": 1856,
-    "daily": 46,
+    "total": 9552,
+    "monthly": 1846,
+    "daily": 62,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,
@@ -130,7 +130,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-passkeys-fe/network/dependents"
   },
-  "estimated_downstream_reach": 165,
-  "blast_radius": 165,
+  "estimated_downstream_reach": 166,
+  "blast_radius": 166,
   "archived": false
 }

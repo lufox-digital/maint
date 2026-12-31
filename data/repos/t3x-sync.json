@@ -53,10 +53,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 650,
-    "clones_unique": 94,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 733,
+    "clones_unique": 100,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
@@ -86,6 +86,12 @@
       {
         "path": "/lufox-digital/t3x-sync/blob/refs/heads/master/CHANGELOG.md",
         "title": "/blob/refs/heads/master/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-sync/tags",
+        "title": "/tags",
         "count": 1,
         "uniques": 1
       }

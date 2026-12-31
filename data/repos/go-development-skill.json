@@ -40,24 +40,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 111,
+    "commits": 110,
     "issues_opened": 0,
-    "prs_opened": 45,
-    "prs_merged": 45,
+    "prs_opened": 44,
+    "prs_merged": 44,
     "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6142,
-    "clones_unique": 441,
-    "views_total": 18,
-    "views_unique": 18,
+    "clones_total": 6413,
+    "clones_unique": 478,
+    "views_total": 17,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "referrer": "aiskill.market",
@@ -77,12 +77,6 @@
         "title": "/blob/main/skills/go-development/references/mutation-testing.md",
         "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
-        "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/go-development-skill/blob/3b7f8bcbc257fbe54f2c931eab1ce78a5a4ba942/skills/go-development/references/api-design.md",
@@ -117,6 +111,12 @@
       {
         "path": "/lufox-digital/go-development-skill/blob/main/LICENSE-MIT",
         "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
+        "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
         "count": 1,
         "uniques": 1
       },

@@ -57,9 +57,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 189,
-    "clones_unique": 82,
-    "views_total": 89,
+    "clones_total": 141,
+    "clones_unique": 65,
+    "views_total": 93,
     "views_unique": 56,
     "top_referrers": [
       {
@@ -87,14 +87,20 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2",
         "title": "Overview",
-        "count": 23,
-        "uniques": 12
+        "count": 24,
+        "uniques": 13
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/86",
         "title": "/issues/86",
         "count": 8,
         "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/dhl-shipping-m2/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues",
@@ -109,22 +115,16 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 5,
-        "uniques": 4
+        "path": "/lufox-digital/dhl-shipping-m2/commits/2.18.0",
+        "title": "/commits/2.18.0",
+        "count": 6,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/dhl-shipping-m2/commits/2.18.0",
-        "title": "/commits/2.18.0",
         "count": 3,
-        "uniques": 1
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/85",

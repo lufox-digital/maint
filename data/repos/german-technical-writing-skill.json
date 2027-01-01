@@ -56,10 +56,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3867,
-    "clones_unique": 415,
-    "views_total": 59,
-    "views_unique": 42,
+    "clones_total": 3732,
+    "clones_unique": 406,
+    "views_total": 61,
+    "views_unique": 44,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -120,6 +120,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/german-technical-writing-skill/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 1,
@@ -134,12 +140,6 @@
       {
         "path": "/lufox-digital/german-technical-writing-skill/blob/main/skills/german-technical-writing/references/anti-patterns.md",
         "title": "/blob/main/skills/german-technical-writing/references/anti-patterns.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/german-technical-writing-skill/issues/2",
-        "title": "/issues/2",
         "count": 1,
         "uniques": 1
       }

@@ -50,21 +50,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 16,
-    "clones_unique": 15,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 18,
+    "clones_unique": 17,
+    "views_total": 1,
+    "views_unique": 1,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-demio/blob/main/ext_emconf.php",
         "title": "/blob/main/ext_emconf.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-demio/wiki",
-        "title": "/wiki",
         "count": 1,
         "uniques": 1
       }

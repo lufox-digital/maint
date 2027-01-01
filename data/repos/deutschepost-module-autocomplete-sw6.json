@@ -51,24 +51,12 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 70,
+    "clones_total": 69,
     "clones_unique": 58,
-    "views_total": 5,
-    "views_unique": 4,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "views_total": 3,
+    "views_unique": 3,
+    "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/deutschepost-module-autocomplete-sw6",
-        "title": "Overview",
-        "count": 2,
-        "uniques": 1
-      },
       {
         "path": "/lufox-digital/deutschepost-module-autocomplete-sw6/blob/master/.shopware-extension.yml",
         "title": "/blob/master/.shopware-extension.yml",

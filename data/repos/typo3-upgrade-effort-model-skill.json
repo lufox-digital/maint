@@ -45,35 +45,23 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3162,
-    "clones_unique": 247,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 3077,
+    "clones_unique": 230,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-upgrade-effort-model-skill",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-upgrade-effort-model-skill/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
-        "title": "/blob/f6399373f7546bbcb9b9566711e3b6dbc4590723/skills/typo3-upgrade-effort-model/references/extension-classification.md",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ]
   },

@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-27T11:57:45Z",
-  "pushed_at": "2026-12-27T07:31:13Z",
+  "pushed_at": "2026-12-31T13:36:48Z",
   "updated_at": "2026-11-12T09:23:53Z",
   "composer_name": "netresearch/nr-saml-auth",
   "lifetime": {
@@ -20,35 +20,35 @@
     "forks": 0,
     "watchers": 4,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 321,
+    "open_issues_plus_prs": 1,
+    "commits": 328,
     "issues_open": 1,
     "issues_closed": 34,
-    "prs_open": 1,
-    "prs_merged": 116,
+    "prs_open": 0,
+    "prs_merged": 121,
     "prs_closed_unmerged": 12,
     "issues_total": 35,
-    "releases": 17,
-    "release_downloads": 113,
+    "releases": 19,
+    "release_downloads": 133,
     "contributors": 6,
     "external_contributors": 2,
-    "packagist_downloads": 29,
+    "packagist_downloads": 30,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 38,
+    "commits": 43,
     "issues_opened": 0,
-    "prs_opened": 17,
-    "prs_merged": 16,
-    "releases": 1,
-    "packagist_downloads": 2,
+    "prs_opened": 20,
+    "prs_merged": 20,
+    "releases": 3,
+    "packagist_downloads": 3,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 933,
-    "clones_unique": 113,
+    "clones_total": 954,
+    "clones_unique": 116,
     "views_total": 10,
     "views_unique": 10,
     "top_referrers": [
@@ -122,15 +122,15 @@
     ]
   },
   "latest_release": {
-    "name": "13.1.1",
-    "tag_name": "13.1.1",
-    "published_at": "2026-12-10T02:55:21Z",
-    "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/releases/tag/13.1.1"
+    "name": "13.2.0",
+    "tag_name": "13.2.0",
+    "published_at": "2026-12-31T13:31:53Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/releases/tag/13.2.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 246,
+      "contributions": 253,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -161,9 +161,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-saml-auth",
-    "total": 29,
-    "monthly": 2,
-    "daily": 0,
+    "total": 30,
+    "monthly": 3,
+    "daily": 1,
     "url": "https://packagist.org/packages/netresearch/nr-saml-auth"
   },
   "ghcr": null,
@@ -172,7 +172,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-saml-auth/network/dependents"
   },
-  "estimated_downstream_reach": 157,
-  "blast_radius": 157,
+  "estimated_downstream_reach": 162,
+  "blast_radius": 162,
   "archived": false
 }

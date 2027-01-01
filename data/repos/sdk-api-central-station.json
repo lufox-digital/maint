@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 1574,
+    "packagist_downloads": 1585,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,14 +43,14 @@
     "prs_opened": 10,
     "prs_merged": 7,
     "releases": 1,
-    "packagist_downloads": 420,
+    "packagist_downloads": 380,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 250,
+    "clones_total": 312,
     "clones_unique": 67,
-    "views_total": 8,
-    "views_unique": 8,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
@@ -70,6 +70,12 @@
         "title": "/releases/tag/2.0.1",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/sdk-api-central-station",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/sdk-api-central-station/blob/main/doc/Companies.md",
@@ -109,9 +115,9 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-central-station",
-    "total": 1574,
-    "monthly": 420,
-    "daily": 28,
+    "total": 1585,
+    "monthly": 380,
+    "daily": 9,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },
   "ghcr": null,

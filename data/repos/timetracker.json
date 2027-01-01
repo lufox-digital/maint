@@ -28,7 +28,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2016-05-12T13:47:03Z",
-  "pushed_at": "2026-12-31T03:50:14Z",
+  "pushed_at": "2027-01-01T01:21:09Z",
   "updated_at": "2026-12-01T08:55:58Z",
   "composer_name": "netresearch/timetracker",
   "lifetime": {
@@ -36,42 +36,42 @@
     "forks": 28,
     "watchers": 4,
     "network": 28,
-    "open_issues_plus_prs": 34,
-    "commits": 4209,
-    "issues_open": 23,
-    "issues_closed": 145,
-    "prs_open": 11,
-    "prs_merged": 928,
+    "open_issues_plus_prs": 21,
+    "commits": 4298,
+    "issues_open": 16,
+    "issues_closed": 152,
+    "prs_open": 5,
+    "prs_merged": 941,
     "prs_closed_unmerged": 173,
     "issues_total": 168,
-    "releases": 54,
-    "release_downloads": 660,
+    "releases": 55,
+    "release_downloads": 691,
     "contributors": 12,
     "external_contributors": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 69927,
+    "ghcr_downloads": 70211,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 763,
-    "issues_opened": 59,
+    "commits": 831,
+    "issues_opened": 55,
     "prs_opened": 178,
-    "prs_merged": 157,
-    "releases": 13,
+    "prs_merged": 164,
+    "releases": 14,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4720
+    "ghcr_downloads": 4962
   },
   "traffic_14d": {
-    "clones_total": 6572,
-    "clones_unique": 543,
-    "views_total": 109,
-    "views_unique": 91,
+    "clones_total": 8409,
+    "clones_unique": 556,
+    "views_total": 105,
+    "views_unique": 84,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 10,
-        "uniques": 6
+        "count": 13,
+        "uniques": 9
       },
       {
         "referrer": "Google",
@@ -83,8 +83,8 @@
       {
         "path": "/lufox-digital/timetracker",
         "title": "Overview",
-        "count": 10,
-        "uniques": 8
+        "count": 12,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/timetracker/blob/main/README.md",
@@ -111,6 +111,12 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/timetracker/blob/main/src/Service/ClockFactory.php",
+        "title": "/blob/main/src/Service/ClockFactory.php",
+        "count": 3,
+        "uniques": 3
+      },
+      {
         "path": "/lufox-digital/timetracker/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 3,
@@ -133,25 +139,19 @@
         "title": "/blob/main/docs/TESTING_GUIDE.md",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/timetracker/blob/main/docs/apcu-setup.md",
-        "title": "/blob/main/docs/apcu-setup.md",
-        "count": 2,
-        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v7.3.0",
-    "tag_name": "v7.3.0",
-    "published_at": "2026-12-30T15:29:33Z",
-    "url": "https://github.com/lufox-digital/timetracker/releases/tag/v7.3.0"
+    "name": "v8.0.0",
+    "tag_name": "v8.0.0",
+    "published_at": "2026-12-31T22:02:07Z",
+    "url": "https://github.com/lufox-digital/timetracker/releases/tag/v8.0.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 3536,
+      "contributions": 3625,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -206,25 +206,25 @@
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-        "total": 4295,
-        "thirty_day": 4295
+        "total": 4579,
+        "thirty_day": 4579
       },
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
         "total": 65632,
-        "thirty_day": 425
+        "thirty_day": 383
       }
     ],
-    "total": 69927,
-    "thirty_day": 4720
+    "total": 70211,
+    "thirty_day": 4962
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/timetracker/network/dependents"
   },
-  "estimated_downstream_reach": 1170,
-  "blast_radius": 1170,
+  "estimated_downstream_reach": 1183,
+  "blast_radius": 1183,
   "archived": false
 }

@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-08-18T16:10:14Z",
-  "pushed_at": "2026-12-29T20:14:53Z",
+  "pushed_at": "2026-12-31T23:01:04Z",
   "updated_at": "2026-11-12T11:50:34Z",
   "composer_name": "netresearch/nr-llm-compat",
   "lifetime": {
@@ -19,49 +19,49 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 305,
+    "commits": 311,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 114,
+    "prs_merged": 116,
     "prs_closed_unmerged": 9,
     "issues_total": 4,
-    "releases": 31,
-    "release_downloads": 658,
+    "releases": 32,
+    "release_downloads": 668,
     "contributors": 2,
     "external_contributors": 0,
-    "packagist_downloads": 3633,
+    "packagist_downloads": 3663,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 41,
+    "commits": 45,
     "issues_opened": 0,
-    "prs_opened": 20,
-    "prs_merged": 18,
-    "releases": 3,
-    "packagist_downloads": 615,
+    "prs_opened": 21,
+    "prs_merged": 19,
+    "releases": 4,
+    "packagist_downloads": 645,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1589,
-    "clones_unique": 132,
+    "clones_total": 1628,
+    "clones_unique": 139,
     "views_total": 0,
     "views_unique": 0,
     "top_referrers": [],
     "top_paths": []
   },
   "latest_release": {
-    "name": "v0.5.15",
-    "tag_name": "v0.5.15",
-    "published_at": "2026-12-29T11:00:24Z",
-    "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/releases/tag/v0.5.15"
+    "name": "v0.5.16",
+    "tag_name": "v0.5.16",
+    "published_at": "2026-12-31T23:02:09Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/releases/tag/v0.5.16"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 293,
+      "contributions": 299,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -72,9 +72,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm-compat",
-    "total": 3633,
-    "monthly": 615,
-    "daily": 22,
+    "total": 3663,
+    "monthly": 645,
+    "daily": 43,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
   "ghcr": null,
@@ -83,7 +83,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-llm-compat/network/dependents"
   },
-  "estimated_downstream_reach": 118,
-  "blast_radius": 118,
+  "estimated_downstream_reach": 120,
+  "blast_radius": 120,
   "archived": false
 }

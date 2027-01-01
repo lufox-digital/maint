@@ -38,23 +38,23 @@
     "release_downloads": 82,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 6195,
+    "packagist_downloads": 6223,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 29,
+    "commits": 27,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 14,
+    "prs_opened": 12,
+    "prs_merged": 12,
     "releases": 1,
-    "packagist_downloads": 576,
+    "packagist_downloads": 601,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1120,
-    "clones_unique": 121,
+    "clones_total": 1126,
+    "clones_unique": 120,
     "views_total": 9,
     "views_unique": 9,
     "top_referrers": [],
@@ -137,9 +137,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-sitemap",
-    "total": 6195,
-    "monthly": 576,
-    "daily": 27,
+    "total": 6223,
+    "monthly": 601,
+    "daily": 36,
     "url": "https://packagist.org/packages/netresearch/nr-image-sitemap"
   },
   "ghcr": null,

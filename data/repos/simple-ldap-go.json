@@ -47,15 +47,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6319,
-    "clones_unique": 533,
+    "clones_total": 6349,
+    "clones_unique": 548,
     "views_total": 50,
     "views_unique": 42,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 4
+        "count": 5,
+        "uniques": 5
       },
       {
         "referrer": "github.com",
@@ -67,8 +67,8 @@
       {
         "path": "/lufox-digital/simple-ldap-go",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 7,
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/simple-ldap-go/pull/348",
@@ -95,6 +95,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/simple-ldap-go/blob/main/uac.go",
+        "title": "/blob/main/uac.go",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/simple-ldap-go/pull/338",
         "title": "/pull/338",
         "count": 2,
@@ -113,14 +119,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/simple-ldap-go/blob/main/auth.go",
-        "title": "/blob/main/auth.go",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/simple-ldap-go/blob/main/auth_password_write_test.go",
-        "title": "/blob/main/auth_password_write_test.go",
+        "path": "/lufox-digital/simple-ldap-go/blob/main/auth_test.go",
+        "title": "/blob/main/auth_test.go",
         "count": 1,
         "uniques": 1
       }

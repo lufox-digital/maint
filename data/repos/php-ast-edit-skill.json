@@ -52,14 +52,14 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 19143,
-    "clones_unique": 257,
-    "views_total": 12,
+    "clones_total": 18101,
+    "clones_unique": 261,
+    "views_total": 11,
     "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 6,
+        "count": 5,
         "uniques": 3
       },
       {
@@ -77,8 +77,8 @@
       {
         "path": "/lufox-digital/php-ast-edit-skill",
         "title": "Overview",
-        "count": 7,
-        "uniques": 6
+        "count": 6,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",

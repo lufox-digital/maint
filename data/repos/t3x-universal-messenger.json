@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2024-04-24T13:18:29Z",
-  "pushed_at": "2026-12-31T02:53:44Z",
+  "pushed_at": "2027-01-01T03:34:25Z",
   "updated_at": "2026-11-12T11:58:41Z",
   "composer_name": "netresearch/universal-messenger",
   "lifetime": {
@@ -24,35 +24,35 @@
     "forks": 0,
     "watchers": 3,
     "network": 0,
-    "open_issues_plus_prs": 11,
-    "commits": 479,
-    "issues_open": 7,
-    "issues_closed": 63,
-    "prs_open": 4,
-    "prs_merged": 150,
+    "open_issues_plus_prs": 2,
+    "commits": 511,
+    "issues_open": 1,
+    "issues_closed": 69,
+    "prs_open": 1,
+    "prs_merged": 160,
     "prs_closed_unmerged": 16,
     "issues_total": 70,
-    "releases": 14,
-    "release_downloads": 98,
+    "releases": 15,
+    "release_downloads": 108,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 51,
+    "packagist_downloads": 53,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 41,
+    "commits": 70,
     "issues_opened": 0,
-    "prs_opened": 22,
-    "prs_merged": 18,
-    "releases": 1,
-    "packagist_downloads": 2,
+    "prs_opened": 27,
+    "prs_merged": 26,
+    "releases": 2,
+    "packagist_downloads": 4,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 880,
-    "clones_unique": 98,
+    "clones_total": 894,
+    "clones_unique": 99,
     "views_total": 17,
     "views_unique": 17,
     "top_referrers": [],
@@ -120,21 +120,21 @@
     ]
   },
   "latest_release": {
-    "name": "v3.1.1",
-    "tag_name": "v3.1.1",
-    "published_at": "2026-12-10T00:24:09Z",
-    "url": "https://github.com/lufox-digital/t3x-universal-messenger/releases/tag/v3.1.1"
+    "name": "v3.1.2",
+    "tag_name": "v3.1.2",
+    "published_at": "2026-12-31T12:13:07Z",
+    "url": "https://github.com/lufox-digital/t3x-universal-messenger/releases/tag/v3.1.2"
   },
   "top_contributors": [
+    {
+      "login": "CybotTM",
+      "contributions": 233,
+      "url": "https://github.com/CybotTM"
+    },
     {
       "login": "magicsunday",
       "contributions": 219,
       "url": "https://github.com/magicsunday"
-    },
-    {
-      "login": "CybotTM",
-      "contributions": 201,
-      "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
@@ -159,9 +159,9 @@
   ],
   "packagist": {
     "name": "netresearch/universal-messenger",
-    "total": 51,
-    "monthly": 2,
-    "daily": 0,
+    "total": 53,
+    "monthly": 4,
+    "daily": 2,
     "url": "https://packagist.org/packages/netresearch/universal-messenger"
   },
   "ghcr": null,
@@ -170,7 +170,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-universal-messenger/network/dependents"
   },
-  "estimated_downstream_reach": 220,
-  "blast_radius": 220,
+  "estimated_downstream_reach": 230,
+  "blast_radius": 230,
   "archived": false
 }

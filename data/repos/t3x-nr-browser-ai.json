@@ -51,19 +51,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 77,
+    "commits": 75,
     "issues_opened": 0,
-    "prs_opened": 34,
-    "prs_merged": 34,
+    "prs_opened": 33,
+    "prs_merged": 32,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2703,
-    "clones_unique": 149,
-    "views_total": 11,
-    "views_unique": 11,
+    "clones_total": 2570,
+    "clones_unique": 146,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
@@ -91,12 +91,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-browser-ai/blob/main/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-nr-browser-ai/blob/main/docs/decisions/0002-on-device-assistant-boundaries.md",
         "title": "/blob/main/docs/decisions/0002-on-device-assistant-boundaries.md",
         "count": 1,
@@ -105,12 +99,6 @@
       {
         "path": "/lufox-digital/t3x-nr-browser-ai/blob/v0.9.0/docs/decisions/0002-on-device-assistant-boundaries.md",
         "title": "/blob/v0.9.0/docs/decisions/0002-on-device-assistant-boundaries.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-browser-ai/blob/v0.9.0/docs/decisions/0003-form-assistant-schema-and-seam.md",
-        "title": "/blob/v0.9.0/docs/decisions/0003-form-assistant-schema-and-seam.md",
         "count": 1,
         "uniques": 1
       },

@@ -50,7 +50,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 59,
+    "commits": 57,
     "issues_opened": 0,
     "prs_opened": 22,
     "prs_merged": 21,
@@ -59,20 +59,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2190,
-    "clones_unique": 753,
-    "views_total": 178,
-    "views_unique": 95,
+    "clones_total": 2286,
+    "clones_unique": 788,
+    "views_total": 161,
+    "views_unique": 91,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 34,
-        "uniques": 26
+        "count": 30,
+        "uniques": 23
       },
       {
         "referrer": "Google",
-        "count": 10,
-        "uniques": 9
+        "count": 8,
+        "uniques": 7
       },
       {
         "referrer": "Bing",
@@ -94,19 +94,13 @@
       {
         "path": "/lufox-digital/claude-code-marketplace",
         "title": "Overview",
-        "count": 102,
-        "uniques": 77
+        "count": 94,
+        "uniques": 74
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/discussions",
         "title": "/discussions",
-        "count": 11,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/claude-code-marketplace/issues",
-        "title": "/issues",
-        "count": 7,
+        "count": 9,
         "uniques": 4
       },
       {
@@ -126,6 +120,12 @@
         "title": "/tree/main/.claude-plugin",
         "count": 5,
         "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/claude-code-marketplace/issues",
+        "title": "/issues",
+        "count": 5,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/claude-code-marketplace/pulls",

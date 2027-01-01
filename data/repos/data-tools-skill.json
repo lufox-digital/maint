@@ -38,18 +38,18 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 110,
-    "issues_opened": 3,
-    "prs_opened": 42,
-    "prs_merged": 41,
+    "commits": 90,
+    "issues_opened": 2,
+    "prs_opened": 40,
+    "prs_merged": 39,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5662,
-    "clones_unique": 359,
-    "views_total": 23,
+    "clones_total": 5600,
+    "clones_unique": 360,
+    "views_total": 24,
     "views_unique": 10,
     "top_referrers": [
       {

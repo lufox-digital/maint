@@ -51,9 +51,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 369,
-    "clones_unique": 91,
-    "views_total": 37,
+    "clones_total": 381,
+    "clones_unique": 93,
+    "views_total": 36,
     "views_unique": 36,
     "top_referrers": [],
     "top_paths": [
@@ -66,8 +66,8 @@
       {
         "path": "/lufox-digital/node-magento-eqp/blob/main/CONTRIBUTING.md",
         "title": "/blob/main/CONTRIBUTING.md",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/node-magento-eqp/packages",
@@ -94,18 +94,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/node-magento-eqp/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/node-magento-eqp/commits/main/README.md",
-        "title": "/commits/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/node-magento-eqp/discussions/categories/polls",
         "title": "/discussions/categories/polls",
         "count": 1,
@@ -114,6 +102,18 @@
       {
         "path": "/lufox-digital/node-magento-eqp/pull/199",
         "title": "/pull/199",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/pull/255",
+        "title": "/pull/255",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/node-magento-eqp/pull/256",
+        "title": "/pull/256",
         "count": 1,
         "uniques": 1
       }

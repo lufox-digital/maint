@@ -45,27 +45,21 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3837,
-    "clones_unique": 222,
-    "views_total": 4,
-    "views_unique": 4,
+    "clones_total": 3714,
+    "clones_unique": 203,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-a11y-skill",
         "title": "Overview",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/typo3-a11y-skill/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
-        "title": "/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-a11y-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
-        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "path": "/lufox-digital/typo3-a11y-skill/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
+        "title": "/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
         "count": 1,
         "uniques": 1
       }

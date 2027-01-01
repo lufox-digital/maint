@@ -15,7 +15,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-10-02T10:38:21Z",
-  "pushed_at": "2026-12-31T03:14:29Z",
+  "pushed_at": "2026-12-31T05:15:41Z",
   "updated_at": "2026-11-23T15:42:41Z",
   "composer_name": null,
   "lifetime": {
@@ -23,12 +23,12 @@
     "forks": 5,
     "watchers": 1,
     "network": 5,
-    "open_issues_plus_prs": 8,
-    "commits": 2036,
+    "open_issues_plus_prs": 7,
+    "commits": 2038,
     "issues_open": 6,
     "issues_closed": 40,
-    "prs_open": 2,
-    "prs_merged": 771,
+    "prs_open": 1,
+    "prs_merged": 772,
     "prs_closed_unmerged": 56,
     "issues_total": 46,
     "releases": 33,
@@ -36,29 +36,29 @@
     "contributors": 10,
     "external_contributors": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 41471,
+    "ghcr_downloads": 41513,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 410,
+    "commits": 412,
     "issues_opened": 23,
     "prs_opened": 95,
-    "prs_merged": 90,
+    "prs_merged": 91,
     "releases": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 1736
+    "ghcr_downloads": 1767
   },
   "traffic_14d": {
-    "clones_total": 9525,
-    "clones_unique": 700,
-    "views_total": 295,
-    "views_unique": 100,
+    "clones_total": 9487,
+    "clones_unique": 706,
+    "views_total": 305,
+    "views_unique": 98,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 25,
-        "uniques": 17
+        "count": 21,
+        "uniques": 14
       },
       {
         "referrer": "github.com",
@@ -80,20 +80,26 @@
       {
         "path": "/lufox-digital/ldap-manager",
         "title": "Overview",
-        "count": 58,
-        "uniques": 23
+        "count": 55,
+        "uniques": 21
       },
       {
         "path": "/lufox-digital/ldap-manager/issues",
         "title": "/issues",
-        "count": 30,
+        "count": 38,
         "uniques": 3
       },
       {
         "path": "/lufox-digital/ldap-manager/pulls",
         "title": "/pulls",
-        "count": 18,
+        "count": 20,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/issues/832",
+        "title": "/issues/832",
+        "count": 8,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/ldap-manager/commits/main",
@@ -102,40 +108,34 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/ldap-manager/blob/main/docs/assets/ldap_manager_users.png",
-        "title": "/blob/main/docs/assets/ldap_manager_users.png",
-        "count": 6,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/ldap-manager/issues/871",
         "title": "/issues/871",
         "count": 6,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ldap-manager/blob/main/docs/user-guide/installation.md",
-        "title": "/blob/main/docs/user-guide/installation.md",
-        "count": 4,
+        "path": "/lufox-digital/ldap-manager/issues/829",
+        "title": "/issues/829",
+        "count": 6,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/blob/main/docs/assets/ldap_manager_users.png",
+        "title": "/blob/main/docs/assets/ldap_manager_users.png",
+        "count": 5,
         "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/ldap-manager/issues/831",
+        "title": "/issues/831",
+        "count": 5,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/ldap-manager/pull/872",
         "title": "/pull/872",
         "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/blob/main/docs/development/architecture.md",
-        "title": "/blob/main/docs/development/architecture.md",
-        "count": 4,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/ldap-manager/releases",
-        "title": "/releases",
-        "count": 4,
-        "uniques": 2
       }
     ]
   },
@@ -153,7 +153,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 661,
+      "contributions": 662,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 37,
+      "contributions": 38,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -203,25 +203,25 @@
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ldap-manager",
-        "total": 1406,
-        "thirty_day": 1406
+        "total": 1432,
+        "thirty_day": 1432
       },
       {
         "package": "ldap-manager",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ldap-manager",
-        "total": 40065,
-        "thirty_day": 330
+        "total": 40081,
+        "thirty_day": 335
       }
     ],
-    "total": 41471,
-    "thirty_day": 1736
+    "total": 41513,
+    "thirty_day": 1767
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/ldap-manager/network/dependents"
   },
-  "estimated_downstream_reach": 839,
-  "blast_radius": 839,
+  "estimated_downstream_reach": 840,
+  "blast_radius": 840,
   "archived": false
 }

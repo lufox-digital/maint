@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-07T10:15:13Z",
-  "pushed_at": "2026-12-30T09:52:49Z",
+  "pushed_at": "2027-01-01T01:29:19Z",
   "updated_at": "2026-12-21T02:54:13Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 26,
     "watchers": 1,
     "network": 26,
-    "open_issues_plus_prs": 1,
-    "commits": 1281,
+    "open_issues_plus_prs": 3,
+    "commits": 1292,
     "issues_open": 1,
     "issues_closed": 38,
-    "prs_open": 0,
-    "prs_merged": 375,
-    "prs_closed_unmerged": 9,
+    "prs_open": 2,
+    "prs_merged": 378,
+    "prs_closed_unmerged": 10,
     "issues_total": 39,
-    "releases": 100,
-    "release_downloads": 2303,
+    "releases": 101,
+    "release_downloads": 2311,
     "contributors": 21,
     "external_contributors": 14,
     "packagist_downloads": 0,
@@ -46,34 +46,34 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 193,
+    "commits": 201,
     "issues_opened": 4,
-    "prs_opened": 73,
-    "prs_merged": 73,
-    "releases": 14,
+    "prs_opened": 78,
+    "prs_merged": 75,
+    "releases": 15,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8879,
-    "clones_unique": 1069,
-    "views_total": 442,
-    "views_unique": 200,
+    "clones_total": 8827,
+    "clones_unique": 1033,
+    "views_total": 452,
+    "views_unique": 195,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 62,
+        "count": 61,
         "uniques": 48
       },
       {
         "referrer": "github.com",
-        "count": 14,
-        "uniques": 11
+        "count": 17,
+        "uniques": 14
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
-        "count": 5,
-        "uniques": 2
+        "count": 8,
+        "uniques": 3
       },
       {
         "referrer": "chatgpt.com",
@@ -82,7 +82,7 @@
       },
       {
         "referrer": "Bing",
-        "count": 3,
+        "count": 2,
         "uniques": 2
       },
       {
@@ -105,44 +105,44 @@
       {
         "path": "/lufox-digital/jira-skill",
         "title": "Overview",
-        "count": 115,
-        "uniques": 92
+        "count": 121,
+        "uniques": 95
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main",
         "title": "/tree/main",
         "count": 31,
-        "uniques": 8
+        "uniques": 7
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/skills",
         "title": "/tree/main/skills",
-        "count": 22,
-        "uniques": 16
+        "count": 24,
+        "uniques": 18
       },
       {
         "path": "/lufox-digital/jira-skill/blob/main/scripts/detect_jira_issues.py",
         "title": "/blob/main/scripts/detect_jira_issues.py",
-        "count": 20,
+        "count": 22,
         "uniques": 4
       },
       {
         "path": "/lufox-digital/jira-skill/tree/main/scripts",
         "title": "/tree/main/scripts",
-        "count": 18,
+        "count": 19,
         "uniques": 7
-      },
-      {
-        "path": "/lufox-digital/jira-skill/tree/main/skills/jira-communication",
-        "title": "/tree/main/skills/jira-communication",
-        "count": 16,
-        "uniques": 13
       },
       {
         "path": "/lufox-digital/jira-skill/blob/main/scripts/verify-harness.sh",
         "title": "/blob/main/scripts/verify-harness.sh",
-        "count": 16,
+        "count": 18,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/jira-skill/tree/main/skills/jira-syntax",
+        "title": "/tree/main/skills/jira-syntax",
+        "count": 16,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/jira-skill/pull/358",
@@ -151,29 +151,29 @@
         "uniques": 13
       },
       {
-        "path": "/lufox-digital/jira-skill/tree/main/skills/jira-syntax",
-        "title": "/tree/main/skills/jira-syntax",
+        "path": "/lufox-digital/jira-skill/tree/main/skills/jira-communication",
+        "title": "/tree/main/skills/jira-communication",
         "count": 14,
-        "uniques": 8
+        "uniques": 11
       },
       {
-        "path": "/lufox-digital/jira-skill/blob/main/skills/jira-communication/SKILL.md",
-        "title": "/blob/main/skills/jira-communication/SKILL.md",
-        "count": 9,
-        "uniques": 7
+        "path": "/lufox-digital/jira-skill/releases",
+        "title": "/releases",
+        "count": 8,
+        "uniques": 8
       }
     ]
   },
   "latest_release": {
-    "name": "v5.7.0",
-    "tag_name": "v5.7.0",
-    "published_at": "2026-12-30T09:53:28Z",
-    "url": "https://github.com/lufox-digital/jira-skill/releases/tag/v5.7.0"
+    "name": "v5.8.0",
+    "tag_name": "v5.8.0",
+    "published_at": "2026-12-31T13:26:33Z",
+    "url": "https://github.com/lufox-digital/jira-skill/releases/tag/v5.8.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 893,
+      "contributions": 904,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -229,7 +229,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/jira-skill/network/dependents"
   },
-  "estimated_downstream_reach": 508,
-  "blast_radius": 508,
+  "estimated_downstream_reach": 511,
+  "blast_radius": 511,
   "archived": false
 }

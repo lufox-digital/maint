@@ -33,25 +33,25 @@
     "release_downloads": 260,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 41071,
+    "packagist_downloads": 41227,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 50,
+    "commits": 48,
     "issues_opened": 0,
-    "prs_opened": 23,
-    "prs_merged": 23,
+    "prs_opened": 22,
+    "prs_merged": 22,
     "releases": 1,
-    "packagist_downloads": 5548,
+    "packagist_downloads": 5638,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1554,
-    "clones_unique": 170,
-    "views_total": 15,
-    "views_unique": 14,
+    "clones_total": 1605,
+    "clones_unique": 172,
+    "views_total": 21,
+    "views_unique": 20,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -62,14 +62,31 @@
         "referrer": "extensions.typo3.org",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-contexts",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts/blob/3b88d1a4d812d84dcf02244f132ef9ae065014d2/Classes/Context/Type/QueryParameterContext.php",
+        "title": "/blob/3b88d1a4d812d84dcf02244f132ef9ae065014d2/Classes/Context/Type/QueryParameterContext.php",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-contexts/blob/main/CHANGELOG.md",
@@ -84,14 +101,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/t3x-contexts/blob/main/composer.json",
+        "title": "/blob/main/composer.json",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
+        "path": "/lufox-digital/t3x-contexts/blob/main/ext_localconf.php",
+        "title": "/blob/main/ext_localconf.php",
         "count": 1,
         "uniques": 1
       },
@@ -110,18 +127,6 @@
       {
         "path": "/lufox-digital/t3x-contexts/issues/18",
         "title": "/issues/18",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts/issues/19",
-        "title": "/issues/19",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts/issues/27",
-        "title": "/issues/27",
         "count": 1,
         "uniques": 1
       }
@@ -187,9 +192,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 41071,
-    "monthly": 5548,
-    "daily": 229,
+    "total": 41227,
+    "monthly": 5638,
+    "daily": 196,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,

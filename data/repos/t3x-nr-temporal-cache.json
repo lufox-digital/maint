@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-30T15:16:56Z",
-  "pushed_at": "2026-12-31T03:05:18Z",
+  "pushed_at": "2026-12-31T04:17:18Z",
   "updated_at": "2026-11-12T09:58:43Z",
   "composer_name": "netresearch/nr-temporal-cache",
   "lifetime": {
@@ -20,12 +20,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 423,
+    "open_issues_plus_prs": 1,
+    "commits": 425,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 1,
-    "prs_merged": 130,
+    "prs_open": 0,
+    "prs_merged": 131,
     "prs_closed_unmerged": 14,
     "issues_total": 4,
     "releases": 9,
@@ -40,28 +40,28 @@
   "recent_30d": {
     "commits": 43,
     "issues_opened": 0,
-    "prs_opened": 18,
+    "prs_opened": 17,
     "prs_merged": 17,
     "releases": 2,
     "packagist_downloads": 2,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1617,
-    "clones_unique": 122,
+    "clones_total": 1647,
+    "clones_unique": 125,
     "views_total": 11,
     "views_unique": 11,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TEST_PYRAMID_SUMMARY.md",
-        "title": "/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/Documentation/CLI-Commands.md",
+        "title": "/blob/main/Documentation/CLI-Commands.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
-        "title": "/blob/main/TRANSLATION_ANALYSIS_REPORT.md",
+        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/TEST_PYRAMID_SUMMARY.md",
+        "title": "/blob/main/TEST_PYRAMID_SUMMARY.md",
         "count": 2,
         "uniques": 2
       },
@@ -90,12 +90,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/Documentation/CLI-Commands.md",
-        "title": "/blob/main/Documentation/CLI-Commands.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 1,
@@ -104,6 +98,12 @@
       {
         "path": "/lufox-digital/t3x-nr-temporal-cache/blob/main/ext_conf_template.txt",
         "title": "/blob/main/ext_conf_template.txt",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-temporal-cache/issues/55",
+        "title": "/issues/55",
         "count": 1,
         "uniques": 1
       }
@@ -118,7 +118,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 370,
+      "contributions": 372,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -150,7 +150,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-temporal-cache/network/dependents"
   },
-  "estimated_downstream_reach": 134,
-  "blast_radius": 134,
+  "estimated_downstream_reach": 135,
+  "blast_radius": 135,
   "archived": false
 }

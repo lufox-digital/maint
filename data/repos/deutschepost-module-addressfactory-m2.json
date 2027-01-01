@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 7,
-    "packagist_downloads": 254748,
+    "packagist_downloads": 254801,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,16 +43,22 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 4369,
+    "packagist_downloads": 4265,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 61,
-    "clones_unique": 50,
-    "views_total": 10,
-    "views_unique": 10,
+    "clones_total": 59,
+    "clones_unique": 49,
+    "views_total": 13,
+    "views_unique": 13,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
+        "title": "/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
+        "count": 2,
+        "uniques": 2
+      },
       {
         "path": "/lufox-digital/deutschepost-module-addressfactory-m2",
         "title": "Overview",
@@ -90,26 +96,20 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/025bf44316e99a3323b81cb77b6e646c1438927b",
+        "title": "/wiki/Documentation-German/025bf44316e99a3323b81cb77b6e646c1438927b",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/05392ff1b1c3f4da44d31340c2983f070913ae6c",
         "title": "/wiki/Documentation-German/05392ff1b1c3f4da44d31340c2983f070913ae6c",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
-        "title": "/wiki/Documentation-German/5e8954430263941e8a735794ecac6d36bd9911b2",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/6ca446f0e5ce7582056412875651099ca90a2e8b",
         "title": "/wiki/Documentation-German/6ca446f0e5ce7582056412875651099ca90a2e8b",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-addressfactory-m2/wiki/Documentation-German/724a433438c9785f4532e483dfaa317410b11307",
-        "title": "/wiki/Documentation-German/724a433438c9785f4532e483dfaa317410b11307",
         "count": 1,
         "uniques": 1
       }
@@ -165,9 +165,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-addressfactory-m2",
-    "total": 254748,
-    "monthly": 4369,
-    "daily": 113,
+    "total": 254801,
+    "monthly": 4265,
+    "daily": 51,
     "url": "https://packagist.org/packages/deutschepost/module-addressfactory-m2"
   },
   "ghcr": null,

@@ -53,19 +53,19 @@
     "dependents_packages": 112
   },
   "recent_30d": {
-    "commits": 262,
-    "issues_opened": 4,
-    "prs_opened": 33,
-    "prs_merged": 31,
+    "commits": 251,
+    "issues_opened": 3,
+    "prs_opened": 29,
+    "prs_merged": 28,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8493,
-    "clones_unique": 402,
-    "views_total": 755,
-    "views_unique": 203,
+    "clones_total": 7366,
+    "clones_unique": 403,
+    "views_total": 724,
+    "views_unique": 195,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -74,8 +74,8 @@
       },
       {
         "referrer": "github.com",
-        "count": 15,
-        "uniques": 8
+        "count": 13,
+        "uniques": 7
       },
       {
         "referrer": "chatgpt.com",
@@ -87,13 +87,13 @@
       {
         "path": "/lufox-digital/go-cron",
         "title": "Overview",
-        "count": 72,
-        "uniques": 36
+        "count": 65,
+        "uniques": 33
       },
       {
         "path": "/lufox-digital/go-cron/pulls",
         "title": "/pulls",
-        "count": 54,
+        "count": 59,
         "uniques": 4
       },
       {
@@ -105,20 +105,20 @@
       {
         "path": "/lufox-digital/go-cron/issues",
         "title": "/issues",
-        "count": 28,
+        "count": 31,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/go-cron/pull/533",
-        "title": "/pull/533",
-        "count": 15,
-        "uniques": 3
       },
       {
         "path": "/lufox-digital/go-cron/releases",
         "title": "/releases",
+        "count": 13,
+        "uniques": 9
+      },
+      {
+        "path": "/lufox-digital/go-cron/pull/533",
+        "title": "/pull/533",
         "count": 12,
-        "uniques": 8
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/go-cron/pull/532",

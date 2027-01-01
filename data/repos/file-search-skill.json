@@ -38,24 +38,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 88,
+    "commits": 85,
     "issues_opened": 0,
-    "prs_opened": 36,
-    "prs_merged": 36,
+    "prs_opened": 35,
+    "prs_merged": 35,
     "releases": 5,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5248,
-    "clones_unique": 439,
-    "views_total": 81,
-    "views_unique": 56,
+    "clones_total": 5224,
+    "clones_unique": 441,
+    "views_total": 76,
+    "views_unique": 53,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 22,
-        "uniques": 15
+        "count": 21,
+        "uniques": 14
       },
       {
         "referrer": "search.brave.com",
@@ -63,13 +63,13 @@
         "uniques": 3
       },
       {
-        "referrer": "DuckDuckGo",
+        "referrer": "chat.together.ai",
         "count": 2,
         "uniques": 1
       },
       {
-        "referrer": "chat.together.ai",
-        "count": 2,
+        "referrer": "DuckDuckGo",
+        "count": 1,
         "uniques": 1
       },
       {
@@ -82,13 +82,13 @@
       {
         "path": "/lufox-digital/file-search-skill",
         "title": "Overview",
-        "count": 39,
-        "uniques": 31
+        "count": 37,
+        "uniques": 30
       },
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/SKILL.md",
         "title": "/blob/main/skills/file-search/SKILL.md",
-        "count": 8,
+        "count": 7,
         "uniques": 7
       },
       {
@@ -100,8 +100,8 @@
       {
         "path": "/lufox-digital/file-search-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/file-search-skill/releases",

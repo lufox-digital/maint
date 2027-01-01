@@ -44,17 +44,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 43,
+    "commits": 40,
     "issues_opened": 0,
-    "prs_opened": 17,
-    "prs_merged": 17,
+    "prs_opened": 15,
+    "prs_merged": 15,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 733,
-    "clones_unique": 100,
+    "clones_total": 768,
+    "clones_unique": 107,
     "views_total": 6,
     "views_unique": 6,
     "top_referrers": [],

@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 284668,
+    "packagist_downloads": 284729,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 2
@@ -47,14 +47,14 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 5909,
+    "packagist_downloads": 5772,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 153,
-    "clones_unique": 65,
-    "views_total": 15,
-    "views_unique": 13,
+    "clones_total": 120,
+    "clones_unique": 58,
+    "views_total": 13,
+    "views_unique": 11,
     "top_referrers": [],
     "top_paths": [
       {
@@ -78,18 +78,6 @@
       {
         "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-carrier-paket/graphs/contributors",
-        "title": "/graphs/contributors",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-carrier-paket/issues/10",
-        "title": "/issues/10",
         "count": 1,
         "uniques": 1
       },
@@ -159,9 +147,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket",
-    "total": 284668,
-    "monthly": 5909,
-    "daily": 152,
+    "total": 284729,
+    "monthly": 5772,
+    "daily": 56,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket"
   },
   "ghcr": null,

@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-23T10:28:16Z",
-  "pushed_at": "2026-12-29T13:20:04Z",
+  "pushed_at": "2026-12-31T13:19:29Z",
   "updated_at": "2026-11-12T12:01:09Z",
   "composer_name": null,
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 409,
+    "commits": 413,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 155,
+    "prs_merged": 157,
     "prs_closed_unmerged": 2,
     "issues_total": 2,
-    "releases": 36,
-    "release_downloads": 487,
+    "releases": 37,
+    "release_downloads": 493,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -38,19 +38,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 101,
+    "commits": 102,
     "issues_opened": 0,
-    "prs_opened": 40,
-    "prs_merged": 40,
-    "releases": 5,
+    "prs_opened": 41,
+    "prs_merged": 41,
+    "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4756,
-    "clones_unique": 354,
-    "views_total": 45,
-    "views_unique": 11,
+    "clones_total": 4705,
+    "clones_unique": 360,
+    "views_total": 40,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -59,16 +59,16 @@
       },
       {
         "referrer": "DuckDuckGo",
-        "count": 2,
-        "uniques": 2
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/concourse-ci-skill",
         "title": "Overview",
-        "count": 8,
-        "uniques": 6
+        "count": 7,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/concourse-ci-skill/pull/76",
@@ -83,28 +83,16 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/SKILL.md",
-        "title": "/blob/main/skills/concourse-ci/SKILL.md",
-        "count": 3,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/concourse-ci-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/concourse-ci-skill/tree/main",
-        "title": "/tree/main",
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/SKILL.md",
+        "title": "/blob/main/skills/concourse-ci/SKILL.md",
         "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/concourse-ci-skill/tree/main/skills/concourse-ci/references",
-        "title": "/tree/main/skills/concourse-ci/references",
-        "count": 2,
-        "uniques": 2
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/concourse-ci-skill/blob/main/skills/concourse-ci/references/best-practices.md",
@@ -123,19 +111,31 @@
         "title": "/blob/main/skills/concourse-ci/references/pipeline-syntax.md",
         "count": 2,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/.envrc",
+        "title": "/blob/main/.envrc",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/concourse-ci-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.11.13",
-    "tag_name": "v1.11.13",
-    "published_at": "2026-12-29T10:35:43Z",
-    "url": "https://github.com/lufox-digital/concourse-ci-skill/releases/tag/v1.11.13"
+    "name": "v1.11.14",
+    "tag_name": "v1.11.14",
+    "published_at": "2026-12-31T13:20:19Z",
+    "url": "https://github.com/lufox-digital/concourse-ci-skill/releases/tag/v1.11.14"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 287,
+      "contributions": 291,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -166,7 +166,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/concourse-ci-skill/network/dependents"
   },
-  "estimated_downstream_reach": 162,
-  "blast_radius": 162,
+  "estimated_downstream_reach": 164,
+  "blast_radius": 164,
   "archived": false
 }

@@ -47,13 +47,19 @@
   "traffic_14d": {
     "clones_total": 40,
     "clones_unique": 21,
-    "views_total": 8,
-    "views_unique": 8,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-module-ui/issues/4",
         "title": "/issues/4",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-module-ui/issues/8",
+        "title": "/issues/8",
         "count": 2,
         "uniques": 2
       },
@@ -78,12 +84,6 @@
       {
         "path": "/lufox-digital/dhl-module-ui/issues/3",
         "title": "/issues/3",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-ui/issues/8",
-        "title": "/issues/8",
         "count": 1,
         "uniques": 1
       },

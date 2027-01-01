@@ -45,19 +45,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 119,
+    "commits": 116,
     "issues_opened": 1,
-    "prs_opened": 45,
-    "prs_merged": 45,
+    "prs_opened": 44,
+    "prs_merged": 44,
     "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9578,
-    "clones_unique": 475,
-    "views_total": 17,
-    "views_unique": 16,
+    "clones_total": 9607,
+    "clones_unique": 486,
+    "views_total": 18,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -99,6 +99,12 @@
       {
         "path": "/lufox-digital/automated-assessment-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/automated-assessment-skill/discussions/categories/show-and-tell",
+        "title": "/discussions/categories/show-and-tell",
         "count": 1,
         "uniques": 1
       },

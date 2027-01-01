@@ -53,12 +53,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 251,
+    "packagist_downloads": 225,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 145,
-    "clones_unique": 44,
+    "clones_total": 142,
+    "clones_unique": 41,
     "views_total": 15,
     "views_unique": 14,
     "top_referrers": [
@@ -88,6 +88,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/dhl-sdk-api-bcs/pulls",
+        "title": "/pulls",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/dhl-sdk-api-bcs/blob/master/README.md",
         "title": "/blob/master/README.md",
         "count": 1,
@@ -106,12 +112,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/dhl-sdk-api-bcs/issues/6",
-        "title": "/issues/6",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/dhl-sdk-api-bcs/pull/1",
         "title": "/pull/1",
         "count": 1,
@@ -120,12 +120,6 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs/pull/2",
         "title": "/pull/2",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-bcs/pulls",
-        "title": "/pulls",
         "count": 1,
         "uniques": 1
       }
@@ -177,8 +171,8 @@
   "packagist": {
     "name": "dhl/sdk-api-bcs",
     "total": 331403,
-    "monthly": 251,
-    "daily": 3,
+    "monthly": 225,
+    "daily": 0,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs"
   },
   "ghcr": null,

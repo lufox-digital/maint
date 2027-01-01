@@ -45,12 +45,18 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 20,
-    "clones_unique": 20,
-    "views_total": 1,
-    "views_unique": 1,
+    "clones_total": 21,
+    "clones_unique": 21,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/dhl-module-carrier-ecom-us",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/dhl-module-carrier-ecom-us/blob/master/LICENSE.md",
         "title": "/blob/master/LICENSE.md",

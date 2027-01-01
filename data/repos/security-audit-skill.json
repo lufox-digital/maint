@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:25Z",
-  "pushed_at": "2026-12-30T13:17:03Z",
+  "pushed_at": "2026-12-31T22:28:26Z",
   "updated_at": "2026-12-22T07:37:52Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 7,
     "open_issues_plus_prs": 2,
-    "commits": 716,
+    "commits": 722,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 241,
+    "prs_merged": 243,
     "prs_closed_unmerged": 7,
     "issues_total": 6,
     "releases": 56,
-    "release_downloads": 1126,
+    "release_downloads": 1132,
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,8 +40,8 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 165,
-    "issues_opened": 2,
+    "commits": 162,
+    "issues_opened": 1,
     "prs_opened": 57,
     "prs_merged": 57,
     "releases": 10,
@@ -49,20 +49,20 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 13176,
-    "clones_unique": 1288,
-    "views_total": 740,
-    "views_unique": 426,
+    "clones_total": 13417,
+    "clones_unique": 1314,
+    "views_total": 729,
+    "views_unique": 428,
     "top_referrers": [
       {
         "referrer": "t.co",
         "count": 157,
-        "uniques": 116
+        "uniques": 115
       },
       {
         "referrer": "Google",
-        "count": 139,
-        "uniques": 111
+        "count": 142,
+        "uniques": 114
       },
       {
         "referrer": "github.com",
@@ -85,11 +85,6 @@
         "uniques": 3
       },
       {
-        "referrer": "root.packagist.org",
-        "count": 2,
-        "uniques": 1
-      },
-      {
         "referrer": "Bing",
         "count": 1,
         "uniques": 1
@@ -100,7 +95,12 @@
         "uniques": 1
       },
       {
-        "referrer": "mamikos.atlassian.net",
+        "referrer": "l.meta.ai",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "paramiweb.com",
         "count": 1,
         "uniques": 1
       }
@@ -109,38 +109,44 @@
       {
         "path": "/lufox-digital/security-audit-skill",
         "title": "Overview",
-        "count": 413,
-        "uniques": 319
+        "count": 397,
+        "uniques": 301
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/SKILL.md",
         "title": "/blob/main/skills/security-audit/SKILL.md",
-        "count": 82,
-        "uniques": 71
+        "count": 87,
+        "uniques": 74
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit",
         "title": "/tree/main/skills/security-audit",
-        "count": 39,
-        "uniques": 25
+        "count": 40,
+        "uniques": 26
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main",
         "title": "/tree/main",
-        "count": 17,
-        "uniques": 16
+        "count": 18,
+        "uniques": 18
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/references",
         "title": "/tree/main/skills/security-audit/references",
-        "count": 13,
-        "uniques": 8
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "path": "/lufox-digital/security-audit-skill/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 10,
+        "uniques": 9
       },
       {
         "path": "/lufox-digital/security-audit-skill/tree/main/skills/security-audit/scripts",
         "title": "/tree/main/skills/security-audit/scripts",
-        "count": 10,
-        "uniques": 9
+        "count": 9,
+        "uniques": 8
       },
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/docs/ARCHITECTURE.md",
@@ -151,12 +157,6 @@
       {
         "path": "/lufox-digital/security-audit-skill/blob/main/skills/security-audit/references/javascript-typescript-security-features.md",
         "title": "/blob/main/skills/security-audit/references/javascript-typescript-security-features.md",
-        "count": 7,
-        "uniques": 6
-      },
-      {
-        "path": "/lufox-digital/security-audit-skill/tree/main/skills",
-        "title": "/tree/main/skills",
         "count": 7,
         "uniques": 6
       },
@@ -177,7 +177,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 585,
+      "contributions": 591,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -213,7 +213,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/security-audit-skill/network/dependents"
   },
-  "estimated_downstream_reach": 264,
-  "blast_radius": 264,
+  "estimated_downstream_reach": 266,
+  "blast_radius": 266,
   "archived": false
 }

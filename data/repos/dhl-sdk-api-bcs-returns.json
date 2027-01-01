@@ -38,7 +38,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 3,
-    "packagist_downloads": 249735,
+    "packagist_downloads": 249741,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -49,22 +49,16 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 548,
+    "packagist_downloads": 518,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 33,
-    "clones_unique": 30,
-    "views_total": 9,
-    "views_unique": 8,
+    "clones_total": 31,
+    "clones_unique": 28,
+    "views_total": 8,
+    "views_unique": 7,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/dhl-sdk-api-bcs-returns/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 2,
-        "uniques": 2
-      },
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs-returns/forks",
         "title": "/forks",
@@ -80,6 +74,12 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs-returns/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-sdk-api-bcs-returns/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
         "count": 1,
         "uniques": 1
       },
@@ -143,9 +143,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-bcs-returns",
-    "total": 249735,
-    "monthly": 548,
-    "daily": 15,
+    "total": 249741,
+    "monthly": 518,
+    "daily": 5,
     "url": "https://packagist.org/packages/dhl/sdk-api-bcs-returns"
   },
   "ghcr": null,

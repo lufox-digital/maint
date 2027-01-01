@@ -28,7 +28,7 @@
   "homepage": "https://github.com/lufox-digital/retro-skill",
   "default_branch": "main",
   "created_at": "2026-05-12T13:08:08Z",
-  "pushed_at": "2026-12-30T12:05:17Z",
+  "pushed_at": "2026-12-31T13:16:51Z",
   "updated_at": "2026-12-29T18:28:10Z",
   "composer_name": null,
   "lifetime": {
@@ -37,15 +37,15 @@
     "watchers": 1,
     "network": 14,
     "open_issues_plus_prs": 4,
-    "commits": 1312,
+    "commits": 1328,
     "issues_open": 4,
     "issues_closed": 24,
     "prs_open": 0,
-    "prs_merged": 369,
+    "prs_merged": 374,
     "prs_closed_unmerged": 12,
     "issues_total": 28,
-    "releases": 63,
-    "release_downloads": 992,
+    "releases": 64,
+    "release_downloads": 998,
     "contributors": 11,
     "external_contributors": 6,
     "packagist_downloads": 0,
@@ -54,34 +54,34 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 380,
+    "commits": 396,
     "issues_opened": 5,
-    "prs_opened": 104,
-    "prs_merged": 103,
-    "releases": 16,
+    "prs_opened": 109,
+    "prs_merged": 108,
+    "releases": 17,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 40149,
-    "clones_unique": 1666,
-    "views_total": 333,
+    "clones_total": 38661,
+    "clones_unique": 1716,
+    "views_total": 335,
     "views_unique": 202,
     "top_referrers": [
       {
         "referrer": "Google",
         "count": 99,
-        "uniques": 66
-      },
-      {
-        "referrer": "search.brave.com",
-        "count": 7,
-        "uniques": 5
+        "uniques": 65
       },
       {
         "referrer": "chatgpt.com",
         "count": 6,
         "uniques": 5
+      },
+      {
+        "referrer": "search.brave.com",
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "github.com",
@@ -98,20 +98,14 @@
       {
         "path": "/lufox-digital/retro-skill",
         "title": "Overview",
-        "count": 171,
-        "uniques": 131
+        "count": 172,
+        "uniques": 132
       },
       {
         "path": "/lufox-digital/retro-skill/blob/main/docs/specs/retro-skill.md",
         "title": "/blob/main/docs/specs/retro-skill.md",
-        "count": 33,
+        "count": 35,
         "uniques": 16
-      },
-      {
-        "path": "/lufox-digital/retro-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 9,
-        "uniques": 9
       },
       {
         "path": "/lufox-digital/retro-skill/tree/main",
@@ -126,22 +120,22 @@
         "uniques": 5
       },
       {
+        "path": "/lufox-digital/retro-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 8,
+        "uniques": 8
+      },
+      {
         "path": "/lufox-digital/retro-skill/pulls",
         "title": "/pulls",
         "count": 7,
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/retro-skill/blob/main/skills/retro/SKILL.md",
-        "title": "/blob/main/skills/retro/SKILL.md",
-        "count": 6,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/retro-skill/issues",
         "title": "/issues",
-        "count": 6,
-        "uniques": 4
+        "count": 7,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/retro-skill/blob/main/references/destination-taxonomy.md",
@@ -154,19 +148,25 @@
         "title": "/blob/main/references/eval-integration.md",
         "count": 5,
         "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/retro-skill/blob/main/skills/retro/references/learning-contract.md",
+        "title": "/blob/main/skills/retro/references/learning-contract.md",
+        "count": 5,
+        "uniques": 5
       }
     ]
   },
   "latest_release": {
-    "name": "v3.17.0",
-    "tag_name": "v3.17.0",
-    "published_at": "2026-12-29T08:53:07Z",
-    "url": "https://github.com/lufox-digital/retro-skill/releases/tag/v3.17.0"
+    "name": "v3.18.0",
+    "tag_name": "v3.18.0",
+    "published_at": "2026-12-31T13:19:09Z",
+    "url": "https://github.com/lufox-digital/retro-skill/releases/tag/v3.18.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1203,
+      "contributions": 1219,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -222,7 +222,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/retro-skill/network/dependents"
   },
-  "estimated_downstream_reach": 443,
-  "blast_radius": 443,
+  "estimated_downstream_reach": 448,
+  "blast_radius": 448,
   "archived": false
 }

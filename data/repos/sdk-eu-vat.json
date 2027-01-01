@@ -54,8 +54,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 157,
-    "clones_unique": 55,
+    "clones_total": 223,
+    "clones_unique": 64,
     "views_total": 5,
     "views_unique": 5,
     "top_referrers": [],
@@ -113,7 +113,7 @@
     "name": "netresearch/sdk-eu-vat",
     "total": 17,
     "monthly": 1,
-    "daily": 1,
+    "daily": 0,
     "url": "https://packagist.org/packages/netresearch/sdk-eu-vat"
   },
   "ghcr": null,

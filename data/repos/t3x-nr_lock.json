@@ -47,15 +47,15 @@
   "traffic_14d": {
     "clones_total": 29,
     "clones_unique": 23,
-    "views_total": 4,
-    "views_unique": 4,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/t3x-nr_lock",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr_lock/issues/1",

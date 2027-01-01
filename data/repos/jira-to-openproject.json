@@ -62,18 +62,23 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 814,
-    "clones_unique": 136,
-    "views_total": 28,
-    "views_unique": 22,
+    "clones_total": 807,
+    "clones_unique": 130,
+    "views_total": 30,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 8,
+        "count": 6,
         "uniques": 5
       },
       {
         "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "search.brave.com",
         "count": 1,
         "uniques": 1
       }
@@ -82,18 +87,12 @@
       {
         "path": "/lufox-digital/jira-to-openproject",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 8,
+        "uniques": 8
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/README.md",
-        "title": "/blob/main/README.md",
-        "count": 5,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/Makefile",
-        "title": "/blob/main/Makefile",
+        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 2,
         "uniques": 2
       },
@@ -104,14 +103,32 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/jira-to-openproject/tree/main",
+        "title": "/tree/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/.env",
+        "title": "/blob/main/.env",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/jira-to-openproject/blob/main/.pre-commit-config.yaml",
         "title": "/blob/main/.pre-commit-config.yaml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "path": "/lufox-digital/jira-to-openproject/blob/main/Makefile",
+        "title": "/blob/main/Makefile",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/jira-to-openproject/blob/main/README.md",
+        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },
@@ -124,18 +141,6 @@
       {
         "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
         "title": "/blob/main/docs/adr/ADR-001-two-phase-work-package-migration.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
-        "title": "/blob/main/docs/adr/ADR-005-project-access-after-memberless-staging.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/jira-to-openproject/blob/main/docs/adr/ADR-010-level-versions-as-sub-project-copies.md",
-        "title": "/blob/main/docs/adr/ADR-010-level-versions-as-sub-project-copies.md",
         "count": 1,
         "uniques": 1
       }

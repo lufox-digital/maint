@@ -40,24 +40,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 110,
+    "commits": 107,
     "issues_opened": 0,
-    "prs_opened": 44,
-    "prs_merged": 44,
+    "prs_opened": 43,
+    "prs_merged": 43,
     "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6413,
-    "clones_unique": 478,
-    "views_total": 17,
-    "views_unique": 17,
+    "clones_total": 6367,
+    "clones_unique": 481,
+    "views_total": 16,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "aiskill.market",
@@ -67,14 +67,14 @@
     ],
     "top_paths": [
       {
-        "path": "/lufox-digital/go-development-skill",
-        "title": "Overview",
-        "count": 4,
+        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/mutation-testing.md",
+        "title": "/blob/main/skills/go-development/references/mutation-testing.md",
+        "count": 5,
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/mutation-testing.md",
-        "title": "/blob/main/skills/go-development/references/mutation-testing.md",
+        "path": "/lufox-digital/go-development-skill",
+        "title": "Overview",
         "count": 4,
         "uniques": 4
       },
@@ -109,20 +109,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/go-development-skill/blob/main/LICENSE-MIT",
-        "title": "/blob/main/LICENSE-MIT",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
         "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/linting.md",
-        "title": "/blob/main/skills/go-development/references/linting.md",
+        "path": "/lufox-digital/go-development-skill/tree/main",
+        "title": "/tree/main",
         "count": 1,
         "uniques": 1
       }

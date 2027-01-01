@@ -54,10 +54,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3026,
-    "clones_unique": 323,
-    "views_total": 55,
-    "views_unique": 31,
+    "clones_total": 3019,
+    "clones_unique": 327,
+    "views_total": 56,
+    "views_unique": 32,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -84,8 +84,8 @@
       {
         "path": "/lufox-digital/jujutsu-workflow-skill",
         "title": "Overview",
-        "count": 11,
-        "uniques": 11
+        "count": 14,
+        "uniques": 14
       },
       {
         "path": "/lufox-digital/jujutsu-workflow-skill/tree/main/skills/jujutsu-workflow/references",
@@ -118,12 +118,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 2,
@@ -138,6 +132,12 @@
       {
         "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/agent-safety.md",
         "title": "/blob/main/skills/jujutsu-workflow/references/agent-safety.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/recovery-playbook.md",
+        "title": "/blob/main/skills/jujutsu-workflow/references/recovery-playbook.md",
         "count": 2,
         "uniques": 2
       }

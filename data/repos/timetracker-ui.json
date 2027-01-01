@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 33,
-    "clones_unique": 22,
-    "views_total": 24,
-    "views_unique": 24,
+    "clones_total": 30,
+    "clones_unique": 20,
+    "views_total": 20,
+    "views_unique": 20,
     "top_referrers": [],
     "top_paths": [
       {
@@ -84,32 +84,32 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/timetracker-ui/issues/268",
-        "title": "/issues/268",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/timetracker-ui/issues/578",
         "title": "/issues/578",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/timetracker-ui/pull/366",
-        "title": "/pull/366",
+        "path": "/lufox-digital/timetracker-ui/pull/373",
+        "title": "/pull/373",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/timetracker-ui/pull/367",
-        "title": "/pull/367",
+        "path": "/lufox-digital/timetracker-ui/pull/376",
+        "title": "/pull/376",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/timetracker-ui/pull/369",
-        "title": "/pull/369",
+        "path": "/lufox-digital/timetracker-ui/pull/381",
+        "title": "/pull/381",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/384",
+        "title": "/pull/384",
         "count": 1,
         "uniques": 1
       }

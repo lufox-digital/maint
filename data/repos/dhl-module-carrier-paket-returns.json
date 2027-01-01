@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 299938,
+    "packagist_downloads": 300034,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,25 +43,19 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6197,
+    "packagist_downloads": 6048,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 68,
-    "clones_unique": 41,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 49,
+    "clones_unique": 39,
+    "views_total": 2,
+    "views_unique": 2,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-module-carrier-paket-returns/blob/2.7.0/CHANGELOG.md",
         "title": "/blob/2.7.0/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-carrier-paket-returns/issues/3",
-        "title": "/issues/3",
         "count": 1,
         "uniques": 1
       },
@@ -108,9 +102,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket-returns",
-    "total": 299938,
-    "monthly": 6197,
-    "daily": 197,
+    "total": 300034,
+    "monthly": 6048,
+    "daily": 88,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket-returns"
   },
   "ghcr": null,

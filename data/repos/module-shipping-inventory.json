@@ -49,26 +49,20 @@
     "prs_opened": 1,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 75,
+    "packagist_downloads": 73,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 47,
-    "clones_unique": 33,
-    "views_total": 11,
-    "views_unique": 4,
+    "clones_total": 36,
+    "clones_unique": 29,
+    "views_total": 6,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/module-shipping-inventory",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/module-shipping-inventory/issues/8",
-        "title": "/issues/8",
-        "count": 3,
+        "count": 2,
         "uniques": 2
       },
       {
@@ -78,9 +72,9 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/module-shipping-inventory/pull/9",
-        "title": "/pull/9",
-        "count": 2,
+        "path": "/lufox-digital/module-shipping-inventory/issues/8",
+        "title": "/issues/8",
+        "count": 1,
         "uniques": 1
       },
       {
@@ -122,8 +116,8 @@
   "packagist": {
     "name": "netresearch/module-shipping-inventory",
     "total": 835,
-    "monthly": 75,
-    "daily": 3,
+    "monthly": 73,
+    "daily": 0,
     "url": "https://packagist.org/packages/netresearch/module-shipping-inventory"
   },
   "ghcr": null,

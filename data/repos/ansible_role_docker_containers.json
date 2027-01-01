@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 660,
-    "clones_unique": 92,
-    "views_total": 14,
-    "views_unique": 14,
+    "clones_total": 814,
+    "clones_unique": 110,
+    "views_total": 11,
+    "views_unique": 11,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -61,12 +61,6 @@
       }
     ],
     "top_paths": [
-      {
-        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/molecule.yml",
-        "title": "/actions/workflows/molecule.yml",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/release.yml",
         "title": "/actions/workflows/release.yml",
@@ -86,14 +80,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/discussions",
-        "title": "/discussions",
+        "path": "/lufox-digital/ansible_role_docker_containers/actions/workflows/molecule.yml",
+        "title": "/actions/workflows/molecule.yml",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/ansible_role_docker_containers/pull/7/files",
-        "title": "/pull/7/files",
+        "path": "/lufox-digital/ansible_role_docker_containers/discussions",
+        "title": "/discussions",
         "count": 1,
         "uniques": 1
       },

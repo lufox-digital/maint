@@ -62,15 +62,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3046,
-    "clones_unique": 348,
-    "views_total": 75,
-    "views_unique": 52,
+    "clones_total": 3098,
+    "clones_unique": 357,
+    "views_total": 72,
+    "views_unique": 50,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 10,
-        "uniques": 10
+        "count": 8,
+        "uniques": 8
       },
       {
         "referrer": "github.com",
@@ -93,24 +93,18 @@
       {
         "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/e2ee-guide.md",
         "title": "/blob/main/skills/matrix-communication/references/e2ee-guide.md",
-        "count": 6,
-        "uniques": 6
-      },
-      {
-        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/hookshot-integration.md",
-        "title": "/blob/main/skills/matrix-communication/references/hookshot-integration.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
-        "title": "/blob/main/skills/matrix-communication/references/command-reference.md",
-        "count": 3,
-        "uniques": 3
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/matrix-skill/tree/main/skills/matrix-announcement",
         "title": "/tree/main/skills/matrix-announcement",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/hookshot-integration.md",
+        "title": "/blob/main/skills/matrix-communication/references/hookshot-integration.md",
         "count": 3,
         "uniques": 3
       },
@@ -123,6 +117,12 @@
       {
         "path": "/lufox-digital/matrix-skill/blob/dbbb434b1fc3e7e4de8c9df1f16caabc9f28d106/skills/matrix-announcement/references/text-templates.md",
         "title": "/blob/dbbb434b1fc3e7e4de8c9df1f16caabc9f28d106/skills/matrix-announcement/references/text-templates.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/matrix-skill/blob/main/skills/matrix-communication/references/command-reference.md",
+        "title": "/blob/main/skills/matrix-communication/references/command-reference.md",
         "count": 2,
         "uniques": 2
       },

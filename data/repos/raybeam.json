@@ -16,7 +16,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-06-13T13:42:10Z",
-  "pushed_at": "2026-12-31T20:56:44Z",
+  "pushed_at": "2027-01-01T06:33:43Z",
   "updated_at": "2026-11-08T18:26:57Z",
   "composer_name": null,
   "lifetime": {
@@ -25,11 +25,11 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 1,
-    "commits": 573,
+    "commits": 575,
     "issues_open": 1,
     "issues_closed": 1,
     "prs_open": 0,
-    "prs_merged": 298,
+    "prs_merged": 299,
     "prs_closed_unmerged": 21,
     "issues_total": 2,
     "releases": 14,
@@ -37,26 +37,32 @@
     "contributors": 6,
     "external_contributors": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 6162,
+    "ghcr_downloads": 6178,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 39,
+    "commits": 41,
     "issues_opened": 0,
-    "prs_opened": 20,
-    "prs_merged": 18,
+    "prs_opened": 21,
+    "prs_merged": 19,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 333
+    "ghcr_downloads": 349
   },
   "traffic_14d": {
-    "clones_total": 1210,
-    "clones_unique": 160,
-    "views_total": 19,
-    "views_unique": 19,
+    "clones_total": 1302,
+    "clones_unique": 165,
+    "views_total": 21,
+    "views_unique": 20,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/raybeam/tree/main",
+        "title": "/tree/main",
+        "count": 2,
+        "uniques": 1
+      },
       {
         "path": "/lufox-digital/raybeam/blob/main/docs/README.md",
         "title": "/blob/main/docs/README.md",
@@ -88,8 +94,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/raybeam/pull/49",
-        "title": "/pull/49",
+        "path": "/lufox-digital/raybeam/pull/162",
+        "title": "/pull/162",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/raybeam/pull/228",
+        "title": "/pull/228",
         "count": 1,
         "uniques": 1
       },
@@ -104,18 +116,6 @@
         "title": "/pull/58",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/59",
-        "title": "/pull/59",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/raybeam/pull/61",
-        "title": "/pull/61",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -128,7 +128,7 @@
   "top_contributors": [
     {
       "login": "renovate[bot]",
-      "contributions": 279,
+      "contributions": 280,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 15,
+      "contributions": 16,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -163,8 +163,8 @@
       {
         "package": "raybeam",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/raybeam",
-        "total": 174,
-        "thirty_day": 174
+        "total": 190,
+        "thirty_day": 190
       },
       {
         "package": "raybeam",
@@ -173,15 +173,15 @@
         "thirty_day": 159
       }
     ],
-    "total": 6162,
-    "thirty_day": 333
+    "total": 6178,
+    "thirty_day": 349
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/raybeam/network/dependents"
   },
-  "estimated_downstream_reach": 305,
-  "blast_radius": 305,
+  "estimated_downstream_reach": 306,
+  "blast_radius": 306,
   "archived": false
 }

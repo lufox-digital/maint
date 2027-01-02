@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2017-05-12T13:29:43Z",
-  "pushed_at": "2026-12-31T08:10:50Z",
+  "pushed_at": "2027-01-01T23:37:14Z",
   "updated_at": "2026-11-24T12:10:38Z",
   "composer_name": "netresearch/rte-ckeditor-image",
   "lifetime": {
@@ -26,19 +26,19 @@
     "forks": 69,
     "watchers": 6,
     "network": 69,
-    "open_issues_plus_prs": 2,
+    "open_issues_plus_prs": 3,
     "commits": 2271,
     "issues_open": 1,
     "issues_closed": 300,
-    "prs_open": 1,
-    "prs_merged": 656,
+    "prs_open": 2,
+    "prs_merged": 657,
     "prs_closed_unmerged": 72,
     "issues_total": 301,
     "releases": 74,
     "release_downloads": 598,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1230612,
+    "packagist_downloads": 1230741,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
@@ -46,30 +46,30 @@
   "recent_30d": {
     "commits": 112,
     "issues_opened": 5,
-    "prs_opened": 45,
-    "prs_merged": 45,
+    "prs_opened": 47,
+    "prs_merged": 46,
     "releases": 3,
-    "packagist_downloads": 30442,
+    "packagist_downloads": 30571,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6062,
-    "clones_unique": 306,
-    "views_total": 182,
-    "views_unique": 168,
+    "clones_total": 6297,
+    "clones_unique": 316,
+    "views_total": 178,
+    "views_unique": 167,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 6,
+        "count": 4,
         "uniques": 1
       },
       {
-        "referrer": "github.com",
-        "count": 4,
+        "referrer": "Google",
+        "count": 3,
         "uniques": 2
       },
       {
-        "referrer": "Google",
+        "referrer": "github.com",
         "count": 3,
         "uniques": 2
       },
@@ -83,20 +83,20 @@
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image",
         "title": "Overview",
-        "count": 14,
-        "uniques": 8
+        "count": 9,
+        "uniques": 5
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md",
         "title": "/blob/main/Documentation/AGENTS.md",
-        "count": 7,
-        "uniques": 7
+        "count": 6,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/issues",
         "title": "/issues",
-        "count": 7,
-        "uniques": 5
+        "count": 5,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/releases",
@@ -117,6 +117,12 @@
         "uniques": 2
       },
       {
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/HEAD/claudedocs/API_REFERENCE.md",
+        "title": "/blob/HEAD/claudedocs/API_REFERENCE.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/fix/issue-301-image-scaling-v11/ext_conf_template.txt",
         "title": "/blob/fix/issue-301-image-scaling-v11/ext_conf_template.txt",
         "count": 2,
@@ -129,14 +135,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/Configuration/RTE/Plugin.yaml",
-        "title": "/blob/main/Configuration/RTE/Plugin.yaml",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/README.md",
-        "title": "/blob/main/README.md",
+        "path": "/lufox-digital/t3x-rte_ckeditor_image/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
         "count": 2,
         "uniques": 2
       }
@@ -202,9 +202,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1230612,
-    "monthly": 30442,
-    "daily": 610,
+    "total": 1230741,
+    "monthly": 30571,
+    "daily": 447,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,
@@ -213,7 +213,7 @@
     "packages": 3,
     "url": "https://github.com/lufox-digital/t3x-rte_ckeditor_image/network/dependents"
   },
-  "estimated_downstream_reach": 1321,
-  "blast_radius": 1321,
+  "estimated_downstream_reach": 1322,
+  "blast_radius": 1322,
   "archived": false
 }

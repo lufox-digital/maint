@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2027-01-01T02:45:52Z",
+  "pushed_at": "2027-01-01T23:21:30Z",
   "updated_at": "2026-12-04T10:00:06Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -33,37 +33,37 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 3,
-    "commits": 5422,
+    "open_issues_plus_prs": 6,
+    "commits": 5430,
     "issues_open": 1,
     "issues_closed": 177,
-    "prs_open": 2,
-    "prs_merged": 1347,
+    "prs_open": 5,
+    "prs_merged": 1349,
     "prs_closed_unmerged": 52,
     "issues_total": 178,
     "releases": 141,
-    "release_downloads": 9646,
+    "release_downloads": 9654,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 118061,
+    "packagist_downloads": 118778,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 245,
+    "commits": 253,
     "issues_opened": 3,
-    "prs_opened": 90,
-    "prs_merged": 92,
+    "prs_opened": 95,
+    "prs_merged": 94,
     "releases": 7,
-    "packagist_downloads": 24747,
+    "packagist_downloads": 25464,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11197,
-    "clones_unique": 555,
-    "views_total": 54,
-    "views_unique": 42,
+    "clones_total": 12337,
+    "clones_unique": 568,
+    "views_total": 61,
+    "views_unique": 49,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -148,7 +148,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 5161,
+      "contributions": 5169,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -184,9 +184,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 118061,
-    "monthly": 24747,
-    "daily": 837,
+    "total": 118778,
+    "monthly": 25464,
+    "daily": 777,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,
@@ -195,7 +195,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-llm/network/dependents"
   },
-  "estimated_downstream_reach": 1547,
-  "blast_radius": 1547,
+  "estimated_downstream_reach": 1549,
+  "blast_radius": 1549,
   "archived": false
 }

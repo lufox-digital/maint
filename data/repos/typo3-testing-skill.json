@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T08:31:58Z",
-  "pushed_at": "2026-12-31T13:23:50Z",
+  "pushed_at": "2027-01-01T09:03:01Z",
   "updated_at": "2026-12-22T11:19:10Z",
   "composer_name": null,
   "lifetime": {
@@ -30,11 +30,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 978,
+    "commits": 982,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 323,
+    "prs_merged": 324,
     "prs_closed_unmerged": 8,
     "issues_total": 4,
     "releases": 86,
@@ -47,19 +47,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 146,
+    "commits": 150,
     "issues_opened": 0,
-    "prs_opened": 59,
-    "prs_merged": 58,
+    "prs_opened": 60,
+    "prs_merged": 59,
     "releases": 11,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10663,
-    "clones_unique": 525,
-    "views_total": 27,
-    "views_unique": 27,
+    "clones_total": 10557,
+    "clones_unique": 565,
+    "views_total": 33,
+    "views_unique": 32,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -76,8 +76,8 @@
       {
         "path": "/lufox-digital/typo3-testing-skill",
         "title": "Overview",
-        "count": 8,
-        "uniques": 8
+        "count": 12,
+        "uniques": 11
       },
       {
         "path": "/lufox-digital/typo3-testing-skill/pull/210",
@@ -122,14 +122,14 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-testing-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/lufox-digital/typo3-testing-skill/blob/main/skills/typo3-testing/SKILL.md",
+        "title": "/blob/main/skills/typo3-testing/SKILL.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-testing-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "path": "/lufox-digital/typo3-testing-skill/blob/main/skills/typo3-testing/references/asset-templates-guide.md",
+        "title": "/blob/main/skills/typo3-testing/references/asset-templates-guide.md",
         "count": 1,
         "uniques": 1
       }
@@ -144,7 +144,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 823,
+      "contributions": 827,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -180,7 +180,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/typo3-testing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 333,
-  "blast_radius": 333,
+  "estimated_downstream_reach": 334,
+  "blast_radius": 334,
   "archived": false
 }

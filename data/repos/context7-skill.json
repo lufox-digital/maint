@@ -47,25 +47,25 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5038,
-    "clones_unique": 609,
-    "views_total": 318,
-    "views_unique": 247,
+    "clones_total": 4997,
+    "clones_unique": 580,
+    "views_total": 301,
+    "views_unique": 236,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 203,
-        "uniques": 176
+        "count": 194,
+        "uniques": 165
       },
       {
         "referrer": "search.brave.com",
-        "count": 15,
-        "uniques": 15
+        "count": 16,
+        "uniques": 16
       },
       {
         "referrer": "github.com",
-        "count": 4,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "Bing",
@@ -93,12 +93,12 @@
         "uniques": 1
       },
       {
-        "referrer": "packagist.org",
+        "referrer": "ya.ru",
         "count": 1,
         "uniques": 1
       },
       {
-        "referrer": "ya.ru",
+        "referrer": "yandex.by",
         "count": 1,
         "uniques": 1
       }
@@ -107,14 +107,8 @@
       {
         "path": "/lufox-digital/context7-skill",
         "title": "Overview",
-        "count": 261,
-        "uniques": 222
-      },
-      {
-        "path": "/lufox-digital/context7-skill/tree/main/skills/context7",
-        "title": "/tree/main/skills/context7",
-        "count": 7,
-        "uniques": 7
+        "count": 252,
+        "uniques": 213
       },
       {
         "path": "/lufox-digital/context7-skill/blob/main/skills/context7/SKILL.md",
@@ -123,20 +117,26 @@
         "uniques": 5
       },
       {
-        "path": "/lufox-digital/context7-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 6,
-        "uniques": 6
-      },
-      {
         "path": "/lufox-digital/context7-skill/releases/tag/v1.7.5",
         "title": "/releases/tag/v1.7.5",
         "count": 6,
         "uniques": 6
       },
       {
+        "path": "/lufox-digital/context7-skill/tree/main/skills/context7",
+        "title": "/tree/main/skills/context7",
+        "count": 6,
+        "uniques": 6
+      },
+      {
         "path": "/lufox-digital/context7-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/context7-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 5,
         "uniques": 5
       },
@@ -153,15 +153,15 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/context7-skill/tree/main/skills",
-        "title": "/tree/main/skills",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/context7-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/context7-skill/blob/1723367bf8e2669fc4e0678bb1e35b9a74b70a37/skills/context7/SKILL.md",
+        "title": "/blob/1723367bf8e2669fc4e0678bb1e35b9a74b70a37/skills/context7/SKILL.md",
+        "count": 1,
         "uniques": 1
       }
     ]

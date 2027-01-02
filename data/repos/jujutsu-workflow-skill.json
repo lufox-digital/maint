@@ -54,15 +54,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3019,
-    "clones_unique": 327,
-    "views_total": 56,
-    "views_unique": 32,
+    "clones_total": 2946,
+    "clones_unique": 324,
+    "views_total": 51,
+    "views_unique": 29,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "DuckDuckGo",
@@ -84,8 +84,8 @@
       {
         "path": "/lufox-digital/jujutsu-workflow-skill",
         "title": "Overview",
-        "count": 14,
-        "uniques": 14
+        "count": 16,
+        "uniques": 16
       },
       {
         "path": "/lufox-digital/jujutsu-workflow-skill/tree/main/skills/jujutsu-workflow/references",
@@ -96,12 +96,6 @@
       {
         "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/git-interop.md",
         "title": "/blob/main/skills/jujutsu-workflow/references/git-interop.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/parallel-agents.md",
-        "title": "/blob/main/skills/jujutsu-workflow/references/parallel-agents.md",
         "count": 3,
         "uniques": 3
       },
@@ -118,12 +112,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/SKILL.md",
         "title": "/blob/main/skills/jujutsu-workflow/SKILL.md",
         "count": 2,
@@ -136,10 +124,22 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/recovery-playbook.md",
-        "title": "/blob/main/skills/jujutsu-workflow/references/recovery-playbook.md",
+        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/skills/jujutsu-workflow/references/parallel-agents.md",
+        "title": "/blob/main/skills/jujutsu-workflow/references/parallel-agents.md",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/jujutsu-workflow-skill/blob/main/docs/PRD.md",
+        "title": "/blob/main/docs/PRD.md",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/jujutsu-workflow-skill/tree/main",
+        "title": "/tree/main",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },

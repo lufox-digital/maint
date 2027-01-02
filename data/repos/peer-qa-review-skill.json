@@ -45,8 +45,8 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3797,
-    "clones_unique": 286,
+    "clones_total": 3556,
+    "clones_unique": 258,
     "views_total": 5,
     "views_unique": 5,
     "top_referrers": [],
@@ -54,12 +54,18 @@
       {
         "path": "/lufox-digital/peer-qa-review-skill",
         "title": "Overview",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/peer-qa-review-skill/blob/017d8176af3db5a57da2fdfd25ef7e7323612a1b/skills/peer-qa-review/SKILL.md",
         "title": "/blob/017d8176af3db5a57da2fdfd25ef7e7323612a1b/skills/peer-qa-review/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/peer-qa-review-skill/blob/main/skills/peer-qa-review/references/lifecycle.md",
+        "title": "/blob/main/skills/peer-qa-review/references/lifecycle.md",
         "count": 1,
         "uniques": 1
       },

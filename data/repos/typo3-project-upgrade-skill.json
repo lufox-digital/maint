@@ -45,45 +45,39 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3337,
-    "clones_unique": 235,
-    "views_total": 10,
-    "views_unique": 7,
+    "clones_total": 3305,
+    "clones_unique": 246,
+    "views_total": 6,
+    "views_unique": 5,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 2
+        "count": 2,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-project-upgrade-skill",
         "title": "Overview",
-        "count": 5,
-        "uniques": 4
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/typo3-project-upgrade-skill/blob/HEAD/skills/typo3-project-upgrade/SKILL.md",
+        "title": "/blob/HEAD/skills/typo3-project-upgrade/SKILL.md",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/typo3-project-upgrade-skill/blob/main/skills/typo3-project-upgrade/references/v13-to-v14-project-upgrade.md",
         "title": "/blob/main/skills/typo3-project-upgrade/references/v13-to-v14-project-upgrade.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/typo3-project-upgrade-skill/blob/b17c1ccd19ffe7f453b23bdbb0e19065e585b1d7/skills/typo3-project-upgrade/references/v13-to-v14-project-upgrade.md",
-        "title": "/blob/b17c1ccd19ffe7f453b23bdbb0e19065e585b1d7/skills/typo3-project-upgrade/references/v13-to-v14-project-upgrade.md",
         "count": 1,
         "uniques": 1
       },
       {
         "path": "/lufox-digital/typo3-project-upgrade-skill/pull/75",
         "title": "/pull/75",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-project-upgrade-skill/tree/main/skills/typo3-project-upgrade",
-        "title": "/tree/main/skills/typo3-project-upgrade",
         "count": 1,
         "uniques": 1
       }

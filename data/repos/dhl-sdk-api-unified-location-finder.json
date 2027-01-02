@@ -41,7 +41,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 2,
-    "packagist_downloads": 356483,
+    "packagist_downloads": 356518,
     "ghcr_downloads": 0,
     "dependents_repos": 4,
     "dependents_packages": 0
@@ -52,15 +52,21 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 6406,
+    "packagist_downloads": 6441,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
     "clones_total": 55,
-    "clones_unique": 46,
-    "views_total": 7,
-    "views_unique": 7,
-    "top_referrers": [],
+    "clones_unique": 45,
+    "views_total": 8,
+    "views_unique": 8,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/lufox-digital/dhl-sdk-api-unified-location-finder/blob/main/README.md",
@@ -77,8 +83,8 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-unified-location-finder",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -107,9 +113,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-location-finder",
-    "total": 356483,
-    "monthly": 6406,
-    "daily": 56,
+    "total": 356518,
+    "monthly": 6441,
+    "daily": 45,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-location-finder"
   },
   "ghcr": null,

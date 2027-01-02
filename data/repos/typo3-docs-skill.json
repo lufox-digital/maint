@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7502,
-    "clones_unique": 353,
-    "views_total": 35,
-    "views_unique": 32,
+    "clones_total": 7284,
+    "clones_unique": 349,
+    "views_total": 37,
+    "views_unique": 34,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -122,12 +122,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/typo3-docs-skill/blob/HEAD/AGENTS.md",
-        "title": "/blob/HEAD/AGENTS.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/typo3-docs-skill/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
         "title": "/blob/a52b13bc4cb851c49444470aba72d887ba1705e7/skills/typo3-docs/references/rst-syntax.md",
         "count": 1,
@@ -136,6 +130,12 @@
       {
         "path": "/lufox-digital/typo3-docs-skill/blob/main/SKILL.md",
         "title": "/blob/main/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-docs-skill/blob/main/skills/typo3-docs/references/intercept-deployment.md",
+        "title": "/blob/main/skills/typo3-docs/references/intercept-deployment.md",
         "count": 1,
         "uniques": 1
       }

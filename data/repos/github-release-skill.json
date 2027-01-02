@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-10T11:16:02Z",
-  "pushed_at": "2026-12-31T13:28:57Z",
+  "pushed_at": "2027-01-01T09:49:35Z",
   "updated_at": "2026-11-23T15:27:35Z",
   "composer_name": null,
   "lifetime": {
@@ -19,15 +19,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 824,
+    "commits": 835,
     "issues_open": 2,
     "issues_closed": 15,
     "prs_open": 0,
-    "prs_merged": 305,
+    "prs_merged": 308,
     "prs_closed_unmerged": 3,
     "issues_total": 17,
-    "releases": 52,
-    "release_downloads": 715,
+    "releases": 53,
+    "release_downloads": 721,
     "contributors": 3,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -36,24 +36,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 171,
+    "commits": 182,
     "issues_opened": 1,
-    "prs_opened": 62,
-    "prs_merged": 62,
-    "releases": 9,
+    "prs_opened": 65,
+    "prs_merged": 65,
+    "releases": 10,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 9401,
-    "clones_unique": 537,
-    "views_total": 134,
-    "views_unique": 99,
+    "clones_total": 9450,
+    "clones_unique": 547,
+    "views_total": 140,
+    "views_unique": 103,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 7,
-        "uniques": 7
+        "count": 6,
+        "uniques": 6
       },
       {
         "referrer": "github.com",
@@ -125,15 +125,15 @@
     ]
   },
   "latest_release": {
-    "name": "v1.10.1",
-    "tag_name": "v1.10.1",
-    "published_at": "2026-12-31T13:30:30Z",
-    "url": "https://github.com/lufox-digital/github-release-skill/releases/tag/v1.10.1"
+    "name": "v1.11.0",
+    "tag_name": "v1.11.0",
+    "published_at": "2027-01-01T09:27:24Z",
+    "url": "https://github.com/lufox-digital/github-release-skill/releases/tag/v1.11.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 705,
+      "contributions": 716,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -154,7 +154,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/github-release-skill/network/dependents"
   },
-  "estimated_downstream_reach": 322,
-  "blast_radius": 322,
+  "estimated_downstream_reach": 325,
+  "blast_radius": 325,
   "archived": false
 }

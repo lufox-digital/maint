@@ -57,9 +57,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 134,
-    "clones_unique": 52,
-    "views_total": 8,
+    "clones_total": 154,
+    "clones_unique": 58,
+    "views_total": 9,
     "views_unique": 8,
     "top_referrers": [
       {
@@ -78,6 +78,12 @@
       {
         "path": "/lufox-digital/assetpicker/blob/main/package-lock.json",
         "title": "/blob/main/package-lock.json",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/assetpicker/discussions",
+        "title": "/discussions",
         "count": 1,
         "uniques": 1
       },

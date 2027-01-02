@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 1,
-    "packagist_downloads": 135655,
+    "packagist_downloads": 135709,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -50,12 +50,12 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 8438,
+    "packagist_downloads": 8492,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 331,
-    "clones_unique": 176,
+    "clones_total": 246,
+    "clones_unique": 171,
     "views_total": 15,
     "views_unique": 8,
     "top_referrers": [],
@@ -130,9 +130,9 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-parcel-de",
-    "total": 135655,
-    "monthly": 8438,
-    "daily": 61,
+    "total": 135709,
+    "monthly": 8492,
+    "daily": 64,
     "url": "https://packagist.org/packages/dhl/sdk-api-parcel-de"
   },
   "ghcr": null,

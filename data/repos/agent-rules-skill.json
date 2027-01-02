@@ -55,10 +55,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5440,
-    "clones_unique": 740,
+    "clones_total": 5542,
+    "clones_unique": 756,
     "views_total": 247,
-    "views_unique": 131,
+    "views_unique": 134,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -67,8 +67,8 @@
       },
       {
         "referrer": "github.com",
-        "count": 10,
-        "uniques": 7
+        "count": 9,
+        "uniques": 6
       },
       {
         "referrer": "search.brave.com",
@@ -96,13 +96,13 @@
         "path": "/lufox-digital/agent-rules-skill",
         "title": "Overview",
         "count": 114,
-        "uniques": 88
+        "uniques": 90
       },
       {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
         "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 27,
-        "uniques": 19
+        "count": 26,
+        "uniques": 18
       },
       {
         "path": "/lufox-digital/agent-rules-skill/tree/main/skills/agent-rules",
@@ -111,15 +111,15 @@
         "uniques": 20
       },
       {
-        "path": "/lufox-digital/agent-rules-skill/tree/main",
-        "title": "/tree/main",
-        "count": 6,
-        "uniques": 6
-      },
-      {
         "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/AGENTS.md",
         "title": "/blob/main/skills/agent-rules/AGENTS.md",
         "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/agent-rules-skill/tree/main",
+        "title": "/tree/main",
+        "count": 5,
         "uniques": 5
       },
       {
@@ -129,14 +129,14 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
-        "title": "/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
+        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/evals/evals.json",
+        "title": "/blob/main/skills/agent-rules/evals/evals.json",
         "count": 4,
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/evals/evals.json",
-        "title": "/blob/main/skills/agent-rules/evals/evals.json",
+        "path": "/lufox-digital/agent-rules-skill/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
+        "title": "/blob/main/skills/agent-rules/references/ai-tool-compatibility.md",
         "count": 3,
         "uniques": 3
       },

@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-02-12T13:31:46Z",
-  "pushed_at": "2026-12-30T19:23:24Z",
+  "pushed_at": "2027-01-01T23:26:15Z",
   "updated_at": "2026-10-19T12:45:56Z",
   "composer_name": "netresearch/sdk-api-central-station",
   "lifetime": {
@@ -20,13 +20,13 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 5,
-    "commits": 261,
+    "open_issues_plus_prs": 2,
+    "commits": 263,
     "issues_open": 2,
     "issues_closed": 0,
-    "prs_open": 3,
-    "prs_merged": 24,
-    "prs_closed_unmerged": 25,
+    "prs_open": 0,
+    "prs_merged": 25,
+    "prs_closed_unmerged": 28,
     "issues_total": 2,
     "releases": 10,
     "release_downloads": 0,
@@ -38,17 +38,17 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 16,
+    "commits": 18,
     "issues_opened": 0,
-    "prs_opened": 10,
-    "prs_merged": 7,
+    "prs_opened": 11,
+    "prs_merged": 8,
     "releases": 1,
     "packagist_downloads": 380,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 312,
-    "clones_unique": 67,
+    "clones_total": 294,
+    "clones_unique": 60,
     "views_total": 9,
     "views_unique": 9,
     "top_referrers": [],
@@ -99,7 +99,7 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 37,
+      "contributions": 39,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -117,7 +117,7 @@
     "name": "netresearch/sdk-api-central-station",
     "total": 1585,
     "monthly": 380,
-    "daily": 9,
+    "daily": 1,
     "url": "https://packagist.org/packages/netresearch/sdk-api-central-station"
   },
   "ghcr": null,
@@ -126,7 +126,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/sdk-api-central-station/network/dependents"
   },
-  "estimated_downstream_reach": 26,
-  "blast_radius": 26,
+  "estimated_downstream_reach": 27,
+  "blast_radius": 27,
   "archived": false
 }

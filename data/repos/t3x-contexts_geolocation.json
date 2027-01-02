@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-04-26T09:53:17Z",
-  "pushed_at": "2026-12-26T10:28:55Z",
+  "pushed_at": "2027-01-01T23:38:01Z",
   "updated_at": "2026-12-04T09:23:52Z",
   "composer_name": "netresearch/contexts-geolocation",
   "lifetime": {
@@ -26,11 +26,11 @@
     "forks": 7,
     "watchers": 8,
     "network": 7,
-    "open_issues_plus_prs": 1,
+    "open_issues_plus_prs": 2,
     "commits": 354,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 0,
+    "prs_open": 1,
     "prs_merged": 80,
     "prs_closed_unmerged": 17,
     "issues_total": 4,
@@ -46,17 +46,17 @@
   "recent_30d": {
     "commits": 26,
     "issues_opened": 0,
-    "prs_opened": 11,
+    "prs_opened": 12,
     "prs_merged": 11,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 904,
-    "clones_unique": 99,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 907,
+    "clones_unique": 102,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
@@ -84,12 +84,6 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/t3x-contexts_geolocation/blob/main/ext_conf_template.txt",
-        "title": "/blob/main/ext_conf_template.txt",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/t3x-contexts_geolocation/forks",
         "title": "/forks",
         "count": 1,
@@ -104,6 +98,18 @@
       {
         "path": "/lufox-digital/t3x-contexts_geolocation/issues/8",
         "title": "/issues/8",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/pull/38",
+        "title": "/pull/38",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-contexts_geolocation/pull/49",
+        "title": "/pull/49",
         "count": 1,
         "uniques": 1
       }

@@ -49,10 +49,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6367,
-    "clones_unique": 481,
-    "views_total": 16,
-    "views_unique": 14,
+    "clones_total": 6354,
+    "clones_unique": 493,
+    "views_total": 19,
+    "views_unique": 17,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -103,20 +103,26 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/go-development-skill/blob/968ef2d35cf4576a22001049156c0050436f30da/skills/go-development/SKILL.md",
+        "title": "/blob/968ef2d35cf4576a22001049156c0050436f30da/skills/go-development/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/go-development-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
-        "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
+        "path": "/lufox-digital/go-development-skill/blob/main/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/go-development-skill/tree/main",
-        "title": "/tree/main",
+        "path": "/lufox-digital/go-development-skill/blob/main/skills/go-development/references/contracts-and-invariants.md",
+        "title": "/blob/main/skills/go-development/references/contracts-and-invariants.md",
         "count": 1,
         "uniques": 1
       }

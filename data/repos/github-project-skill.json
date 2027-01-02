@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T13:14:49Z",
-  "pushed_at": "2026-12-29T20:45:12Z",
+  "pushed_at": "2027-01-01T11:27:48Z",
   "updated_at": "2026-12-03T20:24:55Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 1,
     "network": 3,
     "open_issues_plus_prs": 2,
-    "commits": 1095,
+    "commits": 1100,
     "issues_open": 2,
     "issues_closed": 4,
     "prs_open": 0,
-    "prs_merged": 373,
+    "prs_merged": 375,
     "prs_closed_unmerged": 2,
     "issues_total": 6,
-    "releases": 83,
-    "release_downloads": 1923,
+    "releases": 84,
+    "release_downloads": 1965,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -40,23 +40,23 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 176,
+    "commits": 181,
     "issues_opened": 0,
-    "prs_opened": 65,
-    "prs_merged": 65,
-    "releases": 11,
+    "prs_opened": 67,
+    "prs_merged": 67,
+    "releases": 12,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8992,
-    "clones_unique": 547,
-    "views_total": 61,
-    "views_unique": 41,
+    "clones_total": 8825,
+    "clones_unique": 559,
+    "views_total": 54,
+    "views_unique": 40,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 8,
+        "count": 9,
         "uniques": 5
       },
       {
@@ -69,14 +69,8 @@
       {
         "path": "/lufox-digital/github-project-skill",
         "title": "Overview",
-        "count": 20,
-        "uniques": 16
-      },
-      {
-        "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 3,
-        "uniques": 3
+        "count": 19,
+        "uniques": 14
       },
       {
         "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/reu",
@@ -91,8 +85,8 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/github-project-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/lufox-digital/github-project-skill/blob/main/docs/ARCHITECTURE.md",
+        "title": "/blob/main/docs/ARCHITECTURE.md",
         "count": 2,
         "uniques": 2
       },
@@ -115,29 +109,35 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/github-project-skill/blob/main/skills/github-project/references/repository-structure.md",
-        "title": "/blob/main/skills/github-project/references/repository-structure.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/github-project-skill/blob/main/.pre-commit-config.yaml",
         "title": "/blob/main/.pre-commit-config.yaml",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "title": "/blob/HEAD/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/github-project-skill/blob/ab112ce37479069f66c0d2950340607ac724ac50/skills/github-project/references/org-security-settings.md",
+        "title": "/blob/ab112ce37479069f66c0d2950340607ac724ac50/skills/github-project/references/org-security-settings.md",
+        "count": 1,
         "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v2.24.0",
-    "tag_name": "v2.24.0",
-    "published_at": "2026-12-29T10:13:10Z",
-    "url": "https://github.com/lufox-digital/github-project-skill/releases/tag/v2.24.0"
+    "name": "v2.25.0",
+    "tag_name": "v2.25.0",
+    "published_at": "2027-01-01T11:28:16Z",
+    "url": "https://github.com/lufox-digital/github-project-skill/releases/tag/v2.25.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 968,
+      "contributions": 973,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -163,7 +163,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/github-project-skill/network/dependents"
   },
-  "estimated_downstream_reach": 385,
-  "blast_radius": 385,
+  "estimated_downstream_reach": 387,
+  "blast_radius": 387,
   "archived": false
 }

@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 30,
-    "clones_unique": 20,
-    "views_total": 20,
-    "views_unique": 20,
+    "clones_total": 26,
+    "clones_unique": 18,
+    "views_total": 16,
+    "views_unique": 16,
     "top_referrers": [],
     "top_paths": [
       {
@@ -60,16 +60,10 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/timetracker-ui/pull/717",
-        "title": "/pull/717",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/timetracker-ui",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/timetracker-ui/blob/main/Dockerfile",
@@ -90,26 +84,32 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/timetracker-ui/pull/373",
-        "title": "/pull/373",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/timetracker-ui/pull/376",
-        "title": "/pull/376",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/timetracker-ui/pull/381",
-        "title": "/pull/381",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/timetracker-ui/pull/384",
         "title": "/pull/384",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/387",
+        "title": "/pull/387",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/388",
+        "title": "/pull/388",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/389",
+        "title": "/pull/389",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/timetracker-ui/pull/392",
+        "title": "/pull/392",
         "count": 1,
         "uniques": 1
       }

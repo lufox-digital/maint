@@ -48,25 +48,12 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 36,
-    "clones_unique": 26,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 34,
+    "clones_unique": 24,
+    "views_total": 0,
+    "views_unique": 0,
     "top_referrers": [],
-    "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-nr_perfanalysis",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr_perfanalysis/issues/5",
-        "title": "/issues/5",
-        "count": 1,
-        "uniques": 1
-      }
-    ]
+    "top_paths": []
   },
   "latest_release": {
     "name": "1.2.2",

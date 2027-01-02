@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 80,
-    "clones_unique": 37,
-    "views_total": 39,
-    "views_unique": 36,
+    "clones_total": 81,
+    "clones_unique": 38,
+    "views_total": 40,
+    "views_unique": 37,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -70,6 +70,12 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/dhl-module-shipping-m2/issues/43",
+        "title": "/issues/43",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
         "title": "/blob/master/Block/Adminhtml/Order/Shipping/Address/Element/Separator.php",
         "count": 1,
@@ -78,12 +84,6 @@
       {
         "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/CONTRIBUTING.md",
         "title": "/blob/master/CONTRIBUTING.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-shipping-m2/blob/master/Model/Shipping/Carrier.php",
-        "title": "/blob/master/Model/Shipping/Carrier.php",
         "count": 1,
         "uniques": 1
       },

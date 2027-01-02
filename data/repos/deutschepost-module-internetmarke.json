@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 2,
     "external_contributors": 2,
-    "packagist_downloads": 256988,
+    "packagist_downloads": 257018,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,39 +43,21 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 5598,
+    "packagist_downloads": 5628,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 165,
-    "clones_unique": 48,
-    "views_total": 13,
-    "views_unique": 9,
-    "top_referrers": [
-      {
-        "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 89,
+    "clones_unique": 43,
+    "views_total": 8,
+    "views_unique": 8,
+    "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/7",
-        "title": "/issues/7",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/releases/tag/3.0.1",
         "title": "/releases/tag/3.0.1",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/deutschepost-module-internetmarke/issues",
-        "title": "/issues",
-        "count": 3,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke",
@@ -92,6 +74,12 @@
       {
         "path": "/lufox-digital/deutschepost-module-internetmarke/issues/1",
         "title": "/issues/1",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/deutschepost-module-internetmarke/issues/7",
+        "title": "/issues/7",
         "count": 1,
         "uniques": 1
       },
@@ -123,9 +111,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 256988,
-    "monthly": 5598,
-    "daily": 56,
+    "total": 257018,
+    "monthly": 5628,
+    "daily": 40,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,

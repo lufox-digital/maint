@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 44081,
+    "packagist_downloads": 44390,
     "ghcr_downloads": 0,
     "dependents_repos": 50,
     "dependents_packages": 0
@@ -50,22 +50,17 @@
     "prs_opened": 6,
     "prs_merged": 6,
     "releases": 1,
-    "packagist_downloads": 10794,
+    "packagist_downloads": 11103,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 548,
-    "clones_unique": 130,
-    "views_total": 17,
-    "views_unique": 16,
+    "clones_total": 590,
+    "clones_unique": 151,
+    "views_total": 16,
+    "views_unique": 15,
     "top_referrers": [
       {
         "referrer": "Bing",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "Google",
         "count": 1,
         "uniques": 1
       }
@@ -74,8 +69,8 @@
       {
         "path": "/lufox-digital/composer-agent-skill-plugin",
         "title": "Overview",
-        "count": 8,
-        "uniques": 7
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/composer-agent-skill-plugin/actions/workflows/ci.yml",
@@ -102,8 +97,8 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/docs/adr/002-trust-prompt-allow-plugins.md",
-        "title": "/blob/main/docs/adr/002-trust-prompt-allow-plugins.md",
+        "path": "/lufox-digital/composer-agent-skill-plugin/blob/main/docs/adr/009-direct-skills-lifecycle-blocking-policy.md",
+        "title": "/blob/main/docs/adr/009-direct-skills-lifecycle-blocking-policy.md",
         "count": 1,
         "uniques": 1
       },
@@ -173,9 +168,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 44081,
-    "monthly": 10794,
-    "daily": 329,
+    "total": 44390,
+    "monthly": 11103,
+    "daily": 342,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,

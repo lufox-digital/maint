@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-12-21T13:03:54Z",
-  "pushed_at": "2026-12-25T17:22:13Z",
+  "pushed_at": "2027-01-01T23:38:41Z",
   "updated_at": "2026-12-23T10:23:03Z",
   "composer_name": "lufox/lf-be-email-confirm",
   "lifetime": {
@@ -18,11 +18,11 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 0,
+    "open_issues_plus_prs": 2,
     "commits": 54,
     "issues_open": 0,
     "issues_closed": 0,
-    "prs_open": 0,
+    "prs_open": 2,
     "prs_merged": 4,
     "prs_closed_unmerged": 0,
     "issues_total": 0,
@@ -30,7 +30,7 @@
     "release_downloads": 10,
     "contributors": 1,
     "external_contributors": 0,
-    "packagist_downloads": 3,
+    "packagist_downloads": 4,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -38,14 +38,14 @@
   "recent_30d": {
     "commits": 54,
     "issues_opened": 0,
-    "prs_opened": 4,
+    "prs_opened": 6,
     "prs_merged": 4,
     "releases": 1,
-    "packagist_downloads": 3,
+    "packagist_downloads": 4,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 823,
+    "clones_total": 826,
     "clones_unique": 130,
     "views_total": 3,
     "views_unique": 1,
@@ -86,9 +86,9 @@
   ],
   "packagist": {
     "name": "lufox/lf-be-email-confirm",
-    "total": 3,
-    "monthly": 3,
-    "daily": 0,
+    "total": 4,
+    "monthly": 4,
+    "daily": 1,
     "url": "https://packagist.org/packages/lufox/lf-be-email-confirm"
   },
   "ghcr": null,

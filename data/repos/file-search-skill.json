@@ -47,15 +47,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5224,
-    "clones_unique": 441,
-    "views_total": 76,
-    "views_unique": 53,
+    "clones_total": 5139,
+    "clones_unique": 446,
+    "views_total": 77,
+    "views_unique": 54,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 21,
-        "uniques": 14
+        "count": 19,
+        "uniques": 13
       },
       {
         "referrer": "search.brave.com",
@@ -83,7 +83,7 @@
         "path": "/lufox-digital/file-search-skill",
         "title": "Overview",
         "count": 37,
-        "uniques": 30
+        "uniques": 31
       },
       {
         "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/SKILL.md",
@@ -92,16 +92,10 @@
         "uniques": 7
       },
       {
-        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/fd-guide.md",
-        "title": "/blob/main/skills/file-search/references/fd-guide.md",
-        "count": 5,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/file-search-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 3,
-        "uniques": 3
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/file-search-skill/releases",
@@ -112,6 +106,18 @@
       {
         "path": "/lufox-digital/file-search-skill/blob/5c0107e3293e2a223551149cacef97d3ee9d214d/skills/file-search/references/rga-guide.md",
         "title": "/blob/5c0107e3293e2a223551149cacef97d3ee9d214d/skills/file-search/references/rga-guide.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/file-search-skill/blob/main/skills/file-search/references/fd-guide.md",
+        "title": "/blob/main/skills/file-search/references/fd-guide.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/file-search-skill/commit/361e92b90774b0f6774a36ba141f0350805c221a",
+        "title": "/commit/361e92b90774b0f6774a36ba141f0350805c221a",
         "count": 2,
         "uniques": 2
       },
@@ -130,12 +136,6 @@
       {
         "path": "/lufox-digital/file-search-skill/blob/1d9faabc55c95392956c4df4fcf351e0faffa21d/skills/file-search/references/semgrep-patterns.md",
         "title": "/blob/1d9faabc55c95392956c4df4fcf351e0faffa21d/skills/file-search/references/semgrep-patterns.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/file-search-skill/blob/31fb10f602722d48a88be7d4b5f4478f13d0bde6/skills/file-search/references/search-strategies.md",
-        "title": "/blob/31fb10f602722d48a88be7d4b5f4478f13d0bde6/skills/file-search/references/search-strategies.md",
         "count": 1,
         "uniques": 1
       }

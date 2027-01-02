@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-06-24T21:38:38Z",
-  "pushed_at": "2026-12-30T18:58:11Z",
+  "pushed_at": "2027-01-01T23:06:11Z",
   "updated_at": "2026-11-09T19:09:25Z",
   "composer_name": "netresearch/sdk-eu-vat",
   "lifetime": {
@@ -28,11 +28,11 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 4,
-    "commits": 102,
+    "commits": 103,
     "issues_open": 1,
     "issues_closed": 2,
     "prs_open": 3,
-    "prs_merged": 32,
+    "prs_merged": 33,
     "prs_closed_unmerged": 21,
     "issues_total": 3,
     "releases": 8,
@@ -45,21 +45,27 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 7,
+    "commits": 8,
     "issues_opened": 0,
-    "prs_opened": 7,
-    "prs_merged": 7,
+    "prs_opened": 8,
+    "prs_merged": 8,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 223,
-    "clones_unique": 64,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 238,
+    "clones_unique": 70,
+    "views_total": 8,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/sdk-eu-vat",
+        "title": "Overview",
+        "count": 3,
+        "uniques": 3
+      },
       {
         "path": "/lufox-digital/sdk-eu-vat/blob/4b54edf41d3fb836b46d6a1a860e49033961981b/docs/performance.md",
         "title": "/blob/4b54edf41d3fb836b46d6a1a860e49033961981b/docs/performance.md",
@@ -67,14 +73,14 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/sdk-eu-vat",
-        "title": "Overview",
+        "path": "/lufox-digital/sdk-eu-vat/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
+        "title": "/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/sdk-eu-vat/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
-        "title": "/blob/d09c5c8eb65a19495e8be8ad737a776ca6f07dd7/README.md",
+        "path": "/lufox-digital/sdk-eu-vat/graphs/code-frequency",
+        "title": "/graphs/code-frequency",
         "count": 1,
         "uniques": 1
       },
@@ -105,7 +111,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 8,
+      "contributions": 9,
       "url": "https://github.com/apps/renovate"
     }
   ],
@@ -122,7 +128,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/sdk-eu-vat/network/dependents"
   },
-  "estimated_downstream_reach": 35,
-  "blast_radius": 35,
+  "estimated_downstream_reach": 36,
+  "blast_radius": 36,
   "archived": false
 }

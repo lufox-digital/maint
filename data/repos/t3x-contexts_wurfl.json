@@ -13,7 +13,7 @@
   "homepage": "https://github.com/lufox-digital/t3x-contexts_wurfl",
   "default_branch": "main",
   "created_at": "2013-04-12T08:21:51Z",
-  "pushed_at": "2026-12-25T20:14:48Z",
+  "pushed_at": "2027-01-01T23:37:52Z",
   "updated_at": "2026-12-15T20:24:28Z",
   "composer_name": "netresearch/contexts-wurfl",
   "lifetime": {
@@ -21,11 +21,11 @@
     "forks": 2,
     "watchers": 8,
     "network": 2,
-    "open_issues_plus_prs": 1,
+    "open_issues_plus_prs": 2,
     "commits": 325,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 0,
+    "prs_open": 1,
     "prs_merged": 81,
     "prs_closed_unmerged": 21,
     "issues_total": 4,
@@ -41,17 +41,17 @@
   "recent_30d": {
     "commits": 27,
     "issues_opened": 0,
-    "prs_opened": 11,
+    "prs_opened": 12,
     "prs_merged": 10,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 698,
-    "clones_unique": 99,
-    "views_total": 5,
-    "views_unique": 5,
+    "clones_total": 708,
+    "clones_unique": 101,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
@@ -69,12 +69,6 @@
       {
         "path": "/lufox-digital/t3x-contexts_wurfl/commits/master",
         "title": "/commits/master",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-contexts_wurfl/tree/main/Documentation",
-        "title": "/tree/main/Documentation",
         "count": 1,
         "uniques": 1
       }

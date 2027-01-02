@@ -45,29 +45,35 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3263,
-    "clones_unique": 262,
-    "views_total": 44,
-    "views_unique": 31,
+    "clones_total": 3202,
+    "clones_unique": 263,
+    "views_total": 51,
+    "views_unique": 36,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 23,
-        "uniques": 18
+        "count": 25,
+        "uniques": 20
       }
     ],
     "top_paths": [
       {
         "path": "/lufox-digital/markdown-to-pdf-skill",
         "title": "Overview",
-        "count": 19,
-        "uniques": 15
+        "count": 21,
+        "uniques": 17
       },
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/SKILL.md",
         "title": "/blob/main/skills/markdown-to-pdf/SKILL.md",
-        "count": 13,
-        "uniques": 12
+        "count": 16,
+        "uniques": 15
+      },
+      {
+        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills/markdown-to-pdf",
+        "title": "/tree/main/skills/markdown-to-pdf",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/scripts/convert.py",
@@ -82,16 +88,16 @@
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills/markdown-to-pdf",
-        "title": "/tree/main/skills/markdown-to-pdf",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/netresearch/markdown-to-pdf-skill/releases",
         "title": "/releases",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/markdown-to-pdf-skill/issues/11",
+        "title": "/issues/11",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/releases",
@@ -108,12 +114,6 @@
       {
         "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/.claude-plugin",
         "title": "/tree/main/.claude-plugin",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/markdown-to-pdf-skill/tree/main/skills",
-        "title": "/tree/main/skills",
         "count": 1,
         "uniques": 1
       }

@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4705,
-    "clones_unique": 360,
-    "views_total": 40,
-    "views_unique": 10,
+    "clones_total": 4847,
+    "clones_unique": 391,
+    "views_total": 41,
+    "views_unique": 11,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -67,8 +67,8 @@
       {
         "path": "/lufox-digital/concourse-ci-skill",
         "title": "Overview",
-        "count": 7,
-        "uniques": 5
+        "count": 8,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/concourse-ci-skill/pull/76",

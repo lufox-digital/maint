@@ -12,50 +12,55 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-28T09:41:02Z",
-  "pushed_at": "2027-01-01T03:23:18Z",
+  "pushed_at": "2027-01-01T23:21:51Z",
   "updated_at": "2026-12-05T10:14:42Z",
   "composer_name": "netresearch/nr-vault",
   "lifetime": {
     "stars": 8,
-    "forks": 0,
+    "forks": 1,
     "watchers": 2,
-    "network": 0,
-    "open_issues_plus_prs": 19,
-    "commits": 2663,
-    "issues_open": 10,
-    "issues_closed": 85,
-    "prs_open": 9,
-    "prs_merged": 595,
-    "prs_closed_unmerged": 39,
+    "network": 1,
+    "open_issues_plus_prs": 8,
+    "commits": 2721,
+    "issues_open": 4,
+    "issues_closed": 91,
+    "prs_open": 4,
+    "prs_merged": 608,
+    "prs_closed_unmerged": 40,
     "issues_total": 95,
     "releases": 58,
-    "release_downloads": 1651,
+    "release_downloads": 1661,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 258802,
+    "packagist_downloads": 259243,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 296,
+    "commits": 354,
     "issues_opened": 21,
-    "prs_opened": 84,
-    "prs_merged": 69,
+    "prs_opened": 93,
+    "prs_merged": 82,
     "releases": 5,
-    "packagist_downloads": 33254,
+    "packagist_downloads": 33695,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 16141,
-    "clones_unique": 607,
-    "views_total": 48,
-    "views_unique": 46,
+    "clones_total": 17153,
+    "clones_unique": 621,
+    "views_total": 45,
+    "views_unique": 44,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
@@ -66,32 +71,14 @@
         "uniques": 4
       },
       {
-        "path": "/lufox-digital/t3x-nr-vault/issues/created_by/633)).",
-        "title": "/issues/created_by/633)).",
+        "path": "/lufox-digital/t3x-nr-vault/blob/d6f5e41281a40ccfd2d54b6280410e52fe7367b8/.github/CODEOWNERS",
+        "title": "/blob/d6f5e41281a40ccfd2d54b6280410e52fe7367b8/.github/CODEOWNERS",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-vault/pull/621",
-        "title": "/pull/621",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault",
-        "title": "Overview",
-        "count": 3,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-nr-vault/actions",
         "title": "/actions",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-vault/blob/d6f5e41281a40ccfd2d54b6280410e52fe7367b8/.github/CODEOWNERS",
-        "title": "/blob/d6f5e41281a40ccfd2d54b6280410e52fe7367b8/.github/CODEOWNERS",
         "count": 2,
         "uniques": 2
       },
@@ -118,6 +105,24 @@
         "title": "/blob/082d872467da28b1dad2d6a14090c2b84a5e74d7/.github/CODEOWNERS",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/blob/HEAD/docs/api.md",
+        "title": "/blob/HEAD/docs/api.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/blob/HEAD/docs/use-cases.md",
+        "title": "/blob/HEAD/docs/use-cases.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-vault/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -130,7 +135,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 2398,
+      "contributions": 2456,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -156,9 +161,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-vault",
-    "total": 258802,
-    "monthly": 33254,
-    "daily": 1417,
+    "total": 259243,
+    "monthly": 33695,
+    "daily": 1165,
     "url": "https://packagist.org/packages/netresearch/nr-vault"
   },
   "ghcr": null,
@@ -167,7 +172,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-vault/network/dependents"
   },
-  "estimated_downstream_reach": 690,
-  "blast_radius": 690,
+  "estimated_downstream_reach": 705,
+  "blast_radius": 705,
   "archived": false
 }

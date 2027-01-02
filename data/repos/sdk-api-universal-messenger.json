@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 9482,
+    "packagist_downloads": 9535,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -48,12 +48,12 @@
     "prs_opened": 8,
     "prs_merged": 7,
     "releases": 1,
-    "packagist_downloads": 2189,
+    "packagist_downloads": 2242,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 272,
-    "clones_unique": 60,
+    "clones_total": 356,
+    "clones_unique": 65,
     "views_total": 4,
     "views_unique": 4,
     "top_referrers": [],
@@ -108,9 +108,9 @@
   ],
   "packagist": {
     "name": "netresearch/sdk-api-universal-messenger",
-    "total": 9482,
-    "monthly": 2189,
-    "daily": 489,
+    "total": 9535,
+    "monthly": 2242,
+    "daily": 295,
     "url": "https://packagist.org/packages/netresearch/sdk-api-universal-messenger"
   },
   "ghcr": null,

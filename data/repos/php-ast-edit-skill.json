@@ -52,23 +52,18 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 18101,
-    "clones_unique": 261,
-    "views_total": 11,
-    "views_unique": 8,
+    "clones_total": 17164,
+    "clones_unique": 260,
+    "views_total": 6,
+    "views_unique": 6,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 5,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "lufox-digital.github.io",
         "count": 1,
         "uniques": 1
       }
@@ -77,24 +72,12 @@
       {
         "path": "/lufox-digital/php-ast-edit-skill",
         "title": "Overview",
-        "count": 6,
-        "uniques": 5
-      },
-      {
-        "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
-        "title": "/blob/main/benchmarks/agent-economics/results/2026-09-11-intent-command/REPORT.md",
-        "count": 2,
-        "uniques": 2
+        "count": 4,
+        "uniques": 4
       },
       {
         "path": "/lufox-digital/php-ast-edit-skill/blob/ce9e12bf6a4ccd5546a11c69fb02b2a39690fdbd/skills/php-structured-edit/references/enforcement.md",
         "title": "/blob/ce9e12bf6a4ccd5546a11c69fb02b2a39690fdbd/skills/php-structured-edit/references/enforcement.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/php-ast-edit-skill/blob/main/benchmarks/agent-economics/results/2026-09-10-agent-report/REPORT.md",
-        "title": "/blob/main/benchmarks/agent-economics/results/2026-09-10-agent-report/REPORT.md",
         "count": 1,
         "uniques": 1
       },

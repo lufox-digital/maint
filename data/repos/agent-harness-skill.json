@@ -18,7 +18,7 @@
   "homepage": "https://github.com/lufox-digital/claude-code-marketplace",
   "default_branch": "main",
   "created_at": "2026-03-22T09:31:51Z",
-  "pushed_at": "2026-12-31T13:21:57Z",
+  "pushed_at": "2027-01-01T08:32:19Z",
   "updated_at": "2026-12-29T18:27:52Z",
   "composer_name": null,
   "lifetime": {
@@ -27,11 +27,11 @@
     "watchers": 1,
     "network": 2,
     "open_issues_plus_prs": 2,
-    "commits": 486,
+    "commits": 489,
     "issues_open": 2,
     "issues_closed": 8,
     "prs_open": 0,
-    "prs_merged": 177,
+    "prs_merged": 178,
     "prs_closed_unmerged": 5,
     "issues_total": 10,
     "releases": 29,
@@ -44,32 +44,27 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 131,
+    "commits": 134,
     "issues_opened": 2,
-    "prs_opened": 49,
-    "prs_merged": 48,
+    "prs_opened": 50,
+    "prs_merged": 49,
     "releases": 9,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8230,
-    "clones_unique": 535,
-    "views_total": 110,
-    "views_unique": 65,
+    "clones_total": 8023,
+    "clones_unique": 548,
+    "views_total": 87,
+    "views_unique": 66,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 8,
-        "uniques": 8
+        "count": 7,
+        "uniques": 7
       },
       {
         "referrer": "Bing",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
         "count": 1,
         "uniques": 1
       }
@@ -78,8 +73,8 @@
       {
         "path": "/lufox-digital/agent-harness-skill",
         "title": "Overview",
-        "count": 9,
-        "uniques": 9
+        "count": 6,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/agent-harness-skill/actions/runs/51178136499",
@@ -146,7 +141,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 343,
+      "contributions": 346,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -187,7 +182,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/agent-harness-skill/network/dependents"
   },
-  "estimated_downstream_reach": 197,
-  "blast_radius": 197,
+  "estimated_downstream_reach": 198,
+  "blast_radius": 198,
   "archived": false
 }

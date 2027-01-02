@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2013-11-11T10:09:55Z",
-  "pushed_at": "2026-12-08T15:17:06Z",
+  "pushed_at": "2027-01-01T23:24:28Z",
   "updated_at": "2026-12-04T11:39:08Z",
   "composer_name": "netresearch/jira-export",
   "lifetime": {
@@ -23,11 +23,11 @@
     "watchers": 9,
     "network": 7,
     "open_issues_plus_prs": 1,
-    "commits": 56,
+    "commits": 57,
     "issues_open": 1,
     "issues_closed": 2,
     "prs_open": 0,
-    "prs_merged": 19,
+    "prs_merged": 20,
     "prs_closed_unmerged": 1,
     "issues_total": 3,
     "releases": 0,
@@ -40,28 +40,23 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 3,
+    "commits": 4,
     "issues_opened": 0,
-    "prs_opened": 2,
-    "prs_merged": 3,
+    "prs_opened": 3,
+    "prs_merged": 4,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 45,
-    "clones_unique": 36,
-    "views_total": 7,
-    "views_unique": 6,
+    "clones_total": 44,
+    "clones_unique": 35,
+    "views_total": 6,
+    "views_unique": 5,
     "top_referrers": [
       {
         "referrer": "DuckDuckGo",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "referrer": "github.com",
-        "count": 1,
         "uniques": 1
       },
       {
@@ -74,8 +69,8 @@
       {
         "path": "/lufox-digital/jira-export",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/jira-export/issues/4",
@@ -101,7 +96,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 19,
+      "contributions": 20,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -137,7 +132,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/jira-export/network/dependents"
   },
-  "estimated_downstream_reach": 45,
-  "blast_radius": 45,
+  "estimated_downstream_reach": 46,
+  "blast_radius": 46,
   "archived": false
 }

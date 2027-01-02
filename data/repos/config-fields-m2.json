@@ -35,7 +35,7 @@
     "release_downloads": 0,
     "contributors": 8,
     "external_contributors": 4,
-    "packagist_downloads": 410155,
+    "packagist_downloads": 410185,
     "ghcr_downloads": 0,
     "dependents_repos": 20,
     "dependents_packages": 3
@@ -46,25 +46,25 @@
     "prs_opened": 5,
     "prs_merged": 5,
     "releases": 0,
-    "packagist_downloads": 7649,
+    "packagist_downloads": 7679,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 157,
-    "clones_unique": 52,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 87,
+    "clones_unique": 54,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
-        "path": "/lufox-digital/config-fields-m2",
-        "title": "Overview",
-        "count": 1,
-        "uniques": 1
-      },
-      {
         "path": "/lufox-digital/config-fields-m2/releases/tag/1.0.0",
         "title": "/releases/tag/1.0.0",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/config-fields-m2",
+        "title": "Overview",
         "count": 1,
         "uniques": 1
       },
@@ -126,9 +126,9 @@
   ],
   "packagist": {
     "name": "netresearch/config-fields-m2",
-    "total": 410155,
-    "monthly": 7649,
-    "daily": 97,
+    "total": 410185,
+    "monthly": 7679,
+    "daily": 45,
     "url": "https://packagist.org/packages/netresearch/config-fields-m2"
   },
   "ghcr": null,

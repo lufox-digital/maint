@@ -36,7 +36,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 4,
-    "packagist_downloads": 284729,
+    "packagist_downloads": 284759,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 2
@@ -47,22 +47,16 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 2,
-    "packagist_downloads": 5772,
+    "packagist_downloads": 5802,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 120,
+    "clones_total": 118,
     "clones_unique": 58,
-    "views_total": 13,
-    "views_unique": 11,
+    "views_total": 14,
+    "views_unique": 12,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 3,
-        "uniques": 3
-      },
       {
         "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/README.md",
         "title": "/blob/main/README.md",
@@ -70,10 +64,22 @@
         "uniques": 3
       },
       {
+        "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/lufox-digital/dhl-module-carrier-paket/commits/main/README.md",
         "title": "/commits/main/README.md",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-module-carrier-paket/blob/main/CHANGELOG.md",
@@ -90,6 +96,12 @@
       {
         "path": "/lufox-digital/dhl-module-carrier-paket/tree/3647a7bfe3bd9c06ff988a282299da2f91e7dad3",
         "title": "/tree/3647a7bfe3bd9c06ff988a282299da2f91e7dad3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-carrier-paket/wiki",
+        "title": "/wiki",
         "count": 1,
         "uniques": 1
       },
@@ -147,9 +159,9 @@
   ],
   "packagist": {
     "name": "dhl/module-carrier-paket",
-    "total": 284729,
-    "monthly": 5772,
-    "daily": 56,
+    "total": 284759,
+    "monthly": 5802,
+    "daily": 40,
     "url": "https://packagist.org/packages/dhl/module-carrier-paket"
   },
   "ghcr": null,

@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:20Z",
-  "pushed_at": "2026-12-31T13:22:50Z",
+  "pushed_at": "2027-01-01T11:32:20Z",
   "updated_at": "2026-12-23T09:21:03Z",
   "composer_name": null,
   "lifetime": {
@@ -23,15 +23,15 @@
     "watchers": 2,
     "network": 5,
     "open_issues_plus_prs": 2,
-    "commits": 740,
+    "commits": 745,
     "issues_open": 2,
     "issues_closed": 2,
     "prs_open": 0,
-    "prs_merged": 250,
+    "prs_merged": 252,
     "prs_closed_unmerged": 4,
     "issues_total": 4,
-    "releases": 62,
-    "release_downloads": 1110,
+    "releases": 63,
+    "release_downloads": 1116,
     "contributors": 5,
     "external_contributors": 1,
     "packagist_downloads": 0,
@@ -40,24 +40,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 108,
+    "commits": 113,
     "issues_opened": 1,
-    "prs_opened": 46,
-    "prs_merged": 46,
-    "releases": 7,
+    "prs_opened": 48,
+    "prs_merged": 48,
+    "releases": 8,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 18008,
-    "clones_unique": 628,
-    "views_total": 324,
-    "views_unique": 167,
+    "clones_total": 17473,
+    "clones_unique": 660,
+    "views_total": 320,
+    "views_unique": 162,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 102,
-        "uniques": 59
+        "count": 99,
+        "uniques": 55
       },
       {
         "referrer": "github.com",
@@ -104,14 +104,8 @@
       {
         "path": "/lufox-digital/php-modernization-skill",
         "title": "Overview",
-        "count": 153,
-        "uniques": 93
-      },
-      {
-        "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization",
-        "title": "/tree/main/skills/php-modernization",
-        "count": 20,
-        "uniques": 12
+        "count": 151,
+        "uniques": 90
       },
       {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/SKILL.md",
@@ -120,9 +114,15 @@
         "uniques": 16
       },
       {
+        "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization",
+        "title": "/tree/main/skills/php-modernization",
+        "count": 18,
+        "uniques": 10
+      },
+      {
         "path": "/lufox-digital/php-modernization-skill/blob/main/skills/php-modernization/references/php-8.4.md",
         "title": "/blob/main/skills/php-modernization/references/php-8.4.md",
-        "count": 10,
+        "count": 9,
         "uniques": 9
       },
       {
@@ -132,16 +132,16 @@
         "uniques": 6
       },
       {
-        "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization/references",
-        "title": "/tree/main/skills/php-modernization/references",
-        "count": 6,
-        "uniques": 5
-      },
-      {
         "path": "/lufox-digital/php-modernization-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 5,
-        "uniques": 5
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/lufox-digital/php-modernization-skill/pulls",
+        "title": "/pulls",
+        "count": 6,
+        "uniques": 6
       },
       {
         "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization/scripts",
@@ -150,29 +150,29 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/php-modernization-skill/pulls",
-        "title": "/pulls",
+        "path": "/lufox-digital/php-modernization-skill/tree/main/skills/php-modernization/references",
+        "title": "/tree/main/skills/php-modernization/references",
         "count": 4,
-        "uniques": 4
+        "uniques": 3
       },
       {
-        "path": "/lufox-digital/php-modernization-skill/tree/main/fixtures",
-        "title": "/tree/main/fixtures",
+        "path": "/lufox-digital/php-modernization-skill/releases",
+        "title": "/releases",
         "count": 4,
-        "uniques": 4
+        "uniques": 2
       }
     ]
   },
   "latest_release": {
-    "name": "v2.1.5",
-    "tag_name": "v2.1.5",
-    "published_at": "2026-12-31T13:23:34Z",
-    "url": "https://github.com/lufox-digital/php-modernization-skill/releases/tag/v2.1.5"
+    "name": "v2.1.6",
+    "tag_name": "v2.1.6",
+    "published_at": "2027-01-01T11:32:48Z",
+    "url": "https://github.com/lufox-digital/php-modernization-skill/releases/tag/v2.1.6"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 598,
+      "contributions": 603,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -203,7 +203,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/php-modernization-skill/network/dependents"
   },
-  "estimated_downstream_reach": 267,
-  "blast_radius": 267,
+  "estimated_downstream_reach": 269,
+  "blast_radius": 269,
   "archived": false
 }

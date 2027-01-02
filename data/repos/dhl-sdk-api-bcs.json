@@ -57,10 +57,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 142,
-    "clones_unique": 41,
-    "views_total": 15,
-    "views_unique": 14,
+    "clones_total": 146,
+    "clones_unique": 43,
+    "views_total": 14,
+    "views_unique": 13,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -102,12 +102,6 @@
       {
         "path": "/lufox-digital/dhl-sdk-api-bcs/issues",
         "title": "/issues",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-sdk-api-bcs/issues/16",
-        "title": "/issues/16",
         "count": 1,
         "uniques": 1
       },

@@ -31,7 +31,7 @@
     "contributors": 1,
     "external_contributors": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 132,
+    "ghcr_downloads": 134,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -42,7 +42,7 @@
     "prs_merged": 2,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 132
+    "ghcr_downloads": 134
   },
   "traffic_14d": {
     "clones_total": 344,
@@ -66,12 +66,12 @@
       {
         "package": "agent-skills-mcp",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/agent-skills-mcp",
-        "total": 132,
-        "thirty_day": 132
+        "total": 134,
+        "thirty_day": 134
       }
     ],
-    "total": 132,
-    "thirty_day": 132
+    "total": 134,
+    "thirty_day": 134
   },
   "dependents": {
     "repositories": 0,

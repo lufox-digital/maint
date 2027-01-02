@@ -51,10 +51,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5388,
-    "clones_unique": 281,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 5295,
+    "clones_unique": 293,
+    "views_total": 10,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -78,6 +78,18 @@
       {
         "path": "/lufox-digital/typo3-typoscript-ref-skill/issues/33",
         "title": "/issues/33",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/pull/11",
+        "title": "/pull/11",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-typoscript-ref-skill/pull/12",
+        "title": "/pull/12",
         "count": 1,
         "uniques": 1
       },

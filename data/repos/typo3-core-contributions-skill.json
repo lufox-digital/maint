@@ -55,23 +55,23 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6083,
-    "clones_unique": 375,
+    "clones_total": 6071,
+    "clones_unique": 389,
     "views_total": 14,
     "views_unique": 13,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/lufox-digital/typo3-core-contributions-skill",
         "title": "Overview",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/typo3-core-contributions-skill/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/HEAD/LICENSE-CC-BY-SA-4.0",
@@ -88,12 +88,6 @@
       {
         "path": "/lufox-digital/typo3-core-contributions-skill/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
         "title": "/blob/a9c213a11391eed962b983d10fa2485d1173d803/skills/typo3-core-contributions/references/ddev-setup-workflow.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/typo3-core-contributions-skill/blob/main/README.md",
-        "title": "/blob/main/README.md",
         "count": 1,
         "uniques": 1
       },

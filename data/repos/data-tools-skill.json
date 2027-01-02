@@ -47,10 +47,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5600,
-    "clones_unique": 360,
-    "views_total": 24,
-    "views_unique": 10,
+    "clones_total": 5585,
+    "clones_unique": 365,
+    "views_total": 22,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -72,19 +72,13 @@
       {
         "path": "/lufox-digital/data-tools-skill",
         "title": "Overview",
-        "count": 6,
-        "uniques": 4
+        "count": 5,
+        "uniques": 3
       },
       {
         "path": "/lufox-digital/data-tools-skill/tree/main/skills/data-tools",
         "title": "/tree/main/skills/data-tools",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/data-tools-skill/actions/runs/25654416125",
-        "title": "/actions/runs/25654416125",
-        "count": 1,
         "uniques": 1
       },
       {
@@ -126,6 +120,12 @@
       {
         "path": "/lufox-digital/data-tools-skill/blob/main/scripts/test_pre_bash_structured_warn.py",
         "title": "/blob/main/scripts/test_pre_bash_structured_warn.py",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/data-tools-skill/blob/main/scripts/verify-harness.sh",
+        "title": "/blob/main/scripts/verify-harness.sh",
         "count": 1,
         "uniques": 1
       }

@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3714,
-    "clones_unique": 203,
-    "views_total": 2,
-    "views_unique": 2,
+    "clones_total": 3626,
+    "clones_unique": 201,
+    "views_total": 3,
+    "views_unique": 3,
     "top_referrers": [],
     "top_paths": [
       {
@@ -60,6 +60,12 @@
       {
         "path": "/lufox-digital/typo3-a11y-skill/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
         "title": "/blob/8d7439320bc81e080d3c030d0c039735c463100c/skills/typo3-a11y/references/patterns-language-switcher.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-a11y-skill/blob/main/skills/typo3-a11y/references/patterns-toast-notification.md",
+        "title": "/blob/main/skills/typo3-a11y/references/patterns-toast-notification.md",
         "count": 1,
         "uniques": 1
       }

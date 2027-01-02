@@ -53,10 +53,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 768,
+    "clones_total": 778,
     "clones_unique": 107,
-    "views_total": 6,
-    "views_unique": 6,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
       {
@@ -78,6 +78,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-sync/blob/master/.github/workflows/release.yml",
+        "title": "/blob/master/.github/workflows/release.yml",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-sync/blob/master/docs/ARCHITECTURE.md",
         "title": "/blob/master/docs/ARCHITECTURE.md",
         "count": 1,
@@ -90,8 +96,20 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-sync/pull/67",
+        "title": "/pull/67",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-sync/tags",
         "title": "/tags",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/t3x-sync/tree/master/Resources",
+        "title": "/tree/master/Resources",
         "count": 1,
         "uniques": 1
       }

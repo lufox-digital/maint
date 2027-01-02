@@ -54,10 +54,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6146,
-    "clones_unique": 515,
-    "views_total": 45,
-    "views_unique": 42,
+    "clones_total": 6382,
+    "clones_unique": 539,
+    "views_total": 44,
+    "views_unique": 41,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -84,8 +84,8 @@
       {
         "path": "/lufox-digital/docker-development-skill",
         "title": "Overview",
-        "count": 25,
-        "uniques": 25
+        "count": 24,
+        "uniques": 24
       },
       {
         "path": "/lufox-digital/docker-development-skill/issues",
@@ -102,12 +102,6 @@
       {
         "path": "/lufox-digital/docker-development-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/docker-development-skill/blob/main/skills/docker-development/SKILL.md",
-        "title": "/blob/main/skills/docker-development/SKILL.md",
         "count": 2,
         "uniques": 2
       },
@@ -138,6 +132,12 @@
       {
         "path": "/lufox-digital/docker-development-skill/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/docker-development-skill/blob/main/LICENSE-MIT",
+        "title": "/blob/main/LICENSE-MIT",
         "count": 1,
         "uniques": 1
       }

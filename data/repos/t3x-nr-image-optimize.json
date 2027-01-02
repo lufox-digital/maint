@@ -17,7 +17,7 @@
   "homepage": "https://extensions.typo3.org/extension/nr_image_optimize",
   "default_branch": "main",
   "created_at": "2025-09-12T06:59:28Z",
-  "pushed_at": "2027-01-01T03:39:29Z",
+  "pushed_at": "2027-01-01T23:39:00Z",
   "updated_at": "2026-11-12T09:43:16Z",
   "composer_name": "netresearch/nr-image-optimize",
   "lifetime": {
@@ -26,49 +26,49 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 4,
-    "commits": 750,
+    "commits": 755,
     "issues_open": 2,
     "issues_closed": 16,
     "prs_open": 2,
-    "prs_merged": 247,
+    "prs_merged": 254,
     "prs_closed_unmerged": 16,
     "issues_total": 18,
-    "releases": 32,
-    "release_downloads": 201,
+    "releases": 34,
+    "release_downloads": 221,
     "contributors": 9,
     "external_contributors": 3,
-    "packagist_downloads": 4210,
+    "packagist_downloads": 4219,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 73,
+    "commits": 78,
     "issues_opened": 2,
-    "prs_opened": 29,
-    "prs_merged": 27,
-    "releases": 4,
-    "packagist_downloads": 603,
+    "prs_opened": 36,
+    "prs_merged": 34,
+    "releases": 6,
+    "packagist_downloads": 612,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1562,
-    "clones_unique": 120,
-    "views_total": 8,
-    "views_unique": 8,
+    "clones_total": 3302,
+    "clones_unique": 174,
+    "views_total": 9,
+    "views_unique": 9,
     "top_referrers": [],
     "top_paths": [
+      {
+        "path": "/lufox-digital/t3x-nr-image-optimize/blob/HEAD/LICENSE",
+        "title": "/blob/HEAD/LICENSE",
+        "count": 2,
+        "uniques": 2
+      },
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/releases/tag/v1.1.2",
         "title": "/releases/tag/v1.1.2",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-image-optimize/blob/HEAD/LICENSE",
-        "title": "/blob/HEAD/LICENSE",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/t3x-nr-image-optimize/blob/main/CHANGELOG.md",
@@ -103,15 +103,15 @@
     ]
   },
   "latest_release": {
-    "name": "v2.10.0",
-    "tag_name": "v2.10.0",
-    "published_at": "2027-01-01T01:45:05Z",
-    "url": "https://github.com/lufox-digital/t3x-nr-image-optimize/releases/tag/v2.10.0"
+    "name": "v2.10.1",
+    "tag_name": "v2.10.1",
+    "published_at": "2027-01-01T06:30:27Z",
+    "url": "https://github.com/lufox-digital/t3x-nr-image-optimize/releases/tag/v2.10.1"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 447,
+      "contributions": 452,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -157,8 +157,8 @@
   ],
   "packagist": {
     "name": "netresearch/nr-image-optimize",
-    "total": 4210,
-    "monthly": 603,
+    "total": 4219,
+    "monthly": 612,
     "daily": 21,
     "url": "https://packagist.org/packages/netresearch/nr-image-optimize"
   },
@@ -168,7 +168,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-nr-image-optimize/network/dependents"
   },
-  "estimated_downstream_reach": 274,
-  "blast_radius": 274,
+  "estimated_downstream_reach": 281,
+  "blast_radius": 281,
   "archived": false
 }

@@ -56,9 +56,9 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7664,
-    "clones_unique": 443,
-    "views_total": 12,
+    "clones_total": 7817,
+    "clones_unique": 470,
+    "views_total": 11,
     "views_unique": 10,
     "top_referrers": [
       {
@@ -68,7 +68,7 @@
       },
       {
         "referrer": "chatgpt.com",
-        "count": 2,
+        "count": 1,
         "uniques": 1
       }
     ],
@@ -76,14 +76,8 @@
       {
         "path": "/lufox-digital/typo3-conformance-skill",
         "title": "Overview",
-        "count": 5,
+        "count": 4,
         "uniques": 4
-      },
-      {
-        "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/checkpoints.yaml",
-        "title": "/blob/main/skills/typo3-conformance/checkpoints.yaml",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/lufox-digital/typo3-conformance-skill/blob/829fa23aa4a0b16e8fb342c45d354d83c391ee6b/skills/typo3-conformance/references/extension-architecture.md",
@@ -98,6 +92,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/typo3-conformance-skill/blob/de690d423b85d99e2ee4746f98aa7e50ec03d777/skills/typo3-conformance/references/ext-files-validation.md",
+        "title": "/blob/de690d423b85d99e2ee4746f98aa7e50ec03d777/skills/typo3-conformance/references/ext-files-validation.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/typo3-conformance-skill/blob/main/LICENSE-CC-BY-SA-4.0",
         "title": "/blob/main/LICENSE-CC-BY-SA-4.0",
         "count": 1,
@@ -106,6 +106,12 @@
       {
         "path": "/lufox-digital/typo3-conformance-skill/blob/main/commands/check.md",
         "title": "/blob/main/commands/check.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/checkpoints.yaml",
+        "title": "/blob/main/skills/typo3-conformance/checkpoints.yaml",
         "count": 1,
         "uniques": 1
       },

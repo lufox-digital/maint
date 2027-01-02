@@ -37,7 +37,7 @@
     "release_downloads": 0,
     "contributors": 4,
     "external_contributors": 2,
-    "packagist_downloads": 255269,
+    "packagist_downloads": 255299,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
@@ -48,11 +48,11 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 5407,
+    "packagist_downloads": 5437,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 31,
+    "clones_total": 32,
     "clones_unique": 28,
     "views_total": 2,
     "views_unique": 2,
@@ -102,9 +102,9 @@
   ],
   "packagist": {
     "name": "deutschepost/sdk-api-prodws",
-    "total": 255269,
-    "monthly": 5407,
-    "daily": 50,
+    "total": 255299,
+    "monthly": 5437,
+    "daily": 40,
     "url": "https://packagist.org/packages/deutschepost/sdk-api-prodws"
   },
   "ghcr": null,

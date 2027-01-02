@@ -57,15 +57,15 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 141,
-    "clones_unique": 65,
-    "views_total": 93,
-    "views_unique": 56,
+    "clones_total": 138,
+    "clones_unique": 63,
+    "views_total": 90,
+    "views_unique": 53,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 11,
-        "uniques": 8
+        "count": 10,
+        "uniques": 7
       },
       {
         "referrer": "packagist.org",
@@ -87,8 +87,8 @@
       {
         "path": "/lufox-digital/dhl-shipping-m2",
         "title": "Overview",
-        "count": 24,
-        "uniques": 13
+        "count": 23,
+        "uniques": 12
       },
       {
         "path": "/lufox-digital/dhl-shipping-m2/issues/86",
@@ -127,20 +127,20 @@
         "uniques": 3
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/issues/85",
-        "title": "/issues/85",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/lufox-digital/dhl-shipping-m2/releases",
         "title": "/releases",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/dhl-shipping-m2/forks",
+        "title": "/forks",
         "count": 2,
         "uniques": 2
       },
       {
-        "path": "/lufox-digital/dhl-shipping-m2/releases/tag/2.17.0",
-        "title": "/releases/tag/2.17.0",
+        "path": "/lufox-digital/dhl-shipping-m2/issues/85",
+        "title": "/issues/85",
         "count": 2,
         "uniques": 2
       }

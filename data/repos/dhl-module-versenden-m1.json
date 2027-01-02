@@ -53,16 +53,11 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 52,
-    "clones_unique": 32,
-    "views_total": 25,
+    "clones_total": 53,
+    "clones_unique": 31,
+    "views_total": 15,
     "views_unique": 14,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
       {
         "referrer": "bit.ly",
         "count": 1,
@@ -71,40 +66,22 @@
     ],
     "top_paths": [
       {
+        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/LICENSE.md",
+        "title": "/blob/main/LICENSE.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
         "path": "/lufox-digital/dhl-module-versenden-m1",
         "title": "Overview",
-        "count": 5,
-        "uniques": 4
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/commit/2e41c7a510b8da9b3dec4aa0a37ecc61e0b75d4b",
-        "title": "/commit/2e41c7a510b8da9b3dec4aa0a37ecc61e0b75d4b",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/commits/main",
-        "title": "/commits/main",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/activity",
-        "title": "/activity",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/LICENSE.md",
-        "title": "/blob/main/LICENSE.md",
-        "count": 1,
-        "uniques": 1
       },
       {
         "path": "/lufox-digital/dhl-module-versenden-m1/blob/main/doc/src/EndUserDoc.rst",
@@ -119,14 +96,32 @@
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/dhl-module-versenden-m1/issues",
-        "title": "/issues",
+        "path": "/lufox-digital/dhl-module-versenden-m1/commits/main/LICENSE.md",
+        "title": "/commits/main/LICENSE.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/lufox-digital/dhl-module-versenden-m1/issues/11",
-        "title": "/issues/11",
+        "path": "/lufox-digital/dhl-module-versenden-m1/issues/3",
+        "title": "/issues/3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/issues/5",
+        "title": "/issues/5",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/pulls",
+        "title": "/pulls",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/dhl-module-versenden-m1/pulse",
+        "title": "/pulse",
         "count": 1,
         "uniques": 1
       }

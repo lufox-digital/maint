@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-09T16:08:11Z",
-  "pushed_at": "2026-12-31T08:52:07Z",
+  "pushed_at": "2027-01-01T23:36:45Z",
   "updated_at": "2026-11-12T10:12:38Z",
   "composer_name": "netresearch/nr-passkeys-be",
   "lifetime": {
@@ -27,11 +27,11 @@
     "forks": 2,
     "watchers": 1,
     "network": 2,
-    "open_issues_plus_prs": 6,
+    "open_issues_plus_prs": 9,
     "commits": 1075,
     "issues_open": 5,
     "issues_closed": 11,
-    "prs_open": 1,
+    "prs_open": 4,
     "prs_merged": 256,
     "prs_closed_unmerged": 12,
     "issues_total": 16,
@@ -39,7 +39,7 @@
     "release_downloads": 508,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 37811,
+    "packagist_downloads": 37900,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
@@ -47,17 +47,17 @@
   "recent_30d": {
     "commits": 266,
     "issues_opened": 1,
-    "prs_opened": 61,
+    "prs_opened": 64,
     "prs_merged": 60,
     "releases": 6,
-    "packagist_downloads": 10614,
+    "packagist_downloads": 10703,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 15158,
-    "clones_unique": 507,
-    "views_total": 29,
-    "views_unique": 11,
+    "clones_total": 15304,
+    "clones_unique": 521,
+    "views_total": 31,
+    "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -178,9 +178,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-be",
-    "total": 37811,
-    "monthly": 10614,
-    "daily": 451,
+    "total": 37900,
+    "monthly": 10703,
+    "daily": 142,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
   },
   "ghcr": null,

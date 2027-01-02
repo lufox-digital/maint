@@ -30,7 +30,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 0,
-    "packagist_downloads": 351,
+    "packagist_downloads": 352,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -41,11 +41,11 @@
     "prs_opened": 9,
     "prs_merged": 9,
     "releases": 1,
-    "packagist_downloads": 106,
+    "packagist_downloads": 107,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1278,
+    "clones_total": 1283,
     "clones_unique": 103,
     "views_total": 4,
     "views_unique": 1,
@@ -96,9 +96,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-wellknown",
-    "total": 351,
-    "monthly": 106,
-    "daily": 3,
+    "total": 352,
+    "monthly": 107,
+    "daily": 2,
     "url": "https://packagist.org/packages/netresearch/nr-wellknown"
   },
   "ghcr": null,

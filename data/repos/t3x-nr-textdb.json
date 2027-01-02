@@ -44,7 +44,7 @@
     "release_downloads": 278,
     "contributors": 8,
     "external_contributors": 2,
-    "packagist_downloads": 6022,
+    "packagist_downloads": 6037,
     "ghcr_downloads": 0,
     "dependents_repos": 1,
     "dependents_packages": 0
@@ -54,28 +54,34 @@
     "issues_opened": 10,
     "prs_opened": 24,
     "prs_merged": 24,
-    "releases": 5,
-    "packagist_downloads": 874,
+    "releases": 3,
+    "packagist_downloads": 889,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1122,
-    "clones_unique": 141,
-    "views_total": 26,
-    "views_unique": 25,
+    "clones_total": 1135,
+    "clones_unique": 140,
+    "views_total": 24,
+    "views_unique": 24,
     "top_referrers": [],
     "top_paths": [
-      {
-        "path": "/lufox-digital/t3x-nr-textdb/pull/229",
-        "title": "/pull/229",
-        "count": 6,
-        "uniques": 5
-      },
       {
         "path": "/lufox-digital/t3x-nr-textdb",
         "title": "Overview",
         "count": 5,
         "uniques": 5
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-textdb/pull/229",
+        "title": "/pull/229",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/lufox-digital/t3x-nr-textdb/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/lufox-digital/t3x-nr-textdb/blob/08303482a54b6a824220e3fa7052e3c543e57313/Classes/Domain/Repository/TranslationRepository.php",
@@ -102,6 +108,12 @@
         "uniques": 1
       },
       {
+        "path": "/lufox-digital/t3x-nr-textdb/blob/657df572c3e4aad52acaa1dccd9ba4a99390a9a2/Classes/Domain/Repository/TranslationRepository.php",
+        "title": "/blob/657df572c3e4aad52acaa1dccd9ba4a99390a9a2/Classes/Domain/Repository/TranslationRepository.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/lufox-digital/t3x-nr-textdb/blob/bc07ac32a0f1e81d1bd71de96b6298179542d8bb/Tests/Unit/Domain/Model/TypeTest.php",
         "title": "/blob/bc07ac32a0f1e81d1bd71de96b6298179542d8bb/Tests/Unit/Domain/Model/TypeTest.php",
         "count": 1,
@@ -110,18 +122,6 @@
       {
         "path": "/lufox-digital/t3x-nr-textdb/blob/e41cf0568aa03b44879ddf8caa000c3675d5ce0e/Classes/Domain/Model/Environment.php",
         "title": "/blob/e41cf0568aa03b44879ddf8caa000c3675d5ce0e/Classes/Domain/Model/Environment.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-textdb/blob/ffa9d791a17cca212cf49016429b266a1e4fc40e/Tests/Unit/Controller/TranslationControllerTest.php",
-        "title": "/blob/ffa9d791a17cca212cf49016429b266a1e4fc40e/Tests/Unit/Controller/TranslationControllerTest.php",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/t3x-nr-textdb/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       }
@@ -177,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-textdb",
-    "total": 6022,
-    "monthly": 874,
-    "daily": 45,
+    "total": 6037,
+    "monthly": 889,
+    "daily": 21,
     "url": "https://packagist.org/packages/netresearch/nr-textdb"
   },
   "ghcr": null,

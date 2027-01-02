@@ -45,10 +45,10 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1167,
-    "clones_unique": 248,
-    "views_total": 10,
-    "views_unique": 4,
+    "clones_total": 1137,
+    "clones_unique": 257,
+    "views_total": 11,
+    "views_unique": 5,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -78,6 +78,12 @@
       {
         "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-api/SKILL.md",
         "title": "/blob/main/skills/oro-api/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/lufox-digital/orocommerce-skill/blob/main/skills/oro-functional-testing/references/acl-patterns.md",
+        "title": "/blob/main/skills/oro-functional-testing/references/acl-patterns.md",
         "count": 1,
         "uniques": 1
       },

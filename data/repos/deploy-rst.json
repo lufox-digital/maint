@@ -50,8 +50,8 @@
   "traffic_14d": {
     "clones_total": 46,
     "clones_unique": 34,
-    "views_total": 5,
-    "views_unique": 5,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
@@ -69,12 +69,6 @@
       {
         "path": "/lufox-digital/deploy-rst/forks",
         "title": "/forks",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/lufox-digital/deploy-rst/issues/5",
-        "title": "/issues/5",
         "count": 1,
         "uniques": 1
       },

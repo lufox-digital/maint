@@ -32,7 +32,7 @@
     "release_downloads": 1661,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 259243,
+    "packagist_downloads": 259858,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -41,9 +41,9 @@
     "commits": 354,
     "issues_opened": 21,
     "prs_opened": 93,
-    "prs_merged": 82,
+    "prs_merged": 77,
     "releases": 5,
-    "packagist_downloads": 33695,
+    "packagist_downloads": 33462,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
@@ -161,9 +161,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-vault",
-    "total": 259243,
-    "monthly": 33695,
-    "daily": 1165,
+    "total": 259858,
+    "monthly": 33462,
+    "daily": 1071,
     "url": "https://packagist.org/packages/netresearch/nr-vault"
   },
   "ghcr": null,

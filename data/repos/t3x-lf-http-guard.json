@@ -21,7 +21,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-lf-http-guard/",
   "default_branch": "main",
   "created_at": "2026-10-09T07:25:03Z",
-  "pushed_at": "2027-01-01T23:38:51Z",
+  "pushed_at": "2027-01-02T00:38:28Z",
   "updated_at": "2026-12-26T20:29:15Z",
   "composer_name": "lufox/lf-http-guard",
   "lifetime": {
@@ -29,12 +29,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 6,
-    "commits": 1038,
+    "open_issues_plus_prs": 5,
+    "commits": 1040,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 5,
-    "prs_merged": 78,
+    "prs_open": 4,
+    "prs_merged": 79,
     "prs_closed_unmerged": 13,
     "issues_total": 4,
     "releases": 10,
@@ -47,10 +47,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 918,
+    "commits": 920,
     "issues_opened": 3,
     "prs_opened": 56,
-    "prs_merged": 46,
+    "prs_merged": 47,
     "releases": 6,
     "packagist_downloads": 56,
     "ghcr_downloads": 0
@@ -130,12 +130,12 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 333,
+      "contributions": 334,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 18,
+      "contributions": 19,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -157,7 +157,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/t3x-lf-http-guard/network/dependents"
   },
-  "estimated_downstream_reach": 91,
-  "blast_radius": 91,
+  "estimated_downstream_reach": 92,
+  "blast_radius": 92,
   "archived": false
 }

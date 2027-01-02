@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-06-24T21:38:38Z",
-  "pushed_at": "2027-01-01T23:06:11Z",
+  "pushed_at": "2027-01-02T00:03:18Z",
   "updated_at": "2026-11-09T19:09:25Z",
   "composer_name": "netresearch/sdk-eu-vat",
   "lifetime": {
@@ -27,13 +27,13 @@
     "forks": 0,
     "watchers": 0,
     "network": 0,
-    "open_issues_plus_prs": 4,
-    "commits": 103,
+    "open_issues_plus_prs": 2,
+    "commits": 104,
     "issues_open": 1,
     "issues_closed": 2,
-    "prs_open": 3,
-    "prs_merged": 33,
-    "prs_closed_unmerged": 21,
+    "prs_open": 1,
+    "prs_merged": 34,
+    "prs_closed_unmerged": 22,
     "issues_total": 3,
     "releases": 8,
     "release_downloads": 0,
@@ -45,10 +45,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 8,
+    "commits": 9,
     "issues_opened": 0,
     "prs_opened": 8,
-    "prs_merged": 8,
+    "prs_merged": 9,
     "releases": 1,
     "packagist_downloads": 1,
     "ghcr_downloads": 0
@@ -106,7 +106,7 @@
     },
     {
       "login": "CybotTM",
-      "contributions": 16,
+      "contributions": 17,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -128,7 +128,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/sdk-eu-vat/network/dependents"
   },
-  "estimated_downstream_reach": 36,
-  "blast_radius": 36,
+  "estimated_downstream_reach": 37,
+  "blast_radius": 37,
   "archived": false
 }

@@ -53,10 +53,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 139,
+    "commits": 137,
     "issues_opened": 1,
-    "prs_opened": 55,
-    "prs_merged": 56,
+    "prs_opened": 54,
+    "prs_merged": 55,
     "releases": 11,
     "packagist_downloads": 0,
     "ghcr_downloads": 0

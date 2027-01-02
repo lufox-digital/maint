@@ -28,7 +28,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2016-05-12T13:47:03Z",
-  "pushed_at": "2027-01-01T22:54:30Z",
+  "pushed_at": "2027-01-02T02:10:16Z",
   "updated_at": "2026-12-01T08:55:58Z",
   "composer_name": "netresearch/timetracker",
   "lifetime": {
@@ -36,31 +36,31 @@
     "forks": 28,
     "watchers": 4,
     "network": 28,
-    "open_issues_plus_prs": 25,
-    "commits": 4300,
+    "open_issues_plus_prs": 21,
+    "commits": 4310,
     "issues_open": 17,
     "issues_closed": 152,
-    "prs_open": 8,
-    "prs_merged": 942,
-    "prs_closed_unmerged": 173,
+    "prs_open": 4,
+    "prs_merged": 945,
+    "prs_closed_unmerged": 174,
     "issues_total": 169,
     "releases": 55,
     "release_downloads": 691,
     "contributors": 12,
     "external_contributors": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 70244,
+    "ghcr_downloads": 70293,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 833,
+    "commits": 843,
     "issues_opened": 56,
     "prs_opened": 182,
-    "prs_merged": 165,
+    "prs_merged": 168,
     "releases": 14,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4995
+    "ghcr_downloads": 4774
   },
   "traffic_14d": {
     "clones_total": 10709,
@@ -151,7 +151,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 3625,
+      "contributions": 3635,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -206,25 +206,25 @@
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/timetracker",
-        "total": 4612,
-        "thirty_day": 4612
+        "total": 4661,
+        "thirty_day": 4661
       },
       {
         "package": "timetracker",
         "url": "https://github.com/orgs/netresearch/packages/container/package/timetracker",
         "total": 65632,
-        "thirty_day": 383
+        "thirty_day": 113
       }
     ],
-    "total": 70244,
-    "thirty_day": 4995
+    "total": 70293,
+    "thirty_day": 4774
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/lufox-digital/timetracker/network/dependents"
   },
-  "estimated_downstream_reach": 1185,
-  "blast_radius": 1185,
+  "estimated_downstream_reach": 1188,
+  "blast_radius": 1188,
   "archived": false
 }

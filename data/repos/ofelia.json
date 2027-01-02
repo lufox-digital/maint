@@ -28,7 +28,7 @@
     "stars": 78,
     "forks": 11,
     "watchers": 1,
-    "network": 215,
+    "network": 216,
     "open_issues_plus_prs": 30,
     "commits": 2534,
     "issues_open": 29,
@@ -42,7 +42,7 @@
     "contributors": 49,
     "external_contributors": 42,
     "packagist_downloads": 0,
-    "ghcr_downloads": 921394,
+    "ghcr_downloads": 921899,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -53,7 +53,7 @@
     "prs_merged": 95,
     "releases": 6,
     "packagist_downloads": 0,
-    "ghcr_downloads": 71747
+    "ghcr_downloads": 64813
   },
   "traffic_14d": {
     "clones_total": 11351,
@@ -229,18 +229,18 @@
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/lufox-digital/packages/container/package/ofelia",
-        "total": 3697,
-        "thirty_day": 3697
+        "total": 3740,
+        "thirty_day": 3740
       },
       {
         "package": "ofelia",
         "url": "https://github.com/orgs/netresearch/packages/container/package/ofelia",
-        "total": 917697,
-        "thirty_day": 68050
+        "total": 918159,
+        "thirty_day": 61073
       }
     ],
-    "total": 921394,
-    "thirty_day": 71747
+    "total": 921899,
+    "thirty_day": 64813
   },
   "dependents": {
     "repositories": 0,

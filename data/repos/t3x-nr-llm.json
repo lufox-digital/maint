@@ -25,7 +25,7 @@
   "homepage": "https://lufox-digital.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2027-01-01T23:21:30Z",
+  "pushed_at": "2027-01-02T00:15:43Z",
   "updated_at": "2026-12-04T10:00:06Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -51,10 +51,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 253,
+    "commits": 241,
     "issues_opened": 3,
-    "prs_opened": 95,
-    "prs_merged": 94,
+    "prs_opened": 86,
+    "prs_merged": 81,
     "releases": 7,
     "packagist_downloads": 25464,
     "ghcr_downloads": 0

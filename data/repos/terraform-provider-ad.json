@@ -13,7 +13,7 @@
   "homepage": "https://registry.terraform.io/providers/netresearch/ad/latest",
   "default_branch": "main",
   "created_at": "2024-08-14T10:21:14Z",
-  "pushed_at": "2027-01-01T23:45:07Z",
+  "pushed_at": "2027-01-02T00:39:43Z",
   "updated_at": "2026-10-28T11:13:17Z",
   "composer_name": null,
   "lifetime": {
@@ -21,12 +21,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 79,
-    "open_issues_plus_prs": 8,
-    "commits": 319,
+    "open_issues_plus_prs": 2,
+    "commits": 331,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 7,
-    "prs_merged": 64,
+    "prs_open": 1,
+    "prs_merged": 70,
     "prs_closed_unmerged": 6,
     "issues_total": 4,
     "releases": 12,
@@ -39,10 +39,10 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 8,
+    "commits": 20,
     "issues_opened": 0,
     "prs_opened": 7,
-    "prs_merged": 4,
+    "prs_merged": 10,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
@@ -87,7 +87,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 17,
+      "contributions": 29,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -133,7 +133,7 @@
     "packages": 0,
     "url": "https://github.com/lufox-digital/terraform-provider-ad/network/dependents"
   },
-  "estimated_downstream_reach": 125,
-  "blast_radius": 125,
+  "estimated_downstream_reach": 131,
+  "blast_radius": 131,
   "archived": false
 }
